@@ -1,0 +1,1205 @@
+{
+ "meta": {
+  "lang": "pl",
+  "title": "IBS 2 Proces internacjonalizacji",
+  "subtitle": "Dlaczego kraje handlują, jak firmy wychodzą za granicę krok po kroku albo od razu i jak wybrać, dokąd się udać.",
+  "search": "Strona do nauki do zajęć 2 (Session 2) kursu International Business Strategy w Akademii Leona Koźmińskiego: teorie handlu, Uppsala model (model uppsalski), psychic distance (dystans psychiczny), born globals i wybór lokalizacji. Student przegląda mapę myśli, sprawdza wejścia IKEA na rynki w świetle modelu Uppsala, umieszcza rynki na macierzy priorytetyzacji rynków i ćwiczy na fiszkach oraz w mini quizie."
+ },
+ "ui": {
+  "loading": "Wczytywanie…",
+  "langLabel": "Język",
+  "pagesLabel": "Inne strony",
+  "pages": {
+   "01-globalisation": "1 Globalizacja i dystans",
+   "02-internationalization": "2 Proces internacjonalizacji",
+   "03-entry-modes": "3 Formy wejścia",
+   "04-outsourcing-ethics": "4 Offshoring i etyka",
+   "05-integration-responsiveness": "5 Integracja a dostosowanie lokalne",
+   "06-final-test": "Trening przed testem końcowym"
+  },
+  "sourceLabel": "Źródło",
+  "reset": "Resetuj",
+  "example": "Przykład z rozwiązaniem",
+  "mapTitle": "Zajęcia na jednej mapie",
+  "mapIntro": "Zajęcia 2 w 30 pojęciach. Wybierz węzeł, aby przeczytać, co oznacza i skąd pochodzi.",
+  "mapHint": "Wybierz węzeł na mapie, aby zobaczyć tutaj szczegóły.",
+  "mapScrollHint": "Na wąskim ekranie przewijaj mapę w bok.",
+  "mapLabel": "Mapa myśli zajęć 2",
+  "quotesTitle": "Ze slajdów",
+  "quotesIntro": "Krótkie definicje i listy słowami prowadzącego, z numerem strony slajdów.",
+  "toolsTitle": "Wypróbuj",
+  "cardsTitle": "Fiszki",
+  "cardsIntro": "Powiedz odpowiedź na głos, odwróć kartę, a potem ją oznacz. Oznaczenia zostają w tej przeglądarce.",
+  "cardsHint": "Kliknij kartę lub naciśnij spację, aby ją odwrócić.",
+  "cardsFront": "Pytanie",
+  "cardsBack": "Odpowiedź",
+  "cardsPrev": "Wstecz",
+  "cardsNext": "Dalej",
+  "cardsKnew": "Umiem",
+  "cardsAgain": "Jeszcze raz",
+  "cardsShuffle": "Przetasuj",
+  "cardsInOrder": "Po kolei",
+  "cardsFilter": "Temat",
+  "cardsAll": "Wszystkie tematy",
+  "cardsOnlyAgain": "Tylko karty oznaczone „Jeszcze raz”",
+  "cardsProgress": "Karta {i} z {n} · umiem {k} · jeszcze raz {a}",
+  "cardsEmpty": "Żadna karta nie pasuje do tego filtra.",
+  "cardsClear": "Wyczyść oznaczenia",
+  "tags": {
+   "trade": "Teorie handlu",
+   "firm": "Teorie na poziomie firmy",
+   "pattern": "Strategia jako wzorzec",
+   "uppsala": "Model Uppsala",
+   "bg": "Born globals",
+   "location": "Wybór lokalizacji"
+  },
+  "quizTitle": "Mini quiz",
+  "quizIntro": "Jedno pytanie naraz, w stylu przykładowego pytania prowadzącego.",
+  "quizHonesty": "Te pytania treningowe zostały ułożone na podstawie slajdów. Prawdziwe pytania testowe nie są znane.",
+  "quizProgress": "Pytanie {i} z {n}",
+  "quizCorrect": "Dobrze.",
+  "quizWrong": "Niezupełnie. Prawidłowa odpowiedź to {a}.",
+  "quizNext": "Następne pytanie",
+  "quizFinish": "Zobacz mój wynik",
+  "quizScore": "Twój wynik: {s} z {n}.",
+  "quizRetryWrong": "Powtórz błędne",
+  "quizRestart": "Zacznij od nowa",
+  "quizAllRight": "Wszystko dobrze. Nie ma czego powtarzać.",
+  "footerSourcesTitle": "Źródła",
+  "footerSources": [
+   "Slajdy z zajęć 2: Internationalization process, P. Wójcik, Akademia Leona Koźmińskiego, semestr zimowy 2026/2027.",
+   "Morschett, D., Schramm-Klein, H. & Zentes, J. (2015). Strategic International Management, rozdział 6.",
+   "Wójcik, P., Obłój, K., Wąsowska, A. & Ciszewska-Mlinaric, M. (2017). Audioteka: With Headphones On. Go Global or Stay Local? (A).",
+   "IBS Tutorial Readings and Assignments 2026/2027 (Part-time 02)."
+  ],
+  "footerNote": "Nieoficjalna pomoc do nauki przygotowana na podstawie slajdów z kursu. Nie jest zatwierdzona przez prowadzących ani uczelnię.",
+  "footerPages": "Strony slajdów to numery stron w pliku PDF ze slajdami. Strony podręcznika i case study to numery wydrukowane w książce i w case study."
+ },
+ "mindmap": [
+  {
+   "id": "root",
+   "parent": null,
+   "label": "Proces internacjonalizacji",
+   "detail": "Zajęcia 2 stawiają trzy pytania: dlaczego kraje handlują, dlaczego i jak firmy się internacjonalizują oraz jak firmy wybierają, dokąd wejść.",
+   "source": "Session 2 slides, pp. 2–3, 37"
+  },
+  {
+   "id": "trade",
+   "parent": "root",
+   "label": "Dlaczego kraje handlują",
+   "detail": "Wyjaśnienia na poziomie kraju. Teorie klasyczne: merkantylizm, przewaga absolutna, przewaga komparatywna, Heckscher-Ohlin, paradoks Leontiefa. Teorie współczesne: diament Portera, narodowa polityka przemysłowa, nowa teoria handlu. Merkantylizm traktował handel jako grę o sumie zerowej, służącą gromadzeniu metali szlachetnych dzięki nadwyżce handlowej.",
+   "source": "Session 2 slides, pp. 4–6"
+  },
+  {
+   "id": "absolute",
+   "parent": "trade",
+   "label": "Przewaga absolutna (Smith)",
+   "detail": "Kraj ma przewagę absolutną (absolute advantage), gdy wytwarza dane dobro wydajniej niż jakikolwiek inny kraj. Kraje powinny się specjalizować: eksportować to, co wytwarzają wydajniej, a importować to, co inni wytwarzają wydajniej. Handel jest grą o dodatniej sumie. Przykład ze slajdu: kawa wymaga 2 godzin pracy w Kolumbii i 10 w USA; pszenica odwrotnie.",
+   "source": "Session 2 slides, pp. 7–8"
+  },
+  {
+   "id": "comparative",
+   "parent": "trade",
+   "label": "Przewaga komparatywna (Ricardo)",
+   "detail": "David Ricardo (1817): nawet kraj mniej wydajny w produkcji wszystkich dóbr zyskuje na handlu (comparative advantage, przewaga komparatywna). Liczy się koszt względny, czyli koszt alternatywny. Każdy kraj specjalizuje się tam, gdzie jego koszt alternatywny jest niższy, i oba zyskują.",
+   "source": "Session 2 slides, pp. 9–10"
+  },
+  {
+   "id": "ho",
+   "parent": "trade",
+   "label": "Heckscher-Ohlin",
+   "detail": "Wyjaśnia, skąd bierze się przewaga komparatywna: z różnic w zasobach czynników produkcji (ziemia, praca, kapitał). Kraj eksportuje dobra, które intensywnie wykorzystują jego obfite czynniki, a importuje dobra wykorzystujące czynniki rzadkie. Przykład ze slajdu: Hongkong, bogaty w siłę roboczą, eksportuje dobra pracochłonne.",
+   "source": "Session 2 slides, p. 11"
+  },
+  {
+   "id": "leontief",
+   "parent": "trade",
+   "label": "Paradoks Leontiefa",
+   "detail": "Heckscher-Ohlin przewiduje, że bogate w kapitał USA eksportują dobra kapitałochłonne. Leontief stwierdził coś odwrotnego (slajd datuje to na 1947 r.): USA eksportowały dobra pracochłonne. Wyjaśnienie: wyższa wydajność pracy w USA i wykwalifikowana siła robocza (kapitał ludzki). Późniejsze badania: duża część handlu jest wewnątrzgałęziowa, napędzana jakością, technologią, markami, gustami, korzyściami skali i przewagą pierwszego ruchu, i jest intensywniejsza między podobnymi krajami.",
+   "source": "Session 2 slides, pp. 11–15"
+  },
+  {
+   "id": "modern",
+   "parent": "trade",
+   "label": "Teorie współczesne",
+   "detail": "Cykl życia produktu (product life-cycle, Vernon, 1966): gdy produkt dojrzewa i się standaryzuje, produkcja przenosi się z kraju innowatora do innych krajów rozwiniętych, a potem do krajów o niskich płacach. Nowa teoria handlu (new trade theory): korzyści skali i przewaga pierwszego ruchu sprawiają, że rynek światowy może utrzymać tylko kilka firm, co otwiera pole dla strategicznej polityki handlowej. Diament Portera (Porter's diamond): zasoby czynników produkcji, warunki popytu, branże pokrewne i wspierające, strategia, struktura i rywalizacja firm. Porter twierdzi też, że konkurencyjność oznacza produktywność, a nie niskie płace czy słabą walutę, oraz że klastry podnoszą produktywność i innowacyjność.",
+   "source": "Session 2 slides, pp. 16–36"
+  },
+  {
+   "id": "firm",
+   "parent": "root",
+   "label": "Dlaczego i jak firmy wychodzą za granicę",
+   "detail": "Wyjaśnienia na poziomie firmy dzielą się na trzy grupy: teorie internacjonalizacji (etapowe: Uppsala, ujęcie sieciowe; przyspieszone: born globals, international new ventures), teorie oparte na FDI (bezpośrednich inwestycjach zagranicznych, BIZ: paradygmat eklektyczny, przewagi monopolistyczne) oraz inne ujęcia (sieciowe i relacyjne, zasobowe, kooperacyjne).",
+   "source": "Session 2 slides, p. 38"
+  },
+  {
+   "id": "stagewise",
+   "parent": "firm",
+   "label": "Modele etapowe",
+   "detail": "Uppsala model (model uppsalski) i ujęcie sieciowe (network view): firmy internacjonalizują się stopniowo i uczą się po drodze. W ujęciu sieciowym relacje firmy z klientami, dostawcami i partnerami kształtują to, dokąd i jak wychodzi za granicę.",
+   "source": "Session 2 slides, p. 38"
+  },
+  {
+   "id": "fdi",
+   "parent": "firm",
+   "label": "Teorie oparte na FDI",
+   "detail": "Przewaga monopolistyczna (monopolistic advantage, Hymer): aby pokonać liability of foreignness (koszty/obciążenie obcości), firma potrzebuje przewagi, której nie mają firmy lokalne, np. marki, technologii, patentów lub skali. Paradygmat eklektyczny, OLI (Dunning): filia w pełni zależna za granicą ma sens, gdy występują jednocześnie przewagi Ownership, Location i Internalisation.",
+   "source": "Session 2 slides, p. 38; Morschett et al. 2015, pp. 127–131"
+  },
+  {
+   "id": "other",
+   "parent": "firm",
+   "label": "Inne ujęcia",
+   "detail": "Ujęcia sieciowe i relacyjne, teorie zasobowe (resource-based), ujęcie kooperacyjne. Polska wersja slajdu wymienia też teorię trampoliny (springboard theory), ukrytych czempionów (hidden champions) i perspektywę diamentu Portera.",
+   "source": "Session 2 slides, pp. 38, 63"
+  },
+  {
+   "id": "pattern",
+   "parent": "root",
+   "label": "Strategia jako wzorzec",
+   "detail": "Mintzberg: strategia wynika z działań, które powstają zarówno w sposób zamierzony, jak i emergentny. Z czasem wyłania się spójny, konsekwentny wzorzec zachowań, który staje się faktyczną strategią (Mintzberg i Waters, 1981; Quinn, 1978).",
+   "source": "Session 2 slides, p. 39"
+  },
+  {
+   "id": "bounded",
+   "parent": "pattern",
+   "label": "Ograniczona racjonalność i heurystyki",
+   "detail": "Decyzje strategiczne zapadają w warunkach ograniczonej racjonalności (bounded rationality, Simon) i są zdominowane przez heurystyki (Kahneman i Tversky): reprezentatywności, zakotwiczenia, optymizmu, dostępności. Eksperyment z efektem ramy (framing): programy A/B opisano w kategoriach uratowanych istnień, C/D w kategoriach zgonów, przy tych samych wynikach. Ludzie zwykle wybierają pewną opcję przy ramie pozytywnej, a ryzykowną przy ramie negatywnej.",
+   "source": "Session 2 slides, pp. 40–44"
+  },
+  {
+   "id": "paths",
+   "parent": "pattern",
+   "label": "Ścieżki ekspansji",
+   "detail": "Zależność od ścieżki (path dependence): firmy same kształtują swoje ścieżki rozwoju. Thin to thick: początkowe wybory stają się ograniczeniami, gdy ich logika i koszty się utrwalają. Patch to patch: wybory są dodawane, aż wyłoni się spójny wzorzec. Przykłady: IKEA, amerykańscy producenci samochodów, Toyota.",
+   "source": "Session 2 slides, p. 49"
+  },
+  {
+   "id": "ikea",
+   "parent": "pattern",
+   "label": "Fazy IKEA",
+   "detail": "Eksploracja (1963–1980): metoda prób i błędów. Eksploatacja (1985–lata 90.): sztywna replikacja ustalonego IKEA Concept (1980); Inter IKEA Systems BV (1982). Elastyczna replikacja (od lat 90. do dziś): sztywny rdzeń, Idea Concept, plus elastyczne atrybuty, Concept in Practice (asortyment, ceny, format sklepu).",
+   "source": "Session 2 slides, pp. 50–53"
+  },
+  {
+   "id": "uppsala",
+   "parent": "root",
+   "label": "Model Uppsala (1977)",
+   "detail": "Johanson i Vahlne (1977). Uppsala model (model uppsalski) to model etapowy zakorzeniony w behawioralnej teorii firmy: mała wiedza o rynku oznacza małe zaangażowanie; doświadczenie na rynku buduje wiedzę, która prowadzi do większego zaangażowania.",
+   "source": "Session 2 slides, pp. 54–55; Morschett et al. 2015, p. 135"
+  },
+  {
+   "id": "postulates",
+   "parent": "uppsala",
+   "label": "Dwa postulaty",
+   "detail": "1) Internacjonalizacja zaczyna się od krajów najmniej odległych psychicznie i stopniowo przechodzi do bardziej odległych; zaangażowanie zasobów rośnie małymi, przyrostowymi krokami. 2) Kluczowe jest uczenie się przez doświadczenie (experiential learning) wiedzy ukrytej (tacit knowledge), czyli przez własne doświadczenie firmy.",
+   "source": "Session 2 slides, p. 55"
+  },
+  {
+   "id": "statechange",
+   "parent": "uppsala",
+   "label": "Aspekty stanu i zmiany",
+   "detail": "Aspekty stanu (state aspects): wiedza o rynku i zaangażowanie na rynku. Aspekty zmiany (change aspects): decyzje o zaangażowaniu i bieżąca działalność. Wiedza i zaangażowanie kształtują decyzje i działania, które z kolei zwiększają wiedzę i zaangażowanie: powstaje pętla.",
+   "source": "Session 2 slides, p. 59"
+  },
+  {
+   "id": "chain",
+   "parent": "uppsala",
+   "label": "Establishment chain",
+   "detail": "Establishment chain (łańcuch etapów umiędzynarodowienia): na każdym rynku najpierw nieregularny eksport, potem agent eksportowy, potem filia sprzedażowa, a następnie filia produkcyjna. Zaangażowanie rośnie wzdłuż łańcucha, a dywersyfikacja geograficzna przebiega przez rynki od A do N.",
+   "source": "Session 2 slides, pp. 59–60; Morschett et al. 2015, p. 135"
+  },
+  {
+   "id": "pd",
+   "parent": "uppsala",
+   "label": "Psychic distance",
+   "detail": "Psychic distance (dystans psychiczny): różnice między rynkami, postrzegane przez menedżerów, które zakłócają przepływ informacji i zwiększają niepewność. Czynniki: rozwój gospodarczy, wykształcenie, kultura, język, systemy biznesowe (zob. CAGE). Wpływa na wybór rynków docelowych, kolejność wejść, formy wejścia i poziom adaptacji.",
+   "source": "Session 2 slides, pp. 56–57"
+  },
+  {
+   "id": "paradox",
+   "parent": "uppsala",
+   "label": "Psychic distance paradox",
+   "detail": "Psychic distance paradox (paradoks dystansu psychicznego): rozpoczęcie od krajów bliskich psychicznie może szkodzić wynikom (O'Grady i Lane, 1996), bo menedżerowie zakładają podobieństwo i przeoczają rzeczywiste różnice. Pokrewne idee: dystans rzeczywisty a postrzegany oraz dystans asymetryczny (slajd przytacza poglądy Kanadyjczyków na USA).",
+   "source": "Session 2 slides, p. 57"
+  },
+  {
+   "id": "pds",
+   "parent": "uppsala",
+   "label": "Psychic distance stimuli",
+   "detail": "Dow i Karunaratna (2006) oraz Dow i in. (2020): różnice w kulturze, języku, rozwoju gospodarczym, religii i strefie czasowej to bodźce (psychic distance stimuli). Wrażliwość decydenta na nie (poziom wykształcenia, doświadczenie międzynarodowe, wiek) przekształca je w postrzegany dystans psychiczny, który decyduje o wyborze rynku, formy wejścia i poziomu adaptacji.",
+   "source": "Session 2 slides, p. 64"
+  },
+  {
+   "id": "critique",
+   "parent": "uppsala",
+   "label": "Krytyka",
+   "detail": "Pomija inne czynniki: czynniki rynkowe, aktywne tworzenie strategii, doświadczenie zdobyte przed przedsięwzięciem, niższe bariery wejścia. Firmy mogą uczyć się inaczej: przez relacje z innymi firmami, naśladownictwo, przejęcia, zatrudnianie. Możliwa jest radykalna zmiana strategiczna. Istnieje wiele dowodów na zachowania niesekwencyjne i wiele born globals (Forsgren, 2002; Andersen, 1993). Firmy przeskakują też etapy łańcucha.",
+   "source": "Session 2 slides, p. 67; Morschett et al. 2015, p. 136"
+  },
+  {
+   "id": "revised",
+   "parent": "uppsala",
+   "label": "Model zrewidowany (2009)",
+   "detail": "Johanson i Vahlne (2009) przechodzą od liability of foreignness (kosztów obcości) do liability of outsidership (kosztów bycia outsiderem): główny problem to bycie poza właściwymi sieciami biznesowymi, a nie bycie zagranicznym. Internacjonalizacja staje się budowaniem pozycji w sieciach poprzez relacje, uczenie się i zaufanie.",
+   "source": "Session 2 slides, p. 68"
+  },
+  {
+   "id": "bg",
+   "parent": "root",
+   "label": "Born globals",
+   "detail": "Przyspieszona internacjonalizacja: born globals (firmy globalne od urodzenia) to organizacje, które od powstania dążą do znaczącej przewagi konkurencyjnej, pozyskując zasoby i sprzedając na rynkach międzynarodowych. Pokrewne nazwy: international new ventures, global start-ups.",
+   "source": "Session 2 slides, pp. 38, 69; Morschett et al. 2015, p. 136"
+  },
+  {
+   "id": "bgfeatures",
+   "parent": "bg",
+   "label": "Cechy",
+   "detail": "Szybka lub natychmiastowa internacjonalizacja (3–6 lat od powstania), co najmniej 25% przychodów ze sprzedaży zagranicznej (FSTS ≥ 25%), szybki wzrost, kontrola zasobów bez ich posiadania. Podręcznik dodaje: założyciele wnoszą doświadczenie międzynarodowe, globalną wizję od początku, sieci kontaktów, koncentrację na niszy, unikalną technologię.",
+   "source": "Session 2 slides, p. 69; Morschett et al. 2015, pp. 136–137"
+  },
+  {
+   "id": "madsen",
+   "parent": "bg",
+   "label": "Czynniki przyspieszające według Madsena",
+   "detail": "Mały rynek krajowy (wąska nisza, zbyt mały popyt w kraju); branże, które muszą łączyć zasoby z kilku krajów; jednorodne potrzeby klientów na całym świecie; technologia, która przyspiesza i obniża koszt transferu zasobów; rosnąca wiedza i doświadczenie międzynarodowe założycieli.",
+   "source": "Session 2 slides, p. 70"
+  },
+  {
+   "id": "location",
+   "parent": "root",
+   "label": "Wybór lokalizacji",
+   "detail": "Dokąd wejść najpierw? Ćwiczenia stawiają to pytanie w przypadku Audioteki i każą studentom użyć macierzy priorytetyzacji rynków z danymi Banku Światowego EoDB. Same slajdy nie rozwijają tego narzędzia.",
+   "source": "Tutorial readings list, p. 1"
+  },
+  {
+   "id": "matrix",
+   "parent": "location",
+   "label": "Macierz priorytetyzacji rynków",
+   "detail": "Lista lektur na ćwiczenia wymienia market prioritization matrix (macierz priorytetyzacji rynków) i dane Banku Światowego Ease of Doing Business (EoDB), ale materiały kursu nie definiują macierzy. Ta strona używa popularnej wersji: atrakcyjność rynku (wielkość, wzrost, siła nabywcza, konkurencja) wobec łatwości wejścia (EoDB, dystans, bariery). Rynki wysoko na obu osiach idą pierwsze. Osie i nazwy ćwiartek to wybór tej strony, a nie tekst ze slajdów.",
+   "source": "Tutorial readings list, p. 1"
+  },
+  {
+   "id": "audioteka",
+   "parent": "location",
+   "label": "Case study Audioteka",
+   "detail": "Polska platforma z audiobookami, uruchomiona w 2008 r., w 2011 r. na rozdrożu: rosnąć w kraju czy wyjść za granicę, mając tylko tytuły w języku polskim. Służy do dyskusji o mocnych i słabych stronach, brakujących zdolnościach i kierunkach ekspansji.",
+   "source": "Audioteka case, pp. 1–6; Session 2 slides, p. 65"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "q1",
+   "text": "Conclusion: Both countries gain from trade, even if one is more efficient in all goods. Countries should specialize according to their comparative advantages (lower opportunity cost).",
+   "source": "Session 2 slides, p. 9",
+   "note": "Ricardo: liczy się koszt względny (alternatywny), a nie absolutna wydajność."
+  },
+  {
+   "id": "q2",
+   "text": "In 1947, Leontief proved that this is not the case: the US was importing capital-intensive goods and exporting labour-intensive goods.",
+   "source": "Session 2 slides, p. 11",
+   "note": "Odwrotność przewidywania Heckschera-Ohlina dla bogatych w kapitał USA, wyjaśniana wyższą wydajnością pracy w USA."
+  },
+  {
+   "id": "q3",
+   "text": "A strategy is the result of actions that arise both intentionally and emergently (spontaneously).",
+   "source": "Session 2 slides, p. 39",
+   "note": "Mintzberg: strategia to wzorzec widoczny z czasem, a nie tylko plan."
+  },
+  {
+   "id": "q4",
+   "text": "Thin to thick– Initial choices become constraints as their logic and costs become entrenched. Patch to patch – Choices are added until a consistent pattern emerges",
+   "source": "Session 2 slides, p. 49",
+   "note": "Dwie typowe ścieżki ekspansji; slajdy ilustrują je przykładem IKEA."
+  },
+  {
+   "id": "q5",
+   "text": "Internationalisation starts with least and gradually expands into more psychically distant countries",
+   "source": "Session 2 slides, p. 55",
+   "note": "Postulat 1 modelu Uppsala: najpierw bliskie rynki, zaangażowanie rośnie małymi krokami."
+  },
+  {
+   "id": "q6",
+   "text": "Learning and acquisition of tacit information experientially (through own experience) is central",
+   "source": "Session 2 slides, p. 55",
+   "note": "Postulat 2 modelu Uppsala: wiedza pochodzi z działania na rynku."
+  },
+  {
+   "id": "q7",
+   "text": "Differences (CAGE) between markets, as perceived by managers, that make it difficult to understand conditions in foreign markets and increase uncertainty in decision-making.",
+   "source": "Session 2 slides, p. 56",
+   "note": "Dystans psychiczny jest postrzegany, więc może różnić się od dystansu rzeczywistego i między menedżerami."
+  },
+  {
+   "id": "q8",
+   "text": "Starting internationalisation in psychically close countries can be detrimental to performance",
+   "source": "Session 2 slides, p. 57",
+   "note": "Paradoks dystansu psychicznego: firmy nie doceniają różnic na rynkach, które wyglądają podobnie."
+  },
+  {
+   "id": "q9",
+   "text": "Irregular exports → Export agent → Sales subsidiary → Production subsidiary",
+   "source": "Session 2 slides, p. 59",
+   "note": "Łańcuch etapów umiędzynarodowienia (establishment chain): zaangażowanie na jednym rynku rośnie krok po kroku."
+  },
+  {
+   "id": "q10",
+   "text": "FROM „Liability of Foreignness” TO „Liability of Outsidership”",
+   "source": "Session 2 slides, p. 68",
+   "note": "Zrewidowany model Uppsala (Johanson i Vahlne, 2009): barierą jest bycie poza właściwymi sieciami."
+  },
+  {
+   "id": "q11",
+   "text": "Born globals – Business organizations that, since inception, seek to gain a significant competitive advantage by acquiring resources and selling their products or services in international markets",
+   "source": "Session 2 slides, p. 69",
+   "note": "Przyspieszona internacjonalizacja, przeciwieństwo stopniowej ścieżki Uppsala."
+  },
+  {
+   "id": "q12",
+   "text": "Rapid/immediate internationalization of operations (3-6 years after inception) • >25% of revenues from foreign sales (FSTS >=25%)",
+   "source": "Session 2 slides, p. 69",
+   "note": "Dwie mierzalne cechy born global: tempo i udział sprzedaży zagranicznej."
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "f1",
+   "tag": "trade",
+   "front": "Merkantylizm: jak postrzega handel?",
+   "back": "Kraje handlują, aby gromadzić metale szlachetne. Cel: nadwyżka handlowa – maksymalizacja eksportu (subsydia), minimalizacja importu (cła, kontyngenty). Handel jest grą o sumie zerowej."
+  },
+  {
+   "id": "f2",
+   "tag": "trade",
+   "front": "Przewaga absolutna (absolute advantage, Smith, 1776)",
+   "back": "Kraj wytwarza dane dobro wydajniej niż jakikolwiek inny kraj. Specjalizuj się: eksportuj to, co wytwarzasz wydajniej, resztę importuj. Handel ma dodatnią sumę."
+  },
+  {
+   "id": "f3",
+   "tag": "trade",
+   "front": "Przewaga komparatywna (comparative advantage, Ricardo, 1817)",
+   "back": "Oba kraje zyskują na handlu, nawet jeśli jeden jest wydajniejszy w produkcji wszystkich dóbr. Specjalizuj się tam, gdzie twój koszt alternatywny jest niższy."
+  },
+  {
+   "id": "f4",
+   "tag": "trade",
+   "front": "Heckscher-Ohlin: skąd bierze się przewaga komparatywna?",
+   "back": "Z różnic w zasobach czynników produkcji (ziemia, praca, kapitał). Eksportuj dobra wykorzystujące twoje obfite czynniki, importuj dobra wykorzystujące czynniki rzadkie."
+  },
+  {
+   "id": "f5",
+   "tag": "trade",
+   "front": "Paradoks Leontiefa",
+   "back": "Bogate w kapitał USA eksportowały dobra pracochłonne, a importowały kapitałochłonne, wbrew przewidywaniu Heckschera-Ohlina. Wyjaśnienie: wyższa wydajność pracy w USA (wykwalifikowana siła robocza, kapitał ludzki)."
+  },
+  {
+   "id": "f6",
+   "tag": "trade",
+   "front": "Cykl życia produktu (product life-cycle, Vernon, 1966): trzy etapy",
+   "back": "Nowy produkt: wytwarzany blisko rynku macierzystego. Produkt dojrzewający: eksport i produkcja w innych krajach rozwiniętych, korzyści skali. Produkt standardowy: konkurencja cenowa, produkcja przenosi się do krajów o niskich płacach. Krytyka: dziś innowacje są rozproszone wewnątrz korporacji wielonarodowych, a produkty wprowadza się na wiele rynków naraz, więc teoria jest mniej trafna."
+  },
+  {
+   "id": "f28",
+   "tag": "trade",
+   "front": "Nowa teoria handlu (new trade theory) i handel strategiczny",
+   "back": "Liczą się korzyści skali: gdy efektywna skala stanowi dużą część światowego popytu, rynek globalny utrzymuje tylko kilka firm. Pionierzy (first movers) zyskują przewagę kosztową wynikającą ze skali, której późniejszym uczestnikom trudno dorównać. Handel strategiczny: interwencja państwa w wybranych branżach może zwiększyć ich szanse na sukces międzynarodowy."
+  },
+  {
+   "id": "f29",
+   "tag": "trade",
+   "front": "Porter: czym konkurencyjność jest, a czym nie jest",
+   "back": "Jest: długookresową produktywnością lokalizacji, produktywnością istniejących firm i pracowników, wysoką stopą aktywności zawodowej. Nie jest: niskimi płacami, słabą walutą, miejscami pracy samymi w sobie."
+  },
+  {
+   "id": "f30",
+   "tag": "trade",
+   "front": "Diament Portera, klastry i etapy rozwoju",
+   "back": "Diament: zasoby czynników produkcji, warunki popytu, branże pokrewne i wspierające, strategia, struktura i rywalizacja firm. Klaster: geograficzna koncentracja firm, dostawców i powiązanych instytucji z jednej dziedziny, sprzyjająca produktywności i innowacjom. Etapy: oparty na czynnikach produkcji (tanie nakłady), na inwestycjach (produktywność), na innowacjach (unikalna wartość)."
+  },
+  {
+   "id": "f7",
+   "tag": "firm",
+   "front": "Trzy grupy teorii na poziomie firmy (slajd s. 38)",
+   "back": "Teorie internacjonalizacji (etapowe: Uppsala, ujęcie sieciowe; przyspieszone: born globals, INV). Teorie oparte na FDI (paradygmat eklektyczny, przewagi monopolistyczne). Inne ujęcia (sieciowe i relacyjne, zasobowe, kooperacyjne)."
+  },
+  {
+   "id": "f8",
+   "tag": "firm",
+   "front": "Eclectic paradigm (OLI, paradygmat eklektyczny, Dunning)",
+   "back": "FDI w formie filii w pełni zależnej wymaga wszystkich trzech: przewag Ownership (specyficznych dla firmy), Location (zagranica lepsza niż kraj macierzysty), Internalisation (lepiej samemu wykorzystać przewagę niż ją sprzedać)."
+  },
+  {
+   "id": "f9",
+   "tag": "firm",
+   "front": "Przewaga monopolistyczna (monopolistic advantage, Hymer)",
+   "back": "Firmy lokalne lepiej znają swój rynek (liability of foreignness, koszty obcości). Firma wychodząca za granicę potrzebuje przewagi, która to zrównoważy: marki, technologii, patentów, umiejętności marketingowych, skali."
+  },
+  {
+   "id": "f10",
+   "tag": "pattern",
+   "front": "Strategia jako wzorzec (Mintzberg)",
+   "back": "Strategia wynika z działań zamierzonych i emergentnych. Z czasem spójny wzorzec zachowań staje się faktyczną strategią."
+  },
+  {
+   "id": "f11",
+   "tag": "pattern",
+   "front": "Ograniczona racjonalność i heurystyki: co wymieniają slajdy?",
+   "back": "Ograniczona racjonalność (bounded rationality, Simon). Heurystyki (Kahneman i Tversky): reprezentatywności, zakotwiczenia, optymizmu, dostępności."
+  },
+  {
+   "id": "f12",
+   "tag": "pattern",
+   "front": "Eksperyment z efektem ramy (epidemia, 600 000 osób)",
+   "back": "A/B opisują uratowane istnienia, C/D zgony; wyniki są identyczne. Przy ramie pozytywnej ludzie zwykle wybierają pewną opcję, przy negatywnej – ryzykowną. Wybór zmienia rama, a nie fakty."
+  },
+  {
+   "id": "f13",
+   "tag": "pattern",
+   "front": "Thin to thick a patch to patch",
+   "back": "Thin to thick: początkowe wybory stają się ograniczeniami, gdy ich logika i koszty się utrwalają. Patch to patch: wybory są dodawane, aż wyłoni się spójny wzorzec."
+  },
+  {
+   "id": "f14",
+   "tag": "pattern",
+   "front": "Trzy fazy internacjonalizacji IKEA",
+   "back": "Eksploracja (1963–1980, metoda prób i błędów). Eksploatacja (1985–lata 90., sztywna replikacja ustalonego IKEA Concept). Elastyczna replikacja (od lat 90. do dziś: sztywny rdzeń Idea Concept, elastyczny Concept in Practice)."
+  },
+  {
+   "id": "f15",
+   "tag": "uppsala",
+   "front": "Uppsala model (model uppsalski): dwa postulaty",
+   "back": "1) Zaczynaj od krajów bliskich psychicznie i stopniowo przechodź do bardziej odległych, zwiększając zaangażowanie małymi krokami. 2) Kluczowe jest uczenie się wiedzy ukrytej (tacit knowledge) przez doświadczenie."
+  },
+  {
+   "id": "f16",
+   "tag": "uppsala",
+   "front": "Uppsala: aspekty stanu a aspekty zmiany",
+   "back": "Stan (state): wiedza o rynku, zaangażowanie na rynku. Zmiana (change): decyzje o zaangażowaniu, bieżąca działalność. Zasilają się nawzajem w pętli."
+  },
+  {
+   "id": "f17",
+   "tag": "uppsala",
+   "front": "Łańcuch etapów umiędzynarodowienia (establishment chain)",
+   "back": "Nieregularny eksport → agent eksportowy → filia sprzedażowa → filia produkcyjna. Każdy krok oznacza większe zaangażowanie na danym rynku."
+  },
+  {
+   "id": "f18",
+   "tag": "uppsala",
+   "front": "Psychic distance (dystans psychiczny)",
+   "back": "Różnice między rynkami (CAGE), postrzegane przez menedżerów, które utrudniają zrozumienie warunków za granicą i zwiększają niepewność. Wpływa na rynki docelowe, kolejność wejść, formy wejścia i poziom adaptacji."
+  },
+  {
+   "id": "f19",
+   "tag": "uppsala",
+   "front": "Psychic distance paradox (paradoks dystansu psychicznego)",
+   "back": "Rozpoczęcie od krajów bliskich psychicznie może szkodzić wynikom: firmy zakładają podobieństwo i nie doceniają rzeczywistych różnic (O'Grady i Lane, 1996)."
+  },
+  {
+   "id": "f20",
+   "tag": "uppsala",
+   "front": "Psychic distance stimuli (bodźce dystansu psychicznego, Dow i Karunaratna, 2006)",
+   "back": "Różnice w kulturze, języku, rozwoju gospodarczym, religii i strefie czasowej. Filtrowane przez wrażliwość menedżera (wykształcenie, doświadczenie międzynarodowe, wiek) tworzą postrzegany dystans psychiczny, który decyduje o wyborze rynku, formy wejścia i poziomu adaptacji."
+  },
+  {
+   "id": "f21",
+   "tag": "uppsala",
+   "front": "Krytyka modelu Uppsala",
+   "back": "Pomija czynniki rynkowe, aktywną strategię, wcześniejsze doświadczenie założycieli, niższe bariery. Inne sposoby uczenia się: relacje, naśladownictwo, przejęcia, zatrudnianie. Radykalna zmiana jest możliwa. Wiele zachowań niesekwencyjnych; wiele born globals."
+  },
+  {
+   "id": "f22",
+   "tag": "uppsala",
+   "front": "Zrewidowany model Uppsala (2009)",
+   "back": "Od liability of foreignness (kosztów obcości) do liability of outsidership (kosztów bycia outsiderem): kluczową barierą jest bycie poza właściwymi sieciami biznesowymi."
+  },
+  {
+   "id": "f23",
+   "tag": "bg",
+   "front": "Born global: definicja i cechy",
+   "back": "Od powstania dąży do przewagi konkurencyjnej na rynkach międzynarodowych. Internacjonalizuje się w ciągu 3–6 lat, co najmniej 25% przychodów pochodzi ze sprzedaży zagranicznej, szybko rośnie, kontroluje zasoby bez ich posiadania."
+  },
+  {
+   "id": "f24",
+   "tag": "bg",
+   "front": "Madsen (1997): czynniki przyspieszające rozwój born globals",
+   "back": "Mały rynek krajowy lub nisza; branże łączące zasoby z różnych krajów; jednorodne potrzeby klientów na świecie; technologia przyspieszająca i obniżająca koszt transferu; wiedza i doświadczenie międzynarodowe założycieli."
+  },
+  {
+   "id": "f25",
+   "tag": "bg",
+   "front": "Dlaczego born globals mogą pominąć etapy modelu Uppsala? (podręcznik)",
+   "back": "Założyciele wnoszą doświadczenie międzynarodowe; globalna wizja od początku; formalne i nieformalne sieci dają dostęp do rynków; nisze zbyt małe w kraju; unikalna technologia lub produkt, które równoważą liability of foreignness."
+  },
+  {
+   "id": "f26",
+   "tag": "location",
+   "front": "Macierz priorytetyzacji rynków (market prioritization matrix)",
+   "back": "Wymieniona na liście lektur na ćwiczenia (z danymi Banku Światowego EoDB), ale niezdefiniowana na slajdach. Popularna wersja: atrakcyjność rynku na jednej osi, łatwość wejścia na drugiej. Wysoko na obu: wchodź najpierw. Atrakcyjny, ale trudny: przygotuj się lub znajdź partnera. Łatwy, ale mały: rynek testowy. Nisko na obu: nie teraz."
+  },
+  {
+   "id": "f27",
+   "tag": "location",
+   "front": "Dylemat Audioteki (2011)",
+   "back": "Pionier na polskim rynku audiobooków, tylko polskie tytuły. Jeden założyciel chce wyjść za granicę, zanim pojawią się więksi rywale; drugi twierdzi, że biznes nie jest skalowalny, a brakuje platformy, pieniędzy i wiedzy o rynkach."
+  }
+ ],
+ "quiz": [
+  {
+   "id": "x1",
+   "tag": "trade",
+   "q": "Które z poniższych stwierdzeń jest prawdziwe według teorii przewagi komparatywnej?",
+   "options": [
+    "Handel opłaca się tylko wtedy, gdy każdy kraj ma przewagę absolutną w co najmniej jednym dobru",
+    "Oba kraje mogą zyskać na handlu, nawet jeśli jeden jest wydajniejszy w produkcji wszystkich dóbr",
+    "Kraje powinny maksymalizować eksport i minimalizować import",
+    "Handel zagraniczny jest grą o sumie zerowej"
+   ],
+   "answer": 1,
+   "explain": "Ricardo pokazał, że korzyści z handlu wynikają z kosztu względnego (alternatywnego). Odpowiedzi C i D opisują merkantylizm.",
+   "source": "Session 2 slides, p. 9"
+  },
+  {
+   "id": "x2",
+   "tag": "trade",
+   "q": "Paradoks Leontiefa odnosi się do odkrycia, że:",
+   "options": [
+    "USA eksportowały dobra pracochłonne, a importowały kapitałochłonne, wbrew przewidywaniu Heckschera-Ohlina",
+    "USA eksportowały dobra kapitałochłonne, a importowały pracochłonne",
+    "kraje bogate w ziemię eksportują dobra ziemiochłonne",
+    "handel jest intensywniejszy między bardzo różnymi krajami"
+   ],
+   "answer": 0,
+   "explain": "H-O przewidywał, że bogate w kapitał USA będą eksportować dobra kapitałochłonne. Leontief stwierdził coś odwrotnego, co wyjaśnia się wyższą wydajnością pracy w USA.",
+   "source": "Session 2 slides, p. 11"
+  },
+  {
+   "id": "x3",
+   "tag": "uppsala",
+   "q": "Co z poniższych najmniej prawdopodobnie jest postulatem modelu Uppsala (Johanson i Vahlne, 1977)?",
+   "options": [
+    "Firmy zaczynają od rynków bliskich psychicznie",
+    "Zaangażowanie zasobów rośnie małymi, przyrostowymi krokami",
+    "Kluczowe jest uczenie się wiedzy ukrytej przez doświadczenie",
+    "Firmy wchodzą na wiele odległych rynków naraz wkrótce po założeniu"
+   ],
+   "answer": 3,
+   "explain": "Wejście na wiele odległych rynków tuż po założeniu opisuje born globals, czego model Uppsala nie przewiduje.",
+   "source": "Session 2 slides, pp. 55, 69"
+  },
+  {
+   "id": "x4",
+   "tag": "uppsala",
+   "q": "Jakiej kolejności na jednym rynku zagranicznym oczekuje łańcuch etapów umiędzynarodowienia (establishment chain) modelu Uppsala?",
+   "options": [
+    "Filia produkcyjna → filia sprzedażowa → agent eksportowy → nieregularny eksport",
+    "Agent eksportowy → nieregularny eksport → filia produkcyjna → filia sprzedażowa",
+    "Nieregularny eksport → agent eksportowy → filia sprzedażowa → filia produkcyjna",
+    "Licencjonowanie → joint venture → greenfield → przejęcie"
+   ],
+   "answer": 2,
+   "explain": "Zaangażowanie rośnie krok po kroku: od nieregularnego eksportu do filii produkcyjnej.",
+   "source": "Session 2 slides, p. 59"
+  },
+  {
+   "id": "x5",
+   "tag": "uppsala",
+   "q": "Psychic distance (dystans psychiczny), zgodnie z definicją ze slajdów, najlepiej opisuje:",
+   "options": [
+    "fizyczna odległość między dwiema stolicami",
+    "różnica w PKB per capita między dwoma krajami",
+    "czas, którego firma potrzebuje, by osiągnąć 25% sprzedaży zagranicznej",
+    "różnice między rynkami, postrzegane przez menedżerów, które utrudniają zrozumienie warunków za granicą i zwiększają niepewność"
+   ],
+   "answer": 3,
+   "explain": "Dystans psychiczny dotyczy percepcji i przepływu informacji. Geografia i dochody to tylko niektóre z jego źródeł (zob. CAGE).",
+   "source": "Session 2 slides, p. 56"
+  },
+  {
+   "id": "x6",
+   "tag": "uppsala",
+   "q": "Psychic distance paradox (paradoks dystansu psychicznego) sugeruje, że:",
+   "options": [
+    "rozpoczęcie internacjonalizacji od krajów bliskich psychicznie może szkodzić wynikom",
+    "odległe rynki są zawsze bardziej rentowne",
+    "dystans psychiczny jest taki sam w obu kierunkach",
+    "dystans postrzegany zawsze równa się rzeczywistemu"
+   ],
+   "answer": 0,
+   "explain": "Menedżerowie oczekują, że podobny rynek będzie łatwy, i nie doceniają rzeczywistych różnic. Slajdy wspominają też o dystansie rzeczywistym a postrzeganym i o asymetriach.",
+   "source": "Session 2 slides, p. 57"
+  },
+  {
+   "id": "x7",
+   "tag": "uppsala",
+   "q": "Co z poniższych najmniej prawdopodobnie jest zarzutem wobec modelu Uppsala?",
+   "options": [
+    "Pomija aktywne tworzenie strategii i czynniki rynkowe",
+    "Firmy mogą uczyć się także przez przejęcia, naśladownictwo i relacje",
+    "Firmy poznają rynki zagraniczne głównie dzięki własnemu doświadczeniu",
+    "Wiele firm internacjonalizuje się niesekwencyjnie, a born globals są powszechne"
+   ],
+   "answer": 2,
+   "explain": "Uczenie się przez własne doświadczenie to założenie samego modelu, a nie zarzut wobec niego.",
+   "source": "Session 2 slides, pp. 55, 67"
+  },
+  {
+   "id": "x8",
+   "tag": "uppsala",
+   "q": "Zrewidowany model Uppsala (Johanson i Vahlne, 2009) przesuwa akcent:",
+   "options": [
+    "z liability of outsidership na liability of foreignness",
+    "z liability of foreignness na liability of outsidership",
+    "z dystansu psychicznego na dystans geograficzny",
+    "z eksportu na licencjonowanie"
+   ],
+   "answer": 1,
+   "explain": "W zrewidowanym modelu główną barierą jest bycie poza właściwymi sieciami biznesowymi.",
+   "source": "Session 2 slides, p. 68"
+  },
+  {
+   "id": "x9",
+   "tag": "uppsala",
+   "q": "Co w modelu bodźców dystansu psychicznego (psychic distance stimuli) ze slajdów (Dow i Karunaratna, 2006; Dow i in., 2020) najmniej prawdopodobnie zmienia to, jak silnie menedżer postrzega te bodźce?",
+   "options": [
+    "Poziom wykształcenia menedżera",
+    "Doświadczenie międzynarodowe menedżera",
+    "Wiek menedżera",
+    "Indeks giełdowy rynku docelowego"
+   ],
+   "answer": 3,
+   "explain": "Slajd wymienia poziom wykształcenia, doświadczenie międzynarodowe i wiek jako czynniki wrażliwości decydenta na bodźce.",
+   "source": "Session 2 slides, p. 64"
+  },
+  {
+   "id": "x10",
+   "tag": "bg",
+   "q": "Co z poniższych najmniej prawdopodobnie jest cechą firmy born global wymienioną na slajdach?",
+   "options": [
+    "Internacjonalizuje się 3–6 lat od powstania",
+    "Co najmniej 25% jej przychodów pochodzi ze sprzedaży zagranicznej",
+    "Kontroluje zasoby, nie musząc ich posiadać",
+    "Wychodzi za granicę dopiero po nasyceniu rynku krajowego"
+   ],
+   "answer": 3,
+   "explain": "Czekanie na nasycenie rynku krajowego to logika stopniowa. Born globals wychodzą za granicę od początku.",
+   "source": "Session 2 slides, p. 69"
+  },
+  {
+   "id": "x11",
+   "tag": "bg",
+   "q": "Co z poniższych najmniej prawdopodobnie przyspiesza rozwój born globals (Madsen, 1997)?",
+   "options": [
+    "Mały rynek krajowy z wąską niszą",
+    "Jednorodne potrzeby klientów na rynku globalnym",
+    "Duży rynek krajowy i bardzo różne potrzeby klientów za granicą",
+    "Rozwój technologii, który przyspiesza i obniża koszt transferu zasobów"
+   ],
+   "answer": 2,
+   "explain": "Duży rynek krajowy i zróżnicowane potrzeby za granicą spowalniają wczesną internacjonalizację. Pozostałe trzy są na liście Madsena.",
+   "source": "Session 2 slides, p. 70"
+  },
+  {
+   "id": "x12",
+   "tag": "pattern",
+   "q": "W eksperymencie z epidemią na slajdach programy A i C (oraz B i D) mają te same wyniki. Co pokazuje typowy rezultat?",
+   "options": [
+    "Ludzie wybierają konsekwentnie, niezależnie od sformułowania",
+    "Ludzie wolą pewną opcję, gdy wyniki opisano jako uratowane istnienia, a ryzykowną, gdy opisano je jako zgony",
+    "Ludzie zawsze wolą opcję ryzykowną",
+    "Efekt ramy dotyczy tylko ekspertów"
+   ],
+   "answer": 1,
+   "explain": "To efekt ramy (framing effect), jedna z heurystyk i błędów poznawczych, przez które decyzje strategiczne są racjonalne tylko w ograniczonym stopniu.",
+   "source": "Session 2 slides, pp. 40–44"
+  },
+  {
+   "id": "x13",
+   "tag": "pattern",
+   "q": "Ścieżka ekspansji thin to thick oznacza, że:",
+   "options": [
+    "wybory są dodawane, aż wyłoni się spójny wzorzec",
+    "początkowe wybory stają się ograniczeniami, gdy ich logika i koszty się utrwalają",
+    "firma wchodzi na małe rynki przed dużymi",
+    "firma przechodzi od niskich do wysokich marż"
+   ],
+   "answer": 1,
+   "explain": "Odpowiedź A opisuje ścieżkę patch to patch.",
+   "source": "Session 2 slides, p. 49"
+  },
+  {
+   "id": "x14",
+   "tag": "uppsala",
+   "q": "Wejścia IKEA do Australii i Hongkongu w 1975 r. najlepiej traktować jako:",
+   "options": [
+    "dowód, że IKEA podążała łańcuchem dystansu psychicznego",
+    "etap filii sprzedażowej w szwedzkim łańcuchu etapów umiędzynarodowienia (establishment chain)",
+    "skoki na odległe rynki, sprzeczne z sekwencją modelu Uppsala",
+    "zachowanie born global tuż po założeniu IKEA"
+   ],
+   "answer": 2,
+   "explain": "W 1975 r. IKEA działała tylko w kilku pobliskich krajach europejskich. Australia i Hongkong były znacznie bardziej odległe niż wiele rynków europejskich, na które weszła później.",
+   "source": "Session 2 slides, p. 62"
+  }
+ ],
+ "tool": {
+  "ikea": {
+   "title": "Ścieżka ekspansji IKEA: czy pasuje do modelu Uppsala?",
+   "intro": "Slajdy wymieniają wejścia IKEA na rynki i pytają, w jakim stopniu ta sekwencja spełnia założenia modelu Uppsala. Przejdź w dół osi czasu. Przy każdym wejściu zdecyduj, czy pasuje do modelu Uppsala, czy mu przeczy, a potem przeczytaj proponowane uzasadnienie. Interpretacje są propozycją tej strony, a nie kluczem odpowiedzi prowadzącego. Wynikają z dwóch idei modelu: rynki bliskie psychicznie idą pierwsze, a każdy krok jest mały i opiera się na doświadczeniu.",
+   "task": "Na podstawie danych z obu zakładek pliku Excel ustal, w jakim stopniu sekwencja wejść IKEA na poszczególne rynki spełnia założenia modelu Uppsala.",
+   "taskSource": "Session 2 slides, p. 63",
+   "dataNote": "Lata wejść i kraje ze slajdów Session 2, s. 62; fazy ze s. 50–52. Dane z Excela, o których mówi slajd, nie są tu dostępne, więc uzasadnienie opiera się tylko na dystansie psychicznym i kolejności wejść. Slajd nie podaje form wejścia, więc nie da się tu sprawdzić, jak rosło zaangażowanie na poszczególnych rynkach.",
+   "fits": "Pasuje do Uppsala",
+   "contradicts": "Przeczy Uppsala",
+   "home": "Rynek macierzysty: punkt wyjścia.",
+   "suggested": "Proponowana interpretacja:",
+   "readFits": "pasuje",
+   "readContradicts": "przeczy",
+   "readEither": "dyskusyjne, można bronić obu interpretacji",
+   "agree": "Zgadzasz się.",
+   "disagree": "Twój wybór jest inny. Sprawdź uzasadnienie.",
+   "progress": "Ocenione: {j} z {n} · {a} zgodnych z proponowaną interpretacją",
+   "showVerdict": "Pokaż werdykt",
+   "hideVerdict": "Ukryj werdykt",
+   "verdictTitle": "Proponowany werdykt",
+   "verdictCounts": "Proponowane interpretacje: {f} pasuje, {c} przeczy, {e} dyskusyjne. Twoja zgodność: {a} z {j} ocenionych wejść.",
+   "verdictText": "Częściowo. Europejski rdzeń podąża łańcuchem dystansu psychicznego: najpierw nordyccy sąsiedzi, potem kraje niemieckojęzyczne i Europa Zachodnia, później Europa Południowa oraz Środkowo-Wschodnia. Przerywają go wczesne skoki: Australia i Hongkong (1975), Kanada (1976), Singapur (1978), Arabia Saudyjska (1983). Finlandia, bliski nordycki sąsiad, pojawiła się dopiero w 1996 r. Kilka późniejszych wejść jest daleko od Szwecji, ale opiera się na doświadczeniu z sąsiedniego rynku (Kuwejt i Emiraty po Arabii Saudyjskiej, USA po Kanadzie, Tajwan, Malezja i Chiny po Hongkongu i Singapurze), więc można je interpretować w obie strony. Slajdy oznaczają wejście do USA (1985) jako nieudane, co pokazuje ryzyko dużego kroku. W świetle faz ze slajdów IKEA rzeczywiście uczyła się przez doświadczenie, ale bardziej na poziomie swojej koncepcji biznesowej (eksploracja, sztywna replikacja, elastyczna replikacja) niż kraj po kraju.",
+   "milestoneLabel": "Kamień milowy",
+   "listLabel": "Wejścia IKEA na rynki, 1958–2007",
+   "entries": [
+    {
+     "id": "se",
+     "year": 1958,
+     "country": "Szwecja",
+     "expected": "home",
+     "why": "Rynek macierzysty IKEA."
+    },
+    {
+     "id": "no",
+     "year": 1963,
+     "country": "Norwegia",
+     "expected": "fits",
+     "why": "Nordycki sąsiad o bliskim języku, kulturze i systemie biznesowym: rynek najmniej odległy psychicznie. Podręcznikowy pierwszy krok."
+    },
+    {
+     "id": "dk",
+     "year": 1969,
+     "country": "Dania",
+     "expected": "fits",
+     "why": "Kolejny nordycki sąsiad. Najpierw bliskie rynki, jak mówi pierwszy postulat."
+    },
+    {
+     "id": "ch",
+     "year": 1973,
+     "country": "Szwajcaria",
+     "expected": "fits",
+     "why": "Pierwszy krok poza Skandynawię, na zamożny, pobliski rynek zachodnioeuropejski. Dystans rośnie stopniowo."
+    },
+    {
+     "id": "de",
+     "year": 1974,
+     "country": "Niemcy",
+     "expected": "fits",
+     "why": "Duży sąsiedni rynek, kulturowo i gospodarczo bliski Szwecji."
+    },
+    {
+     "id": "au",
+     "year": 1975,
+     "country": "Australia",
+     "expected": "contradicts",
+     "why": "Skok na drugi koniec świata po zaledwie czterech pobliskich rynkach. Australia to zachodni, anglojęzyczny rynek, ale gdyby to czyniło ją bliską psychicznie, należałoby oczekiwać, że znacznie bliższa Wielka Brytania (1987) będzie pierwsza."
+    },
+    {
+     "id": "hk",
+     "year": 1975,
+     "country": "Hongkong",
+     "expected": "contradicts",
+     "why": "Bardzo odległy kulturowo, językowo i geograficznie, wybrany we wczesnej fazie eksploracji. To nie jest stopniowy krok."
+    },
+    {
+     "id": "ca",
+     "year": 1976,
+     "country": "Kanada",
+     "expected": "contradicts",
+     "why": "Rynek zamorski, na który IKEA weszła przed bliższymi rynkami europejskimi, takimi jak Austria, Holandia, Belgia, Wielka Brytania czy Finlandia. To nie jest stopniowy krok pod względem dystansu."
+    },
+    {
+     "id": "at",
+     "year": 1977,
+     "country": "Austria",
+     "expected": "fits",
+     "why": "Niemieckojęzyczna i bliska Niemcom oraz Szwajcarii, gdzie IKEA miała już doświadczenie."
+    },
+    {
+     "id": "nl",
+     "year": 1978,
+     "country": "Holandia",
+     "expected": "fits",
+     "why": "Pobliski rynek zachodnioeuropejski, psychicznie bliski Niemcom i Skandynawii."
+    },
+    {
+     "id": "sg",
+     "year": 1978,
+     "country": "Singapur",
+     "expected": "contradicts",
+     "why": "Odległy rynek azjatycki, na który IKEA weszła, gdy duża część Europy Zachodniej (Francja, Belgia, Wielka Brytania, Włochy) była jeszcze nietknięta."
+    },
+    {
+     "id": "es",
+     "year": 1980,
+     "country": "Hiszpania",
+     "expected": "either",
+     "why": "Wciąż Europa Zachodnia, więc można mówić o stopniowym poszerzaniu. Ale przeskakuje bliższe rynki, które przyszły później: Francję (1981), Belgię (1984) i Wielką Brytanię (1987)."
+    },
+    {
+     "id": "is",
+     "year": 1981,
+     "country": "Islandia",
+     "expected": "fits",
+     "why": "Nordycka i bliska psychicznie. Przyszła późno, ale to bardzo mały rynek: Uppsala porządkuje rynki według dystansu, a krytycy zauważają, że liczą się też czynniki rynkowe, takie jak wielkość."
+    },
+    {
+     "id": "fr",
+     "year": 1981,
+     "country": "Francja",
+     "expected": "fits",
+     "why": "Duży rynek zachodnioeuropejski obok rynków, które IKEA już znała (Niemcy, Szwajcaria)."
+    },
+    {
+     "id": "sa",
+     "year": 1983,
+     "country": "Arabia Saudyjska",
+     "expected": "contradicts",
+     "why": "Bardzo odległa kulturowo, religijnie i instytucjonalnie; IKEA weszła tam przed Belgią, Wielką Brytanią czy Włochami."
+    },
+    {
+     "id": "be",
+     "year": 1984,
+     "country": "Belgia",
+     "expected": "fits",
+     "why": "Bliski sąsiad Holandii, Francji i Niemiec."
+    },
+    {
+     "id": "kw",
+     "year": 1984,
+     "country": "Kuwejt",
+     "expected": "either",
+     "why": "Daleko od Szwecji pod względem kultury, religii i instytucji, co przemawia przeciw Uppsala. Ale wejście nastąpiło rok po Arabii Saudyjskiej, więc można je też odczytać jako mały kolejny krok wykorzystujący doświadczenie z sąsiedniego rynku."
+    },
+    {
+     "id": "us",
+     "year": 1985,
+     "country": "Stany Zjednoczone",
+     "expected": "either",
+     "why": "Przeciw: ogromny rynek zamorski, na który IKEA weszła przed Wielką Brytanią i Włochami, a slajdy oznaczają rok 1985 jako nieudane wejście do USA. Za: IKEA była w Kanadzie od 1976 r., więc krok opiera się na doświadczeniu z sąsiedniego rynku. Pasuje też paradoks dystansu psychicznego: rynek, który wygląda znajomo, może kryć rzeczywiste różnice."
+    },
+    {
+     "id": "uk",
+     "year": 1987,
+     "country": "Wielka Brytania",
+     "expected": "fits",
+     "why": "Duży rynek zachodnioeuropejski, bliski rynkom, które IKEA już obsługiwała."
+    },
+    {
+     "id": "it",
+     "year": 1989,
+     "country": "Włochy",
+     "expected": "fits",
+     "why": "Europa Południowa, po Szwajcarii, Austrii i Francji: stopniowe poszerzanie."
+    },
+    {
+     "id": "hu",
+     "year": 1990,
+     "country": "Węgry",
+     "expected": "fits",
+     "why": "Europa Środkowa, obok Austrii. Moment wejścia wynika też z otwarcia rynków po 1989 r., czynnika zewnętrznego, którego model nie obejmuje."
+    },
+    {
+     "id": "pl",
+     "year": 1991,
+     "country": "Polska",
+     "expected": "fits",
+     "why": "Sąsiad po drugiej stronie Bałtyku, na który IKEA weszła, gdy Europa Środkowa się otwierała, krok po kroku razem z Węgrami, Czechami i Słowacją."
+    },
+    {
+     "id": "cz",
+     "year": 1991,
+     "country": "Czechy",
+     "expected": "fits",
+     "why": "Obok Niemiec i Austrii. Część regionalnego, stopniowego wejścia do Europy Środkowej."
+    },
+    {
+     "id": "ae",
+     "year": 1991,
+     "country": "Zjednoczone Emiraty Arabskie",
+     "expected": "either",
+     "why": "Daleko od Szwecji, co przemawia przeciw kolejności według dystansu psychicznego. Ale IKEA była w Zatoce Perskiej od 1983 r. (Arabia Saudyjska, potem Kuwejt), więc krok opiera się na doświadczeniu w regionie."
+    },
+    {
+     "id": "sk",
+     "year": 1992,
+     "country": "Słowacja",
+     "expected": "fits",
+     "why": "Obok Czech i Węgier, wejście zaraz po nich."
+    },
+    {
+     "id": "tw",
+     "year": 1994,
+     "country": "Tajwan",
+     "expected": "either",
+     "why": "Psychicznie odległy od Szwecji, co przemawia przeciw Uppsala. Ale IKEA od lat była w Hongkongu i Singapurze, więc mogła opierać się na doświadczeniu w regionie."
+    },
+    {
+     "id": "fi",
+     "year": 1996,
+     "country": "Finlandia",
+     "expected": "contradicts",
+     "why": "Nordycki sąsiad, jeden z najbliższych Szwecji rynków, a jednak IKEA weszła tam po Azji, Ameryce Północnej i Zatoce Perskiej. Uppsala umieściłby go blisko początku."
+    },
+    {
+     "id": "my",
+     "year": 1996,
+     "country": "Malezja",
+     "expected": "either",
+     "why": "Odległa od Szwecji, ale obok Singapuru, gdzie IKEA była od 1978 r.: regionalny krok oparty na doświadczeniu."
+    },
+    {
+     "id": "cn",
+     "year": 1998,
+     "country": "Chiny",
+     "expected": "either",
+     "why": "Bardzo odległe od Szwecji. Jednak wejście nastąpiło po ponad 20 latach w Hongkongu, a później na Tajwanie, więc wiedza z doświadczenia na pobliskich rynkach wspiera interpretację stopniową."
+    },
+    {
+     "id": "ru",
+     "year": 2000,
+     "country": "Rosja",
+     "expected": "either",
+     "why": "Zależy, jak mierzyć dystans. Geograficznie Rosja sąsiaduje z krajami nordyckimi, więc wejście po prawie 30 innych rynkach to zdecydowanie za późno. Pod względem instytucji i systemu biznesowego jest psychicznie odległa, więc późne wejście po Europie Środkowej pasuje."
+    },
+    {
+     "id": "il",
+     "year": 2001,
+     "country": "Izrael",
+     "expected": "either",
+     "why": "Przeciw: daleko od Szwecji, bez sąsiedniego rynku, który by do niego prowadził. Za: wejście nastąpiło późno, po 30 innych rynkach, a Uppsala oczekuje, że odległe rynki przyjdą późno."
+    },
+    {
+     "id": "gr",
+     "year": 2001,
+     "country": "Grecja",
+     "expected": "fits",
+     "why": "Kolejny krok w Europie Południowej, po Włoszech."
+    },
+    {
+     "id": "pt",
+     "year": 2004,
+     "country": "Portugalia",
+     "expected": "fits",
+     "why": "Obok Hiszpanii, gdzie IKEA była od 1980 r."
+    },
+    {
+     "id": "tr",
+     "year": 2005,
+     "country": "Turcja",
+     "expected": "either",
+     "why": "Na skraju Europy, po Grecji, ale odległa kulturowo i religijnie. Dla jednych krok stopniowy, dla innych skok."
+    },
+    {
+     "id": "jp",
+     "year": 2006,
+     "country": "Japonia",
+     "expected": "either",
+     "why": "Jeden z rynków najbardziej odległych psychicznie dla szwedzkiej firmy, więc można mówić o skoku. Ale IKEA weszła tam bardzo późno, po dekadach doświadczeń w innych częściach Azji, czyli w kolejności, jakiej oczekuje Uppsala."
+    },
+    {
+     "id": "ro",
+     "year": 2007,
+     "country": "Rumunia",
+     "expected": "fits",
+     "why": "Europa Środkowo-Wschodnia, po Węgrzech i innych sąsiadach: stopniowe poszerzanie."
+    },
+    {
+     "id": "cy",
+     "year": 2007,
+     "country": "Cypr",
+     "expected": "fits",
+     "why": "Greckojęzyczny, wejście po Grecji (2001)."
+    }
+   ],
+   "milestones": [
+    {
+     "id": "m1",
+     "year": 1963,
+     "text": "Początek fazy eksploracji (1963–1980): metoda prób i błędów.",
+     "source": "Session 2 slides, p. 50"
+    },
+    {
+     "id": "m2",
+     "year": 1976,
+     "text": "Testament of a furniture dealer (Testament handlarza meblami): spisane podstawowe wartości i przekonania IKEA.",
+     "source": "Session 2 slides, p. 50"
+    },
+    {
+     "id": "m3",
+     "year": 1980,
+     "text": "IKEA Concept jako ustalony format.",
+     "source": "Session 2 slides, p. 50"
+    },
+    {
+     "id": "m4",
+     "year": 1982,
+     "text": "Inter IKEA Systems BV.",
+     "source": "Session 2 slides, p. 51"
+    },
+    {
+     "id": "m5",
+     "year": 1985,
+     "text": "Faza eksploatacji (1985–lata 90.): sztywna replikacja. Nieudane wejście do USA.",
+     "source": "Session 2 slides, p. 51"
+    },
+    {
+     "id": "m6",
+     "year": 1990,
+     "text": "Początek elastycznej replikacji.",
+     "source": "Session 2 slides, pp. 51–52"
+    },
+    {
+     "id": "m7",
+     "year": 1996,
+     "text": "Skodyfikowanie wartości IKEA: Idea Concept (sztywny rdzeń) i Concept in Practice (elastyczny).",
+     "source": "Session 2 slides, pp. 52–53"
+    }
+   ]
+  },
+  "matrix": {
+   "title": "Macierz priorytetyzacji rynków",
+   "intro": "Umieść potencjalne rynki według łatwości wejścia i atrakcyjności rynku. Przeciągnij znacznik albo zaznacz go i użyj suwaków lub klawiszy strzałek. Ranking poniżej aktualizuje się na bieżąco.",
+   "illustrative": "Rynki od A do F i ich oceny są zmyślone, aby pokazać działanie macierzy. Nie są to prawdziwe dane ani dane z kursu. Lista lektur na ćwiczenia wymaga danych Banku Światowego Ease of Doing Business (EoDB); na tej stronie zasilałyby one oś łatwości wejścia.",
+   "source": "Tutorial readings list, p. 1",
+   "quadrantNote": "Materiały kursu jedynie wymieniają macierz; nie definiują jej. Obie osie i nazwy ćwiartek to popularna wersja wybrana na potrzeby tej strony, a nie tekst ze slajdów.",
+   "axisX": "Łatwość wejścia",
+   "axisY": "Atrakcyjność rynku",
+   "low": "niska",
+   "high": "wysoka",
+   "exampleText": "Rynek C ma wysokie oceny na obu osiach, więc trafia do ćwiartki „Wchodź najpierw”. Przesuń go w lewo i zobacz, jak spada do „Atrakcyjny, ale trudny”.",
+   "quadrants": {
+    "tr": {
+     "name": "Wchodź najpierw",
+     "advice": "Atrakcyjny i łatwy do wejścia: najwyższy priorytet."
+    },
+    "tl": {
+     "name": "Atrakcyjny, ale trudny",
+     "advice": "Warto, ale trzeba się przygotować: partner, więcej wiedzy albo późniejsze wejście."
+    },
+    "br": {
+     "name": "Łatwy, ale mały",
+     "advice": "Rynek testowy albo krok oportunistyczny."
+    },
+    "bl": {
+     "name": "Nie teraz",
+     "advice": "Nisko na obu osiach: zostaw na później."
+    }
+   },
+   "selected": "Wybrany rynek",
+   "nameLabel": "Nazwa",
+   "noteLabel": "Profil",
+   "easeLabel": "Łatwość wejścia (0–10)",
+   "attrLabel": "Atrakcyjność rynku (0–10)",
+   "rankTitle": "Ranking",
+   "rankNote": "Ranking według średniej z obu ocen, prostej reguły tej strony.",
+   "rankItem": "{name}: {q} (łatwość {x}, atrakcyjność {y})",
+   "addMarket": "Dodaj rynek",
+   "removeMarket": "Usuń wybrany",
+   "newMarket": "Rynek {id}",
+   "newNote": "Twój własny rynek",
+   "markerLabel": "{name}, łatwość {x}, atrakcyjność {y}. Użyj strzałek, aby przesunąć.",
+   "markets": [
+    {
+     "id": "A",
+     "name": "Rynek A",
+     "note": "Bliski sąsiad, mały rynek",
+     "x": 8,
+     "y": 3.5
+    },
+    {
+     "id": "B",
+     "name": "Rynek B",
+     "note": "Duży rynek, silni lokalni rywale",
+     "x": 4,
+     "y": 8
+    },
+    {
+     "id": "C",
+     "name": "Rynek C",
+     "note": "Duży, otwarty, bliski psychicznie",
+     "x": 7.5,
+     "y": 8
+    },
+    {
+     "id": "D",
+     "name": "Rynek D",
+     "note": "Odległy, słabe instytucje",
+     "x": 2,
+     "y": 2.5
+    },
+    {
+     "id": "E",
+     "name": "Rynek E",
+     "note": "Szybko rosnący, wysokie bariery wejścia",
+     "x": 2.5,
+     "y": 7
+    },
+    {
+     "id": "F",
+     "name": "Rynek F",
+     "note": "Mały, łatwy, niskie wydatki",
+     "x": 6.5,
+     "y": 2
+    }
+   ]
+  },
+  "case": {
+   "title": "Case study: Audioteka, go global or stay local?",
+   "byline": "Wójcik, Obłój, Wąsowska i Ciszewska-Mlinaric (2017), lektura na ćwiczenia nr 2.",
+   "summary": "Audioteka przeniosła model audiobookowy Audible do Polski, gdzie nie istniała ani muzyka online, ani branża audiobooków. Przez trzy lata była pionierem (first mover) na polskim rynku. W 2011 r. założyciele się różnią: jeden chce zbudować coś większego niż Polska, zanim pojawią się więksi gracze; drugi chce zostać w kraju.",
+   "factsTitle": "Kluczowe fakty z case study",
+   "facts": [
+    "Założyciele: Marcin Beme i Błażej, realizator dźwięku. K2 Internet dołączył jako partner technologiczny i udziałowiec z 50% udziałów: platforma, wsparcie IT, marketing, powierzchnia biurowa.",
+    "Serwis internetowy uruchomiony w listopadzie 2008 r.; 500 klientów w pierwszych kilku miesiącach; ponad 50 000 pobranych audiobooków w 2009 r.",
+    "2009: aplikacja była preinstalowana na 250 000 telefonów Nokia E52. Późniejsi partnerzy: Apple, Android/Google, T-Mobile, Orange, Play.",
+    "Wrzesień 2009: własna superprodukcja ze 120 aktorami; później 300 własnych audiobooków.",
+    "Tylko polskie tytuły. Zagrożenie: więksi lokalni gracze, tacy jak Empik czy Merlin."
+   ],
+   "quote": {
+    "text": "Audioteka is not a scalable business – we sell audiobooks in Polish. So what is scalable here? Nothing.",
+    "source": "Audioteka case, p. 6"
+   },
+   "lensesTitle": "Spójrz na to przez teorie z zajęć",
+   "lenses": [
+    {
+     "name": "Perspektywa Uppsala",
+     "text": "Brak wiedzy o jakimkolwiek zagranicznym rynku audiobooków i mało pieniędzy: zacznij od rynku bliskiego psychicznie i formy wejścia o małym zaangażowaniu, potem się ucz."
+    },
+    {
+     "name": "Perspektywa born global",
+     "text": "Cyfrowy, mobilny produkt; operatorzy telekomunikacyjni jako trampolina; założyciel z globalną wizją i wcześniejszym doświadczeniem w start-upach; mała nisza w kraju (Madsen)."
+    },
+    {
+     "name": "Perspektywa zrewidowanego modelu Uppsala",
+     "text": "Partnerzy tacy jak Nokia i operatorzy komórkowi mogą zmniejszyć liability of outsidership (koszty bycia outsiderem) na nowych rynkach."
+    },
+    {
+     "name": "Wybór lokalizacji",
+     "text": "Umieść potencjalne rynki na macierzy priorytetyzacji powyżej. Problem z treściami (tylko polskie tytuły) wpływa na obie osie."
+    }
+   ],
+   "questionsTitle": "Pytania na ćwiczenia",
+   "questions": [
+    "Jakie są mocne i słabe strony Audioteki w kontekście ekspansji zagranicznej?",
+    "Jakich zasobów i zdolności potrzebowałaby Audioteka do ekspansji za granicę? Których firmie brakuje?",
+    "Czy Audioteka powinna wyjść za granicę? Jeśli tak, to dokąd (użyj macierzy priorytetyzacji rynków i danych Banku Światowego EoDB)? Jeśli nie, na czym powinna się skupić jej strategia wzrostu w kraju?"
+   ],
+   "questionsSource": "Tutorial readings list, p. 1; Session 2 slides, p. 65"
+  }
+ }
+}

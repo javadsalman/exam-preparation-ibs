@@ -1,0 +1,1083 @@
+{
+ "meta": {
+  "lang": "en",
+  "title": "IBS 5 Integration vs responsiveness",
+  "subtitle": "Standardise or adapt? The two pressures, Bartlett & Ghoshal's four strategies, HQ–subsidiary roles and multinationals from emerging markets.",
+  "search": "Study page for Session 5 of the International Business Strategy course at Kozminski University: global integration versus local responsiveness. It has a mind map of the session, key slide quotes, an I–R grid where you sort industries into Bartlett & Ghoshal's four strategies, a pressure checker modelled on the lecturer's sample question, flashcards and a practice quiz."
+ },
+ "ui": {
+  "course": "International Business Strategy · Session 5 · P. Wójcik, M. Krzyżanowska",
+  "langLabel": "Language",
+  "pagesLabel": "Other study pages",
+  "pages": {
+   "01-globalisation": "Globalisation and distance",
+   "02-internationalization": "Internationalization process",
+   "03-entry-modes": "Foreign market entry modes",
+   "04-outsourcing-ethics": "Offshoring and ethics",
+   "06-final-test": "Final test practice"
+  },
+  "mapTitle": "Mind map of the session",
+  "mapIntro": "Select a node to read what the slides say about it. On a small screen, scroll the map sideways.",
+  "mapLabel": "Mind map of Session 5. Each node is a button.",
+  "panelEmpty": "Select a node in the map.",
+  "sourceLabel": "Source",
+  "quotesTitle": "From the slides",
+  "quotesIntro": "Short excerpts in the lecturers' own words, with the slide page.",
+  "summaryTitle": "Bartlett & Ghoshal: summary of strategies",
+  "summaryCaption": "Session 5 slides, p. 34",
+  "summaryRowHead": "Strategy",
+  "strategiesTitle": "Four strategies: pros and cons",
+  "prosLabel": "Pros",
+  "consLabel": "Cons",
+  "examplesLabel": "Slide examples",
+  "gridTitle": "I–R grid sorter",
+  "gridIntro": "Sort each industry into the quadrant where the Session 5 slide (p. 20) places it. Select a card, then select a quadrant. With a mouse you can also drag the card.",
+  "pressureTitle": "Pressure checker",
+  "pressureIntro": "Does each factor raise the pressure for global integration (cost reduction) or for local responsiveness? This mirrors the lecturer's sample question.",
+  "sampleLabel": "The lecturer's sample question",
+  "sampleSource": "Session 1 slides, p. 3",
+  "sampleHint": "The first four factors below are its four options. Mark them and you have the answer.",
+  "exampleTag": "Example",
+  "reset": "Reset",
+  "cardsTitle": "Flashcards",
+  "cardsIntro": "Tap the card or press Space to flip it. Mark each card, and your marks stay on this device.",
+  "filterLabel": "Topic",
+  "filterAll": "All topics",
+  "shuffle": "Shuffle",
+  "clearMarks": "Clear marks",
+  "prev": "Previous",
+  "next": "Next",
+  "knew": "Knew it",
+  "again": "Again",
+  "front": "Question",
+  "back": "Answer",
+  "flipHint": "Tap or press Space to flip",
+  "cardProgress": "Card {i} of {n} · known {k} · again {a}",
+  "noCards": "No cards for this topic.",
+  "tags": {
+   "pressures": "Pressures",
+   "standardisation": "Standardisation and adaptation",
+   "strategies": "Bartlett & Ghoshal strategies",
+   "lof": "Liability of foreignness",
+   "structure": "Organisational structure",
+   "hq": "HQ and subsidiaries",
+   "theories": "OLI and emerging-market MNEs",
+   "cases": "Cases and workshop"
+  },
+  "quizTitle": "Mini quiz",
+  "quizIntro": "One question at a time, in the style of the lecturer's sample question.",
+  "quizHonesty": "These practice questions are written from the slides. The real test questions are unknown.",
+  "questionOf": "Question {i} of {n}",
+  "correct": "Correct.",
+  "incorrect": "Not quite. The answer is {l}.",
+  "nextQuestion": "Next question",
+  "seeScore": "See score",
+  "scoreLine": "You scored {s} of {n}.",
+  "retryWrong": "Retry wrong ones",
+  "restart": "Start again",
+  "allRight": "All correct. Well done.",
+  "footerSourcesTitle": "Sources",
+  "footerSources": [
+   "Session 5 slides: Global integration vs. local responsiveness (P. Wójcik, M. Krzyżanowska), Fall 2026/2027.",
+   "Session 1 slides: sample test question, p. 3 (P. Wójcik).",
+   "Tutorial readings and assignments list 2026–2027 (Volvo Trucks case questions).",
+   "Morschett, D., Schramm-Klein, H. & Zentes, J. (2015). Strategic International Management. Springer. Chapters 2, 3 and 5."
+  ],
+  "footerNote": "Unofficial study aid made from the course slides. Not produced or checked by the lecturers.",
+  "loadError": "Could not load the page text. Please reload."
+ },
+ "mindmap": [
+  {
+   "id": "root",
+   "parent": "",
+   "label": "Integration vs responsiveness",
+   "detail": "Session 5 asks how far a multinational should standardise (global integration) and how far it should adapt (local responsiveness). The two pressures are separate dimensions. Together they give Bartlett & Ghoshal's four strategies.",
+   "source": "Session 5 slides, pp. 12, 19"
+  },
+  {
+   "id": "mnc",
+   "parent": "root",
+   "label": "Multinational corporation",
+   "detail": "OECD: an enterprise that engages in FDI and controls value-adding activities in more than one country. FDI means an equity stake of at least 10% in a foreign-based enterprise (OECD and United Nations). MNCs typically have facilities around the globe and earn a large share of revenue abroad.",
+   "source": "Session 5 slides, p. 3"
+  },
+  {
+   "id": "oli",
+   "parent": "mnc",
+   "label": "Eclectic paradigm (OLI)",
+   "detail": "Dunning (1993), for MNEs from developed markets. O: ownership of unique resources such as brand or technology (firm-specific advantage, FSA). L: locating operations where resources or demand are accessible, unique or cheaper (country-specific advantage, CSA). I: operating inside the firm's own hierarchy instead of market transactions, i.e. expansion through FDI.",
+   "source": "Session 5 slides, pp. 4–5"
+  },
+  {
+   "id": "springboard",
+   "parent": "mnc",
+   "label": "Springboard theory",
+   "detail": "Luo & Tung (2007, 2018), for MNEs from emerging markets. They use rapid, recursive cross-border acquisitions to compensate for weaknesses and overcome latecomer disadvantages. Five-stage upward spiral: inward internationalization, radical outward FDI, transfer of capabilities to the home country, strengthening capabilities at home, global catapulting with stronger capabilities.",
+   "source": "Session 5 slides, pp. 9–10"
+  },
+  {
+   "id": "emtypology",
+   "parent": "mnc",
+   "label": "Emerging-market MNE typology",
+   "detail": "Luo & Tung (2007). Two dimensions: ownership (private or state-owned) and international diversification (narrow or broad). Global challengers: private, broad. Niche entrepreneurs: private, narrow. Transnational agents: state-owned, broad. Narrow specialists: state-owned, narrow.",
+   "source": "Session 5 slides, p. 11"
+  },
+  {
+   "id": "cee",
+   "parent": "mnc",
+   "label": "CEE multinationals",
+   "detail": "The lecture looks at multinationals from emerging markets, including Central and Eastern Europe. The typology slide shows Polish and other CEE firms next to the grid, for example PKO Bank Polski, Orlen and MOL beside the state-owned, narrow side. The slides also show emerging economies gaining weight in the Fortune 500 and in FDI.",
+   "source": "Session 5 slides, pp. 6–8, 11"
+  },
+  {
+   "id": "dilemma",
+   "parent": "root",
+   "label": "Standardisation vs adaptation",
+   "detail": "The core dilemma of the session. Standardise to gain efficiency and consistency, or adapt to fit each local market. There can be multiple barriers to standardisation.",
+   "source": "Session 5 slides, pp. 12, 15"
+  },
+  {
+   "id": "stdbenefits",
+   "parent": "dilemma",
+   "label": "Benefits of standardisation",
+   "detail": "Economies of scale and scope (one product, one organisational structure, one culture); consistent corporate image; international integration and coordination; faster diffusion of new concepts and products; learning effects; quicker returns on investment.",
+   "source": "Session 5 slides, p. 13"
+  },
+  {
+   "id": "costpressure",
+   "parent": "dilemma",
+   "label": "Pressure for cost reduction",
+   "detail": "Greatest (1) in industries producing commodity-type products that fulfil universal needs, (2) when major competitors are based in low-cost locations, (3) in case of excess capacity, (4) when consumers are powerful and face low switching costs.",
+   "source": "Session 5 slides, p. 14"
+  },
+  {
+   "id": "respressure",
+   "parent": "dilemma",
+   "label": "Pressure for local responsiveness",
+   "detail": "Derives from (1) significant differences in consumer tastes and preferences between countries, (2) differences in traditional practices and infrastructure, (3) differences in distribution channels. Host-government demands also add to it (an option in the lecturer's sample question).",
+   "source": "Session 5 slides, p. 16; Session 1 slides, p. 3"
+  },
+  {
+   "id": "adaptbenefits",
+   "parent": "dilemma",
+   "label": "Benefits of local adaptation",
+   "detail": "Better fit with the market, so increased income; subsidiary innovation activities; diversification of risk; increased competitiveness (the slide's example: US vs European cars).",
+   "source": "Session 5 slides, p. 18"
+  },
+  {
+   "id": "bg",
+   "parent": "root",
+   "label": "Bartlett & Ghoshal framework",
+   "detail": "Classification of MNE strategies (Bartlett & Ghoshal, 1989). Vertical axis: pressures for global integration. Horizontal axis: pressures for local responsiveness. Four quadrants: home replication, global, multidomestic, transnational.",
+   "source": "Session 5 slides, pp. 19–20"
+  },
+  {
+   "id": "global",
+   "parent": "bg",
+   "label": "Global strategy",
+   "detail": "Strong integration, weak responsiveness. Treats the world as largely one market and one source of supply with little local variation. Slide examples: micro chips, consumer electronics, civil aircraft. Structure: worldwide product division. Peng (Global, on the reading list) calls it global standardization.",
+   "source": "Session 5 slides, pp. 20, 26, 39"
+  },
+  {
+   "id": "homerep",
+   "parent": "bg",
+   "label": "Home replication strategy",
+   "detail": "Weak integration, weak responsiveness. Foreign subsidiaries are 'additions' to the home market, coordinated and managed by HQ. Knowledge is developed in HQ and transferred to subsidiaries. Structure: international division. The textbook calls it the international strategy.",
+   "source": "Session 5 slides, pp. 22, 34, 36"
+  },
+  {
+   "id": "multidomestic",
+   "parent": "bg",
+   "label": "Multidomestic strategy",
+   "detail": "Weak integration, strong responsiveness. Subsidiaries are independent; HQ gives country managers considerable autonomy; products are adapted to each country. Possible when cost pressures are not too intense. Drawback: duplication and reduced economies of scale. Structure: worldwide area. Peng (Global, on the reading list) calls it localization.",
+   "source": "Session 5 slides, pp. 23–25, 38"
+  },
+  {
+   "id": "transnational",
+   "parent": "bg",
+   "label": "Transnational strategy",
+   "detail": "Strong integration, strong responsiveness. Balances responsiveness, scale and learning. Interdependent subsidiaries act as competence centres; knowledge flows in many directions. 'Standardize where feasible; adapt where appropriate.' Structure: global matrix. The textbook warns it is complex and costly.",
+   "source": "Session 5 slides, pp. 30–32, 40"
+  },
+  {
+   "id": "lof",
+   "parent": "bg",
+   "label": "Liability of foreignness",
+   "detail": "A drawback of the global strategy: local institutions (norms and behaviours) challenge standardised business models, which limits cost efficiencies. Examples: Disney's lawsuits in France over transferred personnel policies; the Chevy Nova name in Spanish-speaking markets; Mitsubishi Pajero renamed Montero.",
+   "source": "Session 5 slides, pp. 28–29"
+  },
+  {
+   "id": "overtime",
+   "parent": "bg",
+   "label": "Strategies change over time",
+   "detail": "As competitors emerge, home replication and multidomestic strategies become less viable. The slide's arrows run from home replication to global and to transnational, and from multidomestic to transnational.",
+   "source": "Session 5 slides, p. 33"
+  },
+  {
+   "id": "structure",
+   "parent": "root",
+   "label": "Organisational structure",
+   "detail": "The reporting relationships, 'the boxes and lines'. The key choice is centralisation vs decentralisation: how much decision-making stays at HQ. The international structural stages model links structure to foreign product diversity and foreign sales as a share of total sales.",
+   "source": "Session 5 slides, pp. 35, 37"
+  },
+  {
+   "id": "intldiv",
+   "parent": "structure",
+   "label": "International division",
+   "detail": "Responsibility for all foreign operations is moved to a separate international division at the corporate centre. Matches home replication.",
+   "source": "Session 5 slides, p. 36"
+  },
+  {
+   "id": "area",
+   "parent": "structure",
+   "label": "Worldwide area structure",
+   "detail": "Subsidiaries report to executives responsible for a geographic area; each area has product and functional responsibilities. Cost: duplication of staff, systems and capital in many markets. Matches the multidomestic strategy.",
+   "source": "Session 5 slides, p. 38"
+  },
+  {
+   "id": "product",
+   "parent": "structure",
+   "label": "Worldwide product division",
+   "detail": "Product divisions at the centre have worldwide responsibility for their products. Suited to global specialisation and economies of scale; less sensitive to local conditions. Matches the global strategy.",
+   "source": "Session 5 slides, p. 39"
+  },
+  {
+   "id": "matrix",
+   "parent": "structure",
+   "label": "Global matrix",
+   "detail": "The 'grid' that combines product and area lines. Matches the transnational strategy and is the end point of the structural stages model.",
+   "source": "Session 5 slides, pp. 37, 40"
+  },
+  {
+   "id": "hq",
+   "parent": "root",
+   "label": "HQ–subsidiary relationships",
+   "detail": "How headquarters and foreign subsidiaries divide roles, and how knowledge moves between them.",
+   "source": "Session 5 slides, p. 41"
+  },
+  {
+   "id": "knowflows",
+   "parent": "hq",
+   "label": "Knowledge flows model",
+   "detail": "Gupta & Govindarajan (1991): roles by knowledge outflow from the subsidiary and inflow to it. Global innovator: high outflow, low inflow. Integrated player: high, high. Implementer: low outflow, high inflow. Local innovator: low, low.",
+   "source": "Session 5 slides, p. 42"
+  },
+  {
+   "id": "roledet",
+   "parent": "hq",
+   "label": "Determinants of subsidiary role",
+   "detail": "Birkinshaw & Hood (1998), Cantwell & Mudambi (2005): HQ's strategy (allocation of resources and responsibilities), the subsidiary's own decisions and their evolution, and the macro and competitive environment. The role also depends on the industry and the subsidiary's activities.",
+   "source": "Session 5 slides, p. 43"
+  },
+  {
+   "id": "subroles",
+   "parent": "hq",
+   "label": "Subsidiary roles by strategy",
+   "detail": "Home replication: adapts and leverages HQ competencies. Multidomestic: independent, uses local opportunities. Global: implementor of HQ initiatives. Transnational: differentiated input of subsidiaries.",
+   "source": "Session 5 slides, p. 34"
+  },
+  {
+   "id": "inclass",
+   "parent": "root",
+   "label": "In class",
+   "detail": "Two activities belonged to this session: a workshop and a Harvard case discussion.",
+   "source": "Course schedule; tutorial readings list"
+  },
+  {
+   "id": "kiori",
+   "parent": "inclass",
+   "label": "KIORI Strategy Room",
+   "detail": "The second part of the session was the workshop 'KIORI Strategy Room – Global Integration vs Local Responsiveness' (M. Krzyżanowska), run as online modules. Its content is not in the slide file, so this page does not cover it.",
+   "source": "Course schedule"
+  },
+  {
+   "id": "volvo",
+   "parent": "inclass",
+   "label": "Volvo Trucks case",
+   "detail": "Porter & Sölvell, Volvo Trucks (A): Penetrating the US Market. The reading list asks: compare the industry in the US and Europe; why did Volvo Trucks expand in the USA through FDI rather than exporting (pros and cons); why did it not succeed in the USA until 2000 (hint: use the Bartlett & Ghoshal framework); what should Volvo do in 2000? The case text is not available here.",
+   "source": "Tutorial readings list, Session 5"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "q1",
+   "text": "Pressure for costs reductions is the greatest: 1. In industries producing commodity-type products that fulfill universal needs 2. When major competitors are based in low-cost locations 3. In case of excess capacity 4. When consumers are powerful and face low switching costs",
+   "source": "Session 5 slides, p. 14",
+   "note": "Four drivers of cost pressure. Low switching costs belong here, not to local responsiveness."
+  },
+  {
+   "id": "q2",
+   "text": "Pressure for local responsiveness derives from: 1. Significant differences in consumer tastes and preferences between countries 2. Differences in traditional practices and infrastructure 3. Differences in distribution channels",
+   "source": "Session 5 slides, p. 16",
+   "note": "The three sources of responsiveness pressure on the slide."
+  },
+  {
+   "id": "q3",
+   "text": "Economies of scale and scope – One product – One organisational structure – One organisational culture • Consistent corporate image (trust issue) • International integration and coordination • Faster diffusion of new concepts/products • Learning effects • Quicker returns on investment",
+   "source": "Session 5 slides, p. 13",
+   "note": "Benefits of standardisation."
+  },
+  {
+   "id": "q4",
+   "text": "Local responsiveness means: – Better fit with the market → increased income – Subsidiary innovation activities – Diversification of risk – Increased competitiveness (US vs. European cars)",
+   "source": "Session 5 slides, p. 18",
+   "note": "Benefits of local adaptation."
+  },
+  {
+   "id": "q5",
+   "text": "firms implementing a global strategy treat the world as largely one market and one source of supply with little local variation. Importantly, competitive advantage is developed largely on a global basis.",
+   "source": "Session 5 slides, p. 26",
+   "note": "Definition of the global strategy."
+  },
+  {
+   "id": "q6",
+   "text": "Firms can experience a “liability of Foreignness” – where different local institutions (norms and behaviours) challenge standardized business models, corporate behaviour and systems. This limits the potential for cost efficiencies.",
+   "source": "Session 5 slides, p. 28",
+   "note": "Why full standardisation can fail. Example on the slide: Disney in France."
+  },
+  {
+   "id": "q7",
+   "text": "Managers have little incentive to share knowledge and experience with those in other countries, leading to duplication of activities and reduced economies of scale.",
+   "source": "Session 5 slides, p. 25",
+   "note": "The main disadvantage of the multidomestic strategy."
+  },
+  {
+   "id": "q8",
+   "text": "Structure: interdependent subsidiaries differentiated by role and capabilities (competence centers). … Thus, transnational strategy implies a flexible approach: standardize where feasible; adapt where appropriate.",
+   "source": "Session 5 slides, p. 32",
+   "note": "The transnational solution in one line."
+  },
+  {
+   "id": "q9",
+   "text": "As competitors emerge, these strategies become less viable",
+   "source": "Session 5 slides, p. 33",
+   "note": "Said of home replication and multidomestic: both have weak integration."
+  },
+  {
+   "id": "q10",
+   "text": "Internalization: Operating within an organizational hierarchy rather than relying on market transactions (expansion through FDI)",
+   "source": "Session 5 slides, p. 5",
+   "note": "The 'I' of Dunning's OLI. O is the firm-specific advantage (FSA), L the country-specific advantage (CSA)."
+  },
+  {
+   "id": "q11",
+   "text": "HQ’s strategy: Decisions undertaken by HQ regarding resource and responsibilities allocation between the subsidiaries",
+   "source": "Session 5 slides, p. 43",
+   "note": "One determinant of a subsidiary's role, next to the subsidiary's own decisions and the environment."
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "f1",
+   "tag": "pressures",
+   "front": "When is the pressure for cost reductions greatest? Give the four conditions.",
+   "back": "Commodity-type products that fulfil universal needs; major competitors in low-cost locations; excess capacity; powerful consumers with low switching costs. (Session 5 slides, p. 14)"
+  },
+  {
+   "id": "f2",
+   "tag": "pressures",
+   "front": "Where does pressure for local responsiveness come from?",
+   "back": "Differences in consumer tastes and preferences; differences in traditional practices and infrastructure; differences in distribution channels (p. 16). Host-government demands add to it too (Session 1 sample question)."
+  },
+  {
+   "id": "f3",
+   "tag": "pressures",
+   "front": "Do low switching costs push a firm towards integration or responsiveness?",
+   "back": "Towards integration (cost reduction). Powerful buyers who can switch easily force prices down. So 'switching costs' is the option least likely to add to local responsiveness pressure."
+  },
+  {
+   "id": "f4",
+   "tag": "pressures",
+   "front": "Name the four groups of forces for global integration in the textbook.",
+   "back": "Market drivers, cost drivers, governmental drivers, competitive drivers (Yip; Morschett et al. 2015, p. 30)."
+  },
+  {
+   "id": "f5",
+   "tag": "standardisation",
+   "front": "List benefits of standardisation.",
+   "back": "Economies of scale and scope; consistent corporate image; integration and coordination; faster diffusion of new products; learning effects; quicker returns on investment. (p. 13)"
+  },
+  {
+   "id": "f6",
+   "tag": "standardisation",
+   "front": "List benefits of local adaptation.",
+   "back": "Better fit with the market and more income; subsidiary innovation; diversification of risk; increased competitiveness. (p. 18)"
+  },
+  {
+   "id": "f7",
+   "tag": "strategies",
+   "front": "What are the two axes of the Bartlett & Ghoshal framework?",
+   "back": "Pressures for global integration (vertical) and pressures for local responsiveness (horizontal). They are treated as two separate dimensions, not one line."
+  },
+  {
+   "id": "f8",
+   "tag": "strategies",
+   "front": "Global strategy: which quadrant, and which industries on the slide?",
+   "back": "Strong integration, weak responsiveness. Micro chips, consumer electronics, civil aircraft. (p. 20)"
+  },
+  {
+   "id": "f9",
+   "tag": "strategies",
+   "front": "Transnational strategy: which industries on the slide?",
+   "back": "Pharmaceuticals, automobiles, telecommunication, packaged food. Strong pressure on both axes. (p. 20)"
+  },
+  {
+   "id": "f10",
+   "tag": "strategies",
+   "front": "Multidomestic strategy: which industries on the slide?",
+   "back": "Retail banking, food retail, books. Weak integration, strong responsiveness. (p. 20)"
+  },
+  {
+   "id": "f11",
+   "tag": "strategies",
+   "front": "What is home replication?",
+   "back": "Weak pressure on both axes. Foreign subsidiaries are 'additions' to the home market, run by HQ; HQ knowledge is transferred abroad. Structure: international division. Textbook name: international strategy. (pp. 22, 34)"
+  },
+  {
+   "id": "f12",
+   "tag": "strategies",
+   "front": "Complete the transnational motto: 'standardize where …; adapt where …'",
+   "back": "Standardize where feasible; adapt where appropriate. (p. 32)"
+  },
+  {
+   "id": "f13",
+   "tag": "strategies",
+   "front": "Main drawbacks of the global strategy?",
+   "back": "Risks of concentrating activities; reduced flexibility and responsiveness; currency risks; too much standardisation where wants or rules differ; integrated moves can hurt single markets; liability of foreignness. (pp. 27–28)"
+  },
+  {
+   "id": "f14",
+   "tag": "strategies",
+   "front": "Main disadvantages of the multidomestic strategy?",
+   "back": "Foreign managers build a vision, culture and processes that differ from HQ; little knowledge sharing, so duplication of activities and reduced economies of scale. (p. 25)"
+  },
+  {
+   "id": "f15",
+   "tag": "strategies",
+   "front": "What is the main weakness of the transnational strategy, according to the textbook?",
+   "back": "It is highly complex, costly and difficult to implement; few MNCs actually reach it. Recommended only when both forces are equally high. (Morschett et al. 2015, pp. 34–35)"
+  },
+  {
+   "id": "f16",
+   "tag": "strategies",
+   "front": "Which strategies become less viable as competitors emerge?",
+   "back": "Home replication and multidomestic: the two with weak integration. (p. 33)"
+  },
+  {
+   "id": "f17",
+   "tag": "lof",
+   "front": "How does the Disney example illustrate liability of foreignness?",
+   "back": "Disney transferred its personnel policies to France; they did not fit French employees and led to lawsuits. Local institutions challenged a standardised model. (p. 28)"
+  },
+  {
+   "id": "f18",
+   "tag": "lof",
+   "front": "What do Chevy Nova and Mitsubishi Pajero show?",
+   "back": "Standardised product names can fail abroad: 'Nova' reads as 'it does not go' in Spanish; the Pajero was renamed Montero. (pp. 28–29)"
+  },
+  {
+   "id": "f19",
+   "tag": "structure",
+   "front": "Match each strategy to its structure.",
+   "back": "Home replication: international division. Multidomestic: worldwide area. Global: worldwide product division. Transnational: global matrix. (pp. 34–40)"
+  },
+  {
+   "id": "f20",
+   "tag": "hq",
+   "front": "Gupta & Govindarajan: name the four subsidiary roles.",
+   "back": "Global innovator (high outflow, low inflow); integrated player (high, high); implementer (low outflow, high inflow); local innovator (low, low). (p. 42)"
+  },
+  {
+   "id": "f21",
+   "tag": "hq",
+   "front": "What determines a subsidiary's role?",
+   "back": "HQ's strategy (allocation of resources and responsibilities), the subsidiary's own decisions over its life cycle, and the macro and competitive environment. (p. 43)"
+  },
+  {
+   "id": "f22",
+   "tag": "hq",
+   "front": "How does knowledge flow in the four Bartlett & Ghoshal strategies?",
+   "back": "Home replication and global: intensive HQ → subsidiary. Multidomestic: stored locally, limited flow. Transnational: created in and shared between subsidiaries, many directions. (p. 34)"
+  },
+  {
+   "id": "f23",
+   "tag": "theories",
+   "front": "What do O, L and I stand for in Dunning's eclectic paradigm?",
+   "back": "Ownership (unique resources: FSA), Location (accessible, unique or cheaper resources or demand: CSA), Internalization (own hierarchy instead of market transactions, i.e. FDI). (p. 5)"
+  },
+  {
+   "id": "f24",
+   "tag": "theories",
+   "front": "The five stages of the springboard spiral?",
+   "back": "Inward internationalization → radical outward FDI → transfer of capabilities home → strengthening capabilities at home → global catapulting with stronger capabilities. (p. 9)"
+  },
+  {
+   "id": "f25",
+   "tag": "theories",
+   "front": "Forcing vs encouraging factors to spring: one example of each.",
+   "back": "Forcing: late-mover position, global players strong at home, weak core competencies. Encouraging: home government support, global players willing to sell resources, entrepreneurial leadership. (p. 10)"
+  },
+  {
+   "id": "f26",
+   "tag": "theories",
+   "front": "Luo & Tung's four types of emerging-market MNEs?",
+   "back": "Global challengers (private, broad); niche entrepreneurs (private, narrow); transnational agents (state-owned, broad); narrow specialists (state-owned, narrow). (p. 11)"
+  },
+  {
+   "id": "f27",
+   "tag": "cases",
+   "front": "What does the reading list ask about the Volvo Trucks case?",
+   "back": "Compare the US and European industry; why FDI rather than exporting in the USA (pros, cons); why no success until 2000, using Bartlett & Ghoshal; what Volvo should do in 2000. (Tutorial readings list)"
+  },
+  {
+   "id": "f28",
+   "tag": "mnc",
+   "front": "How do the slides define a multinational corporation (MNC)?",
+   "back": "OECD: an enterprise that engages in FDI and controls value-adding activities in more than one country. FDI usually means an equity stake of at least 10% in a foreign enterprise (OECD, UN). (Session 5 slides, p. 3)"
+  },
+  {
+   "id": "f29",
+   "tag": "springboard",
+   "front": "Springboard perspective (Luo & Tung 2007): what do EM MNEs use rapid cross-border acquisitions for?",
+   "back": "To compensate competitive weaknesses, overcome latecomer disadvantages, counter-attack global competitors, bypass barriers into advanced markets, secure home-government support, and exploit advantages in other emerging markets. (Session 5 slides, p. 10)"
+  },
+  {
+   "id": "f30",
+   "tag": "springboard",
+   "front": "Springboard perspective: two motivations, and two unique challenges of EM MNEs",
+   "back": "Motivations: asset seeking and opportunity seeking. Challenges: poor corporate governance, post-spring integration difficulties, lack of global experience and managerial competence, weak product/process innovation. (Session 5 slides, p. 10)"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "x1",
+   "tag": "pressures",
+   "q": "Which of the following is less likely to add to the pressure for a firm to be locally responsive?",
+   "options": [
+    "National differences in consumer tastes and preferences",
+    "Differences in infrastructure and traditional practices",
+    "Switching costs for consumers",
+    "Host-government demands"
+   ],
+   "answer": 2,
+   "explain": "Tastes, infrastructure and traditional practices, and host-government demands all push a firm to adapt. Switching costs belong to cost pressure: powerful buyers with low switching costs push prices down (Session 5 slides, p. 14).",
+   "source": "Session 1 slides, p. 3 (lecturer's sample question)"
+  },
+  {
+   "id": "x2",
+   "tag": "pressures",
+   "q": "Which of the following is less likely to increase the pressure for cost reductions?",
+   "options": [
+    "Commodity-type products that fulfil universal needs",
+    "Major competitors based in low-cost locations",
+    "Excess capacity in the industry",
+    "Differences in distribution channels between countries"
+   ],
+   "answer": 3,
+   "explain": "Different distribution channels are a source of local responsiveness pressure (p. 16). The other three are on the slide's list of cost-pressure conditions.",
+   "source": "Session 5 slides, pp. 14, 16"
+  },
+  {
+   "id": "x3",
+   "tag": "strategies",
+   "q": "On the Session 5 slide of the Bartlett & Ghoshal framework, which industry is placed in the multidomestic quadrant?",
+   "options": [
+    "Micro chips",
+    "Retail banking",
+    "Civil aircraft",
+    "Pharmaceuticals"
+   ],
+   "answer": 1,
+   "explain": "Retail banking, food retail and books are multidomestic. Micro chips and civil aircraft are global; pharmaceuticals are transnational.",
+   "source": "Session 5 slides, p. 20"
+  },
+  {
+   "id": "x4",
+   "tag": "strategies",
+   "q": "A firm faces strong pressures for global integration and strong pressures for local responsiveness. Which strategy fits best?",
+   "options": [
+    "Home replication",
+    "Multidomestic",
+    "Global",
+    "Transnational"
+   ],
+   "answer": 3,
+   "explain": "The transnational strategy sits where both pressures are strong: it balances responsiveness, scale and learning.",
+   "source": "Session 5 slides, pp. 19, 32"
+  },
+  {
+   "id": "x5",
+   "tag": "standardisation",
+   "q": "Which of the following is less likely to be a benefit of standardisation?",
+   "options": [
+    "Economies of scale and scope",
+    "Consistent corporate image",
+    "Better fit with the market, leading to increased income",
+    "Faster diffusion of new concepts and products"
+   ],
+   "answer": 2,
+   "explain": "Better fit with the market is a benefit of local adaptation (p. 18). The others are on the standardisation list (p. 13).",
+   "source": "Session 5 slides, pp. 13, 18"
+  },
+  {
+   "id": "x6",
+   "tag": "lof",
+   "q": "Disney faced lawsuits in France because its transferred personnel policies did not fit French employees. This is an example of:",
+   "options": [
+    "Liability of foreignness",
+    "Springboard behaviour",
+    "Excess capacity",
+    "Internalization advantage"
+   ],
+   "answer": 0,
+   "explain": "Local institutions (norms and behaviours) challenged a standardised business model: liability of foreignness, a drawback of the global strategy.",
+   "source": "Session 5 slides, p. 28"
+  },
+  {
+   "id": "x7",
+   "tag": "strategies",
+   "q": "Which of the following is a typical disadvantage of the multidomestic strategy?",
+   "options": [
+    "All decisions are centralised at HQ",
+    "Duplication of activities and reduced economies of scale",
+    "Currency risks from concentrated production",
+    "Standardised products ignore profitable local segments"
+   ],
+   "answer": 1,
+   "explain": "Autonomous subsidiaries share little knowledge, so activities are duplicated. Options C and D are drawbacks of the global strategy; A is the opposite of multidomestic.",
+   "source": "Session 5 slides, pp. 25, 27"
+  },
+  {
+   "id": "x8",
+   "tag": "hq",
+   "q": "In Gupta & Govindarajan's knowledge-flows model, a subsidiary with high knowledge outflow to the rest of the corporation and low inflow from it is a:",
+   "options": [
+    "Global innovator",
+    "Integrated player",
+    "Implementer",
+    "Local innovator"
+   ],
+   "answer": 0,
+   "explain": "High outflow, low inflow: global innovator. High on both: integrated player. Low outflow, high inflow: implementer. Low on both: local innovator.",
+   "source": "Session 5 slides, p. 42"
+  },
+  {
+   "id": "x9",
+   "tag": "structure",
+   "q": "Which organisational structure does the Session 5 lecture link to the global strategy?",
+   "options": [
+    "International division",
+    "Worldwide area structure",
+    "Worldwide product division",
+    "Global matrix"
+   ],
+   "answer": 2,
+   "explain": "Worldwide product divisions suit global specialisation and economies of scale. International division goes with home replication, area with multidomestic, matrix with transnational.",
+   "source": "Session 5 slides, pp. 34, 39"
+  },
+  {
+   "id": "x10",
+   "tag": "theories",
+   "q": "In Dunning's eclectic paradigm (OLI), the 'L' advantage refers to:",
+   "options": [
+    "Ownership of a unique brand or technology",
+    "Locating operations where resources or demand are accessible, unique or cheaper",
+    "Operating within the firm's own hierarchy instead of the market",
+    "A late-mover position in international markets"
+   ],
+   "answer": 1,
+   "explain": "L is the location (country-specific) advantage. A is O, C is I, and D is a springboard forcing factor.",
+   "source": "Session 5 slides, p. 5"
+  },
+  {
+   "id": "x11",
+   "tag": "theories",
+   "q": "Which of the following is less likely to be a forcing factor that pushes emerging-market firms to 'spring' abroad (Luo & Tung)?",
+   "options": [
+    "Late mover position in international markets",
+    "Strong foothold of global players in their home market",
+    "Deficiencies in core competencies and strategic assets",
+    "Home government support for going global"
+   ],
+   "answer": 3,
+   "explain": "Home government support is an encouraging factor. The other three are forcing factors on the slide.",
+   "source": "Session 5 slides, p. 10"
+  },
+  {
+   "id": "x12",
+   "tag": "theories",
+   "q": "In Luo & Tung's typology of emerging-market multinationals, a state-owned firm with broad international diversification is a:",
+   "options": [
+    "Global challenger",
+    "Niche entrepreneur",
+    "Transnational agent",
+    "Narrow specialist"
+   ],
+   "answer": 2,
+   "explain": "State-owned and broad: transnational agent. Private and broad: global challenger. Private and narrow: niche entrepreneur. State-owned and narrow: narrow specialist.",
+   "source": "Session 5 slides, p. 11"
+  },
+  {
+   "id": "x13",
+   "tag": "hq",
+   "q": "In which strategy is knowledge developed and stored in local subsidiaries, with limited flow to and from HQ?",
+   "options": [
+    "Home replication",
+    "Multidomestic",
+    "Global",
+    "Transnational"
+   ],
+   "answer": 1,
+   "explain": "Multidomestic subsidiaries are independent, so knowledge stays local. In home replication and global, knowledge flows from HQ; in transnational, between subsidiaries.",
+   "source": "Session 5 slides, p. 34"
+  },
+  {
+   "id": "x14",
+   "tag": "strategies",
+   "q": "According to the Session 5 slides, which strategies become less viable as competitors emerge?",
+   "options": [
+    "Global and transnational",
+    "Home replication and multidomestic",
+    "Global and multidomestic",
+    "Transnational and home replication"
+   ],
+   "answer": 1,
+   "explain": "Both have weak integration. As competition grows, firms move up the integration axis towards global or transnational.",
+   "source": "Session 5 slides, p. 33"
+  },
+  {
+   "id": "x15",
+   "tag": "springboard",
+   "q": "According to the springboard perspective (Luo & Tung 2007), which of the following is NOT a reason emerging-market firms use rapid cross-border acquisitions?",
+   "options": [
+    "To overcome latecomer disadvantages",
+    "To compensate for competitive weaknesses",
+    "To exploit economies of scale from an already strong global brand",
+    "To bypass barriers into advanced markets"
+   ],
+   "answer": 2,
+   "explain": "Springboard firms acquire abroad because they lack strategic assets such as strong global brands; the slide lists compensating weaknesses, overcoming latecomer disadvantages and bypassing barriers into advanced markets, not exploiting an existing global brand.",
+   "source": "Session 5 slides, p. 10"
+  }
+ ],
+ "tool": {
+  "axisY": "Pressure for global integration",
+  "axisX": "Pressure for local responsiveness",
+  "weak": "Weak",
+  "strong": "Strong",
+  "quadrants": {
+   "global": {
+    "name": "Global strategy",
+    "alt": "global standardization",
+    "where": "Strong integration · weak responsiveness"
+   },
+   "transnational": {
+    "name": "Transnational strategy",
+    "alt": "integrated network",
+    "where": "Strong integration · strong responsiveness"
+   },
+   "homerep": {
+    "name": "Home replication strategy",
+    "alt": "international",
+    "where": "Weak integration · weak responsiveness"
+   },
+   "multidomestic": {
+    "name": "Multidomestic strategy",
+    "alt": "localization / multinational",
+    "where": "Weak integration · strong responsiveness"
+   }
+  },
+  "homerepNote": "No industry on the slide sits here. Home replication is more likely in multidomestic industries and loses ground as competitors emerge (pp. 19, 33).",
+  "trayLabel": "Cards to sort",
+  "trayEmpty": "All cards are placed.",
+  "placeHere": "Place here",
+  "selectedLabel": "Selected: {c}. Now choose a quadrant.",
+  "pickFirst": "Select a card first, then a quadrant.",
+  "gridRight": "{c}: right, {q}.",
+  "gridWrong": "{c}: not here. The slide puts it in {q}.",
+  "gridScore": "{s} of {n} placed correctly",
+  "showAnswers": "Show answers",
+  "cards": [
+   {
+    "id": "chips",
+    "label": "Micro chips",
+    "answer": "global",
+    "why": "One standard product serves the same need everywhere, and research and plants are very expensive, so scale matters most. There is little reason to adapt by country.",
+    "source": "Session 5 slides, p. 20"
+   },
+   {
+    "id": "electronics",
+    "label": "Consumer electronics",
+    "answer": "global",
+    "why": "Demand is rather similar worldwide, products are standardised and there are only a few global suppliers. Scale and fast technology change favour integration.",
+    "source": "Session 5 slides, p. 20; Morschett et al. 2015, pp. 44–45"
+   },
+   {
+    "id": "aircraft",
+    "label": "Civil aircraft",
+    "answer": "global",
+    "why": "Huge development costs must be spread over world sales, and airlines everywhere buy much the same aircraft.",
+    "source": "Session 5 slides, p. 20"
+   },
+   {
+    "id": "pharma",
+    "label": "Pharmaceuticals",
+    "answer": "transnational",
+    "why": "Research and production costs call for global scale, but national rules for approval, pricing and medical practice differ, so local adaptation is needed too.",
+    "source": "Session 5 slides, p. 20"
+   },
+   {
+    "id": "autos",
+    "label": "Automobiles",
+    "answer": "transnational",
+    "why": "Platforms and components give large scale economies, but tastes, roads, fuel costs and rules differ. The slides contrast US and European cars.",
+    "source": "Session 5 slides, pp. 18, 20"
+   },
+   {
+    "id": "telecom",
+    "label": "Telecommunication",
+    "answer": "transnational",
+    "why": "Technology and equipment gain from global scale and common standards, while licences, regulation and networks stay national.",
+    "source": "Session 5 slides, p. 20"
+   },
+   {
+    "id": "packfood",
+    "label": "Packaged food",
+    "answer": "transnational",
+    "why": "Brands and production can be shared for scale, but tastes differ strongly by country, so products are adapted. Note: on this slide packaged food is transnational, not multidomestic.",
+    "source": "Session 5 slides, p. 20"
+   },
+   {
+    "id": "banking",
+    "label": "Retail banking",
+    "answer": "multidomestic",
+    "why": "Customers, regulation and branch networks are local, and one standard product across countries brings little gain.",
+    "source": "Session 5 slides, p. 20"
+   },
+   {
+    "id": "foodretail",
+    "label": "Food retail",
+    "answer": "multidomestic",
+    "why": "Shopping habits, tastes, suppliers and freshness are local. The textbook adds that growing cost pressure pushes food retail towards transnational.",
+    "source": "Session 5 slides, p. 20; Morschett et al. 2015, p. 45"
+   },
+   {
+    "id": "books",
+    "label": "Books",
+    "answer": "multidomestic",
+    "why": "Language, culture and local publishing and distribution make the product national; scale gains across borders are small.",
+    "source": "Session 5 slides, p. 20"
+   }
+  ],
+  "integration": "Integration",
+  "responsiveness": "Responsiveness",
+  "integrationLong": "Raises pressure for global integration (cost reduction)",
+  "responsivenessLong": "Raises pressure for local responsiveness",
+  "pressureRight": "Right: it raises {p} pressure.",
+  "pressureWrong": "Not quite: it raises {p} pressure.",
+  "pressureScore": "{s} of {n} right · {d} answered",
+  "pIntegrationWord": "integration (cost)",
+  "pResponsivenessWord": "local responsiveness",
+  "sampleQuestion": "Which of the following is less likely to add to the pressure for a firm to be locally responsive?",
+  "factors": [
+   {
+    "id": "tastes",
+    "text": "National differences in consumer tastes and preferences",
+    "answer": "R",
+    "why": "Different tastes mean a standard product fits poorly, so the firm must adapt. Option A of the sample question.",
+    "source": "Session 5 slides, p. 16; Session 1 slides, p. 3"
+   },
+   {
+    "id": "infra",
+    "text": "Differences in infrastructure and traditional practices",
+    "answer": "R",
+    "why": "Products and processes must fit local infrastructure and customs. Option B of the sample question.",
+    "source": "Session 5 slides, p. 16; Session 1 slides, p. 3"
+   },
+   {
+    "id": "switching",
+    "text": "Switching costs for consumers (powerful buyers who can switch easily)",
+    "answer": "I",
+    "why": "Powerful consumers with low switching costs push prices down: a cost-reduction pressure. That is why option C is the answer to the sample question.",
+    "source": "Session 5 slides, p. 14; Session 1 slides, p. 3"
+   },
+   {
+    "id": "hostgov",
+    "text": "Host-government demands (local rules, protectionism)",
+    "answer": "R",
+    "why": "Governments may require local production or adapted products. Option D of the sample question.",
+    "source": "Session 1 slides, p. 3; Morschett et al. 2015, p. 32"
+   },
+   {
+    "id": "commodity",
+    "text": "Commodity-type products that fulfil universal needs",
+    "answer": "I",
+    "why": "When the product is the same everywhere, firms compete on price, so cost pressure is high.",
+    "source": "Session 5 slides, p. 14"
+   },
+   {
+    "id": "lowcost",
+    "text": "Major competitors based in low-cost locations",
+    "answer": "I",
+    "why": "Rivals with low costs force the firm to cut its own costs, for example by concentrating production.",
+    "source": "Session 5 slides, p. 14"
+   },
+   {
+    "id": "excess",
+    "text": "Excess capacity in the industry",
+    "answer": "I",
+    "why": "Spare capacity leads to price competition and pressure to cut costs.",
+    "source": "Session 5 slides, p. 14"
+   },
+   {
+    "id": "channels",
+    "text": "Differences in distribution channels between countries",
+    "answer": "R",
+    "why": "If products reach customers in different ways, the distribution strategy has to be adapted.",
+    "source": "Session 5 slides, p. 16"
+   },
+   {
+    "id": "scale",
+    "text": "Large economies of scale and a steep experience curve",
+    "answer": "I",
+    "why": "The bigger the scale gains, the more a firm wants one standard product made in few places.",
+    "source": "Morschett et al. 2015, p. 30"
+   },
+   {
+    "id": "homog",
+    "text": "Homogeneous customer needs and global customers",
+    "answer": "I",
+    "why": "Common needs make standardised products and transferable marketing possible (market drivers).",
+    "source": "Morschett et al. 2015, p. 30"
+   },
+   {
+    "id": "income",
+    "text": "Different income levels and climate between countries",
+    "answer": "R",
+    "why": "Differences in demand caused by income or climate require adapted products.",
+    "source": "Morschett et al. 2015, p. 31"
+   },
+   {
+    "id": "standards",
+    "text": "Uniform technical standards and low trade barriers",
+    "answer": "I",
+    "why": "Common standards and free trade make one product for many markets possible (governmental drivers).",
+    "source": "Morschett et al. 2015, p. 31"
+   }
+  ],
+  "summary": {
+   "columns": [
+    "Home replication",
+    "Multidomestic",
+    "Global",
+    "Transnational"
+   ],
+   "rows": [
+    {
+     "label": "Interdependence",
+     "cells": [
+      "Moderate",
+      "Low",
+      "Moderate",
+      "High"
+     ]
+    },
+    {
+     "label": "Role of foreign subsidiaries",
+     "cells": [
+      "Adapts and leverages HQ competencies",
+      "Independent; uses local opportunities",
+      "Implementor of HQ initiatives",
+      "Differentiated input of subsidiaries"
+     ]
+    },
+    {
+     "label": "Knowledge flows",
+     "cells": [
+      "Developed in HQ and transferred to subsidiaries",
+      "Developed and stored in local subsidiaries",
+      "Mostly developed and stored in HQ and some key locations",
+      "Created in and distributed between subsidiaries"
+     ]
+    },
+    {
+     "label": "Direction of knowledge flows",
+     "cells": [
+      "Intensive, HQ → subsidiary",
+      "Limited flow from and to HQ",
+      "Intensive, HQ → subsidiary",
+      "Intensive, multiple dimensions"
+     ]
+    },
+    {
+     "label": "Organisational structure",
+     "cells": [
+      "International division",
+      "Worldwide area",
+      "Worldwide product",
+      "Global matrix"
+     ]
+    }
+   ]
+  },
+  "strategies": [
+   {
+    "id": "global",
+    "examples": "Micro chips, consumer electronics, civil aircraft",
+    "pros": [
+     "Economies of scale and scope: one product, one structure, one culture",
+     "Consistent corporate image and faster diffusion of new products",
+     "Learning effects and quicker returns on investment"
+    ],
+    "cons": [
+     "Risks of concentrating activities; currency risks",
+     "Reduced flexibility and responsiveness",
+     "Too much standardisation fails where customer wants or regulations differ",
+     "Liability of foreignness (Disney in France)"
+    ],
+    "source": "Session 5 slides, pp. 13, 20, 26–28"
+   },
+   {
+    "id": "transnational",
+    "examples": "Pharmaceuticals, automobiles, telecommunication, packaged food",
+    "pros": [
+     "Balances responsiveness, scale and learning",
+     "Interdependent subsidiaries act as competence centres",
+     "Knowledge is created in and shared between subsidiaries"
+    ],
+    "cons": [
+     "Highly complex, costly and difficult to implement",
+     "Few MNCs actually reach it; advised only when both forces are equally high"
+    ],
+    "source": "Session 5 slides, pp. 20, 32, 34; Morschett et al. 2015, pp. 34–35"
+   },
+   {
+    "id": "homerep",
+    "examples": "None on the slide",
+    "pros": [
+     "Transfers HQ competencies and knowledge to foreign markets",
+     "Simple: subsidiaries are 'additions' to the home market, coordinated by HQ"
+    ],
+    "cons": [
+     "Little adaptation to host countries and little integration between subsidiaries",
+     "Becomes less viable as competitors emerge"
+    ],
+    "source": "Session 5 slides, pp. 22, 33–34; Morschett et al. 2015, p. 33"
+   },
+   {
+    "id": "multidomestic",
+    "examples": "Retail banking, food retail, books",
+    "pros": [
+     "Products carefully adapted to each country: better fit, more income",
+     "Subsidiary innovation and diversification of risk"
+    ],
+    "cons": [
+     "Subsidiaries' vision, culture and processes drift away from HQ",
+     "Little knowledge sharing: duplication and reduced economies of scale",
+     "Only possible when cost pressures are not too intense"
+    ],
+    "source": "Session 5 slides, pp. 18, 20, 24–25"
+   }
+  ]
+ }
+}

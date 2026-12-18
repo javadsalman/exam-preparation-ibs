@@ -1,0 +1,990 @@
+{
+  "meta": {
+    "lang": "en",
+    "title": "IBS 3 Foreign market entry modes",
+    "subtitle": "Why, where, when and how firms go abroad: from exporting to wholly owned subsidiaries, with M&A and the Forta Furniture case.",
+    "search": "A study page for Session 3 of the International Business Strategy course at Kozminski University: modes of foreign market servicing. It has a clickable mind map, key slide quotes, an entry-mode ladder that compares modes on control, commitment and risk, a weighted entry-mode decision tool, flashcards and a mini quiz."
+  },
+  "ui": {
+    "loading": "Loading…",
+    "langLabel": "Language",
+    "navLabel": "Other study pages",
+    "nav": {
+      "01-globalisation": "1 Globalisation and distance",
+      "02-internationalization": "2 Internationalization process",
+      "03-entry-modes": "3 Foreign market entry modes",
+      "04-outsourcing-ethics": "4 Offshoring and ethics",
+      "05-integration-responsiveness": "5 Integration vs responsiveness",
+      "06-final-test": "Final test practice"
+    },
+    "sessionLine": "Session 3 · Modes of foreign market servicing · Prof. Desislava Dikova",
+    "mapTitle": "Mind map",
+    "mapIntro": "The session in one picture. Select a node to read what the slides say about it.",
+    "mapHint": "With a keyboard, use Tab to move between nodes and Enter to open one.",
+    "mapPanelEmpty": "Select a node in the map.",
+    "mapSource": "Source",
+    "quotesTitle": "From the slides",
+    "quotesIntro": "Short excerpts in the lecturer's own words. Learn the wording: test questions often reuse it.",
+    "ladderTitle": "Entry-mode ladder",
+    "ladderIntro": "The modes from low to high control, resource commitment and risk. Flexibility runs the other way. Select a rung to see its pros, cons, typical use and a source line. Pros and cons come from the slides (mainly p. 34, 56 and 58) unless marked textbook.",
+    "ladderAxisUp": "More control, commitment and risk",
+    "ladderAxisDown": "More flexibility",
+    "compareToggle": "Compare two modes",
+    "compareA": "Mode A",
+    "compareB": "Mode B",
+    "control": "Control",
+    "commitment": "Resource commitment",
+    "risk": "Risk",
+    "flexibility": "Flexibility",
+    "levelOf5": "{n} of 5",
+    "pros": "Advantages",
+    "cons": "Disadvantages",
+    "typicalUse": "Typical use",
+    "fromSource": "From the sources",
+    "ladderNote": "The dots on each rung show control. Meter values place the modes on the slide's continuum (Session 3 slides, p. 24); they are a study aid, not data. On that slide licensing and franchising are moderate-control strategies and equity JVs are high-control strategies. The textbook (Table 14.1) is stricter: contractual cooperation such as licensing is low on control, equity cooperation medium.",
+    "decisionTitle": "Weighted entry-mode decision tool",
+    "decisionIntro": "Set three criteria and their weights, score each candidate mode from 1 to 5 (5 = best fit on that criterion), and the tool ranks the modes by weighted total.",
+    "exampleBadge": "Illustrative example",
+    "exampleText": "The page opens with invented scores for a mid-sized manufacturer looking at a fast-growing but higher-risk market. Change anything to make it your own case.",
+    "edited": "Your own scores",
+    "criteriaTitle": "1. Criteria and weights",
+    "criterion": "Criterion {n}",
+    "weight": "Weight",
+    "weightShare": "{p}% of total",
+    "scoresTitle": "2. Score the modes",
+    "scoresHint": "1 = poor fit, 5 = best fit for this criterion. Columns C1–C3 are the criteria above.",
+    "modeCol": "Mode",
+    "candidate": "Candidate {n}",
+    "addMode": "Add a fourth mode",
+    "removeMode": "Remove",
+    "resultTitle": "3. Ranking",
+    "formula": "Weighted total = sum of (weight × score) ÷ sum of weights. Maximum 5.",
+    "rank": "Rank {n}",
+    "tie": "Tie: look at control, commitment and risk before choosing.",
+    "zeroWeights": "Give at least one criterion a weight above 0.",
+    "resetExample": "Reset to the example",
+    "decisionCaveat": "A weighted score organises an argument; it does not replace one. A top-ranked mode with high commitment in a high-risk country still needs a reason.",
+    "cardsTitle": "Flashcards",
+    "cardsIntro": "Press the card or the space bar to flip it. Mark each card, and come back to the ones marked again.",
+    "flip": "Flip",
+    "prev": "Previous",
+    "next": "Next",
+    "knew": "Knew it",
+    "again": "Again",
+    "shuffle": "Shuffle",
+    "unshuffle": "Original order",
+    "filterAll": "All topics",
+    "filterLabel": "Topic",
+    "cardCount": "Card {i} of {n}",
+    "cardStats": "Knew it: {k} · Again: {a} · Not marked: {u}",
+    "resetMarks": "Clear marks",
+    "cardFront": "Question",
+    "cardBack": "Answer",
+    "noCards": "No cards in this topic.",
+    "tags": {
+      "why": "Why go abroad",
+      "where": "Where and when",
+      "modes": "Entry modes",
+      "alliances": "Alliances and IJVs",
+      "ma": "M&A and greenfield",
+      "brand": "Branding and Forta"
+    },
+    "quizTitle": "Mini quiz",
+    "quizIntro": "One question at a time, in the style of the lecturer's sample question.",
+    "quizDisclaimer": "Practice questions are written from the slides and the textbook; the real test questions are unknown.",
+    "questionOf": "Question {i} of {n}",
+    "check": "Check",
+    "nextQuestion": "Next question",
+    "seeScore": "See my score",
+    "correct": "Correct.",
+    "wrong": "Not quite. The answer is {l}.",
+    "score": "You scored {s} of {n}.",
+    "retryWrong": "Retry wrong ones",
+    "restart": "Start again",
+    "allRight": "All correct. Well done.",
+    "footerSources": "Sources",
+    "footerSlides": "Session 3 slides: Modes of foreign market servicing, Prof. Desislava Dikova, Kozminski University, fall 2026.",
+    "footerTextbook": "Morschett, D., Schramm-Klein, H., Zentes, J. (2015). Strategic International Management, 3rd ed. Springer Gabler. Chapters 14, 15, 17 and 18.",
+    "footerReadings": "Tutorial Readings and Assignments 2026–2027 (course reading list), Session 3: Forta Furniture.",
+    "footerUnofficial": "An unofficial study aid made from the course slides. It is not endorsed by the lecturers or the university.",
+    "langMissing": "This language is not available yet.",
+    "critShort": "C{n}"
+  },
+  "mindmap": [
+    {
+      "id": "root",
+      "parent": null,
+      "label": "Foreign market servicing",
+      "detail": "Session 3 asks four questions: why, where, when and how do firms internationalize? The Forta Furniture case applies them.",
+      "source": "Session 3 slides, p. 4–5"
+    },
+    {
+      "id": "why",
+      "parent": "root",
+      "label": "Why go abroad?",
+      "detail": "Firms weigh the benefits of expansion (economies of scale and scope, other benefits) against three costs: liability of foreignness, liability of newness and coordination costs.",
+      "source": "Session 3 slides, p. 12"
+    },
+    {
+      "id": "why-motives",
+      "parent": "why",
+      "label": "Motives",
+      "detail": "Managers' reasons on the slide include: a saturated home market, more attractive foreign markets, following clients abroad, competitors that are already international, something to teach firms elsewhere, a premium share price, attracting management talent, staying independent, and ICT that makes foreign operations easier to govern.",
+      "source": "Session 3 slides, p. 6"
+    },
+    {
+      "id": "why-perf",
+      "parent": "why",
+      "label": "Performance and the S-curve",
+      "detail": "Degree of internationalization (DOI) is measured by foreign assets, sales or employment as a share of the total. Studies disagree. Linear: Vernon 1971 positive, Buckley et al. 1984 none, Collins 1990 negative. U-shape (Qian 1997; Ruigrok and Wagner 2002): liabilities of foreignness and newness and high learning costs first, then performance rises. Inverted U (Daniels and Bracker 1989; Hitt et al. 1994; Gomes and Ramaswamy 1999): beyond an optimum DOI, cultural distance, coordination costs and peripheral markets lower returns. Lu & Beamish (2004, 1,489 Japanese firms, 1986–1997) join both in an S-curve with three phases: fall, rise, fall.",
+      "source": "Session 3 slides, p. 7, 8, 13"
+    },
+    {
+      "id": "why-lof",
+      "parent": "why",
+      "label": "Liability of foreignness",
+      "detail": "Extra costs from unfamiliarity with the environment due to cultural, political and economic differences. Local firms know client preferences, key decision makers and regulation. Foreign firms face economic nationalism, unfamiliar market mechanisms and lower legitimacy with banks and authorities.",
+      "source": "Session 3 slides, p. 9"
+    },
+    {
+      "id": "why-lon",
+      "parent": "why",
+      "label": "Liability of newness",
+      "detail": "Selection processes favour older, more reliable organizations. A new unit must create a legal entity, build offices, hire and train people, set up efficient processes and build a track record.",
+      "source": "Session 3 slides, p. 10"
+    },
+    {
+      "id": "why-coord",
+      "parent": "why",
+      "label": "Coordination costs",
+      "detail": "As foreign units and their interdependence grow, coordination costs can rise exponentially: HQ and subsidiary interests must be aligned and monitored, information asymmetries levelled out, and flexibility falls.",
+      "source": "Session 3 slides, p. 11"
+    },
+    {
+      "id": "where",
+      "parent": "root",
+      "label": "Where and when?",
+      "detail": "Location choice combines country data (rankings, investment potential) with softer factors such as psychic distance and the hassle factor, and timing (first-mover advantages and disadvantages).",
+      "source": "Session 3 slides, p. 17, 20, 22"
+    },
+    {
+      "id": "where-rank",
+      "parent": "where",
+      "label": "Country rankings",
+      "detail": "The slide ranks Brazil, Russia, India, China and South Africa on IMD competitiveness, Heritage economic freedom, WIPO innovation, UNDP human development and TI corruption perceptions. Example: China is 12th of 70 in competitiveness and 10th of 139 in innovation, but 154th of 176 in economic freedom. Rankings show opportunities and risks; a firm must still investigate more before choosing a market.",
+      "source": "Session 3 slides, p. 17"
+    },
+    {
+      "id": "where-cities",
+      "parent": "where",
+      "label": "Global cities",
+      "detail": "Global cities reduce liability of foreignness: local advisers cut uncertainty, cosmopolitan partners build legitimacy, international links ease complexity. Weigh these benefits against local operating costs. Kearney's Global Cities index weights business activity 30%, human capital 30%, information exchange 15%, cultural experience 15%, political engagement 10%. The slide lists Prague 48, Budapest 57, Warsaw 58.",
+      "source": "Session 3 slides, p. 14, 16"
+    },
+    {
+      "id": "where-criteria",
+      "parent": "where",
+      "label": "Traditional location criteria",
+      "detail": "The slide names investment potential, international strategy, psychic distances and geographic factors as traditional location choice criteria. The hassle factor is added on top of them.",
+      "source": "Session 3 slides, p. 20"
+    },
+    {
+      "id": "where-hassle",
+      "parent": "where",
+      "label": "The hassle factor",
+      "detail": "Schotter and Beamish (2013): how easy it is for managers to travel to a location and how attractive it is to live there affects MNE location choice. Outer layer: business and travel conditions (language, transport, telecom, business facilitation, hotels, visas). Inner layer: personal health, safety and comfort (safety, health, risks for female executives, food and water hygiene, climate). Most important between countries with similar investment potential.",
+      "source": "Session 3 slides, p. 20–21"
+    },
+    {
+      "id": "where-first",
+      "parent": "where",
+      "label": "First-mover advantages",
+      "detail": "Early entry can pre-empt rivals, build scale and experience and create switching costs. But pioneers bear local learning costs, must develop the market and risk costly mistakes while rules are uncertain (Microsoft in South Africa; Starlink in Nigeria). The value of early entry depends on capabilities, local conditions and competitors' responses.",
+      "source": "Session 3 slides, p. 22"
+    },
+    {
+      "id": "how",
+      "parent": "root",
+      "label": "How: entry modes",
+      "detail": "The slide sorts the modes into three groups. Low-control strategies: exporting and global sourcing. Moderate-control strategies: licensing and franchising, project-based non-equity collaboration. High-control strategies: minority-owned equity JVs, majority-owned equity JVs and wholly owned subsidiaries. From left to right control, resource commitment and risk rise; flexibility falls.",
+      "source": "Session 3 slides, p. 24"
+    },
+    {
+      "id": "how-export",
+      "parent": "how",
+      "label": "Exporting",
+      "detail": "Indirect exporting uses independent export organisations in the home country: low commitment and risk, but little control or market feedback. Direct exporting sells to foreign distributors, agents or customers, or through a foreign sales subsidiary: more control and market knowledge, more investment.",
+      "source": "Textbook, ch. 15, Table 15.1; Session 3 slides, p. 24"
+    },
+    {
+      "id": "how-lic",
+      "parent": "how",
+      "label": "Licensing",
+      "detail": "A licensor grants intangible property rights (patents, trademarks, know-how) to a licensee for a set period, for a lump sum or down-payment plus royalty. The traditional focus is transfer of manufacturing technology. Control: the slide puts licensing among the moderate-control strategies, above exporting and below equity JVs; the textbook rates contractual cooperation low on control, because control over the foreign market largely shifts to the licensee. Disney leads the 2025 licensors list ($63.0bn retail sales).",
+      "source": "Session 3 slides, p. 24–26; Textbook, ch. 14, Table 14.1"
+    },
+    {
+      "id": "how-fran",
+      "parent": "how",
+      "label": "Franchising",
+      "detail": "An advanced form of licensing: the franchisee gets the right to use an entire business system (property rights plus the way of running the business). An ongoing relationship, often combined with wholly owned outlets. McDonald's leads 2025 systemwide sales ($139.4bn).",
+      "source": "Session 3 slides, p. 27–28"
+    },
+    {
+      "id": "how-ijv",
+      "parent": "how",
+      "label": "Alliances and IJVs",
+      "detail": "Strategic alliances are horizontal (with competitors) or vertical (upstream with suppliers, downstream with distributors). An IJV is an equity alliance: two or more firms own shares of a company formed from their combined resources. Pros include sharing risk and learning; cons include opportunism, loss of control and nurturing a competitor.",
+      "source": "Session 3 slides, p. 29, 30, 34"
+    },
+    {
+      "id": "how-ijvtheory",
+      "parent": "how",
+      "label": "Why IJVs: four theories",
+      "detail": "Transaction cost theory (minimise production plus transaction costs), resource-based view (access to capabilities without full acquisition), institutional theory (legitimacy, mimicking other firms), strategic behaviour/market power (improve position against rivals, deter entry).",
+      "source": "Session 3 slides, p. 32"
+    },
+    {
+      "id": "how-ijvend",
+      "parent": "how",
+      "label": "How IJVs end",
+      "detail": "140 Nordic IJVs (2000–2021), 128 terminated. Buy-out 51% (higher asset specificity, cultural similarity), sell-off 31% (lower asset specificity, cultural differences), liquidation 18% (partner conflict, political risk, cultural differences). What drives termination differs from how an IJV terminates.",
+      "source": "Session 3 slides, p. 35"
+    },
+    {
+      "id": "how-green",
+      "parent": "how",
+      "label": "Greenfield",
+      "detail": "Build rather than buy: a new legal entity, facilities, workforce and relationships. High control and commitment, slower entry, easy replication of the parent's technology and culture. Example: Tesla Gigafactory Berlin.",
+      "source": "Session 3 slides, p. 55–57"
+    },
+    {
+      "id": "ma",
+      "parent": "root",
+      "label": "Acquisitions (M&A)",
+      "detail": "Acquisitions (97%) give equity control over another company; mergers (3%) combine two organizations into a new entity. The process often takes 6 to 12 months or more, from strategy and target search through due diligence, regulatory approval and post-merger integration. In 2025 US targets made up nearly half of global strategic deal value.",
+      "source": "Session 3 slides, p. 37, 39, 50"
+    },
+    {
+      "id": "ma-why",
+      "parent": "ma",
+      "label": "Scale, scope, skills",
+      "detail": "Scale deals cut cost in mature industries (consolidation, excess capacity; e.g. InBev–SABMiller). Scope deals chase growth and 'white space' (P&G–Gillette, Kraft–Cadbury). Skills deals buy technology faster than building it (Cisco). Hybrids combine all three.",
+      "source": "Session 3 slides, p. 46–49"
+    },
+    {
+      "id": "ma-inst",
+      "parent": "ma",
+      "label": "Institutions and corporate context",
+      "detail": "M&A activity depends on institutional foundations (capital markets, corporate governance, legal environment, financing) and corporate context (managerial ideology, ownership, ecosystem maturity). The US is equity-based and shareholder-oriented; continental Europe and Japan are bank-based and stakeholder-oriented; emerging markets are underdeveloped, with family or state ownership.",
+      "source": "Session 3 slides, p. 40"
+    },
+    {
+      "id": "ma-returns",
+      "parent": "ma",
+      "label": "Returns and failure",
+      "detail": "Around the announcement, targets gain (average premium about 30%); evidence for buyers is mixed. Deals fail through overpaying, overestimated synergies, weak due diligence, poor integration, neglect of culture and change, poor communication and unexpected costs.",
+      "source": "Session 3 slides, p. 51–52"
+    },
+    {
+      "id": "ma-ceo",
+      "parent": "ma",
+      "label": "CEO pay",
+      "detail": "A study of 76 Dutch listed firms: more cross-border M&A and a culturally more diverse acquisition portfolio go with higher CEO pay. CEOs are rewarded for M&As.",
+      "source": "Session 3 slides, p. 53–54"
+    },
+    {
+      "id": "ma-anti",
+      "parent": "ma",
+      "label": "Antitrust and the DMA",
+      "detail": "Buying rivals can protect market power (Facebook–Instagram, Amazon–Quidsi). Institutions can enable growth or protect competition. The EU combines antitrust (abuse of dominance) with the Digital Markets Act (gatekeeper obligations): e.g. Apple €500m (2025) for anti-steering.",
+      "source": "Session 3 slides, p. 41–44"
+    },
+    {
+      "id": "brand",
+      "parent": "root",
+      "label": "Forta case and branding",
+      "detail": "The working case asks why, where, when and how Forta Furniture should internationalize, including the brand choice.",
+      "source": "Session 3 slides, p. 5"
+    },
+    {
+      "id": "brand-pl",
+      "parent": "brand",
+      "label": "Own brand vs private label",
+      "detail": "Own brand: the producer leads positioning and brand-building; potential brand premium, but brand-building cost and demand risk. Private label: products carry the retailer's brand; the producer sells its capabilities B2B; risks are buyer concentration and order volatility. Brand ownership does not determine factory ownership or entry mode.",
+      "source": "Session 3 slides, p. 59–60"
+    },
+    {
+      "id": "brand-forta",
+      "parent": "brand",
+      "label": "Forta Furniture case",
+      "detail": "A Harvard case, not available here as text. The reading list asks: what factors Forta must evaluate and the benefits of going abroad; what Marita Petrescu should do, which brand suits which market, private label or branded, with a quantitative analysis of Poland vs Bulgaria; and the long-term risks of the entry mode for further expansion in Western Europe.",
+      "source": "Tutorial readings list, Session 3; Session 3 slides, p. 5"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "q1",
+      "text": "“Our home market is saturated.” … “Foreign markets are more attractive.” … “We need to follow our clients to international markets.”",
+      "source": "Session 3 slides, p. 6",
+      "note": "Three of the nine motives for going abroad listed on the slide."
+    },
+    {
+      "id": "q2",
+      "text": "Costs arising from the unfamiliarity of the environment due to cultural, political, and economic differences.",
+      "source": "Session 3 slides, p. 9",
+      "note": "The definition of liability of foreignness."
+    },
+    {
+      "id": "q3",
+      "text": "Selection processes favor older, more reliable organizations",
+      "source": "Session 3 slides, p. 10",
+      "note": "The core of liability of newness."
+    },
+    {
+      "id": "q4",
+      "text": "The “Hassle Factor” can be particularly important when choosing between countries with similar investment potential.",
+      "source": "Session 3 slides, p. 20",
+      "note": "Soft factors decide when the hard numbers are close."
+    },
+    {
+      "id": "q5",
+      "text": "Minimum CONTROL OVER FOREIGN OPERATIONS Maximum · Maximum FLEXIBILITY Minimum · Low RISK High",
+      "source": "Session 3 slides, p. 24",
+      "note": "The continuum behind the entry-mode ladder: control and risk rise together, flexibility falls."
+    },
+    {
+      "id": "q6",
+      "text": "Arrangement whereby a licensor grants the intangible property rights to another entity (licensee) for a specified period and receives a royalty fee from the licensee",
+      "source": "Session 3 slides, p. 25",
+      "note": "The definition of licensing."
+    },
+    {
+      "id": "q7",
+      "text": "Franchising is an advanced form of licensing in which the focal firm (the franchisor) grants an entrepreneur (the franchisee) the right to use an entire business system in exchange for compensation",
+      "source": "Session 3 slides, p. 27",
+      "note": "Franchising transfers the whole way of running the business, not only rights."
+    },
+    {
+      "id": "q8",
+      "text": "An equity strategic alliance is a venture in which two or more firms own different percentages of the company they have formed by combining some of their resources and capabilities.",
+      "source": "Session 3 slides, p. 30",
+      "note": "The definition of an international joint venture."
+    },
+    {
+      "id": "q9",
+      "text": "Target firms in a takeover receive an average premium of 30%. Evidence on buying firms is mixed. It is not clear that acquiring firm shareholders gain.",
+      "source": "Session 3 slides, p. 51",
+      "note": "Announcement returns: sellers win, buyers are uncertain."
+    },
+    {
+      "id": "q10",
+      "text": "High control • High resource commitment • Slower market entry • High ability to replicate the parent firm’s technology, routines and organizational culture",
+      "source": "Session 3 slides, p. 55",
+      "note": "The strategic characteristics of a greenfield investment."
+    },
+    {
+      "id": "q11",
+      "text": "EU approach: combine traditional antitrust with platform rules under the Digital Markets Act (DMA).",
+      "source": "Session 3 slides, p. 44",
+      "note": "Antitrust targets abuse of dominance; the DMA sets obligations for gatekeepers."
+    },
+    {
+      "id": "q12",
+      "text": "Brand ownership does not determine factory ownership or foreign entry mode.",
+      "source": "Session 3 slides, p. 59",
+      "note": "Own brand vs private label is a separate choice from the entry mode."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "f1",
+      "tag": "why",
+      "front": "Which three costs does the slide weigh against the benefits of international expansion?",
+      "back": "Liability of foreignness, liability of newness and coordination costs. The benefits are economies of scale, economies of scope and other potential benefits. (Session 3 slides, p. 12)"
+    },
+    {
+      "id": "f2",
+      "tag": "why",
+      "front": "How is the degree of internationalization (DOI) measured?",
+      "back": "Foreign assets to total assets, foreign sales to total sales, foreign employment to total employment. Performance: ROE, ROA, cost-income ratio. (Session 3 slides, p. 7)"
+    },
+    {
+      "id": "f3",
+      "tag": "why",
+      "front": "Describe the S-curve of internationalization and performance.",
+      "back": "Phase 1: performance falls (learning costs, liabilities of foreignness and newness, too little scale). Phase 2: it rises with further expansion. Phase 3: beyond an optimum DOI it falls again (cultural distance, coordination costs, peripheral markets). Lu & Beamish 2004. Earlier studies found linear, U-shaped or inverted-U links. (Session 3 slides, p. 8, 13)"
+    },
+    {
+      "id": "f4",
+      "tag": "why",
+      "front": "What is liability of foreignness? Give two sources.",
+      "back": "Costs from unfamiliarity with the environment due to cultural, political and economic differences. Sources: economic nationalism, unfamiliar market mechanisms, lower legitimacy with banks and authorities, weaker knowledge of clients and regulation. (Session 3 slides, p. 9)"
+    },
+    {
+      "id": "f5",
+      "tag": "why",
+      "front": "What is liability of newness? Give examples.",
+      "back": "Selection favours older, more reliable organizations. Examples: create a legal entity, build an office, hire and train people, set up processes, build a track record. (Session 3 slides, p. 10)"
+    },
+    {
+      "id": "f6",
+      "tag": "why",
+      "front": "Why can coordination costs rise exponentially?",
+      "back": "More foreign units and more task interdependence between them: interests must be aligned and monitored, information asymmetries levelled out, capabilities developed, and flexibility falls. (Session 3 slides, p. 11)"
+    },
+    {
+      "id": "f7",
+      "tag": "where",
+      "front": "How do global cities ameliorate liability of foreignness?",
+      "back": "Uncertainty: local information and advisers. Discrimination: cosmopolitan stakeholders build credibility. Complexity: international links ease coordination. Weigh against local operating costs. (Goerzen et al. 2013; Session 3 slides, p. 14)"
+    },
+    {
+      "id": "f8",
+      "tag": "where",
+      "front": "What are the five dimensions of Kearney's Global Cities ranking and their weights?",
+      "back": "Business activity 30%, human capital 30%, information exchange 15%, cultural experience 15%, political engagement 10%. The slide lists Prague 48, Budapest 57, Warsaw 58. (Session 3 slides, p. 16)"
+    },
+    {
+      "id": "f9",
+      "tag": "where",
+      "front": "Which five indices does the 'Where to internationalize?' slide use?",
+      "back": "IMD competitiveness, Heritage economic freedom, WIPO Global Innovation Index, UNDP human development, Transparency International corruption perceptions. Doing Business was discontinued in 2021. (Session 3 slides, p. 17)"
+    },
+    {
+      "id": "f10",
+      "tag": "where",
+      "front": "What are the two layers of the hassle factor?",
+      "back": "Outer: business and travel conditions (language, local transport, telecom and internet, business facilitation, hotels, visas). Inner: personal health, safety and comfort (safety, health, risks for female executives, food and water hygiene, climate). The dimensions count unequally. (Session 3 slides, p. 21)"
+    },
+    {
+      "id": "f11",
+      "tag": "where",
+      "front": "First-mover advantages vs disadvantages?",
+      "back": "Advantages: pre-empt rivals, scale and experience, switching costs. Disadvantages: bear local learning costs, develop the market for followers, costly mistakes under uncertain rules. (Session 3 slides, p. 22)"
+    },
+    {
+      "id": "f12",
+      "tag": "modes",
+      "front": "Order the entry modes from low to high control.",
+      "back": "Low-control: exporting, global sourcing. Moderate-control: licensing and franchising, project-based non-equity collaboration. High-control: minority equity JVs, majority equity JVs, wholly owned subsidiaries. Commitment and risk rise with control; flexibility falls. (Session 3 slides, p. 24)"
+    },
+    {
+      "id": "f13",
+      "tag": "modes",
+      "front": "Which four characteristics does the textbook use to compare operation modes?",
+      "back": "Control, resource commitment, flexibility and knowledge dissemination risk. Contractual cooperation such as licensing: low control, low commitment, highest dissemination risk. Wholly owned subsidiary: high control and commitment, low flexibility, lowest dissemination risk. (Textbook, ch. 14, Table 14.1)"
+    },
+    {
+      "id": "f14",
+      "tag": "modes",
+      "front": "Indirect vs direct exporting?",
+      "back": "Indirect: independent export organisations in the home country; low commitment and risk, little control and feedback. Direct: sell to foreign distributors, agents or customers, or via a sales subsidiary; more control and market knowledge, more investment. (Textbook, ch. 15)"
+    },
+    {
+      "id": "f15",
+      "tag": "modes",
+      "front": "In licensing, what does the licensor provide and how is it paid?",
+      "back": "Intellectual property (patent, trademark, design, copyright, know-how) plus supporting products and services. Paid by lump sum, down-payment plus royalty, or know-how. (Session 3 slides, p. 25)"
+    },
+    {
+      "id": "f16",
+      "tag": "modes",
+      "front": "How does franchising differ from licensing?",
+      "back": "It is an advanced form of licensing: the franchisee gets the entire business system (property rights plus the way of running the business) in an ongoing relationship. Examples: McDonald's, Subway, Hertz, FedEx. (Session 3 slides, p. 27)"
+    },
+    {
+      "id": "f17",
+      "tag": "alliances",
+      "front": "What are the types of strategic alliances on the slide?",
+      "back": "Horizontal alliances with competitors; upstream vertical alliances with suppliers; downstream vertical alliances with distributors. (Session 3 slides, p. 29)"
+    },
+    {
+      "id": "f18",
+      "tag": "alliances",
+      "front": "In the classic IJV, what does each partner bring?",
+      "back": "Senior multinational: management expertise, technology, capital, training, product; aims at market access. Junior local partner: factory, language and culture, market know-how, government connections, lower-cost factors; aims at new products and skills. (Session 3 slides, p. 31)"
+    },
+    {
+      "id": "f19",
+      "tag": "alliances",
+      "front": "Name the four theoretical explanations for IJVs.",
+      "back": "Transaction cost theory, resource-based view, institutional theory, strategic behaviour/market power theory. (Session 3 slides, p. 32)"
+    },
+    {
+      "id": "f20",
+      "tag": "alliances",
+      "front": "How did the Nordic IJVs terminate, and what drove each form?",
+      "back": "Buy-out 51% (higher asset specificity, cultural similarity); sell-off 31% (lower asset specificity, cultural differences); liquidation 18% (partner conflict, political risk, cultural differences). (Session 3 slides, p. 35)"
+    },
+    {
+      "id": "f21",
+      "tag": "ma",
+      "front": "Mergers vs acquisitions: definitions and shares?",
+      "back": "Merger (3%): merging assets, operations and management of two organizations into a new entity. Acquisition (97%): gaining equity control over another company. (Session 3 slides, p. 37)"
+    },
+    {
+      "id": "f22",
+      "tag": "ma",
+      "front": "Scale, scope and skills M&As: what is the logic of each?",
+      "back": "Scale: cost focus, consolidation, removing excess capacity, margin protection in mature industries. Scope: growth and 'white space', top-line growth; the obstacle is post-merger integration. Skills: mostly IT, tech and pharma; get skills or technology faster or cheaper than building them, or improve the target. (Session 3 slides, p. 46–49)"
+    },
+    {
+      "id": "f23",
+      "tag": "ma",
+      "front": "Why do M&As fail to deliver?",
+      "back": "Overpaying, overestimating synergies, weak due diligence, integration shortfalls, little attention to culture and change, poor communication, failing to capture synergies, unexpected costs. (Session 3 slides, p. 52)"
+    },
+    {
+      "id": "f24",
+      "tag": "ma",
+      "front": "What did the Dutch study find about cross-border M&A and CEO pay?",
+      "back": "More cross-border M&A and a culturally more diverse portfolio of targets go with higher CEO pay: CEOs are rewarded for M&As. (Session 3 slides, p. 54)"
+    },
+    {
+      "id": "f25",
+      "tag": "ma",
+      "front": "Greenfield vs acquisition: the core trade-off?",
+      "back": "Greenfield: full control, own vision, technology and culture, no premium or inherited liabilities, but slowest, high investment and most exposed to liability of foreignness. Acquisition: integrates an existing brand, distribution and customers, but control premium and conflicting corporate cultures. (Session 3 slides, p. 56, 58)"
+    },
+    {
+      "id": "f26",
+      "tag": "ma",
+      "front": "How do institutional foundations differ between the US and continental Europe for M&A?",
+      "back": "US: equity-based capital markets, shareholder-oriented governance with high tolerance for takeovers, broad financing. Continental Europe: bank-based, stakeholder-oriented (codetermination), hostile takeovers discouraged, limited financing. (Session 3 slides, p. 40)"
+    },
+    {
+      "id": "f27",
+      "tag": "ma",
+      "front": "EU antitrust vs the Digital Markets Act?",
+      "back": "Antitrust: abuse of dominance and exclusionary conduct (e.g. Google €2.95bn adtech, 2025). DMA: gatekeeper obligations and contestability (e.g. Apple €500m anti-steering, 2025). (Session 3 slides, p. 44)"
+    },
+    {
+      "id": "f28",
+      "tag": "brand",
+      "front": "Own brand vs private-label manufacturing: who leads the brand, and what is the main exposure?",
+      "back": "Own brand: producer leads positioning; exposure is brand-building cost, uncertain demand, reputation. Private label: buyer leads the brand; exposure is buyer concentration, order volatility, relationship-specific investment. (Session 3 slides, p. 59–60)"
+    },
+    {
+      "id": "f29",
+      "tag": "brand",
+      "front": "What does the reading list ask about the Forta Furniture case?",
+      "back": "Key factors and benefits of expanding abroad; which brand suits which market and private label or branded, with a quantitative analysis of Poland vs Bulgaria; long-term risks of the entry mode for further expansion in Western Europe. (Tutorial readings list, Session 3)"
+    },
+    {
+      "id": "f30",
+      "tag": "modes",
+      "front": "Which five alternative entry models does the 'Entry modes pros and cons' slide compare, and what is special about a minority stake with option?",
+      "back": "Acquisition (control), minority stake with option, JV/alliance, licensing/distribution, greenfield. A minority stake is a phased, pay-as-you-go entry: the owner stays involved and others are blocked from buying, but control stays with the company and the benefits of combination are harder to realize. (Session 3 slides, p. 58)"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "x1",
+      "tag": "why",
+      "q": "Which of the following is NOT listed on the slides as a reason why firms internationalize?",
+      "options": [
+        "“Our home market is saturated.”",
+        "“We need to follow our clients to international markets.”",
+        "“International exposure attracts and keeps better management talent.”",
+        "“Foreign governments require us to export a fixed share of output.”"
+      ],
+      "answer": 3,
+      "explain": "The other three are quoted motives on the slide. A legal duty to export is not one of them.",
+      "source": "Session 3 slides, p. 6"
+    },
+    {
+      "id": "x2",
+      "tag": "why",
+      "q": "Which of the following is less likely to be a source of liability of foreignness?",
+      "options": [
+        "Unfamiliarity with local market mechanisms such as pricing",
+        "Economic nationalism against foreign companies",
+        "Lower legitimacy with local banks and authorities",
+        "Economies of scale from serving more markets"
+      ],
+      "answer": 3,
+      "explain": "Economies of scale are a benefit of expansion. The other three are listed sources of liability of foreignness.",
+      "source": "Session 3 slides, p. 9, 12"
+    },
+    {
+      "id": "x3",
+      "tag": "why",
+      "q": "Which of the following is an example of liability of newness?",
+      "options": [
+        "Hiring and training staff and building a track record of transactions",
+        "Negative image attached to being a foreign company",
+        "Coordination costs that rise as foreign units grow",
+        "Cultural distance beyond the optimum degree of internationalization"
+      ],
+      "answer": 0,
+      "explain": "Liability of newness covers building a new unit from nothing: legal entity, office, people, processes, track record. B is foreignness, C is coordination costs, D is the third stage of the S-curve.",
+      "source": "Session 3 slides, p. 10"
+    },
+    {
+      "id": "x4",
+      "tag": "where",
+      "q": "According to Schotter and Beamish (2013), when is the hassle factor particularly important?",
+      "options": [
+        "When the firm exports only indirectly",
+        "When choosing between countries with similar investment potential",
+        "When the target country has the largest market",
+        "When the firm enters through franchising"
+      ],
+      "answer": 1,
+      "explain": "The slide says the hassle factor matters most when countries look alike on investment potential.",
+      "source": "Session 3 slides, p. 20"
+    },
+    {
+      "id": "x5",
+      "tag": "modes",
+      "q": "On the slide's continuum, which entry mode combines maximum control with minimum flexibility?",
+      "options": [
+        "Exporting",
+        "Licensing and franchising",
+        "Minority-owned equity JV",
+        "Wholly owned subsidiary"
+      ],
+      "answer": 3,
+      "explain": "Control, commitment and risk peak with wholly owned subsidiaries, while flexibility is lowest.",
+      "source": "Session 3 slides, p. 24"
+    },
+    {
+      "id": "x6",
+      "tag": "modes",
+      "q": "Which of the following is less likely to be an advantage of licensing for the licensor?",
+      "options": [
+        "Little capital investment is required",
+        "Entry into markets closed by high duties or import quotas",
+        "Tight control over the licensee's product quality",
+        "More income from products already developed"
+      ],
+      "answer": 2,
+      "explain": "Lack of control over the licensee and difficult quality control are listed disadvantages of licensing.",
+      "source": "Textbook, ch. 17, Table 17.1"
+    },
+    {
+      "id": "x7",
+      "tag": "modes",
+      "q": "What does a franchisor grant that a typical licensor does not?",
+      "options": [
+        "A one-off sale of patents with no further contact",
+        "The right to use an entire business system, in an ongoing relationship",
+        "Majority equity in a new joint company",
+        "Only the right to import finished goods"
+      ],
+      "answer": 1,
+      "explain": "Franchising is an advanced form of licensing: property rights plus the way of running the business, as an ongoing relationship.",
+      "source": "Session 3 slides, p. 27"
+    },
+    {
+      "id": "x8",
+      "tag": "alliances",
+      "q": "“Firms form IJVs to obtain legitimacy within host market institutional environments” belongs to which explanation?",
+      "options": [
+        "Institutional theory",
+        "Transaction cost theory",
+        "Resource-based view",
+        "Strategic behaviour/market power theory"
+      ],
+      "answer": 0,
+      "explain": "Institutional theory explains IJVs by legitimacy and by isomorphic pressure to mimic other firms.",
+      "source": "Session 3 slides, p. 32"
+    },
+    {
+      "id": "x9",
+      "tag": "alliances",
+      "q": "In the study of Nordic IJVs, which factor is most likely linked to termination by buy-out (acquisition)?",
+      "options": [
+        "Higher asset specificity",
+        "Higher political risk",
+        "Higher inter-partner conflict",
+        "Lower asset specificity"
+      ],
+      "answer": 0,
+      "explain": "Buy-outs (51%) go with higher asset specificity and cultural similarity. Conflict and political risk point to liquidation; lower asset specificity to sell-off.",
+      "source": "Session 3 slides, p. 35"
+    },
+    {
+      "id": "x10",
+      "tag": "ma",
+      "q": "Which statement about returns around an acquisition announcement matches the slides?",
+      "options": [
+        "Buying firms' shareholders gain about 30% on average",
+        "Targets receive an average premium of about 30%; evidence for buyers is mixed",
+        "Both buyers and targets lose value on average",
+        "Returns are zero for both sides"
+      ],
+      "answer": 1,
+      "explain": "Selling companies gain; it is not clear that acquiring firm shareholders gain.",
+      "source": "Session 3 slides, p. 51"
+    },
+    {
+      "id": "x11",
+      "tag": "ma",
+      "q": "Which of the following is less likely to be an advantage of a greenfield investment?",
+      "options": [
+        "Full control over operations and strategy",
+        "Easier transfer of organizational routines and culture",
+        "Fastest route to market",
+        "No acquisition premium or inherited liabilities"
+      ],
+      "answer": 2,
+      "explain": "Greenfield is the slowest route to market. The other three are listed advantages.",
+      "source": "Session 3 slides, p. 56"
+    },
+    {
+      "id": "x12",
+      "tag": "ma",
+      "q": "Which description best fits the US M&A context on the slides?",
+      "options": [
+        "Bank-based finance and stakeholder-oriented governance",
+        "Equity-based capital markets and shareholder-oriented governance with high tolerance for takeovers",
+        "Group-based ownership such as keiretsu",
+        "Nascent financing and family or state ownership"
+      ],
+      "answer": 1,
+      "explain": "A describes continental Europe, C Japan and D emerging markets.",
+      "source": "Session 3 slides, p. 40"
+    },
+    {
+      "id": "x13",
+      "tag": "ma",
+      "q": "On the slides, Apple's €500m fine in 2025 under the Digital Markets Act was for:",
+      "options": [
+        "Abusive practices in online advertising technology",
+        "Tying Facebook Marketplace to the social network",
+        "Breach of the anti-steering obligation towards app developers",
+        "Search self-preferencing"
+      ],
+      "answer": 2,
+      "explain": "Apple restricted developers from telling customers about offers and other purchase channels. Adtech was Google (antitrust), Marketplace was Meta (antitrust), self-preferencing was Google (DMA, 2026).",
+      "source": "Session 3 slides, p. 44"
+    },
+    {
+      "id": "x14",
+      "tag": "brand",
+      "q": "Which statement about own brand vs private-label manufacturing matches the slides?",
+      "options": [
+        "Brand ownership does not determine factory ownership or foreign entry mode",
+        "A private-label producer leads consumer positioning and brand marketing",
+        "Choosing own brand requires a wholly owned subsidiary abroad",
+        "Own brand removes exposure to buyer concentration and reputational risk"
+      ],
+      "answer": 0,
+      "explain": "In private label the buyer leads the brand. Own brand carries brand-building cost and reputational risk. The brand choice is separate from the entry mode.",
+      "source": "Session 3 slides, p. 59–60"
+    }
+  ],
+  "tool": {
+    "_translator_note": "Fields named quoteEn stay in English (lecturer wording). Translate every other string.",
+    "levels": [
+      "very low",
+      "low",
+      "medium",
+      "high",
+      "very high"
+    ],
+    "modes": [
+      {
+        "id": "export",
+        "name": "Exporting",
+        "short": "Produce at home, sell abroad directly or through intermediaries.",
+        "meters": {
+          "control": 1,
+          "commitment": 1,
+          "risk": 1,
+          "flexibility": 5
+        },
+        "pros": [
+          "Indirect: limited commitment and investment",
+          "Indirect: minimal market and political risk",
+          "Indirect: little export experience needed; suits firms with limited resources",
+          "Good way to test-market products",
+          "Direct exporting adds control and market knowledge"
+        ],
+        "cons": [
+          "Indirect: little control over the marketing mix and little feedback from end users",
+          "Intermediaries' commissions lower the margin",
+          "Little chance to learn international business know-how",
+          "Direct: travel costs and some investment in a sales organisation; a sales subsidiary adds capital and risk"
+        ],
+        "use": "A first step abroad, testing a market or serving it when risk is high and resources are limited.",
+        "quoteEn": "Indirect exporting is associated with poor control, inadequate feedback, and shorter time to market than does direct exporting.",
+        "source": "Textbook, ch. 15 (quoting Seyoum 2014), Table 15.1"
+      },
+      {
+        "id": "lic",
+        "name": "Licensing",
+        "short": "Rent out intangible property rights for a fee or royalty.",
+        "meters": {
+          "control": 3,
+          "commitment": 1,
+          "risk": 2,
+          "flexibility": 4
+        },
+        "pros": [
+          "Low cost and quick access to the market",
+          "Low confusion and conflicts in management",
+          "Enters markets closed by duties or quotas (textbook)",
+          "More income from products already developed (textbook)"
+        ],
+        "cons": [
+          "Lower rewards from upsides: fees are often about 5% of turnover",
+          "Limited protection; no market knowledge; limited availability",
+          "Lack of control over the licensee and over quality (textbook)",
+          "Highest knowledge dissemination risk, as in other contractual modes (textbook)"
+        ],
+        "use": "A firm with patents, trademarks or know-how that wants income from a market without investing there.",
+        "quoteEn": "Arrangement whereby a licensor grants the intangible property rights to another entity (licensee) for a specified period and receives a royalty fee from the licensee",
+        "source": "Session 3 slides, p. 24, 25, 58; Textbook, Tables 14.1, 17.1"
+      },
+      {
+        "id": "fran",
+        "name": "Franchising",
+        "short": "License a whole business system to local entrepreneurs.",
+        "meters": {
+          "control": 3,
+          "commitment": 2,
+          "risk": 2,
+          "flexibility": 4
+        },
+        "pros": [
+          "Fast expansion over a wide area with low overhead",
+          "Franchisees invest their own money and bring local knowledge",
+          "Ongoing fees (lump sum, royalty, mark-ups)",
+          "Often combined with company-owned outlets"
+        ],
+        "cons": [
+          "Must monitor franchisees without full control",
+          "One weak franchisee can damage the brand",
+          "Only passive involvement in the market",
+          "Opens business know-how to possible future competitors"
+        ],
+        "use": "Service and retail concepts that can be copied outlet by outlet: McDonald's, Subway, Hertz, FedEx.",
+        "quoteEn": "Franchising is an advanced form of licensing in which the focal firm (the franchisor) grants an entrepreneur (the franchisee) the right to use an entire business system",
+        "source": "Session 3 slides, p. 24, 27; Textbook, ch. 17"
+      },
+      {
+        "id": "minority",
+        "name": "Minority stake with option",
+        "short": "Buy a minority stake in a strategic local company, with an option to go further.",
+        "meters": {
+          "control": 3,
+          "commitment": 2,
+          "risk": 3,
+          "flexibility": 3
+        },
+        "pros": [
+          "Phased entry vehicle",
+          "Owner stays involved",
+          "Pay-as-you-go: lower cost",
+          "Potentially a minority discount",
+          "Blocks others from buying"
+        ],
+        "cons": [
+          "Control stays with the company",
+          "Bigger challenges to realize benefits from the combination",
+          "Lack of commitment dilutes joint vision and incentives"
+        ],
+        "use": "A first equity step into a company the firm may want to control later.",
+        "quoteEn": "A minority of stake in a strategic company",
+        "source": "Session 3 slides, p. 58"
+      },
+      {
+        "id": "jv",
+        "name": "Joint venture (IJV)",
+        "short": "Share equity in a new company with a partner; minority to majority stakes.",
+        "meters": {
+          "control": 4,
+          "commitment": 3,
+          "risk": 3,
+          "flexibility": 3
+        },
+        "pros": [
+          "Shared costs and risk",
+          "Each partner does what it does best; learn from the partner",
+          "Local partner brings market know-how and government connections",
+          "Quick access to resources; partially retractable",
+          "Flexible structure; owners stay involved; blocks others from buying"
+        ],
+        "cons": [
+          "Different objectives, cultures and management styles",
+          "Opportunistic behaviour by a partner",
+          "Loss of control over quality, costs and staff",
+          "Risk of nurturing a competitor",
+          "Coordination confusion and JV managing costs; control and unwinding can be hard to agree"
+        ],
+        "use": "Markets where a local partner's knowledge, connections or legitimacy is needed, or the risk is too large to carry alone.",
+        "quoteEn": "An equity strategic alliance is a venture in which two or more firms own different percentages of the company they have formed by combining some of their resources and capabilities.",
+        "source": "Session 3 slides, p. 30–31, 34, 58"
+      },
+      {
+        "id": "acq",
+        "name": "Acquisition (wholly owned)",
+        "short": "Buy a full or majority stake in an existing local company.",
+        "meters": {
+          "control": 5,
+          "commitment": 5,
+          "risk": 4,
+          "flexibility": 1
+        },
+        "pros": [
+          "Integrates an existing business: brand, distribution, customers",
+          "Quick access to the market and a sizable presence (textbook)",
+          "Benefits from the combination (synergies)",
+          "Adds no new capacity to the industry (textbook)"
+        ],
+        "cons": [
+          "May have to pay a control premium; often overpaid",
+          "Conflicting corporate cultures and integration problems",
+          "Continued involvement of the original owners",
+          "Hidden liabilities and antitrust or host-government review (textbook)"
+        ],
+        "use": "Fast entry into a mature market, or buying skills, brands or market position that would take years to build.",
+        "quoteEn": "Target firms in a takeover receive an average premium of 30%. Evidence on buying firms is mixed.",
+        "source": "Session 3 slides, p. 51–52, 58; Textbook, ch. 18"
+      },
+      {
+        "id": "green",
+        "name": "Greenfield (wholly owned)",
+        "short": "Build a new subsidiary from scratch.",
+        "meters": {
+          "control": 5,
+          "commitment": 5,
+          "risk": 5,
+          "flexibility": 1
+        },
+        "pros": [
+          "Full control: develop the business according to your own vision",
+          "Facilities built around the firm's own technology; easy transfer of technology",
+          "Easier transfer of routines and culture; know-how protected",
+          "No acquisition premium or inherited liabilities; free choice of location"
+        ],
+        "cons": [
+          "Slowest route to market: takes time to build the business",
+          "High investment required; sunk-cost risk",
+          "Must build local knowledge, staff, suppliers and distribution; hit and miss until critical mass",
+          "Greatest exposure to liability of foreignness; approvals can delay it"
+        ],
+        "use": "When control and replication of the parent's technology matter most, as with Tesla's Gigafactory Berlin.",
+        "quoteEn": "High control • High resource commitment • Slower market entry • High ability to replicate the parent firm’s technology, routines and organizational culture",
+        "source": "Session 3 slides, p. 55–58"
+      }
+    ],
+    "criteria": [
+      {
+        "name": "Country risk (macro-environment)",
+        "hint": "Political, economic and legal risk. Higher risk favours exporting or contractual modes (textbook, ch. 14)."
+      },
+      {
+        "name": "Market size and growth (market and industry)",
+        "hint": "A large, growing market can justify local presence and more commitment."
+      },
+      {
+        "name": "Firm's resources and need for control (firm)",
+        "hint": "Capital, management capacity and experience, and how much know-how must be protected."
+      }
+    ]
+  }
+}

@@ -1,0 +1,1190 @@
+{
+  "meta": {
+    "lang": "en",
+    "title": "IBS 4 Offshoring and ethics",
+    "subtitle": "Session 4 of International Business Strategy: make or buy, where to locate activities, institutions, corruption, CSR and AI governance.",
+    "search": "Interactive study page for Session 4 of International Business Strategy at Kozminski University: offshore outsourcing and international business ethics. You explore a mind map of the session, read key slide quotes, place an activity in the outsourcing/offshoring matrix with a make-or-buy explorer, work through ethics dilemma cards, and practise with flashcards and a mini quiz."
+  },
+  "ui": {
+    "loading": "Loading…",
+    "langLabel": "Language",
+    "navLabel": "Other study pages",
+    "pages": {
+      "01-globalisation": "IBS 1 Globalisation and distance",
+      "02-internationalization": "IBS 2 Internationalization process",
+      "03-entry-modes": "IBS 3 Foreign market entry modes",
+      "05-integration-responsiveness": "IBS 5 Integration vs responsiveness",
+      "06-final-test": "IBS final test practice"
+    },
+    "sessionLine": "Session 4 · Offshore outsourcing, International business ethics · Prof. Desislava Dikova",
+    "mapTitle": "Mind map of the session",
+    "mapHint": "Select a node to see what it means and where it is in the slides. On small screens the map scrolls sideways.",
+    "mapEmpty": "Select a node in the map to read about it here.",
+    "sourceLabel": "Source",
+    "quotesTitle": "From the slides",
+    "quotesIntro": "Short definitions and key lines in the lecturer's own words, with the slide page.",
+    "toolTitle": "Sourcing matrix and make-or-buy explorer",
+    "toolIntro": "Choose an activity, answer five quick questions, and see where it falls in the outsourcing/offshoring matrix from the slides. The first answers are a worked example.",
+    "ethicsTitle": "Ethics dilemma cards",
+    "ethicsIntro": "Eight short situations built from the session's concepts. Pick the response you would choose, then see which lens it reflects and what the slides say.",
+    "cardsTitle": "Flashcards",
+    "cardsIntro": "Flip a card, then mark it. Your marks stay in this browser.",
+    "cardFront": "Question",
+    "cardBack": "Answer",
+    "cardFlipHint": "Click the card or press Space to flip it.",
+    "cardCount": "Card {n} of {total}",
+    "cardStats": "Knew it: {k} · Again: {a} · Not marked: {u}",
+    "cardsEmpty": "No cards for this topic.",
+    "prev": "Previous",
+    "next": "Next",
+    "flip": "Flip",
+    "knew": "Knew it",
+    "again": "Again",
+    "shuffle": "Shuffle",
+    "unshuffle": "Original order",
+    "filterLabel": "Topic",
+    "filterAll": "All topics",
+    "onlyAgain": "Only cards marked Again",
+    "clearMarks": "Clear marks",
+    "quizTitle": "Mini quiz",
+    "quizNote": "Practice questions written from the Session 4 slides. The real test questions are unknown.",
+    "quizProgress": "Question {n} of {total}",
+    "quizCorrect": "Correct.",
+    "quizWrong": "Not quite. The right answer is {letter}.",
+    "quizNext": "Next question",
+    "quizFinish": "See my score",
+    "quizScore": "You scored {s} of {total}.",
+    "quizAllRight": "All correct.",
+    "quizRetryWrong": "Retry wrong ones",
+    "quizRestart": "Start again",
+    "quizRetryMode": "Retrying wrong answers: {total}",
+    "reset": "Reset",
+    "tags": {
+      "design": "Value chain design",
+      "offshoring": "Outsourcing and offshoring",
+      "institutions": "Institutions",
+      "corruption": "Corruption",
+      "csr": "Ethics and CSR",
+      "ai": "AI governance",
+      "cases": "Cases"
+    },
+    "footerSourcesTitle": "Sources",
+    "footerSources": [
+      "Session 4 slides: Offshore outsourcing, International Business Ethics, Prof. Desislava Dikova, Kozminski University, fall semester 2026. Page numbers are PDF pages.",
+      "Textbook: Morschett, D., Schramm-Klein, H. & Zentes, J. (2015). Strategic International Management, 3rd ed. Springer Gabler. Chapter 13 (CSR) and chapter 16 (outsourcing and offshoring). Page numbers are the printed book pages.",
+      "IBS tutorial readings and assignments 2026–2027 (PT02), for the USTech and The Shakedown cases."
+    ],
+    "footerNote": "Unofficial study aid made from the course slides. It is not endorsed by the lecturers or the university."
+  },
+  "mindmap": [
+    {
+      "id": "root",
+      "parent": "",
+      "label": "Offshoring and business ethics",
+      "detail": "Session 4 asks two linked questions. Which value chain activities should a firm own, and where should they be done? And how should a multinational behave when laws, norms and ethical expectations differ between countries?",
+      "source": "Session 4 slides, p. 2"
+    },
+    {
+      "id": "design",
+      "parent": "root",
+      "label": "Value chain design",
+      "detail": "Three types of value chain design: integration (taking ownership control over elements of the value chain), outsourcing (giving up ownership control) and quasi-integration (replacing ownership control with collaboration).",
+      "source": "Session 4 slides, p. 4"
+    },
+    {
+      "id": "vi",
+      "parent": "design",
+      "label": "Vertical integration",
+      "detail": "Types: full (the whole process inside one organization, internal transactions) or partial (some transactions done with external firms). Directions: forward, where the firm controls the end of the value chain (e.g. Apple stores), and backward, where it controls the origin (e.g. oil extraction by BP or Shell).",
+      "source": "Session 4 slides, p. 8"
+    },
+    {
+      "id": "cost",
+      "parent": "design",
+      "label": "Cost analysis and cost drivers",
+      "detail": "Grant's steps: list the firm's primary activities, assign total cost to each, find the cost drivers. In the example the biggest pools are assembly ($524M), purchasing ($410M) and sales & marketing ($384M). Then prioritize big pools, exploit linkages and manage trade-offs: redesign the value chain, do not simply cut single activities.",
+      "source": "Session 4 slides, pp. 5–7"
+    },
+    {
+      "id": "vilimits",
+      "parent": "design",
+      "label": "Limits and performance of integration",
+      "detail": "Limits: organizational rigidity and exit barriers, coordination problems, hierarchy costs, and inefficiency from lack of competitive pressure. Evidence on performance is mixed; Rothaermel et al. (2006) suggest balanced, simultaneous use of outsourcing and vertical integration. Corporations use both at the same time.",
+      "source": "Session 4 slides, pp. 19, 23"
+    },
+    {
+      "id": "offshoring",
+      "parent": "root",
+      "label": "Outsourcing and offshoring",
+      "detail": "Outsourcing is a corporate boundary decision (make or buy). Offshoring is a location decision (move the activity abroad), whether or not the firm keeps ownership. Combining the two gives four options.",
+      "source": "Textbook ch. 16, p. 372; Session 4 slides, p. 27"
+    },
+    {
+      "id": "matrix",
+      "parent": "offshoring",
+      "label": "Outsourcing/offshoring matrix",
+      "detail": "Four cells: domestic in-house, captive offshore, domestic outsource and offshore outsource. One axis is the internalization advantage (high: keep in-house; low: outsource), the other the foreign location-specific advantage (low: onshore; high: offshore).",
+      "source": "Session 4 slides, p. 27"
+    },
+    {
+      "id": "motives",
+      "parent": "offshoring",
+      "label": "Motivations, then and now",
+      "detail": "Classic motivations: cost reduction, quality improvement, technology access or access to new markets, and focus on core competences (Deloitte 2021). Recent evidence: the logic has shifted from labour-cost arbitrage toward talent, scalability and capabilities: talent first, cost still matters but plays a secondary role, and firms offshore higher-value work.",
+      "source": "Session 4 slides, pp. 20–21"
+    },
+    {
+      "id": "rule",
+      "parent": "offshoring",
+      "label": "Rule of thumb: core vs non-core",
+      "detail": "Keep core processes in-house; non-core processes such as data processing, admin operations and contact centres are candidates for outsourcing. Slide advantages of in-house: operational excellence, financial efficiency, branding and customer relations, organization responsiveness. Of outsourced: more market strength, reduced capital costs and investment risks, access to state-of-the-art technology, better service levels and security.",
+      "source": "Session 4 slides, p. 22"
+    },
+    {
+      "id": "smile",
+      "parent": "offshoring",
+      "label": "Apple's value smile",
+      "detail": "Value added is higher at the ends of the chain (R&D and design; brand, marketing, sales and services) and lower in the middle (final assembly in China and India, Vietnam for Watch and AirPods). Key components come from Taiwan (TSMC), Japan (Sony) and South Korea (LG Display). Apple coordinates global production while retaining control of design, IP and brand.",
+      "source": "Session 4 slides, p. 24 (adapted from Mudambi 2008)"
+    },
+    {
+      "id": "risks",
+      "parent": "offshoring",
+      "label": "Challenges and risks",
+      "detail": "Quality problems; inadequate or low-skilled workers; uncertain legal environment; risk of creating competitors; problems in flexibility and delivery (pandemic); lower morale among home-country employees; knowledge transferred to the partner; restoring operations is complicated; reduced strategic alignment.",
+      "source": "Session 4 slides, p. 28"
+    },
+    {
+      "id": "ustech",
+      "parent": "offshoring",
+      "label": "Case: USTech",
+      "detail": "Reading for this topic (the reading list heads it \"Session 5\", 22.11.2026): Ming-Hui Huang (2006), \"USTech – eliminate the middleman?\". Discussion question: \"What should USTech's sourcing strategy be?\" The case text is not part of these study pages; only its title and question come from the reading list.",
+      "source": "Tutorial readings list, p. 1"
+    },
+    {
+      "id": "institutions",
+      "parent": "root",
+      "label": "Institutions",
+      "detail": "Institutions are the formal and informal \"rules of the game\" that structure social and economic interaction. They reduce uncertainty by making behaviour more predictable. Institutional environments vary across countries, sectors and contexts.",
+      "source": "Session 4 slides, p. 10"
+    },
+    {
+      "id": "formal",
+      "parent": "institutions",
+      "label": "Formal vs informal (North)",
+      "detail": "Formal institutions are written, codified and enforceable: laws, regulations, contracts, standards. Informal institutions are socially shared and socially enforced: norms, cultural expectations, conventions, ethical practices. Institutions are the rules; organizations such as governments, the WTO or the IMF create, interpret or enforce them.",
+      "source": "Session 4 slides, pp. 10–11"
+    },
+    {
+      "id": "pillars",
+      "parent": "institutions",
+      "label": "Three pillars (Scott)",
+      "detail": "Regulative: what must we do? (laws, sanctions, formal enforcement). Normative: what should we do? (values, obligations, legitimacy). Cultural-cognitive: what is taken for granted? (shared beliefs, mental models, routines).",
+      "source": "Session 4 slides, p. 10"
+    },
+    {
+      "id": "tc",
+      "parent": "institutions",
+      "label": "Transaction costs",
+      "detail": "The costs of arranging, managing, enforcing and adapting an exchange. Ex ante: search and screening, contract design, negotiation. Ex post: monitoring and coordination, enforcement, adaptation. When transaction costs are high, vertically integrated organizations may be more efficient. A study of 750,000 firms in 93 countries found that integration depends on the institutional environment and on access to finance.",
+      "source": "Session 4 slides, pp. 15, 18"
+    },
+    {
+      "id": "voids",
+      "parent": "institutions",
+      "label": "Institutional voids",
+      "detail": "A void arises when firms lack reliable rules or shared norms for verifying claims, building trust or enforcing agreements. Slide evidence: where Indian courts were slower, plants did more work in-house; after Mexico accepted US and Canadian safety certificates, exports of covered products rose by about 23%; one standard deviation more trust meant 39% more trade in differentiated goods.",
+      "source": "Session 4 slides, p. 16"
+    },
+    {
+      "id": "corruption",
+      "parent": "root",
+      "label": "Corruption",
+      "detail": "Underdeveloped institutions show up as corruption. It raises uncertainty about the time and cost of public services, and adds to firms' costs.",
+      "source": "Session 4 slides, pp. 12–13, 17"
+    },
+    {
+      "id": "acts",
+      "parent": "corruption",
+      "label": "Six acts of corruption",
+      "detail": "Bribery (money or favours to influence officials or people with power in a private organization), fraud (deceit to avoid payments due), embezzlement (theft of property from the government or owners), tunneling (moving assets out of firms for controlling shareholders), extortion (securing money by intimidation; refraining from harm is called \"protection\"), nepotism (favouring family or close friends).",
+      "source": "Session 4 slides, p. 13 (Doh et al., 2003; Rodriguez, 2006)"
+    },
+    {
+      "id": "effects",
+      "parent": "corruption",
+      "label": "Corruption effects",
+      "detail": "Firm surveys in 107 countries: firms that reported an expected or requested bribe waited about 50% longer for a construction permit, operating licence or electricity connection. Importers facing extortion risk at Maputo were willing to travel 319 extra kilometres via Durban. Extortion adds to costs; collusive bribery can lower an importer's costs by helping it evade tariffs.",
+      "source": "Session 4 slides, p. 17"
+    },
+    {
+      "id": "strategies",
+      "parent": "corruption",
+      "label": "Managing corruption risk",
+      "detail": "Five strategies: reduce exposure; resist improper demands; control third parties; build an effective compliance system; use collective action. \"Outsourcing\" bribery to local intermediaries does not insulate the firm, and charitable or political contributions can be bribery channels.",
+      "source": "Session 4 slides, p. 30"
+    },
+    {
+      "id": "shakedown",
+      "parent": "corruption",
+      "label": "Case: The Shakedown",
+      "detail": "Bodrock (2005), listed in the reading list under Session 1. Its discussion questions include \"Should customer strategy solutions pay off the tax officials?\" The case text is not part of these study pages; only the reading list's title and questions are used here.",
+      "source": "Tutorial readings list, p. 1"
+    },
+    {
+      "id": "ethics",
+      "parent": "root",
+      "label": "Ethics and CSR",
+      "detail": "What should a multinational do when local law, home-country standards and broader ethical expectations do not align? Legal compliance may not settle the ethical question when standards differ across jurisdictions.",
+      "source": "Session 4 slides, p. 29"
+    },
+    {
+      "id": "issues",
+      "parent": "ethics",
+      "label": "Five ethical issues for MNEs",
+      "detail": "Corruption and bribery (FCPA, OECD Anti-Bribery); environmental responsibility (host vs home standards); responsibilities beyond legal compliance; employment practices and human rights (ILO, UN Guiding Principles); AI and business ethics (accountability, bias, transparency, remedy).",
+      "source": "Session 4 slides, p. 29"
+    },
+    {
+      "id": "pyramid",
+      "parent": "ethics",
+      "label": "CSR pyramid (Carroll)",
+      "detail": "Four layers: economic (be profitable; required by society), legal (obey the law; required), ethical (do what is right, just and fair, avoid harm; expected) and philanthropic (be a good corporate citizen; desired).",
+      "source": "Session 4 slides, p. 31 (Carroll 1979)"
+    },
+    {
+      "id": "rbc",
+      "parent": "ethics",
+      "label": "Responsible business conduct",
+      "detail": "Expectations have moved beyond the pyramid: comply with the law (necessary but no longer sufficient), identify impacts in operations and the value chain, prevent and mitigate, monitor, disclose and engage, and provide remedy where the firm caused or contributed to harm.",
+      "source": "Session 4 slides, p. 32"
+    },
+    {
+      "id": "ai",
+      "parent": "root",
+      "label": "AI and governance",
+      "detail": "AI brings efficiency, cost cutting, 24/7 availability and better decisions. Ethical considerations: algorithmic bias, transparency and explainability, environmental impact, privacy and surveillance, accountability. Firms must navigate diverse rules and regulatory voids and balance speed of innovation against ethical safeguards.",
+      "source": "Session 4 slides, pp. 34–36"
+    },
+    {
+      "id": "models",
+      "parent": "ai",
+      "label": "Three governance models",
+      "detail": "EU: comprehensive and risk-based (regulate by risk). US: sectoral and fragmented, no EU-style federal AI Act, the NIST AI RMF is voluntary and states add binding rules (regulate by sector or use). China: layered and state-supervised (regulate services and providers).",
+      "source": "Session 4 slides, pp. 37, 39"
+    },
+    {
+      "id": "eu",
+      "parent": "ai",
+      "label": "EU AI Act risk tiers",
+      "detail": "Prohibited / unacceptable risk (e.g. social scoring, emotion recognition at work or school). High-risk (e.g. recruitment and CV screening, credit scoring) with strict lifecycle, documentation, oversight and monitoring duties. Transparency-risk (chatbots, deepfakes) with disclosure duties. Minimal / limited burden (spam filters, inventory forecasting).",
+      "source": "Session 4 slides, p. 38"
+    },
+    {
+      "id": "china",
+      "parent": "ai",
+      "label": "China's layered rules",
+      "detail": "Binding rules for algorithm recommendation (2022), deep synthesis (2022), generative AI (2023) and AI-content labelling (2025). Firms manage content and values, data and rights, filing and security assessment, and identification: AI-generated content must carry prescribed labels. A comprehensive AI law is being developed.",
+      "source": "Session 4 slides, pp. 37, 40"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "q1",
+      "text": "Integration: taking ownership control over elements of the value chain. Outsourcing: giving up ownership control over elements of the value chain. Quasi-integration: replacing ownership control with collaboration.",
+      "source": "Session 4 slides, p. 4",
+      "note": "The three types of value chain design. Quasi-integration sits between owning and buying."
+    },
+    {
+      "id": "q2",
+      "text": "Redesign the value chain to reduce major cost drivers, not simply cut individual activities.",
+      "source": "Session 4 slides, p. 7",
+      "note": "The lesson of the cost analysis: prioritize, exploit linkages, manage trade-offs."
+    },
+    {
+      "id": "q3",
+      "text": "When transaction costs are high, vertically integrated organizations may be more efficient.",
+      "source": "Session 4 slides, p. 15",
+      "note": "The transaction cost argument for making instead of buying."
+    },
+    {
+      "id": "q4",
+      "text": "Where market contracting is costly, firms have stronger incentives to internalize transactions but their ability to vertically integrate also depends on access to finance",
+      "source": "Session 4 slides, p. 18",
+      "note": "Acemoglu, Johnson & Mitton (2009): weak institutions push toward integration but do not always make it possible."
+    },
+    {
+      "id": "q5",
+      "text": "The logic has shifted from labor-cost arbitrage toward talent, scalability and capabilities.",
+      "source": "Session 4 slides, p. 21",
+      "note": "Offshoring is now driven first by talent; cost still matters but is secondary."
+    },
+    {
+      "id": "q6",
+      "text": "Apple coordinates global production while retaining control of design, IP and brand.",
+      "source": "Session 4 slides, p. 24",
+      "note": "The high-value ends of the smile stay under Apple's control; assembly is done by partners abroad."
+    },
+    {
+      "id": "q7",
+      "text": "Institutions are the formal and informal “rules of the game” that structure social and economic interaction.",
+      "source": "Session 4 slides, p. 10",
+      "note": "North's definition. Formal rules are written and enforced; informal ones are socially shared."
+    },
+    {
+      "id": "q8",
+      "text": "REGULATIVE What MUST we do? NORMATIVE What SHOULD we do? CULTURAL–COGNITIVE What is TAKEN FOR GRANTED?",
+      "source": "Session 4 slides, p. 10",
+      "note": "Scott's three pillars of institutions, each with its key question."
+    },
+    {
+      "id": "q9",
+      "text": "An institutional void arises when firms lack reliable rules or shared norms for verifying claims, building trust or enforcing agreements.",
+      "source": "Session 4 slides, p. 16",
+      "note": "Voids raise transaction costs, which can push firms to do more in-house."
+    },
+    {
+      "id": "q10",
+      "text": "Bribery: A gift of money or favors given to influence the acts of public officials or one given power in a private organization.",
+      "source": "Session 4 slides, p. 13",
+      "note": "Bribery can target private organizations too, not only public officials."
+    },
+    {
+      "id": "q11",
+      "text": "“Outsourcing” bribery to local intermediaries does not insulate the firm.",
+      "source": "Session 4 slides, p. 30",
+      "note": "Hence the strategy \"control third parties\": due diligence, safeguards and monitoring of agents."
+    },
+    {
+      "id": "q12",
+      "text": "Legal compliance may not settle the ethical question when standards differ across jurisdictions.",
+      "source": "Session 4 slides, p. 29",
+      "note": "The key line behind the five ethical issues in international business."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "f1",
+      "tag": "design",
+      "front": "What are the three types of value chain design?",
+      "back": "Integration: taking ownership control over elements of the value chain. Outsourcing: giving up ownership control. Quasi-integration: replacing ownership control with collaboration. (Session 4 slides, p. 4)"
+    },
+    {
+      "id": "f2",
+      "tag": "design",
+      "front": "What is the make-or-buy decision?",
+      "back": "The choice between internalisation (perform the activity inside the firm, coordinated by hierarchy) and externalisation (buy it from other firms, coordinated by the market). Moving an internal activity to an external firm is outsourcing; the reverse is insourcing. (Textbook ch. 16, p. 365)"
+    },
+    {
+      "id": "f3",
+      "tag": "design",
+      "front": "Forward vs backward vertical integration: what is the difference?",
+      "back": "Forward: the firm controls the end elements of the value chain (e.g. Apple stores). Backward: it controls the origin of the value chain (e.g. oil extraction by BP or Shell). (Session 4 slides, p. 8)"
+    },
+    {
+      "id": "f4",
+      "tag": "design",
+      "front": "What are the three steps of the cost analysis on the slides?",
+      "back": "1) Identify the firm's primary activities. 2) Assign total cost to each. 3) Identify the cost drivers. In the example, the largest pools are assembly $524M, purchasing $410M and sales & marketing $384M. (Session 4 slides, pp. 6–7)"
+    },
+    {
+      "id": "f5",
+      "tag": "design",
+      "front": "How do you go from cost analysis to cost reduction?",
+      "back": "Prioritize the biggest cost pools, exploit linkages (one change reduces several costs), and manage trade-offs (do not simply move costs elsewhere). Redesign the value chain rather than cut single activities. (Session 4 slides, p. 7)"
+    },
+    {
+      "id": "f6",
+      "tag": "design",
+      "front": "Name the limitations of vertical integration.",
+      "back": "Organizational rigidity and exit barriers; coordination problems; hierarchy costs (distance between top management and line employees, high administrative costs); inefficiency of business units from lack of competitive pressure. (Session 4 slides, p. 19)"
+    },
+    {
+      "id": "f7",
+      "tag": "design",
+      "front": "Does vertical integration improve financial performance?",
+      "back": "The evidence is mixed: higher bankruptcy risk (D'Aveni & Ilinitch, 1992) vs a positive link (Capon et al., 1990; Forbes & Lederman, 2010). Rothaermel et al. (2006): balanced, simultaneous use of outsourcing and integration seems optimal. (Session 4 slides, p. 23)"
+    },
+    {
+      "id": "f8",
+      "tag": "offshoring",
+      "front": "Outsourcing vs offshoring: what is the difference?",
+      "back": "Outsourcing is a corporate boundary decision: who performs the activity (make or buy). Offshoring is a location decision: where it is performed (abroad), whether inside or outside the firm. (Textbook ch. 16, p. 372)"
+    },
+    {
+      "id": "f9",
+      "tag": "offshoring",
+      "front": "What are the four cells of the outsourcing/offshoring matrix?",
+      "back": "Domestic in-house, captive offshore, domestic outsource, offshore outsource. Axes: internalization advantage (high: in-house; low: outsource) and foreign location-specific advantage (low: onshore; high: offshore). (Session 4 slides, p. 27)"
+    },
+    {
+      "id": "f10",
+      "tag": "offshoring",
+      "front": "What is captive offshoring?",
+      "back": "The activity moves abroad but stays inside the firm, in its own foreign unit: high internalization advantage plus high foreign location advantage. (Session 4 slides, p. 27)"
+    },
+    {
+      "id": "f11",
+      "tag": "offshoring",
+      "front": "What are the classic offshoring motivations (Deloitte 2021)?",
+      "back": "Cost reduction; quality improvement; technology access or access to new markets; focus on core competences. (Session 4 slides, p. 20)"
+    },
+    {
+      "id": "f12",
+      "tag": "offshoring",
+      "front": "Top motivations for using external IT providers, Whitelane Research, Europe 2024/25?",
+      "back": "Access to talent and resources 51%; scalability to business needs 50%; focus on core business 44%; cost reduction 32%. (Session 4 slides, p. 21)"
+    },
+    {
+      "id": "f13",
+      "tag": "offshoring",
+      "front": "Which three trends did Reicheneder, Westner & Matschi (2025) find?",
+      "back": "Talent first (skill shortages are the dominant driver); cost still matters but plays a secondary role as cost gaps narrow; higher-value work is offshored, not only routine tasks. Based on 33 CIOs / IT managers in large German firms. (Session 4 slides, p. 21)"
+    },
+    {
+      "id": "f14",
+      "tag": "offshoring",
+      "front": "What is the rule of thumb for in-house vs outsourced processes?",
+      "back": "Core processes stay in-house (advantages: operational excellence, financial efficiency, branding and customer relations, organization responsiveness). Non-core processes such as data processing, admin operations and contact centres are outsourced (advantages: more market strength, reduced capital costs and investment risks, access to state-of-the-art technology, better service levels and security). (Session 4 slides, p. 22)"
+    },
+    {
+      "id": "f15",
+      "tag": "offshoring",
+      "front": "List the challenges and risks of offshoring/outsourcing.",
+      "back": "Quality problems; inadequate or low-skilled workers; uncertain legal environment; risk of creating competitors; flexibility and delivery problems (pandemic); erosion of morale at home; knowledge transferred to the partner; restoring operations is complicated; reduced strategic alignment. (Session 4 slides, p. 28)"
+    },
+    {
+      "id": "f16",
+      "tag": "offshoring",
+      "front": "What does Apple's value \"smile\" show?",
+      "back": "High value added at both ends (R&D and design; brand, marketing, sales and services), lower in the middle (assembly in China, India, Vietnam). Apple keeps control of design, IP and brand. (Session 4 slides, p. 24)"
+    },
+    {
+      "id": "f17",
+      "tag": "institutions",
+      "front": "Formal vs informal institutions (North 1990)?",
+      "back": "Formal: written, codified, enforceable (laws, regulations, contracts, standards). Informal: socially shared, socially enforced (norms, cultural expectations, conventions, ethical practices). (Session 4 slides, p. 10)"
+    },
+    {
+      "id": "f18",
+      "tag": "institutions",
+      "front": "Scott's three pillars and their questions?",
+      "back": "Regulative: what must we do? Normative: what should we do? Cultural-cognitive: what is taken for granted? (Session 4 slides, p. 10)"
+    },
+    {
+      "id": "f19",
+      "tag": "institutions",
+      "front": "Institutions vs organizations?",
+      "back": "Institutions are the \"rules of the game\". Organizations (e.g. governments, WTO, IMF) create, interpret and/or enforce those rules. (Session 4 slides, p. 11)"
+    },
+    {
+      "id": "f20",
+      "tag": "institutions",
+      "front": "Ex-ante vs ex-post transaction costs?",
+      "back": "Ex ante (before the deal): search and screening, contract design, negotiation and agreement. Ex post (after the deal): monitoring and coordination, enforcement, adaptation. (Session 4 slides, p. 15)"
+    },
+    {
+      "id": "f21",
+      "tag": "institutions",
+      "front": "Give the slides' evidence on institutional voids.",
+      "back": "Slower Indian courts: more work done in-house. Mexico accepting US/Canadian safety certificates: exports up about 23%. Jumia building trust in Ghana and Nigeria by sending staff into communities. More trust between European countries: 39% more trade in differentiated goods per standard deviation. (Session 4 slides, p. 16)"
+    },
+    {
+      "id": "f22",
+      "tag": "corruption",
+      "front": "Name the six acts commonly considered corruption.",
+      "back": "Bribery, fraud, embezzlement, tunneling, extortion, nepotism. (Session 4 slides, p. 13)"
+    },
+    {
+      "id": "f23",
+      "tag": "corruption",
+      "front": "Tunneling vs embezzlement?",
+      "back": "Tunneling: transferring assets or property out of firms for the benefit of their controlling shareholders. Embezzlement: theft of property from the government or the owners of a private organization. (Session 4 slides, p. 13)"
+    },
+    {
+      "id": "f24",
+      "tag": "corruption",
+      "front": "What do the slides' numbers say about corruption effects?",
+      "back": "Firms with an expected or requested bribe waited about 50% longer for permits, licences or electricity (107 countries). Importers exposed to extortion at Maputo would travel 319 extra km via Durban. (Session 4 slides, p. 17)"
+    },
+    {
+      "id": "f25",
+      "tag": "corruption",
+      "front": "Five strategies for managing corruption risk?",
+      "back": "Reduce exposure; resist improper demands; control third parties; build an effective compliance system; use collective action. (Session 4 slides, p. 30)"
+    },
+    {
+      "id": "f26",
+      "tag": "csr",
+      "front": "Carroll's CSR pyramid, bottom to top?",
+      "back": "Economic (be profitable; required), legal (obey the law; required), ethical (be ethical; expected), philanthropic (be a good corporate citizen; desired). (Session 4 slides, p. 31)"
+    },
+    {
+      "id": "f27",
+      "tag": "csr",
+      "front": "Five steps of responsible business conduct?",
+      "back": "Comply with the law (necessary, not sufficient); identify impacts; prevent and mitigate; monitor, disclose and engage; provide remedy. (Session 4 slides, p. 32)"
+    },
+    {
+      "id": "f28",
+      "tag": "ai",
+      "front": "Core logic of AI regulation in the EU, US and China?",
+      "back": "EU: regulate by risk. US: regulate by sector or use. China: regulate services and providers. (Session 4 slides, p. 37)"
+    },
+    {
+      "id": "f29",
+      "tag": "ai",
+      "front": "EU AI Act tiers with an example each?",
+      "back": "Prohibited / unacceptable: social scoring. High-risk: recruitment and CV screening. Transparency-risk: chatbots, deepfakes. Minimal / limited: spam filters. (Session 4 slides, p. 38)"
+    },
+    {
+      "id": "f30",
+      "tag": "ai",
+      "front": "What must firms manage under China's AI rules?",
+      "back": "Content and values; data and rights; filing and security assessment for services with public-opinion or social-mobilization attributes; identification and prescribed labels on AI-generated content. (Session 4 slides, p. 40)"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "x1",
+      "tag": "design",
+      "q": "On the slides, \"quasi-integration\" means:",
+      "options": [
+        "Taking ownership control over elements of the value chain",
+        "Giving up ownership control over elements of the value chain",
+        "Replacing ownership control with collaboration",
+        "Moving an activity to a low-cost country"
+      ],
+      "answer": 2,
+      "explain": "Integration takes ownership control, outsourcing gives it up, quasi-integration replaces it with collaboration.",
+      "source": "Session 4 slides, p. 4"
+    },
+    {
+      "id": "x2",
+      "tag": "offshoring",
+      "q": "A firm moves its software development to its own wholly owned unit in another country. In the outsourcing/offshoring matrix this is:",
+      "options": [
+        "Domestic in-house",
+        "Captive offshore",
+        "Domestic outsource",
+        "Offshore outsource"
+      ],
+      "answer": 1,
+      "explain": "The activity is abroad (offshore) but stays inside the firm (in-house), which is captive offshoring.",
+      "source": "Session 4 slides, p. 27"
+    },
+    {
+      "id": "x3",
+      "tag": "offshoring",
+      "q": "In the Whitelane Research evidence (Europe 2024/25), which motivation for using external IT providers was cited least often?",
+      "options": [
+        "Access to talent and resources",
+        "Scalability to business needs",
+        "Focus on core business",
+        "Cost reduction"
+      ],
+      "answer": 3,
+      "explain": "Talent 51%, scalability 50%, core business 44%, cost reduction 32%.",
+      "source": "Session 4 slides, p. 21"
+    },
+    {
+      "id": "x4",
+      "tag": "offshoring",
+      "q": "Which of the following is less likely to describe recent offshoring trends on the slides?",
+      "options": [
+        "Offshoring is limited to routine, transactional work",
+        "Skill shortages have become the dominant driver",
+        "Cost savings still matter but play a secondary role",
+        "Firms increasingly offshore higher-value activities"
+      ],
+      "answer": 0,
+      "explain": "Reicheneder, Westner & Matschi (2025): talent first, cost still matters, and firms offshore higher-value work, not only routine tasks.",
+      "source": "Session 4 slides, p. 21"
+    },
+    {
+      "id": "x5",
+      "tag": "offshoring",
+      "q": "Which of the following is less likely to be listed as a risk of offshoring/outsourcing?",
+      "options": [
+        "Knowledge is transferred to the outsourcing partner",
+        "Risk of creating competitors",
+        "Higher organizational rigidity and exit barriers",
+        "Erosion of morale among home-country employees"
+      ],
+      "answer": 2,
+      "explain": "Rigidity and exit barriers are a limitation of vertical integration (p. 19), not a risk of outsourcing (p. 28).",
+      "source": "Session 4 slides, pp. 19, 28"
+    },
+    {
+      "id": "x6",
+      "tag": "design",
+      "q": "Which of the following is less likely to be a limitation of vertical integration?",
+      "options": [
+        "Organizational rigidity and barriers to exit",
+        "Coordination problems",
+        "Hierarchy costs",
+        "Too much competitive pressure on business units"
+      ],
+      "answer": 3,
+      "explain": "The slide says the opposite: integrated units can become inefficient because of a lack of competitive pressure.",
+      "source": "Session 4 slides, p. 19"
+    },
+    {
+      "id": "x7",
+      "tag": "institutions",
+      "q": "In Scott's framework, the normative pillar asks:",
+      "options": [
+        "What should we do?",
+        "What must we do?",
+        "What is taken for granted?",
+        "What is most profitable?"
+      ],
+      "answer": 0,
+      "explain": "Regulative: must. Normative: should (values, obligations, legitimacy). Cultural-cognitive: taken for granted.",
+      "source": "Session 4 slides, p. 10"
+    },
+    {
+      "id": "x8",
+      "tag": "institutions",
+      "q": "Which of the following is an informal institution?",
+      "options": [
+        "Contract law",
+        "WTO dispute-settlement procedures",
+        "Norms of reciprocity and good faith",
+        "EU law"
+      ],
+      "answer": 2,
+      "explain": "Norms are socially shared and socially enforced. The other three are written, codified and enforceable, so they are formal.",
+      "source": "Session 4 slides, pp. 10–11"
+    },
+    {
+      "id": "x9",
+      "tag": "institutions",
+      "q": "Which of the following is an ex-post transaction cost?",
+      "options": [
+        "Enforcement after a contract breach",
+        "Search and screening of partners",
+        "Contract design",
+        "Negotiation and agreement"
+      ],
+      "answer": 0,
+      "explain": "Ex post costs come after the deal: monitoring and coordination, enforcement, adaptation.",
+      "source": "Session 4 slides, p. 15"
+    },
+    {
+      "id": "x10",
+      "tag": "institutions",
+      "q": "Which of the following is less likely to follow from Acemoglu, Johnson & Mitton (2009)?",
+      "options": [
+        "The level of vertical integration depends on the institutional environment",
+        "Costly market contracting gives firms stronger incentives to internalize",
+        "The ability to integrate also depends on access to finance",
+        "Weak institutions always make vertical integration easier"
+      ],
+      "answer": 3,
+      "explain": "Weak institutions raise the incentive to integrate, but integration also needs finance, so they can make it harder too.",
+      "source": "Session 4 slides, pp. 9, 18"
+    },
+    {
+      "id": "x11",
+      "tag": "corruption",
+      "q": "\"The transfer of assets or property out of firms for the benefit of their controlling shareholders\" is:",
+      "options": [
+        "Tunneling",
+        "Embezzlement",
+        "Extortion",
+        "Fraud"
+      ],
+      "answer": 0,
+      "explain": "That is the slide's definition of tunneling. Embezzlement is theft of property from the government or the owners.",
+      "source": "Session 4 slides, p. 13"
+    },
+    {
+      "id": "x12",
+      "tag": "corruption",
+      "q": "Risk-based due diligence on agents, suppliers and JV partners belongs to which strategy for managing corruption risk?",
+      "options": [
+        "Reduce exposure",
+        "Resist improper demands",
+        "Control third parties",
+        "Use collective action"
+      ],
+      "answer": 2,
+      "explain": "Control third parties: due diligence, contractual safeguards, audit rights, ongoing monitoring of intermediaries.",
+      "source": "Session 4 slides, p. 30"
+    },
+    {
+      "id": "x13",
+      "tag": "ai",
+      "q": "Under the EU AI Act as shown on the slides, an AI tool for recruitment and CV screening is:",
+      "options": [
+        "Prohibited / unacceptable risk",
+        "High-risk",
+        "Transparency-risk",
+        "Minimal / limited burden"
+      ],
+      "answer": 1,
+      "explain": "Recruitment and CV screening is a high-risk example, with strict lifecycle, documentation, oversight and monitoring duties.",
+      "source": "Session 4 slides, p. 38"
+    },
+    {
+      "id": "x14",
+      "tag": "csr",
+      "q": "In Carroll's CSR pyramid, which responsibility is \"desired by society\"?",
+      "options": [
+        "Economic",
+        "Legal",
+        "Ethical",
+        "Philanthropic"
+      ],
+      "answer": 3,
+      "explain": "Economic and legal are required, ethical is expected, philanthropic is desired.",
+      "source": "Session 4 slides, p. 31"
+    }
+  ],
+  "tool": {
+    "sourcing": {
+      "presetsLabel": "Choose an activity",
+      "exampleBadge": "Worked example",
+      "illustrativeBadge": "Illustration",
+      "blankLabel": "My own activity",
+      "blankNote": "Answer the five questions for any activity you want to test.",
+      "presets": [
+        {
+          "id": "testing",
+          "label": "Software testing",
+          "note": "A US IT firm writes most code in-house but buys testing from independent providers in India.",
+          "source": "Textbook ch. 16, pp. 374–375 (quoting Hill 2013)",
+          "answers": {
+            "core": -1,
+            "know": 0,
+            "ip": -1,
+            "cost": 1,
+            "talent": 1
+          }
+        },
+        {
+          "id": "design",
+          "label": "Product design and R&D",
+          "note": "Apple keeps design, IP and brand under its own control.",
+          "source": "Session 4 slides, p. 24",
+          "answers": {
+            "core": 1,
+            "know": 1,
+            "ip": 1,
+            "cost": -1,
+            "talent": -1
+          }
+        },
+        {
+          "id": "devcentre",
+          "label": "Core software engineering, talent scarce at home",
+          "note": "Talent first and higher-value work: the firm needs scarce skills abroad but the work is core.",
+          "source": "Session 4 slides, p. 21",
+          "answers": {
+            "core": 1,
+            "know": 1,
+            "ip": 1,
+            "cost": 0,
+            "talent": 1
+          }
+        },
+        {
+          "id": "payroll",
+          "label": "Payroll or facility management",
+          "note": "Support activities with low strategic relevance are typical outsourcing candidates.",
+          "source": "Textbook ch. 16, p. 368",
+          "answers": {
+            "core": -1,
+            "know": -1,
+            "ip": -1,
+            "cost": -1,
+            "talent": -1
+          }
+        },
+        {
+          "id": "assembly",
+          "label": "Final assembly of electronics",
+          "note": "Apple's final assembly is done in China and India (Vietnam for Watch and AirPods), in the low-value middle of the smile.",
+          "source": "Session 4 slides, p. 24",
+          "answers": {
+            "core": -1,
+            "know": 0,
+            "ip": 0,
+            "cost": 1,
+            "talent": 1
+          }
+        }
+      ],
+      "illustrativeIds": [
+        "devcentre"
+      ],
+      "answerLabels": {
+        "yes": "Yes",
+        "partly": "Partly",
+        "no": "No"
+      },
+      "questions": [
+        {
+          "id": "core",
+          "axis": "gov",
+          "q": "Is the activity core to your competitive advantage?",
+          "reasons": {
+            "yes": "Core activity: keep ownership control. Rule of thumb: core processes stay in-house.",
+            "partly": "Partly core: neither owning nor buying is clearly better on this point.",
+            "no": "Non-core activity: a candidate for outsourcing, like data processing, admin or contact centres."
+          }
+        },
+        {
+          "id": "know",
+          "axis": "gov",
+          "q": "Does it need firm-specific know-how or customised inputs?",
+          "reasons": {
+            "yes": "Specific know-how makes contracting costly (search, contract design, monitoring, enforcement). High transaction costs favour integration.",
+            "partly": "Some specific know-how: transaction costs are moderate.",
+            "no": "Standard work: a market for it exists and contracting is cheap, so buying is easier."
+          }
+        },
+        {
+          "id": "ip",
+          "axis": "gov",
+          "q": "Would losing control of the knowledge or IP hurt you?",
+          "reasons": {
+            "yes": "High IP risk: outsourcing can transfer knowledge to the partner and even create a competitor. Keep it inside.",
+            "partly": "Some IP risk: protect it with contracts, controls and monitoring if you outsource.",
+            "no": "Little IP at stake: the knowledge-loss risk of outsourcing is small."
+          }
+        },
+        {
+          "id": "cost",
+          "axis": "loc",
+          "q": "Is it a big cost pool under strong cost pressure?",
+          "reasons": {
+            "yes": "Strong cost pressure: cost reduction is a classic offshoring motive. It still matters, but now plays a secondary role.",
+            "partly": "Some cost pressure: cost alone will not decide the location.",
+            "no": "No real cost pressure: little reason to move abroad for cost."
+          }
+        },
+        {
+          "id": "talent",
+          "axis": "loc",
+          "q": "Are the skills you need scarce at home but available abroad?",
+          "reasons": {
+            "yes": "Talent first: skill shortages are now the dominant driver of near- and offshoring.",
+            "partly": "Some skills abroad: a nearshore option may be worth comparing.",
+            "no": "The skills are available at home: the foreign location advantage is low."
+          }
+        }
+      ],
+      "axes": {
+        "govTitle": "Internalization advantage",
+        "locTitle": "Foreign location-specific advantage",
+        "inhouse": "High: in-house",
+        "outsourced": "Low: outsource",
+        "domestic": "Low: onshore",
+        "offshore": "High: offshore",
+        "high": "High",
+        "low": "Low",
+        "balanced": "Balanced"
+      },
+      "cells": {
+        "dom_in": {
+          "name": "Domestic in-house",
+          "desc": "Keep the activity inside the firm and at home. Full ownership control, no foreign location advantage worth the move."
+        },
+        "cap_off": {
+          "name": "Captive offshore",
+          "desc": "Move the activity abroad but keep it inside the firm, in your own foreign unit. You get the foreign location advantage and keep control of knowledge."
+        },
+        "dom_out": {
+          "name": "Domestic outsource",
+          "desc": "Buy the activity from an external provider in your home country. You give up ownership control but stay close to the supplier."
+        },
+        "off_out": {
+          "name": "Offshore outsource",
+          "desc": "Buy the activity from an external provider abroad. Both the location advantage and the specialist provider are used."
+        }
+      },
+      "watch": {
+        "dom_in": "Watch out for the limits of vertical integration: rigidity and exit barriers, coordination problems, hierarchy costs, and less competitive pressure on the unit. (Session 4 slides, p. 19)",
+        "cap_off": "Watch out for an uncertain legal environment, quality problems and skill gaps abroad (p. 28), plus the costs of running your own unit (p. 19). Where institutions are weak, owning the unit can reduce contracting problems. (Session 4 slides, pp. 16, 19, 28)",
+        "dom_out": "Watch out for dependence on the provider, knowledge moving to the partner and reduced strategic alignment, plus the costs of search, contracts and monitoring. (Session 4 slides, pp. 15, 28)",
+        "off_out": "Watch out for the full list of risks: quality problems, low-skilled workers, uncertain legal environment, risk of creating competitors, delivery problems (pandemic), lower morale at home, knowledge loss, hard-to-restore operations, reduced strategic alignment. (Session 4 slides, p. 28)"
+      },
+      "resultTitle": "Where this activity falls",
+      "reasonsTitle": "Why",
+      "watchTitle": "Watch out",
+      "scoreGov": "Internalization advantage: {v}",
+      "scoreLoc": "Foreign location advantage: {v}",
+      "borderGov": "Ownership is a close call. The slides offer two middle ways: quasi-integration, which replaces ownership control with collaboration (p. 4), and using outsourcing and integration at the same time (p. 23).",
+      "borderLoc": "Location is a close call. Compare a domestic or nearer option: international cost gaps are narrowing (p. 21) and offshoring has its own risks (p. 28).",
+      "incomplete": "Answer all five questions to see the result. Still open: {n}.",
+      "caseTitle": "Using it for the USTech question",
+      "caseText": "The reading for this session is \"USTech – eliminate the middleman?\" (Ming-Hui Huang, 2006), with one question: \"What should USTech's sourcing strategy be?\" The case text is not included here. When you prepare, run each activity in the case through the five questions and argue which cell fits, and where quasi-integration might fit.",
+      "caseSource": "Tutorial readings list, p. 1",
+      "matrixCaption": "Outsourcing/offshoring matrix (Session 4 slides, p. 27). The lit cell is the result for your answers."
+    },
+    "ethics": {
+      "cardCount": "Situation {n} of {total}",
+      "pickPrompt": "What would you do?",
+      "lensLabel": "Lens",
+      "fitLabel": "Fit with the slides",
+      "slidesLabel": "What the slides say",
+      "summary": "Answered: {a} of {total} · Closest to the slides: {b}",
+      "changeHint": "You can pick another answer to compare.",
+      "fits": {
+        "best": "Closest to the slides",
+        "partial": "Partly in line with the slides",
+        "weak": "Against the slides' guidance"
+      },
+      "lenses": {
+        "regulative": {
+          "name": "Regulative pillar",
+          "q": "What must we do? Laws, sanctions, formal enforcement."
+        },
+        "normative": {
+          "name": "Normative pillar",
+          "q": "What should we do? Values, obligations, legitimacy."
+        },
+        "cognitive": {
+          "name": "Cultural-cognitive pillar",
+          "q": "What is taken for granted? Shared beliefs, routines."
+        },
+        "economic": {
+          "name": "Economic responsibility only",
+          "q": "The base of Carroll's pyramid: be profitable."
+        },
+        "philanthropic": {
+          "name": "Philanthropic responsibility",
+          "q": "The top of Carroll's pyramid: be a good corporate citizen."
+        },
+        "rbc": {
+          "name": "Responsible business conduct",
+          "q": "Identify, prevent, monitor and remedy impacts, beyond legal compliance."
+        },
+        "compliance": {
+          "name": "Corruption-risk management",
+          "q": "Reduce exposure, resist, control third parties, comply, act collectively."
+        }
+      },
+      "cards": [
+        {
+          "id": "d1",
+          "title": "A fast-track fee at the port",
+          "scenario": "Your firm imports components through a port where customs officers suggest an informal \"fast-track fee\". Local managers say every importer pays it. Without it, containers wait for weeks.",
+          "options": [
+            {
+              "text": "Pay it. This is simply how things work here.",
+              "lens": "cognitive",
+              "fit": "weak",
+              "why": "This treats corruption as taken for granted. On the slides, firms facing bribe requests waited about 50% longer for public services, and extortion adds to firms' costs."
+            },
+            {
+              "text": "Refuse under a clear no-bribery policy, escalate the request, and use a longer but cleaner route if needed.",
+              "lens": "compliance",
+              "fit": "best",
+              "why": "This is \"resist improper demands\" and \"reduce exposure\". In the slides' evidence, importers facing extortion risk at Maputo accepted 319 extra kilometres via Durban."
+            },
+            {
+              "text": "Hire a local customs agent and do not ask how the agent gets things done.",
+              "lens": "cognitive",
+              "fit": "weak",
+              "why": "\"Outsourcing\" bribery to local intermediaries does not insulate the firm. Agents need risk-based due diligence, audit rights and monitoring."
+            }
+          ],
+          "slides": "The first ethical issue on the slides: how to respond when facilitating payments are customary locally but conflict with anti-corruption principles or law elsewhere (FCPA, OECD Anti-Bribery).",
+          "source": "Session 4 slides, pp. 17, 29–30"
+        },
+        {
+          "id": "d2",
+          "title": "Weaker environmental rules abroad",
+          "scenario": "Your new offshore plant may legally discharge wastewater that would be banned in your home country.",
+          "options": [
+            {
+              "text": "Follow host-country law. It is legal there.",
+              "lens": "regulative",
+              "fit": "partial",
+              "why": "Legal compliance is necessary but no longer sufficient. The slides ask which standard to follow when host regulation is less stringent."
+            },
+            {
+              "text": "Apply the home-country standard in every plant.",
+              "lens": "normative",
+              "fit": "partial",
+              "why": "This answers \"what should we do?\" and goes beyond the law. On its own it does not yet assess impacts in the wider value chain."
+            },
+            {
+              "text": "Assess environmental risks in operations and the value chain, change the process to prevent harm, then monitor and disclose results.",
+              "lens": "rbc",
+              "fit": "best",
+              "why": "These are the steps of responsible business conduct: identify impacts, prevent and mitigate, monitor, disclose and engage."
+            }
+          ],
+          "slides": "Environmental responsibility: what standard should an MNE follow when host-country regulation is less stringent than its home-country standard? Expectations have moved from the CSR pyramid to responsible business conduct.",
+          "source": "Session 4 slides, pp. 29, 32"
+        },
+        {
+          "id": "d3",
+          "title": "Long overtime at a supplier",
+          "scenario": "Workers at an offshore supplier do overtime that is legal in the host country but far beyond international labour norms. The supplier is your cheapest option.",
+          "options": [
+            {
+              "text": "Accept it. It is legal and keeps costs down.",
+              "lens": "economic",
+              "fit": "weak",
+              "why": "This stops at the base of the pyramid. The slides ask which benchmark should guide firms: host-country law, home-country standards, or international norms."
+            },
+            {
+              "text": "Drop the supplier at once and say nothing.",
+              "lens": "normative",
+              "fit": "partial",
+              "why": "Changing partners is one way to prevent harm, but responsible business conduct also expects monitoring, engagement and remedy where the firm contributed to harm."
+            },
+            {
+              "text": "Benchmark against international norms (ILO, UN Guiding Principles), agree a corrective plan, monitor it, and change supplier if nothing improves.",
+              "lens": "rbc",
+              "fit": "best",
+              "why": "This uses international norms as the benchmark and follows the steps: identify, prevent and mitigate, monitor, remedy."
+            }
+          ],
+          "slides": "Employment practices and human rights: when labour standards differ across countries, which benchmark should guide firms? The slides name the ILO and the UN Guiding Principles.",
+          "source": "Session 4 slides, pp. 29, 32"
+        },
+        {
+          "id": "d4",
+          "title": "A donation before a licence decision",
+          "scenario": "A local partner suggests that your firm donate to a charity linked to the official who will decide on your operating licence.",
+          "options": [
+            {
+              "text": "Donate. Giving to charity is good corporate citizenship.",
+              "lens": "philanthropic",
+              "fit": "weak",
+              "why": "Philanthropy is the top of Carroll's pyramid, but the slides warn that charitable or political contributions can themselves be bribery channels."
+            },
+            {
+              "text": "Run enhanced due diligence on the link to the official, and refuse if the gift could influence the decision.",
+              "lens": "compliance",
+              "fit": "best",
+              "why": "The slides say such contributions require enhanced due diligence and controls."
+            },
+            {
+              "text": "Let the partner make the donation in its own name.",
+              "lens": "economic",
+              "fit": "weak",
+              "why": "This looks only at getting the licence. Passing the gift through a third party does not insulate the firm, which is why \"control third parties\" is a strategy."
+            }
+          ],
+          "slides": "Bribery is a gift of money or favours given to influence the acts of public officials. Charitable or political contributions can be bribery channels and require enhanced due diligence and controls.",
+          "source": "Session 4 slides, pp. 13, 30"
+        },
+        {
+          "id": "d5",
+          "title": "A contract for a relative",
+          "scenario": "A regional manager wants to give a logistics contract, without a tender, to a company owned by a close relative.",
+          "options": [
+            {
+              "text": "Allow it. Trust within families is part of local business culture.",
+              "lens": "cognitive",
+              "fit": "weak",
+              "why": "Favouritism to family or close friends in awarding contracts is nepotism, one of the six acts commonly considered corruption."
+            },
+            {
+              "text": "Allow it if the price is below the market price.",
+              "lens": "economic",
+              "fit": "weak",
+              "why": "A good price does not change the act: it is still favouritism in awarding a contract."
+            },
+            {
+              "text": "Require an open tender and a conflict-of-interest declaration.",
+              "lens": "compliance",
+              "fit": "best",
+              "why": "Internal controls are part of an effective compliance system, together with training and speak-up channels."
+            }
+          ],
+          "slides": "Nepotism: notable favouritism that a public or private official gives to family or close friends in awarding jobs or contracts.",
+          "source": "Session 4 slides, pp. 13, 30"
+        },
+        {
+          "id": "d6",
+          "title": "One AI tool to screen applicants everywhere",
+          "scenario": "Headquarters wants one AI tool to screen job applicants' CVs in all countries. Some countries regulate this strictly, others hardly at all.",
+          "options": [
+            {
+              "text": "Use strict controls only in the EU, where the law requires them.",
+              "lens": "regulative",
+              "fit": "partial",
+              "why": "Correct for the EU: recruitment and CV screening is high-risk under the AI Act. But bias and accountability risks do not disappear where the law is weaker."
+            },
+            {
+              "text": "Apply high-risk-level oversight, bias testing and human review in every country.",
+              "lens": "normative",
+              "fit": "best",
+              "why": "This answers the slides' question about accountability across jurisdictions with different levels of legal protection: accountability, bias, transparency, remedy."
+            },
+            {
+              "text": "The vendor built the tool, so the vendor is accountable.",
+              "lens": "cognitive",
+              "fit": "weak",
+              "why": "The slides leave accountability as an open question (developer, user, company?), so the firm cannot assume it is someone else's problem."
+            }
+          ],
+          "slides": "AI and business ethics: who is accountable when AI-based decisions harm employees, consumers or other stakeholders across jurisdictions with different levels of legal protection?",
+          "source": "Session 4 slides, pp. 29, 35, 38, 41"
+        },
+        {
+          "id": "d7",
+          "title": "AI-generated adverts in two markets",
+          "scenario": "Your marketing team uses generative AI to make product videos for campaigns in the EU and in China.",
+          "options": [
+            {
+              "text": "No labels needed. Customers do not care.",
+              "lens": "cognitive",
+              "fit": "weak",
+              "why": "Both markets have binding duties: in China, AI-generated content must carry prescribed labels; in the EU, synthetic content has disclosure duties."
+            },
+            {
+              "text": "Label AI-generated content and check each market's rules before launch.",
+              "lens": "regulative",
+              "fit": "best",
+              "why": "EU: transparency-risk duties for deepfakes and AI-generated content. China: AI-content labelling rules (2025) and provider duties."
+            },
+            {
+              "text": "Write one global policy based on the least strict market.",
+              "lens": "economic",
+              "fit": "weak",
+              "why": "The jurisdictions follow different logics (EU by risk, China by services and providers). The lowest standard can break binding rules elsewhere."
+            }
+          ],
+          "slides": "The same technology is regulated through very different institutional logics: EU by risk, US by sector or use, China by services and providers.",
+          "source": "Session 4 slides, pp. 37–38, 40"
+        },
+        {
+          "id": "d8",
+          "title": "Everyone pays the inspector",
+          "scenario": "In one host market, every firm in your industry pays small sums to inspectors. If your firm refuses alone, its plant may be put at a disadvantage.",
+          "options": [
+            {
+              "text": "Pay like everyone else. Refusing alone changes nothing.",
+              "lens": "cognitive",
+              "fit": "weak",
+              "why": "This normalises a corrupt practice. The slides recommend engaging institutions rather than normalising corrupt practices."
+            },
+            {
+              "text": "Work with industry peers and chambers on an integrity initiative and push for transparent procedures.",
+              "lens": "compliance",
+              "fit": "best",
+              "why": "This is \"use collective action\": work with peers, chambers and integrity initiatives; support transparent procurement and common standards."
+            },
+            {
+              "text": "Exit the market.",
+              "lens": "compliance",
+              "fit": "partial",
+              "why": "\"Reduce exposure\" includes exiting where ethical operation is not feasible. It is a last resort; collective action may change the rules first."
+            }
+          ],
+          "slides": "Five strategies for managing corruption risk, the last being collective action: engage institutions rather than normalising corrupt practices.",
+          "source": "Session 4 slides, p. 30"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<script src="../gate.js"></script>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<title>IBS final test practice</title>
+<meta name="claude:search" content="Exam simulator for the International Business Strategy final test at Kozminski University, built from the lecturers' slides for Sessions 1 to 5. Take a timed 25-question exam with a 60-minute timer and a full review of every answer, or practise chosen sessions with instant feedback. Past attempts and scores per session are kept in the browser.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@800&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b1433;--panel:#141f4a;--panel2:#1c2a5e;--line:#2a3a78;--text:#eef1ff;--muted:#b9c0e6;
+  --accent:#f2f2f2;--on-accent:#0b1433;
+  --s1:#3b4fd8;--s2:#4fc1c6;--s3:#f7e463;--s4:#e8452c;--s5:#9b7bf0;
+  --ok:#4fc1c6;--bad:#e8452c;--flag:#f7e463;
+  color-scheme:dark;
+}
+:root[data-theme]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{background:#0b1433}
+body{margin:0;background:#0b1433;color:var(--text);font-family:"Red Hat Text",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:16.5px;line-height:1.55;overflow-x:clip;-webkit-text-size-adjust:100%}
+h1,h2,h3{font-family:"Red Hat Display","Red Hat Text",system-ui,sans-serif;font-weight:800;line-height:1.05;margin:0}
+h1{font-size:clamp(32px,6vw,48px)}
+h2{font-size:clamp(24px,3.4vw,30px)}
+h3{font-size:20px;line-height:1.2}
+p{margin:0}
+a{color:var(--text)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(16px,3vw)}
+.band{width:100%}
+.measure{max-width:70ch}
+.muted{color:var(--muted)}
+.small{font-size:14px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid #f7e463;outline-offset:2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:10px;border:0;background:var(--panel2);color:var(--text);font-weight:700;cursor:pointer;text-align:center}
+.btn:hover{background:#263777}
+.btn.primary{background:var(--accent);color:var(--on-accent)}
+.btn.primary:hover{background:#ffffff}
+.btn.ghost{background:transparent;box-shadow:inset 0 0 0 2px var(--line)}
+.btn.ghost:hover{background:var(--panel2)}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+
+/* header */
+.head{background:var(--panel);padding:28px 0 20px}
+.head .top{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:flex-start;justify-content:space-between}
+.head .titles{flex:1 1 420px}
+.head #subtitle{margin-top:10px;color:var(--muted);max-width:70ch}
+.langs{display:flex;gap:6px;flex-wrap:wrap}
+.langs button{min-width:52px;height:44px;border-radius:10px;border:0;background:var(--panel2);font-weight:700;cursor:pointer}
+.langs button[aria-pressed="true"]{background:var(--accent);color:var(--on-accent)}
+.pages{display:flex;flex-wrap:wrap;gap:6px 8px;margin-top:18px;align-items:center}
+.pages .lbl{color:var(--muted);font-size:14px;margin-right:4px}
+.pages a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;background:var(--panel2);text-decoration:none;font-size:15px}
+.pages a:hover{background:#263777}
+.pages a i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px;font-style:normal}
+
+main{padding:28px 0 48px}
+.panel{background:var(--panel);border-radius:16px;padding:22px}
+.stack>*+*{margin-top:20px}
+.loading{padding:40px 0;color:var(--muted)}
+
+/* start */
+.modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px}
+.mode h2{margin-bottom:8px}
+.mode .desc{font-size:18px;margin-bottom:8px}
+.mode .actions{margin-top:18px}
+.toggles{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.toggle{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 12px;border-radius:10px;border:0;background:var(--panel2);cursor:pointer;text-align:left;font-size:15px}
+.toggle[aria-pressed="true"]{background:var(--accent);color:var(--on-accent)}
+.toggle .dot{width:12px;height:12px;border-radius:50%;flex:none}
+.fieldlbl{font-weight:700;margin-top:16px;display:block}
+.warnline{color:#f7e463;margin-top:10px;font-size:15px}
+.resume{background:var(--panel2);border-radius:16px;padding:18px 22px;display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between}
+.resume h3{margin-bottom:4px}
+.twocol{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px}
+.banklist{list-style:none;margin:12px 0 0;padding:0}
+.banklist li{display:grid;grid-template-columns:1fr auto;gap:4px 12px;padding:10px 0;border-top:1px solid var(--line)}
+.banklist li:first-child{border-top:0}
+.minibar{grid-column:1/-1;height:8px;border-radius:4px;background:#0b1433;overflow:hidden}
+.minibar span{display:block;height:100%}
+.hist{list-style:none;margin:12px 0 0;padding:0}
+.hist li{padding:10px 0;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline}
+.hist li:first-child{border-top:0}
+.hist .sc{font-weight:700}
+.badge{display:inline-block;padding:2px 10px;border-radius:999px;font-size:13px;font-weight:700}
+.badge.ok{background:var(--ok);color:#0b1433}
+.badge.bad{background:var(--bad);color:#0b1433}
+.honesty{font-size:14px;color:var(--muted)}
+
+/* exam */
+.bar{position:sticky;top:0;z-index:5;background:#0b1433;padding:10px 0;margin-top:-10px}
+.barin{background:var(--panel);border-radius:14px;padding:10px 14px;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between}
+.timer{font-family:"Red Hat Display",system-ui,sans-serif;font-weight:800;font-size:28px;font-variant-numeric:tabular-nums;line-height:1}
+.timer.low{color:#f7e463}
+.timerwrap{display:flex;align-items:baseline;gap:10px}
+.progress{height:6px;border-radius:3px;background:#0b1433;overflow:hidden;flex:1 1 140px;min-width:100px}
+.progress span{display:block;height:100%;background:var(--accent)}
+.examgrid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:20px;margin-top:10px;align-items:start}
+@media (max-width:860px){.examgrid{grid-template-columns:minmax(0,1fr)}}
+.qmeta{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;color:var(--muted);font-size:15px;margin-bottom:12px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:3px 10px;border-radius:999px;background:var(--panel2);font-size:14px;color:var(--text)}
+.chip .dot{width:10px;height:10px;border-radius:50%}
+.qtext{font-family:"Red Hat Text",system-ui,sans-serif;font-weight:700;font-size:20px;line-height:1.4;max-width:70ch}
+[data-focus]:focus,[data-focus]:focus-visible{outline:none}
+.opts{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px}
+.opt{width:100%;display:flex;gap:14px;align-items:flex-start;text-align:left;min-height:52px;padding:12px 14px;border-radius:12px;border:0;background:var(--panel2);cursor:pointer;line-height:1.45}
+.opt:hover{background:#263777}
+.opt .let{flex:none;width:30px;height:30px;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;font-weight:700;background:#0b1433}
+.opt[aria-pressed="true"]{background:var(--accent);color:var(--on-accent)}
+.opt[aria-pressed="true"] .let{background:var(--on-accent);color:var(--accent)}
+.opt.is-right{box-shadow:inset 0 0 0 3px var(--ok)}
+.opt.is-right .let{background:var(--ok);color:#0b1433}
+.opt.is-wrong{box-shadow:inset 0 0 0 3px var(--bad)}
+.opt.is-wrong .let{background:var(--bad);color:#0b1433}
+.opt[disabled]{cursor:default}
+.opt[disabled]:hover{background:var(--panel2)}
+.opt.locked{background:var(--panel2);color:var(--text)}
+.qnav{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;justify-content:space-between}
+.qnav .row{gap:10px}
+.flagbtn[aria-pressed="true"]{background:var(--flag);color:#0b1433}
+.navgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:6px;margin-top:12px}
+.nav{position:relative;height:44px;border-radius:8px;border:0;background:var(--panel2);font-weight:700;cursor:pointer;font-variant-numeric:tabular-nums}
+.nav.ans{background:var(--accent);color:var(--on-accent)}
+.nav.cur{box-shadow:0 0 0 3px #f7e463}
+.nav.flg::after{content:"";position:absolute;top:0;right:0;border-style:solid;border-width:0 14px 14px 0;border-color:transparent var(--flag) transparent transparent;border-top-right-radius:8px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:12px;font-size:14px;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{display:inline-block;width:16px;height:16px;border-radius:4px;background:var(--panel2);position:relative}
+.legend i.ans{background:var(--accent)}
+.legend i.cur{box-shadow:0 0 0 2px #f7e463}
+.legend i.flg::after{content:"";position:absolute;top:0;right:0;border-style:solid;border-width:0 8px 8px 0;border-color:transparent var(--flag) transparent transparent}
+.aside .hint{margin-top:14px;font-size:14px;color:var(--muted)}
+.feedback{margin-top:18px;border-radius:12px;background:#0b1433;padding:16px 18px}
+.feedback .verdict{font-weight:700;font-size:18px;display:flex;align-items:center;gap:10px}
+.feedback .verdict i{width:12px;height:12px;border-radius:50%;flex:none}
+.feedback p{margin-top:8px;max-width:70ch}
+.src{font-size:14px;color:var(--muted)}
+
+/* results */
+.scorebox{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center}
+.bigscore{font-family:"Red Hat Display",system-ui,sans-serif;font-weight:800;font-size:clamp(44px,9vw,72px);line-height:1}
+.bigpct{font-size:24px;font-weight:700}
+.verdictbadge{font-size:16px;padding:6px 16px}
+.bars{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:14px}
+.bars li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;align-items:center}
+.track{grid-column:1/-1;position:relative;height:14px;border-radius:7px;background:#0b1433;overflow:visible}
+.track .fill{display:block;height:100%;border-radius:7px;min-width:2px}
+.track .mark{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--accent);left:60%}
+.marknote{font-size:13px;color:var(--muted);margin-top:8px;display:flex;align-items:center;gap:8px}
+.marknote i{display:inline-block;width:2px;height:14px;background:var(--accent)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.filters button[aria-pressed="true"]{background:var(--accent);color:var(--on-accent)}
+.rlist{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:14px}
+.ritem{background:var(--panel2);border-radius:14px;padding:16px 18px}
+.ritem .qtext{font-size:17px}
+.ritem dl{margin:12px 0 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 14px}
+.ritem dt{color:var(--muted);font-size:14px;padding-top:2px}
+.ritem dd{margin:0;max-width:70ch}
+.ritem .mk{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px}
+@media (max-width:520px){.ritem dl{grid-template-columns:minmax(0,1fr)}.ritem dt{padding-top:6px}}
+
+/* dialog */
+dialog{border:0;border-radius:16px;background:var(--panel);color:var(--text);padding:24px;max-width:min(92vw,480px);width:100%}
+dialog::backdrop{background:rgba(5,9,25,.75)}
+dialog h2{font-size:26px;margin-bottom:12px}
+dialog p{margin-top:8px}
+dialog .row{margin-top:20px;justify-content:flex-end}
+
+.foot{background:var(--panel);padding:24px 0 32px;font-size:14px;color:var(--muted)}
+.foot p+p{margin-top:8px}
+
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+@media (prefers-reduced-motion:no-preference){.track .fill,.progress span,.minibar span{transition:width .4s ease}}
+</style>
+</head>
+<body>
+<header class="band head">
+  <div class="wrap">
+    <div class="top">
+      <div class="titles">
+        <h1 id="title">IBS final test practice</h1>
+        <p id="subtitle"></p>
+      </div>
+      <nav class="langs" id="langs" aria-label="Language"></nav>
+    </div>
+    <nav class="pages" id="pages" aria-label="Study pages">
+      <span class="lbl" id="pages-label"></span>
+      <a data-page="01-globalisation" href="../01-globalisation/"><i style="background:#3b4fd8"></i><span></span></a>
+      <a data-page="02-internationalization" href="../02-internationalization/"><i style="background:#4fc1c6"></i><span></span></a>
+      <a data-page="03-entry-modes" href="../03-entry-modes/"><i style="background:#f7e463"></i><span></span></a>
+      <a data-page="04-outsourcing-ethics" href="../04-outsourcing-ethics/"><i style="background:#e8452c"></i><span></span></a>
+      <a data-page="05-integration-responsiveness" href="../05-integration-responsiveness/"><i style="background:#9b7bf0"></i><span></span></a>
+    </nav>
+  </div>
+</header>
+
+<main class="band">
+  <div class="wrap" id="app"><p class="loading">Loading the question bank…</p></div>
+</main>
+
+<footer class="band foot">
+  <div class="wrap">
+    <p id="foot-sources" class="measure"></p>
+    <p id="foot-note"></p>
+  </div>
+</footer>
+
+<dialog id="dlg" aria-labelledby="dlg-title">
+  <h2 id="dlg-title"></h2>
+  <div id="dlg-body"></div>
+  <div class="row">
+    <button type="button" class="btn ghost" id="dlg-no"></button>
+    <button type="button" class="btn primary" id="dlg-yes"></button>
+  </div>
+</dialog>
+
+<div id="live" class="sr" aria-live="assertive"></div>
+
+<script>
+{
+  const LS_STATE = 'ibs-06-final-test-state';
+  const LS_HIST = 'ibs-06-final-test-history';
+  const LS_LANG = 'ibs-lang';
+  const LANGS = ['en', 'tr', 'uk', 'pl'];
+  const LANG_LABEL = { en: 'EN', tr: 'TR', uk: 'UA', pl: 'PL' };
+  const SESS_COLOR = { 1: '#3b4fd8', 2: '#4fc1c6', 3: '#f7e463', 4: '#e8452c', 5: '#9b7bf0' };
+
+  const app = document.getElementById('app');
+  const live = document.getElementById('live');
+  const dicts = {};
+  const langOk = { en: true };
+  let EN = null, D = null, lang = 'en', TOOL = null;
+  let state = null;
+  let ticker = null;
+  let booted = false;
+
+  /* ---------- storage ---------- */
+  const lsGet = (k) => { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : null; } catch (e) { return null; } };
+  const lsSet = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
+  const lsDel = (k) => { try { localStorage.removeItem(k); } catch (e) {} };
+  const save = () => lsSet(LS_STATE, state);
+  const getHist = () => { const h = lsGet(LS_HIST); return Array.isArray(h) ? h : []; };
+
+  function langPref() {
+    try { const v = localStorage.getItem(LS_LANG); if (LANGS.includes(v)) return v; } catch (e) {}
+    const n = String(navigator.language || '').toLowerCase();
+    for (const c of ['tr', 'uk', 'pl']) if (n.startsWith(c)) return c;
+    return 'en';
+  }
+
+  /* ---------- i18n ---------- */
+  async function fetchLang(code) {
+    try {
+      const r = await fetch('i18n/' + code + '.json', { cache: 'no-cache' });
+      if (!r.ok) throw new Error('http');
+      const d = await r.json();
+      if (!d || !d.ui || !Array.isArray(d.quiz)) throw new Error('shape');
+      d.quizById = {};
+      d.quiz.forEach((q) => { if (q && q.id) d.quizById[q.id] = q; });
+      return d;
+    } catch (e) { return null; }
+  }
+  function t(key, vars) {
+    let s = (D && D.ui && D.ui[key] != null) ? D.ui[key] : (EN && EN.ui[key] != null ? EN.ui[key] : key);
+    s = String(s);
+    if (vars) s = s.replace(/\{(\w+)\}/g, (m, k) => (vars[k] != null ? String(vars[k]) : m));
+    return s;
+  }
+  function uiObj(key) { return (D && D.ui && D.ui[key]) || (EN && EN.ui[key]) || {}; }
+  const sessName = (n) => uiObj('sessions')[n] || ('Session ' + n);
+  const letter = (i) => (uiObj('letters')[i] || 'ABCD'[i]);
+  // ids, sessions and answer indexes always come from en.json; text from the current language
+  function Q(id) {
+    const base = EN.quizById[id];
+    if (!base) return null;
+    const loc = (D && D.quizById && D.quizById[id]) || base;
+    const opts = (Array.isArray(loc.options) && loc.options.length === base.options.length) ? loc.options : base.options;
+    return { id, session: base.session, answer: base.answer, tag: loc.tag || base.tag, q: loc.q || base.q, options: opts, explain: loc.explain || base.explain, source: loc.source || base.source };
+  }
+  const nf = (n) => { try { return new Intl.NumberFormat(lang).format(n); } catch (e) { return String(n); } };
+  const pctTxt = (v) => (document.documentElement.lang === 'tr' ? '%' + nf(v) : nf(v) + '%');
+  const pct = (a, b) => (b ? Math.round((a / b) * 100) : 0);
+  function fmtTime(ms) {
+    const s = Math.max(0, Math.ceil(ms / 1000));
+    const m = Math.floor(s / 60), r = s % 60;
+    return String(m).padStart(2, '0') + ':' + String(r).padStart(2, '0');
+  }
+  function fmtDate(ts) {
+    try { return new Intl.DateTimeFormat(lang, { dateStyle: 'medium', timeStyle: 'short' }).format(new Date(ts)); }
+    catch (e) { return new Date(ts).toLocaleString(); }
+  }
+
+  /* ---------- DOM helper (all text goes through textContent) ---------- */
+  function el(tag, attrs, ...kids) {
+    const e = document.createElement(tag);
+    if (attrs) for (const [k, v] of Object.entries(attrs)) {
+      if (v == null || v === false) continue;
+      if (k === 'class') e.className = v;
+      else if (k === 'text') e.textContent = v;
+      else if (k.startsWith('on') && typeof v === 'function') e.addEventListener(k.slice(2), v);
+      else e.setAttribute(k, v === true ? '' : String(v));
+    }
+    for (const c of kids.flat(Infinity)) {
+      if (c == null || c === false) continue;
+      e.append(c instanceof Node ? c : document.createTextNode(String(c)));
+    }
+    return e;
+  }
+  const dot = (s, cls) => el('i', { class: cls || 'dot', style: 'background:' + SESS_COLOR[s], 'aria-hidden': 'true' });
+  function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+  function announce(msg) { live.textContent = ''; setTimeout(() => { live.textContent = msg; }, 50); }
+
+  /* ---------- dialog (no window.confirm) ---------- */
+  const dlg = document.getElementById('dlg');
+  let dlgResolve = null;
+  function ask(title, lines, yes, no) {
+    return new Promise((resolve) => {
+      document.getElementById('dlg-title').textContent = title;
+      const body = document.getElementById('dlg-body');
+      body.replaceChildren(...lines.filter(Boolean).map((l) => el('p', { text: l })));
+      document.getElementById('dlg-yes').textContent = yes;
+      document.getElementById('dlg-no').textContent = no || t('cancel');
+      dlgResolve = resolve;
+      if (typeof dlg.showModal === 'function') { try { dlg.showModal(); } catch (e) { dlg.setAttribute('open', ''); } }
+      else dlg.setAttribute('open', '');
+      document.getElementById('dlg-no').focus();
+    });
+  }
+  function closeDlg(val) {
+    if (typeof dlg.close === 'function' && dlg.open) dlg.close(); else dlg.removeAttribute('open');
+    const r = dlgResolve; dlgResolve = null; if (r) r(val);
+  }
+  document.getElementById('dlg-yes').addEventListener('click', () => closeDlg(true));
+  document.getElementById('dlg-no').addEventListener('click', () => closeDlg(false));
+  dlg.addEventListener('cancel', (e) => { e.preventDefault(); closeDlg(false); });
+  const dlgOpen = () => dlg.open || dlg.hasAttribute('open');
+
+  /* ---------- state ---------- */
+  function validIds(ids) { return Array.isArray(ids) && ids.length > 0 && ids.every((id) => EN.quizById[id]); }
+  function normalize(s) {
+    s = (s && typeof s === 'object') ? s : {};
+    const allS = [...new Set(EN.quiz.map((q) => q.session))].sort();
+    if (!s.setup || !Array.isArray(s.setup.sessions)) s.setup = { sessions: allS.slice(), count: 20 };
+    s.setup.sessions = s.setup.sessions.filter((x) => allS.includes(x));
+    if (typeof s.setup.count !== 'number') s.setup.count = 20;
+    if (s.exam && !validIds(s.exam.ids)) s.exam = null;
+    if (s.exam) { s.exam.answers = s.exam.answers || {}; s.exam.flags = s.exam.flags || {}; s.exam.cur = Math.min(Math.max(0, s.exam.cur | 0), s.exam.ids.length - 1); s.exam.warned = s.exam.warned || {}; }
+    if (s.practice && !validIds(s.practice.ids)) s.practice = null;
+    if (s.practice) { s.practice.answers = s.practice.answers || {}; s.practice.cur = Math.min(Math.max(0, s.practice.cur | 0), s.practice.ids.length - 1); }
+    if (s.result && !validIds(s.result.ids)) s.result = null;
+    const okView = { start: 1, exam: !!s.exam, practice: !!s.practice, results: !!s.result };
+    if (!okView[s.view]) s.view = 'start';
+    return s;
+  }
+
+  function pickExam() {
+    const total = EN.quiz.length;
+    const n = Math.min(TOOL.examSize || 25, total);
+    const by = {};
+    EN.quiz.forEach((q) => { (by[q.session] = by[q.session] || []).push(q.id); });
+    const quotas = Object.keys(by).map((s) => { const exact = by[s].length * n / total; return { s, f: Math.floor(exact), r: exact - Math.floor(exact) }; });
+    let left = n - quotas.reduce((a, q) => a + q.f, 0);
+    quotas.slice().sort((a, b) => b.r - a.r).forEach((q) => { if (left > 0) { q.f++; left--; } });
+    let ids = [];
+    quotas.forEach((q) => { ids = ids.concat(shuffle(by[q.s].slice()).slice(0, q.f)); });
+    return shuffle(ids);
+  }
+  function startExam() {
+    const now = Date.now();
+    state.exam = { ids: pickExam(), answers: {}, flags: {}, cur: 0, startedAt: now, endAt: now + (TOOL.examMinutes || 60) * 60000, warned: {} };
+    state.view = 'exam';
+    save(); render(true);
+  }
+  function tally(ids, answers) {
+    const per = {}; let score = 0;
+    ids.forEach((id) => {
+      const q = EN.quizById[id]; const s = q.session;
+      per[s] = per[s] || [0, 0]; per[s][1]++;
+      if (answers[id] === q.answer) { score++; per[s][0]++; }
+    });
+    return { per, score };
+  }
+  function submitExam(timedOut) {
+    const ex = state.exam; if (!ex) return;
+    stopTicker();
+    const { per, score } = tally(ex.ids, ex.answers);
+    const finishedAt = timedOut ? Math.min(Date.now(), ex.endAt) : Date.now();
+    state.result = { kind: 'exam', ids: ex.ids, answers: ex.answers, flags: ex.flags, score, total: ex.ids.length, per, timedOut: !!timedOut, startedAt: ex.startedAt, finishedAt, filter: 'all' };
+    const hist = getHist();
+    hist.unshift({ date: finishedAt, score, total: ex.ids.length, per, timedOut: !!timedOut, secs: Math.round((finishedAt - ex.startedAt) / 1000) });
+    lsSet(LS_HIST, hist.slice(0, 30));
+    state.exam = null; state.view = 'results';
+    save(); render(true);
+    if (timedOut) announce(t('timeUp'));
+  }
+  function startPractice(ids, retry) {
+    if (!ids.length) return;
+    state.practice = { ids, answers: {}, cur: 0, retry: !!retry };
+    state.view = 'practice';
+    save(); render(true);
+  }
+  function practiceFromSetup() {
+    const pool = EN.quiz.filter((q) => state.setup.sessions.includes(q.session)).map((q) => q.id);
+    const n = state.setup.count > 0 ? Math.min(state.setup.count, pool.length) : pool.length;
+    return shuffle(pool).slice(0, n);
+  }
+  function finishPractice() {
+    const p = state.practice; if (!p) return;
+    const ids = p.ids.filter((id) => p.answers[id] != null);
+    if (!ids.length) { state.practice = null; state.view = 'start'; save(); render(true); return; }
+    const { per, score } = tally(ids, p.answers);
+    state.result = { kind: 'practice', ids, answers: p.answers, flags: {}, score, total: ids.length, per, timedOut: false, finishedAt: Date.now(), filter: 'wrong' };
+    state.practice = null; state.view = 'results';
+    save(); render(true);
+  }
+
+  /* ---------- timer ---------- */
+  function stopTicker() { if (ticker) { clearInterval(ticker); ticker = null; } }
+  function startTicker() { stopTicker(); ticker = setInterval(tick, 1000); tick(); }
+  function tick() {
+    const ex = state.exam;
+    if (!ex || state.view !== 'exam') { stopTicker(); return; }
+    const rem = ex.endAt - Date.now();
+    if (rem <= 0) { if (dlgOpen()) closeDlg(false); submitExam(true); return; }
+    const tEl = document.getElementById('timer');
+    if (tEl) { tEl.textContent = fmtTime(rem); tEl.classList.toggle('low', rem <= 5 * 60000); }
+    if (rem <= 5 * 60000 && !ex.warned.w5) { ex.warned.w5 = true; save(); announce(t('warn5')); }
+    if (rem <= 60000 && !ex.warned.w1) { ex.warned.w1 = true; save(); announce(t('warn1')); }
+  }
+  function checkExpired() {
+    if (state.exam && state.exam.endAt <= Date.now()) { submitExam(true); return true; }
+    return false;
+  }
+
+  /* ---------- views ---------- */
+  function render(focusTop) {
+    stopTicker();
+    if (state.view === 'exam' && checkExpired()) return;
+    const v = state.view;
+    let node;
+    if (v === 'exam') node = viewExam();
+    else if (v === 'practice') node = viewPractice();
+    else if (v === 'results') node = viewResults();
+    else node = viewStart();
+    app.replaceChildren(node);
+    if (v === 'exam') startTicker();
+    if (focusTop) {
+      const h = app.querySelector('[data-focus]');
+      if (h) h.focus({ preventScroll: true });
+      if (booted) window.scrollTo({ top: app.getBoundingClientRect().top + window.scrollY - 8 });
+    }
+  }
+
+  function bankCounts() { const c = {}; EN.quiz.forEach((q) => { c[q.session] = (c[q.session] || 0) + 1; }); return c; }
+
+  function viewStart() {
+    const counts = bankCounts();
+    const sessions = Object.keys(counts).map(Number).sort();
+    const total = EN.quiz.length;
+    const root = el('div', { class: 'stack' });
+
+    if (state.exam) {
+      const ex = state.exam;
+      const answered = ex.ids.filter((id) => ex.answers[id] != null).length;
+      root.append(el('section', { class: 'resume', 'aria-labelledby': 'resume-h' },
+        el('div', null,
+          el('h3', { id: 'resume-h', text: t('resumeTitle') }),
+          el('p', { class: 'muted', text: t('resumeText', { answered: nf(answered), total: nf(ex.ids.length), time: fmtTime(ex.endAt - Date.now()) }) })),
+        el('div', { class: 'row' },
+          el('button', { type: 'button', class: 'btn primary', text: t('resume'), onclick: () => { state.view = 'exam'; save(); render(true); } }),
+          el('button', { type: 'button', class: 'btn ghost', text: t('discard'), onclick: async () => {
+            if (await ask(t('discardTitle'), [t('discardText')], t('yesDiscard'))) { state.exam = null; save(); render(); }
+          } }))));
+    }
+
+    root.append(el('h2', { text: t('startTitle'), tabindex: '-1', 'data-focus': '' }));
+
+    // exam card
+    const examCard = el('section', { class: 'panel mode', 'aria-labelledby': 'mode-exam' },
+      el('h2', { id: 'mode-exam', text: t('examTitle') }),
+      el('p', { class: 'desc', text: t('examDesc') }),
+      el('p', { class: 'muted measure', text: t('examFormat') }),
+      el('div', { class: 'row actions' },
+        el('button', { type: 'button', class: 'btn primary', text: t('examStart'), onclick: async () => {
+          if (state.exam && !(await ask(t('replaceTitle'), [t('replaceText')], t('yesNewExam')))) return;
+          startExam();
+        } })));
+
+    // practice card
+    const setup = state.setup;
+    const sessToggles = el('div', { class: 'toggles', role: 'group', 'aria-labelledby': 'lbl-sess' },
+      sessions.map((s) => el('button', {
+        type: 'button', class: 'toggle', 'aria-pressed': setup.sessions.includes(s) ? 'true' : 'false',
+        onclick: () => {
+          const i = setup.sessions.indexOf(s);
+          if (i >= 0) setup.sessions.splice(i, 1); else setup.sessions.push(s);
+          setup.sessions.sort(); save(); rerenderKeepFocus('sess-' + s);
+        }, 'data-k': 'sess-' + s
+      }, dot(s), t('sessionLabel', { n: s }) + ' · ' + nf(counts[s]))));
+    const pool = EN.quiz.filter((q) => setup.sessions.includes(q.session)).length;
+    const countOpts = (TOOL.practiceCounts || [10, 20]).concat([0]);
+    const countToggles = el('div', { class: 'toggles', role: 'group', 'aria-labelledby': 'lbl-count' },
+      countOpts.map((c) => el('button', {
+        type: 'button', class: 'toggle', 'aria-pressed': setup.count === c ? 'true' : 'false', 'data-k': 'count-' + c,
+        onclick: () => { setup.count = c; save(); rerenderKeepFocus('count-' + c); }
+      }, c === 0 ? t('practiceAll', { n: nf(pool) }) : nf(c))));
+    const noSess = setup.sessions.length === 0;
+    const practiceCard = el('section', { class: 'panel mode', 'aria-labelledby': 'mode-practice' },
+      el('h2', { id: 'mode-practice', text: t('practiceTitle') }),
+      el('p', { class: 'desc', text: t('practiceDesc') }),
+      el('span', { class: 'fieldlbl', id: 'lbl-sess', text: t('practiceSessions') }), sessToggles,
+      el('span', { class: 'fieldlbl', id: 'lbl-count', text: t('practiceCount') }), countToggles,
+      noSess ? el('p', { class: 'warnline', text: t('noSessionSelected') }) : null,
+      el('div', { class: 'row actions' },
+        el('button', { type: 'button', class: 'btn primary', text: t('practiceStart'), disabled: noSess, onclick: () => startPractice(practiceFromSetup(), false) })));
+
+    root.append(el('div', { class: 'modes' }, examCard, practiceCard));
+    root.append(el('p', { class: 'honesty measure', text: t('honesty') }));
+
+    // bank + history
+    const maxC = Math.max(...sessions.map((s) => counts[s]));
+    const bank = el('section', { class: 'panel', 'aria-labelledby': 'bank-h' },
+      el('h3', { id: 'bank-h', text: t('bankTitle') }),
+      el('p', { class: 'muted small', text: t('bankTotal', { n: nf(total) }) }),
+      el('ul', { class: 'banklist' }, sessions.map((s) => el('li', null,
+        el('span', null, el('strong', { text: t('sessionLabel', { n: s }) }), ' · ' + sessName(s)),
+        el('span', { class: 'muted', text: t('bankCount', { n: nf(counts[s]) }) }),
+        el('span', { class: 'minibar', 'aria-hidden': 'true' }, el('span', { style: 'width:' + Math.round(counts[s] / maxC * 100) + '%;background:' + SESS_COLOR[s] }))))));
+
+    const hist = getHist();
+    const passPct = TOOL.passPct || 60;
+    const histBox = el('section', { class: 'panel', 'aria-labelledby': 'hist-h' },
+      el('h3', { id: 'hist-h', text: t('historyTitle') }));
+    if (!hist.length) histBox.append(el('p', { class: 'muted', style: 'margin-top:10px', text: t('historyEmpty') }));
+    else {
+      const best = Math.max(...hist.map((h) => pct(h.score, h.total)));
+      histBox.append(el('p', { class: 'muted small', text: t('historyBest', { pct: nf(best) }) }));
+      histBox.append(el('ul', { class: 'hist' }, hist.slice(0, 10).map((h) => {
+        const p = pct(h.score, h.total); const ok = p >= passPct;
+        const perTxt = Object.keys(h.per || {}).sort().map((s) => t('sessionShort', { n: s }) + ' ' + h.per[s][0] + '/' + h.per[s][1]).join(' · ');
+        return el('li', null,
+          el('span', { class: 'sc', text: t('historyScore', { score: nf(h.score), total: nf(h.total), pct: nf(p) }) }),
+          el('span', { class: 'badge ' + (ok ? 'ok' : 'bad'), text: ok ? t('pass') : t('fail') }),
+          el('span', { class: 'muted small', text: fmtDate(h.date) + (h.timedOut ? ' · ' + t('historyTimeout') : '') }),
+          el('span', { class: 'muted small', style: 'flex-basis:100%', text: perTxt }));
+      })));
+      histBox.append(el('div', { class: 'row', style: 'margin-top:12px' },
+        el('button', { type: 'button', class: 'btn ghost', text: t('historyClear'), onclick: async () => {
+          if (await ask(t('historyClearTitle'), [t('historyClearText')], t('yesClear'))) { lsDel(LS_HIST); render(); }
+        } })));
+    }
+    root.append(el('div', { class: 'twocol' }, bank, histBox));
+    return root;
+  }
+
+  function rerenderKeepFocus(k) {
+    render();
+    const b = app.querySelector('[data-k="' + k + '"]');
+    if (b) b.focus({ preventScroll: true });
+  }
+
+  function optionList(q, chosen, opts) {
+    // opts: {onPick, reveal}
+    return el('ul', { class: 'opts', role: 'list' }, q.options.map((o, i) => {
+      let cls = 'opt';
+      if (opts.reveal) {
+        cls += ' locked';
+        if (i === q.answer) cls += ' is-right';
+        else if (i === chosen) cls += ' is-wrong';
+      }
+      return el('li', null, el('button', {
+        type: 'button', class: cls, 'data-opt': i,
+        'aria-pressed': (!opts.reveal && chosen === i) ? 'true' : (opts.reveal ? null : 'false'),
+        disabled: opts.reveal ? true : null,
+        onclick: opts.reveal ? null : () => opts.onPick(i)
+      }, el('span', { class: 'let', 'aria-hidden': 'true', text: letter(i) }), el('span', null, el('span', { class: 'sr', text: letter(i) + '. ' }), o)));
+    }));
+  }
+
+  // the topic chip can give the answer away, so it is shown only once the answer is revealed
+  function qMeta(q, n, total, showTopic) {
+    return el('div', { class: 'qmeta' },
+      el('span', { text: t('question', { n: nf(n), total: nf(total) }) }),
+      el('span', { class: 'chip' }, dot(q.session), t('sessionLabel', { n: q.session }) + ' · ' + sessName(q.session)),
+      showTopic ? el('span', { class: 'chip', text: t('topic') + ': ' + q.tag }) : null);
+  }
+
+  function viewExam() {
+    const ex = state.exam;
+    const id = ex.ids[ex.cur];
+    const q = Q(id);
+    const total = ex.ids.length;
+    const answered = ex.ids.filter((x) => ex.answers[x] != null).length;
+    const rem = ex.endAt - Date.now();
+
+    const bar = el('div', { class: 'bar' }, el('div', { class: 'barin' },
+      el('div', { class: 'timerwrap' },
+        el('span', { class: 'muted small', text: t('timeLeft') }),
+        el('span', { id: 'timer', class: 'timer' + (rem <= 5 * 60000 ? ' low' : ''), role: 'timer', 'aria-live': 'off', text: fmtTime(rem) })),
+      el('span', { id: 'ans-count', class: 'small', text: t('answeredCount', { n: nf(answered), total: nf(total) }) }),
+      el('span', { class: 'progress', 'aria-hidden': 'true' }, el('span', { id: 'ans-bar', style: 'width:' + pct(answered, total) + '%' })),
+      el('button', { type: 'button', class: 'btn primary', text: t('submit'), onclick: confirmSubmit })));
+
+    const pick = (i) => {
+      ex.answers[id] = i; save();
+      app.querySelectorAll('.opt').forEach((b) => b.setAttribute('aria-pressed', String(Number(b.dataset.opt) === i)));
+      updateExamCounts();
+    };
+    const flagged = !!ex.flags[id];
+    const card = el('section', { class: 'panel', 'aria-labelledby': 'qtext' },
+      qMeta(q, ex.cur + 1, total, false),
+      el('h2', { id: 'qtext', class: 'qtext', tabindex: '-1', 'data-focus': '', text: q.q }),
+      optionList(q, ex.answers[id], { onPick: pick, reveal: false }),
+      el('div', { class: 'qnav' },
+        el('button', { type: 'button', class: 'btn ghost', text: t('prev'), disabled: ex.cur === 0, onclick: () => go(ex.cur - 1) }),
+        el('div', { class: 'row' },
+          el('button', { type: 'button', class: 'btn ghost flagbtn', id: 'flagbtn', 'aria-pressed': String(flagged), text: flagged ? t('unflag') : t('flag'), onclick: toggleFlag }),
+          ex.cur < total - 1
+            ? el('button', { type: 'button', class: 'btn', text: t('next'), onclick: () => go(ex.cur + 1) })
+            : el('button', { type: 'button', class: 'btn primary', text: t('submit'), onclick: confirmSubmit }))));
+
+    const nav = el('div', { class: 'navgrid', role: 'list' }, ex.ids.map((x, i) => {
+      const cls = 'nav' + (ex.answers[x] != null ? ' ans' : '') + (ex.flags[x] ? ' flg' : '') + (i === ex.cur ? ' cur' : '');
+      const label = t('navItem', { n: i + 1 }) + (ex.answers[x] != null ? ', ' + t('legendAnswered') : ', ' + t('legendOpen')) + (ex.flags[x] ? ', ' + t('legendFlagged') : '');
+      return el('span', { role: 'listitem' }, el('button', { type: 'button', class: cls, 'data-nav': i, 'aria-label': label, 'aria-current': i === ex.cur ? 'step' : null, text: nf(i + 1), onclick: () => go(i), style: 'width:100%' }));
+    }));
+    const aside = el('aside', { class: 'panel aside', 'aria-labelledby': 'nav-h' },
+      el('h3', { id: 'nav-h', text: t('navigator') }),
+      nav,
+      el('div', { class: 'legend', 'aria-hidden': 'true' },
+        el('span', null, el('i', { class: 'ans' }), t('legendAnswered')),
+        el('span', null, el('i'), t('legendOpen')),
+        el('span', null, el('i', { class: 'flg' }), t('legendFlagged')),
+        el('span', null, el('i', { class: 'cur' }), t('legendCurrent'))),
+      el('p', { class: 'hint', text: t('keysHintExam') }),
+      el('div', { class: 'row', style: 'margin-top:14px' },
+        el('button', { type: 'button', class: 'btn ghost', text: t('leaveExam'), onclick: () => { state.view = 'start'; save(); render(true); } })));
+
+    return el('div', null, bar, el('div', { class: 'examgrid' }, card, aside));
+  }
+  function updateExamCounts() {
+    const ex = state.exam; if (!ex) return;
+    const total = ex.ids.length;
+    const answered = ex.ids.filter((x) => ex.answers[x] != null).length;
+    const c = document.getElementById('ans-count'); if (c) c.textContent = t('answeredCount', { n: nf(answered), total: nf(total) });
+    const b = document.getElementById('ans-bar'); if (b) b.style.width = pct(answered, total) + '%';
+    app.querySelectorAll('[data-nav]').forEach((btn) => {
+      const i = Number(btn.dataset.nav), x = ex.ids[i];
+      btn.classList.toggle('ans', ex.answers[x] != null);
+      btn.classList.toggle('flg', !!ex.flags[x]);
+      btn.setAttribute('aria-label', t('navItem', { n: i + 1 }) + (ex.answers[x] != null ? ', ' + t('legendAnswered') : ', ' + t('legendOpen')) + (ex.flags[x] ? ', ' + t('legendFlagged') : ''));
+    });
+  }
+  function go(i) {
+    const ex = state.exam; if (!ex) return;
+    if (i < 0 || i >= ex.ids.length) return;
+    ex.cur = i; save(); render(true);
+  }
+  function toggleFlag() {
+    const ex = state.exam; if (!ex) return;
+    const id = ex.ids[ex.cur];
+    if (ex.flags[id]) delete ex.flags[id]; else ex.flags[id] = true;
+    save();
+    const b = document.getElementById('flagbtn');
+    if (b) { b.setAttribute('aria-pressed', String(!!ex.flags[id])); b.textContent = ex.flags[id] ? t('unflag') : t('flag'); }
+    updateExamCounts();
+  }
+  async function confirmSubmit() {
+    const ex = state.exam; if (!ex) return;
+    const total = ex.ids.length;
+    const answered = ex.ids.filter((x) => ex.answers[x] != null).length;
+    const flagged = ex.ids.filter((x) => ex.flags[x]).length;
+    const lines = [t('confirmText', { answered: nf(answered), total: nf(total) })];
+    if (total - answered > 0) lines.push(t('confirmUnanswered', { n: nf(total - answered) }));
+    if (flagged > 0) lines.push(t('confirmFlagged', { n: nf(flagged) }));
+    const ok = await ask(t('confirmTitle'), lines, t('confirmYes'), t('confirmNo'));
+    if (ok && state.exam === ex) submitExam(false);
+  }
+
+  function viewPractice() {
+    const p = state.practice;
+    const id = p.ids[p.cur];
+    const q = Q(id);
+    const total = p.ids.length;
+    const chosen = p.answers[id];
+    const done = chosen != null;
+    const correctSoFar = p.ids.filter((x) => p.answers[x] != null && p.answers[x] === EN.quizById[x].answer).length;
+    const answered = p.ids.filter((x) => p.answers[x] != null).length;
+
+    const bar = el('div', { class: 'bar' }, el('div', { class: 'barin' },
+      el('span', { class: 'small', text: t('question', { n: nf(p.cur + 1), total: nf(total) }) }),
+      el('span', { class: 'small muted', text: t('practiceScore', { n: nf(correctSoFar) }) }),
+      el('span', { class: 'progress', 'aria-hidden': 'true' }, el('span', { style: 'width:' + pct(answered, total) + '%' })),
+      el('button', { type: 'button', class: 'btn ghost', text: t('endPractice'), onclick: async () => {
+        if (await ask(t('endPracticeTitle'), [t('endPracticeText')], t('yesEnd'))) finishPractice();
+      } })));
+
+    const pick = (i) => {
+      if (p.answers[id] != null) return;
+      p.answers[id] = i; save(); render(false);
+      const fb = document.getElementById('fb'); if (fb) fb.focus({ preventScroll: false });
+    };
+    const last = p.cur >= total - 1;
+    const card = el('section', { class: 'panel', 'aria-labelledby': 'qtext' },
+      qMeta(q, p.cur + 1, total, done),
+      el('h2', { id: 'qtext', class: 'qtext', tabindex: '-1', 'data-focus': '', text: q.q }),
+      optionList(q, chosen, { onPick: pick, reveal: done }));
+    if (done) {
+      const right = chosen === q.answer;
+      card.append(el('div', { class: 'feedback', id: 'fb', tabindex: '-1' },
+        el('p', { class: 'verdict' }, el('i', { style: 'background:' + (right ? 'var(--ok)' : 'var(--bad)'), 'aria-hidden': 'true' }), right ? t('correct') : t('wrong', { letter: letter(q.answer) })),
+        el('p', null, el('strong', { text: t('explanation') + ': ' }), q.explain),
+        el('p', { class: 'src', text: t('source') + ': ' + q.source })));
+    }
+    card.append(el('div', { class: 'qnav' },
+      el('p', { class: 'small muted', style: 'align-self:center', text: t('keysHintPractice') }),
+      el('button', { type: 'button', class: 'btn primary', id: 'nextbtn', disabled: !done, text: last ? t('finish') : t('next'), onclick: practiceNext })));
+    return el('div', null, bar, el('div', { style: 'margin-top:10px' }, card));
+  }
+  function practiceNext() {
+    const p = state.practice; if (!p) return;
+    if (p.answers[p.ids[p.cur]] == null) return;
+    if (p.cur >= p.ids.length - 1) { finishPractice(); return; }
+    p.cur++; save(); render(true);
+  }
+
+  function viewResults() {
+    const r = state.result;
+    const passPct = TOOL.passPct || 60;
+    const p = pct(r.score, r.total);
+    const passed = p >= passPct;
+    const isExam = r.kind === 'exam';
+    const root = el('div', { class: 'stack' });
+
+    const head = el('section', { class: 'panel', 'aria-labelledby': 'res-h' },
+      el('h2', { id: 'res-h', tabindex: '-1', 'data-focus': '', text: isExam ? t('resultTitle') : t('practiceResultTitle') }),
+      r.timedOut ? el('p', { class: 'warnline', text: t('timeUp') }) : null,
+      el('div', { class: 'scorebox', style: 'margin-top:16px' },
+        el('span', { class: 'bigscore', text: nf(r.score) + '/' + nf(r.total) }),
+        el('span', { class: 'bigpct', text: pctTxt(p) }),
+        isExam ? el('span', { class: 'badge verdictbadge ' + (passed ? 'ok' : 'bad'), text: passed ? t('passed') : t('failed') }) : null),
+      isExam ? el('p', { class: 'muted', style: 'margin-top:10px', text: t('passLine', { n: nf(Math.ceil(r.total * passPct / 100)), total: nf(r.total) }) }) : null);
+    root.append(head);
+
+    const wrongIds = r.ids.filter((id) => r.answers[id] !== EN.quizById[id].answer);
+    const actions = el('div', { class: 'row' },
+      el('button', { type: 'button', class: 'btn primary', text: t('retryWrong'), disabled: !wrongIds.length, onclick: () => startPractice(shuffle(wrongIds.slice()), true) }),
+      isExam
+        ? el('button', { type: 'button', class: 'btn', text: t('newExam'), onclick: startExam })
+        : el('button', { type: 'button', class: 'btn', text: t('newPractice'), onclick: () => { const ids = practiceFromSetup(); if (ids.length) startPractice(ids, false); else { state.view = 'start'; save(); render(true); } } }),
+      el('button', { type: 'button', class: 'btn ghost', text: t('backStart'), onclick: () => { state.view = 'start'; save(); render(true); } }));
+    if (!wrongIds.length) actions.append(el('span', { class: 'muted small', text: t('noneWrong') }));
+    root.append(actions);
+
+    const sess = Object.keys(r.per).map(Number).sort();
+    root.append(el('section', { class: 'panel', 'aria-labelledby': 'per-h' },
+      el('h3', { id: 'per-h', text: t('perSession') }),
+      el('ul', { class: 'bars' }, sess.map((s) => {
+        const [c, tot] = r.per[s]; const sp = pct(c, tot);
+        return el('li', null,
+          el('span', null, el('strong', { text: t('sessionLabel', { n: s }) }), ' · ' + sessName(s)),
+          el('span', { text: t('perSessionValue', { c: nf(c), t: nf(tot) }) + ' (' + pctTxt(sp) + ')' }),
+          el('span', { class: 'track', 'aria-hidden': 'true' },
+            el('span', { class: 'fill', style: 'width:' + sp + '%;background:' + SESS_COLOR[s] }),
+            el('span', { class: 'mark', style: 'left:' + passPct + '%' })));
+      })),
+      el('p', { class: 'marknote' }, el('i', { 'aria-hidden': 'true' }), t('passMarker'))));
+
+    // review
+    const filters = [['all', t('filterAll')], ['wrong', t('filterWrong')]];
+    if (isExam) filters.push(['flagged', t('filterFlagged')]);
+    const f = r.filter || 'all';
+    const shown = r.ids.map((id, i) => ({ id, i })).filter(({ id }) => {
+      if (f === 'wrong') return r.answers[id] !== EN.quizById[id].answer;
+      if (f === 'flagged') return !!(r.flags && r.flags[id]);
+      return true;
+    });
+    const review = el('section', { class: 'panel', 'aria-labelledby': 'rev-h' },
+      el('h3', { id: 'rev-h', text: t('review') }),
+      el('div', { class: 'filters', role: 'group', 'aria-labelledby': 'rev-h' }, filters.map(([k, label]) =>
+        el('button', { type: 'button', class: 'btn', 'aria-pressed': String(f === k), 'data-k': 'filter-' + k, text: label, onclick: () => { r.filter = k; save(); rerenderKeepFocus('filter-' + k); } }))));
+    if (!shown.length) review.append(el('p', { class: 'muted', style: 'margin-top:14px', text: t('reviewEmpty') }));
+    else review.append(el('ol', { class: 'rlist' }, shown.map(({ id, i }) => {
+      const q = Q(id); const a = r.answers[id]; const right = a === q.answer;
+      return el('li', { class: 'ritem' },
+        el('div', { class: 'qmeta' },
+          el('span', { text: t('question', { n: nf(i + 1), total: nf(r.ids.length) }) }),
+          el('span', { class: 'chip' }, dot(q.session), t('sessionLabel', { n: q.session })),
+          el('span', { class: 'chip' }, el('i', { class: 'dot', style: 'background:' + (right ? 'var(--ok)' : 'var(--bad)'), 'aria-hidden': 'true' }), right ? t('correct') : t('filterWrong')),
+          (r.flags && r.flags[id]) ? el('span', { class: 'chip', text: t('legendFlagged') }) : null),
+        el('p', { class: 'qtext', text: q.q }),
+        el('dl', null,
+          el('dt', { text: t('yourAnswer') }),
+          el('dd', null, a == null ? el('em', { text: t('noAnswer') }) : [el('span', { class: 'mk', style: 'background:' + (right ? 'var(--ok)' : 'var(--bad)'), 'aria-hidden': 'true' }), letter(a) + '. ' + q.options[a]]),
+          right ? null : el('dt', { text: t('correctAnswer') }),
+          right ? null : el('dd', null, el('span', { class: 'mk', style: 'background:var(--ok)', 'aria-hidden': 'true' }), letter(q.answer) + '. ' + q.options[q.answer]),
+          el('dt', { text: t('explanation') }), el('dd', { text: q.explain }),
+          el('dt', { text: t('source') }), el('dd', { class: 'src', text: q.source })));
+    })));
+    root.append(review);
+    return root;
+  }
+
+  /* ---------- keyboard ---------- */
+  document.addEventListener('keydown', (e) => {
+    if (dlgOpen() || e.ctrlKey || e.metaKey || e.altKey) return;
+    const tg = e.target;
+    if (tg && (tg.tagName === 'INPUT' || tg.tagName === 'TEXTAREA' || tg.tagName === 'SELECT' || tg.isContentEditable)) return;
+    const k = e.key.toLowerCase();
+    if (state && state.view === 'exam' && state.exam) {
+      const idx = 'abcd'.indexOf(k);
+      if (idx >= 0 && k.length === 1) { const b = app.querySelector('.opt[data-opt="' + idx + '"]'); if (b) { e.preventDefault(); b.click(); } }
+      else if (k === 'n') { e.preventDefault(); go(state.exam.cur + 1); }
+      else if (k === 'p') { e.preventDefault(); go(state.exam.cur - 1); }
+      else if (k === 'f') { e.preventDefault(); toggleFlag(); }
+    } else if (state && state.view === 'practice' && state.practice) {
+      const idx = 'abcd'.indexOf(k);
+      if (idx >= 0 && k.length === 1) { const b = app.querySelector('.opt[data-opt="' + idx + '"]:not([disabled])'); if (b) { e.preventDefault(); b.click(); } }
+      else if (k === 'n') { e.preventDefault(); practiceNext(); }
+    }
+  });
+  document.addEventListener('visibilitychange', () => { if (!document.hidden && state && state.view === 'exam') tick(); });
+
+  /* ---------- chrome + language ---------- */
+  function applyChrome() {
+    document.documentElement.lang = lang;
+    document.getElementById('title').textContent = (D.meta && D.meta.title) || EN.meta.title;
+    document.getElementById('subtitle').textContent = (D.meta && D.meta.subtitle) || EN.meta.subtitle;
+    document.getElementById('pages-label').textContent = t('otherPages');
+    document.getElementById('langs').setAttribute('aria-label', t('langLabel'));
+    document.getElementById('pages').setAttribute('aria-label', t('otherPages'));
+    const pages = uiObj('pages');
+    document.querySelectorAll('#pages a[data-page]').forEach((a) => { a.querySelector('span').textContent = pages[a.dataset.page] || a.dataset.page; });
+    document.getElementById('foot-sources').textContent = t('footerSources');
+    document.getElementById('foot-note').textContent = t('footerNote');
+    renderLangButtons();
+  }
+  function renderLangButtons() {
+    const nav = document.getElementById('langs');
+    nav.replaceChildren(...LANGS.filter((c) => langOk[c] !== false).map((c) => el('button', {
+      type: 'button', lang: c, 'aria-pressed': String(c === lang), text: LANG_LABEL[c],
+      onclick: () => switchLang(c)
+    })));
+  }
+  async function switchLang(c) {
+    if (c === lang) return;
+    let d = dicts[c];
+    if (!d) { d = await fetchLang(c); if (!d) { langOk[c] = false; renderLangButtons(); return; } dicts[c] = d; langOk[c] = true; }
+    lang = c; D = d;
+    try { localStorage.setItem(LS_LANG, c); } catch (e) {}
+    applyChrome();
+    render(false);
+    const b = document.querySelector('#langs button[aria-pressed="true"]'); if (b) b.focus();
+  }
+  async function probeLangs() {
+    for (const c of LANGS) {
+      if (c === 'en' || dicts[c]) { langOk[c] = true; continue; }
+      const d = await fetchLang(c);
+      if (d) { dicts[c] = d; langOk[c] = true; } else langOk[c] = false;
+    }
+    renderLangButtons();
+  }
+
+  /* ---------- boot ---------- */
+  async function boot(initial) {
+    EN = await fetchLang('en');
+    if (!EN) { app.replaceChildren(el('p', { class: 'loading', text: 'The page texts could not be loaded (i18n/en.json).' })); return; }
+    dicts.en = EN; TOOL = EN.tool || {};
+    lang = langPref(); D = EN;
+    if (lang !== 'en') {
+      const d = await fetchLang(lang);
+      if (d) { dicts[lang] = d; D = d; langOk[lang] = true; } else { langOk[lang] = false; lang = 'en'; }
+    }
+    state = normalize(initial && initial.view ? initial : lsGet(LS_STATE));
+    save();
+    applyChrome();
+    render(false);
+    booted = true;
+    probeLangs();
+  }
+  function start(data) { boot(data && typeof data === 'object' ? data : {}); }
+
+  if (window.claude && window.claude.hot && typeof window.claude.hot.snapshot === 'function') {
+    window.claude.hot.snapshot(() => state);
+  }
+  window.claude?.hot?.ready ? window.claude.hot.ready(start) : start(window.claude?.hot?.data ?? {});
+}
+</script>
+</body>
+</html>

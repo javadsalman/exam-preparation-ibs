@@ -1,0 +1,1087 @@
+{
+ "meta": {
+  "lang": "pl",
+  "title": "IBS 1 Globalizacja i dystans",
+  "subtitle": "Zajęcia 1 z International Business Strategy: dlaczego firmy wychodzą za granicę, ile je to kosztuje i jak mierzyć dystans modelem CAGE.",
+  "search": "Strona do nauki do zajęć 1 (Session 1) kursu International Business Strategy w Akademii Leona Koźmińskiego: globalizacja, korzyści i obciążenia (liabilities) internacjonalizacji oraz model dystansu CAGE. Zawiera klikalną mapę myśli, kluczowe cytaty ze slajdów, kalkulator dystansu CAGE oparty na ważonym szablonie prowadzącego, ćwiczenie z dopasowywania branż, fiszki i quiz treningowy."
+ },
+ "ui": {
+  "loading": "Wczytywanie…",
+  "langLabel": "Język",
+  "pagesLabel": "Inne strony do nauki",
+  "pages": {
+   "02-internationalization": "2 Proces internacjonalizacji",
+   "03-entry-modes": "3 Formy wejścia",
+   "04-outsourcing-ethics": "4 Offshoring i etyka",
+   "05-integration-responsiveness": "5 Integracja a dostosowanie lokalne",
+   "06-final-test": "Trening przed testem końcowym"
+  },
+  "mapTitle": "Mapa myśli zajęć 1",
+  "mapHint": "Wybierz węzeł, aby przeczytać, co oznacza i skąd pochodzi. Na małym ekranie przewijaj mapę w bok.",
+  "mapPanelEmpty": "Wybierz węzeł na mapie, aby zobaczyć tutaj jego wyjaśnienie.",
+  "sourceLabel": "Źródło",
+  "quotesTitle": "Ze slajdów",
+  "quotesHint": "Krótkie fragmenty slajdów prowadzącego. Sformułowania są prowadzącego; notatka pod każdym fragmentem jest nasza.",
+  "testBoxTitle": "O teście końcowym",
+  "testBoxText": "Aktualny format, według ogłoszenia prowadzącego w kursie z 11 grudnia 2026: 25 pytań wielokrotnego wyboru w 60 minut, 19 grudnia. Slajdy z zajęć 1 (s. 2) podają jeszcze starszą liczbę, 20 pytań × 2,5 punktu; mówią też, że test jest wart 50 punktów, czyli 50% oceny. Przykładowe pytanie na s. 3 jest jednokrotnego wyboru: treść i cztery odpowiedzi A–D, w formie „Which of the following is less likely to…” (Który z poniższych najmniej prawdopodobnie…). Jeśli prowadzący ogłoszą coś nowszego, kieruj się tym.",
+  "testBoxSource": "Course announcement, 11.12.2026; Session 1 slides, p. 2–3",
+  "toolTitle": "Kalkulator dystansu CAGE",
+  "toolIntro": "Oceń, jak daleko rynek docelowy jest od rynku macierzystego, na ważonym szablonie CAGE prowadzącego. Każdy element dostaje od 1 (bardzo blisko) do 5 (bardzo daleko). Każdy wymiar jest wart 25 punktów, razem 100. Niższy wynik oznacza mniejszy dystans.",
+  "matchTitle": "Który dystans szkodzi której branży?",
+  "matchIntro": "Ghemawat (2001) wymienia branże najbardziej wrażliwe na każdy rodzaj dystansu. Wybierz branżę, a potem wymiar, do którego należy. Możesz też przeciągnąć kartę na wymiar.",
+  "cardsTitle": "Fiszki",
+  "cardsHint": "Wybierz kartę lub naciśnij spację, aby ją odwrócić. Oznacz każdą kartę i przejdź dalej.",
+  "cardFront": "Pytanie",
+  "cardBack": "Odpowiedź",
+  "flip": "Odwróć",
+  "prev": "Wstecz",
+  "next": "Dalej",
+  "knew": "Umiem",
+  "again": "Jeszcze raz",
+  "shuffle": "Przetasuj",
+  "resetMarks": "Wyczyść oznaczenia",
+  "filterAll": "Wszystkie tematy",
+  "filterLabel": "Temat",
+  "cardCount": "Karta {n} z {total}",
+  "cardProgress": "umiem: {known}, do powtórki: {again}",
+  "noCards": "Brak kart w tym temacie.",
+  "quizTitle": "Mini quiz",
+  "quizNote": "Pytania treningowe ułożone na podstawie slajdów z zajęć 1. Prawdziwe pytania testowe nie są znane.",
+  "questionOf": "Pytanie {n} z {total}",
+  "check": "Sprawdź",
+  "nextQuestion": "Następne pytanie",
+  "seeScore": "Zobacz wynik",
+  "correct": "Dobrze.",
+  "wrong": "Niezupełnie. Prawidłowa odpowiedź to {letter}.",
+  "score": "Poprawne odpowiedzi: {score} z {total}.",
+  "retryWrong": "Powtórz błędne",
+  "restart": "Zacznij od nowa",
+  "allRight": "Wszystko dobrze. Brawo.",
+  "tags": {
+   "benefits": "Korzyści",
+   "liabilities": "Obciążenia (liabilities)",
+   "cage": "Model CAGE",
+   "template": "Szablon punktacji",
+   "tripod": "Strategy tripod",
+   "globalization": "Globalizacja",
+   "strategy": "Strategia IB",
+   "shakedown": "The Shakedown"
+  },
+  "footerSources": "Źródła: International Business Strategy, slajdy z zajęć 1 „Globalisation & Strategy” (P. Wójcik, Akademia Leona Koźmińskiego, semestr zimowy 2026/27); lista lektur i zadań na ćwiczenia 2026/27; Morschett, D., Schramm-Klein, H. & Zentes, J. (2015) Strategic International Management, 3rd ed., Springer Gabler, rozdziały 4 i 6; Ghemawat, P. (2001) Distance Still Matters, Harvard Business Review, w ujęciu ze slajdów.",
+  "footerNote": "Nieoficjalna pomoc do nauki przygotowana na podstawie slajdów z kursu. Nie jest zatwierdzona przez prowadzących ani uczelnię.",
+  "reset": "Resetuj"
+ },
+ "mindmap": [
+  {
+   "id": "root",
+   "parent": "",
+   "label": "Globalizacja i strategia",
+   "detail": "Zajęcia 1 pytają, czy wyjście za granicę się opłaca, ile kosztuje (liabilities, obciążenia), jak mierzyć dystans między rynkami (CAGE), co decyduje o wynikach za granicą (strategy tripod, trójnóg strategii) i jak zmienia się sama globalizacja.",
+   "source": "Session 1 slides"
+  },
+  {
+   "id": "benefits",
+   "parent": "root",
+   "label": "Czy internacjonalizacja się opłaca?",
+   "detail": "Firmy zwykle wychodzą za granicę, bo na tym zyskują: osiągają wyższe przychody. Klasyczne założenie: firmy z unikalnymi aktywami lub zasobami rozkładają koszty stałe na więcej rynków, co poprawia rentowność (ROA). Ale większa działalność za granicą podnosi też koszty, więc związek między stopniem internacjonalizacji (degree of internationalization, DOI) a wynikami nie jest linią prostą.",
+   "source": "Session 1 slides, p. 11, 13"
+  },
+  {
+   "id": "scurve",
+   "parent": "benefits",
+   "label": "DOI a wyniki: krzywa S",
+   "detail": "Lu i Beamish (2004) zbadali 1059 japońskich korporacji wielonarodowych (1986–1997). DOI mierzono liczbą filii zagranicznych i liczbą krajów, w których działały. Ich hipoteza krzywej S (S-curve): wyniki najpierw spadają (koszty uczenia się i obcości), potem rosną (korzyści skali i zakresu), a potem znów spadają, gdy koszty koordynacji przewyższają zyski. Koszty na wykresie to liability of foreignness (koszty obcości), liability of newness (koszty nowości) i koszty koordynacji. Intensywność B+R i wydatki na reklamę moderują ten związek. Wyniki mierzono wskaźnikami ROA i Q Tobina (Tobin's Q: wartość rynkowa ÷ koszt odtworzenia aktywów).",
+   "source": "Session 1 slides, p. 13–16"
+  },
+  {
+   "id": "poland",
+   "parent": "benefits",
+   "label": "Polska: kto wychodzi za granicę",
+   "detail": "Około 250–300 tys. polskich firm działa międzynarodowo: 12,5% z ok. 2 mln aktywnych przedsiębiorstw (2016). Spośród tych firm międzynarodowych 12,5% dokonało bezpośrednich inwestycji zagranicznych. Slajd dzieli firmy na krajowe (87%), eksporterów (5%) i importerów (8%). Źródło na slajdzie: Cieślik (2019).",
+   "source": "Session 1 slides, p. 12"
+  },
+  {
+   "id": "liabilities",
+   "parent": "root",
+   "label": "Obciążenia wyjścia za granicę",
+   "detail": "Trudności ekspansji zagranicznej wynikają z co najmniej trzech rodzajów obciążeń (liabilities): liability of foreignness, liability of outsidership i liability of origin. W strategy tripod to otoczenie tworzy te dodatkowe koszty.",
+   "source": "Session 1 slides, p. 17, 19, 32"
+  },
+  {
+   "id": "lof",
+   "parent": "liabilities",
+   "label": "Liability of foreignness",
+   "detail": "Liability of foreignness (koszty/obciążenie obcości) wynika z różnic w instytucjach (prawnych, behawioralnych), np. z psychic distance (dystansu psychicznego) (Zaheer, 1995). Cztery źródła kosztów: odległość geograficzna (transport, koordynacja między strefami czasowymi); brak znajomości lokalnego otoczenia i zakorzenienia w nim; warunki w kraju goszczącym (brak legitymizacji firm zagranicznych, nacjonalizm gospodarczy); warunki w kraju macierzystym (ograniczenia działalności za granicą). Podręcznik opisuje je jako niekorzyść konkurencyjną wobec firm lokalnych wynikającą z mniejszej znajomości rynku.",
+   "source": "Session 1 slides, p. 17–18; Morschett et al. 2015, ch. 4 and 6"
+  },
+  {
+   "id": "lout",
+   "parent": "liabilities",
+   "label": "Liability of outsidership",
+   "detail": "Liability of outsidership (koszty bycia outsiderem): firma jest „poza siecią firm” na rynku zagranicznym, brakuje jej relacji z lokalnymi dostawcami, klientami i partnerami. Termin pochodzi ze zrewidowanego Uppsala model (modelu uppsalskiego) (Johanson i Vahlne, 2009), omawianego na zajęciach 2.",
+   "source": "Session 1 slides, p. 19"
+  },
+  {
+   "id": "lorig",
+   "parent": "liabilities",
+   "label": "Liability of origin",
+   "detail": "Liability of origin (koszty pochodzenia) wynika z negatywnych skojarzeń z krajem pochodzenia firmy lub marki, np. ze stereotypów na temat produktów z danego kraju.",
+   "source": "Session 1 slides, p. 19"
+  },
+  {
+   "id": "cage",
+   "parent": "root",
+   "label": "Dystans: model CAGE",
+   "detail": "Ghemawat (2001), „Distance Still Matters”: dystans między rynkiem macierzystym a zagranicznym ma cztery wymiary: Cultural, Administrative, Geographic i Economic (kulturowy, administracyjny, geograficzny, ekonomiczny). Dystans tworzy bariery i obciążenia oraz kształtuje podstawowe wybory: lokalizację (gdzie?), formę wejścia (jak?) i adaptację.",
+   "source": "Session 1 slides, p. 20–21"
+  },
+  {
+   "id": "c",
+   "parent": "cage",
+   "label": "Dystans kulturowy",
+   "detail": "Atrybuty: różne języki, różne grupy etniczne i brak łączących je sieci etnicznych, różne religie, różne normy społeczne. Najbardziej dotknięte: produkty o dużej zawartości językowej (TV), produkty związane z tożsamością kulturową lub narodową (żywność), cechy produktu różniące się rozmiarem (samochody), standardami (urządzenia elektryczne) lub opakowaniem oraz produkty o skojarzeniach jakościowych związanych z krajem (wina).",
+   "source": "Session 1 slides, p. 21"
+  },
+  {
+   "id": "a",
+   "parent": "cage",
+   "label": "Dystans administracyjny",
+   "detail": "Atrybuty: brak więzi kolonialnych, brak wspólnego związku walutowego lub politycznego, wrogość polityczna, polityka rządu, słabość instytucji. Najbardziej dotknięte: branże z dużym zaangażowaniem państwa, takie jak dobra podstawowe (energia elektryczna), „uprawnienia” (leki), duzi pracodawcy (rolnictwo), duzi dostawcy dla państwa (transport zbiorowy), narodowi czempioni (przemysł lotniczo-kosmiczny), bezpieczeństwo narodowe (telekomunikacja), zasoby naturalne (ropa, górnictwo) oraz wysokie koszty utopione (infrastruktura).",
+   "source": "Session 1 slides, p. 21"
+  },
+  {
+   "id": "g",
+   "parent": "cage",
+   "label": "Dystans geograficzny",
+   "detail": "Atrybuty: fizyczne oddalenie, brak wspólnej granicy, brak dostępu do morza lub rzeki, wielkość kraju, słabe połączenia transportowe lub komunikacyjne, różnice klimatu. Najbardziej dotknięte: produkty o niskiej wartości w stosunku do masy lub objętości (cement), produkty kruche lub łatwo psujące się (szkło, owoce), branże, w których liczą się komunikacja i łączność (usługi finansowe), oraz branże wymagające lokalnego nadzoru i wsparcia operacyjnego (wiele usług).",
+   "source": "Session 1 slides, p. 21"
+  },
+  {
+   "id": "e",
+   "parent": "cage",
+   "label": "Dystans ekonomiczny",
+   "detail": "Atrybuty: różnice w dochodach konsumentów; różnice w kosztach i jakości zasobów naturalnych, finansowych i ludzkich, infrastruktury, dóbr pośrednich oraz informacji lub wiedzy. Najbardziej dotknięte: popyt zależny od dochodu (samochody), korzyści skali lub standaryzacji (telefony komórkowe), różnice w kosztach pracy i czynników produkcji (odzież), odmienne systemy dystrybucji lub biznesowe (ubezpieczenia) oraz firmy potrzebujące elastyczności i zwinności (AGD).",
+   "source": "Session 1 slides, p. 21"
+  },
+  {
+   "id": "template",
+   "parent": "cage",
+   "label": "Ważona punktacja CAGE",
+   "detail": "Szablon prowadzącego: każdy wymiar waży 25%, każdy element ocenia się w skali 1–5. Kulturowy: język 10%, religia 5%, inne różnice kulturowe 10%. Administracyjny: systemy polityczne 5%, polityka handlowa 5%, jakość instytucji (CPI) 5%, łatwość prowadzenia biznesu 10%. Geograficzny: odległość fizyczna 10%, strefy czasowe 5%, dostępność 5%, wielkość kraju 5%. Ekonomiczny: PKB per capita 5%, zużycie energii 5%, zatrudnienie poza rolnictwem 5%, penetracja internetu/telefonii komórkowej 10%. Dane: indeks Dowa (język, religia, system polityczny, CPI), wymiary Hofstedego, World Bank Doing Business.",
+   "source": "Session 1 slides, p. 22–26"
+  },
+  {
+   "id": "chipotle",
+   "parent": "cage",
+   "label": "Ćwiczenie Chipotle",
+   "detail": "Ćwiczenie na zajęciach: określ dystans CAGE dla amerykańskiej sieci restauracji Chipotle. Wynik na slajdzie: Kanada 24/100 (C 8, A 8, G 4, E 4) i Hiszpania 54/100 (C 8, A 14, G 16, E 16). W tej punktacji oba kraje są kulturowo równie bliskie, ale Hiszpania jest znacznie dalej w pozostałych trzech wymiarach. Slajd pokazuje tylko te sumy, bez punktacji poszczególnych elementów.",
+   "source": "Session 1 slides, p. 28–29"
+  },
+  {
+   "id": "tripod",
+   "parent": "root",
+   "label": "Strategy tripod",
+   "detail": "Strategy tripod (trójnóg strategii): determinanty wyników na rynkach międzynarodowych (Peng i in., 2008): perspektywa branżowa, zasobowa i instytucjonalna. Otoczenie tworzy dodatkowe koszty (liabilities), które firma musi pokonać.",
+   "source": "Session 1 slides, p. 30–34"
+  },
+  {
+   "id": "industry",
+   "parent": "tripod",
+   "label": "Industry-based view",
+   "detail": "Industry-based view (perspektywa branżowa): wyniki zależą od warunków konkurencji w branży. Typowe narzędzie to pięć sił Portera: rywalizacja, groźba wejścia nowych konkurentów, substytuty oraz siła przetargowa dostawców i nabywców. Slajd nazywa tę „nogę”; wyjaśnienie to standardowa wiedza podręcznikowa.",
+   "source": "Session 1 slides, p. 31"
+  },
+  {
+   "id": "rbv",
+   "parent": "tripod",
+   "label": "Resource-based view",
+   "detail": "Resource-based view (podejście zasobowe): „Firm performance is determined by resources and capabilities” (wyniki firmy zależą od zasobów i zdolności). Specyficzne dla firmy zasoby, które są wartościowe, rzadkie i trudne do naśladowania, dają przewagę konkurencyjną, którą można przenieść za granicę.",
+   "source": "Session 1 slides, p. 31"
+  },
+  {
+   "id": "inst",
+   "parent": "tripod",
+   "label": "Institution-based view",
+   "detail": "Institution-based view (perspektywa instytucjonalna): formalne i nieformalne instytucje to „reguły gry”. Wyniki firmy zależą częściowo od otoczenia instytucjonalnego (makrootoczenia). Formalne: prawo, regulacje. Nieformalne: normy, wartości, kultura.",
+   "source": "Session 1 slides, p. 31"
+  },
+  {
+   "id": "glob",
+   "parent": "root",
+   "label": "Globalizacja",
+   "detail": "Dwie strony: globalizacja rynków i globalizacja produkcji. Napędzana spadkiem barier i zmianą technologiczną. Postrzegana na trzy sposoby: jako długa ewolucja historyczna, jako nowa siła od drugiej połowy XX wieku albo jako wahadło.",
+   "source": "Session 1 slides, p. 45–48"
+  },
+  {
+   "id": "marketsprod",
+   "parent": "glob",
+   "label": "Rynki i produkcja",
+   "detail": "Rynki: odrębne rynki krajowe łączą się w rynek globalny, gdy spadają bariery handlowe, gusty konsumentów się upodabniają, a firmy sprzedają te same podstawowe produkty na całym świecie. Produkcja: firmy pozyskują dobra i usługi na całym świecie, aby wykorzystać różnice między krajami w kosztach i jakości ziemi, pracy i kapitału, co obniża koszty i poprawia jakość lub funkcjonalność.",
+   "source": "Session 1 slides, p. 46–47"
+  },
+  {
+   "id": "drivers",
+   "parent": "glob",
+   "label": "Siły napędowe globalizacji",
+   "detail": "1) Spadek barier dla swobodnego przepływu towarów, usług i kapitału: od 1950 r. średnie cła na wyroby przemysłowe spadły do ok. 4%, a kraje otworzyły się na FDI (bezpośrednie inwestycje zagraniczne). 2) Zmiana technologiczna: ICT i transport.",
+   "source": "Session 1 slides, p. 49–54"
+  },
+  {
+   "id": "views",
+   "parent": "glob",
+   "label": "Trzy ujęcia: wahadło",
+   "detail": "Globalizacja jako 1) długookresowa ewolucja historyczna (Jedwabny Szlak, III w. p.n.e.–VI w. n.e.; Szlak Bursztynowy), 2) nowa siła drugiej połowy XX wieku, 3) wahadło: integracja napędzana niższymi kosztami i barierami handlowymi nie może postępować w jednym kierunku z powodu reakcji sprzeciwu (backlash); odpowiedzią są sceptycyzm, protekcjonizm i deglobalizacja.",
+   "source": "Session 1 slides, p. 48, 69–70"
+  },
+  {
+   "id": "worldeco",
+   "parent": "glob",
+   "label": "Zmieniająca się gospodarka światowa",
+   "detail": "Cztery trendy: światowa produkcja i handel, FDI, charakter MNE, ład światowy. Udział USA w światowej produkcji spadł z 40,3% (1963) do 26,2% (2024); Chiny osiągnęły 20% (2024). FDI (kontrolne, co najmniej 10% udziałów) różnią się od inwestycji portfelowych (bez kontroli). 500 największych MNE miało sprzedaż powyżej 31 bln USD, ok. 40% światowej produkcji (2014).",
+   "source": "Session 1 slides, p. 56–61"
+  },
+  {
+   "id": "backlash",
+   "parent": "glob",
+   "label": "Backlash i reakcje MNE",
+   "detail": "Skutki uboczne: nowi konkurenci, globalna konkurencja, bańki i kryzysy, nierówności, szkody dla środowiska, przez co globalizacja zaczyna wyglądać jak gra o sumie ujemnej. Środki protekcjonistyczne przeważają nad liberalizującymi (Evenett 2019; Global Trade Alert); wojna handlowa USA–Chiny. Reakcje MNE (Cuervo-Cazurra i in. 2020): bardziej elastyczne globalne łańcuchy wartości, przebudowana lokalizacja, lobbing, „unarodowiona” kadra, ochrona wiedzy.",
+   "source": "Session 1 slides, p. 68–83"
+  },
+  {
+   "id": "debate",
+   "parent": "glob",
+   "label": "Debata o globalizacji",
+   "detail": "Dawny pogląd: globalizacja ma pozytywny efekt netto, a jej negatywne skutki można zneutralizować edukacją, nowymi technologiami i transferami socjalnymi. Cztery debaty. Miejsca pracy i dochody: zwolennicy mówią, że kraje specjalizują się w tym, co robią najefektywniej, i wszyscy zyskują; krytycy – że spadek barier handlowych niszczy miejsca pracy w przemyśle w krajach rozwiniętych. Praca i środowisko: krytycy mówią, że firmy przenoszą produkcję do krajów, gdzie regulacje nie istnieją lub nie są egzekwowane; zwolennicy – że bogatsze kraje przyjmują ostrzejsze standardy. Suwerenność narodowa: krytycy mówią, że niewybierani urzędnicy (WTO, UE, ONZ) narzucają politykę wybranym rządom; zwolennicy – że te organy mają tylko taką władzę, jaką przyznają im państwa. Biedni świata: krytycy wskazują na przepaść między bogatymi a biednymi narodami; zwolennicy wzywają do obniżenia barier dla handlu i inwestycji, polityki wolnorynkowej i umorzenia długów.",
+   "source": "Session 1 slides, p. 62, 71–72"
+  },
+  {
+   "id": "ibs",
+   "parent": "root",
+   "label": "Czym zajmuje się strategia IB",
+   "detail": "Dwa główne obszary: strategia internacjonalizacji (ekspansji zagranicznej) i strategia korporacji wielonarodowych.",
+   "source": "Session 1 slides, p. 35"
+  },
+  {
+   "id": "intl",
+   "parent": "ibs",
+   "label": "Strategia internacjonalizacji",
+   "detail": "Jak? (która forma wejścia jest najodpowiedniejsza), Gdzie? (lokalizacja działalności), Kiedy? (tempo i moment), Co? (oferta, poziom adaptacji).",
+   "source": "Session 1 slides, p. 35"
+  },
+  {
+   "id": "mnc",
+   "parent": "ibs",
+   "label": "Strategia korporacji wielonarodowej",
+   "detail": "Stopień standaryzacji a lokalizacji (dostosowania); stopień koordynacji i kontroli nad decyzjami (autonomia a centralizacja); struktura organizacyjna.",
+   "source": "Session 1 slides, p. 35"
+  },
+  {
+   "id": "shakedown",
+   "parent": "root",
+   "label": "Case: The Shakedown",
+   "detail": "Case na ćwiczenia: Bodrock (2005), The Shakedown (case z Harvardu, jego tekstu tu nie ma). Firma to Customer Strategy Solutions; pytania dotyczą szans, ryzyk i barier wynikających z globalizacji, tego, co można było zrobić inaczej, jak Zhuk powinien podejść do ekspansji zagranicznej i czy zapłacić urzędnikom skarbowym. Powiązane badania (Verbeke i in. 2018): firmy płacące łapówki tracą, bo zaczynają postrzegać otoczenie jako wrogie, a ich koszty operacyjne rosną.",
+   "source": "Session 1 slides, p. 36–39; tutorial readings list"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "q1",
+   "text": "The classic assumption is that companies with unique assets/resources are able to spread fixed costs to more markets by internationalizing their activities, thus improving profitability (ROA).",
+   "source": "Session 1 slides, p. 11",
+   "note": "Główny argument, dlaczego wyjście za granicę się opłaca."
+  },
+  {
+   "id": "q2",
+   "text": "But... greater activity increases costs (liabilities) through emerging difficulties and management complexity (alienation, coordination, psychic and geographical distance - some industries, institutions, etc.).",
+   "source": "Session 1 slides, p. 13",
+   "note": "Kontrargument: wraz z internacjonalizacją rosną też koszty."
+  },
+  {
+   "id": "q3",
+   "text": "Liability of foreignness: stems from differences in institutions (legal, behavioral) (e.g., psychic distance) (Zaheer, 1995)",
+   "source": "Session 1 slides, p. 17",
+   "note": "Pierwsze z trzech obciążeń. Zapamiętaj autora i rok."
+  },
+  {
+   "id": "q4",
+   "text": "Company-specific costs resulting from a lack of familiarity with the local environment and a lack of roots in it; Costs resulting from conditions in the host country, such as a lack of legitimacy for foreign companies and economic nationalism",
+   "source": "Session 1 slides, p. 18",
+   "note": "Dwa z czterech źródeł kosztów liability of foreignness."
+  },
+  {
+   "id": "q5",
+   "text": "2. Liability of outsidership („outside the network of firms”) 3. Liability of origin: stem from negative connotations related to a firm’s/brand’s country of origin",
+   "source": "Session 1 slides, p. 19",
+   "note": "Pozostałe dwa obciążenia."
+  },
+  {
+   "id": "q6",
+   "text": "ADMINISTRATIVE DISTANCE: 1. Differences in political systems 5% 2. Differences in trade policy 5% 3. Quality of institutions (CPI) 5% 4. Ease of doing Business (EoDB) 10% Total 25%",
+   "source": "Session 1 slides, p. 22",
+   "note": "Jedna tabela ważonego szablonu CAGE. Każdy wymiar sumuje się do 25%."
+  },
+  {
+   "id": "q7",
+   "text": "TOTAL SCORE: Canada 8/25 8/25 4/25 4/25 24/100; Spain 8/25 14/25 16/25 16/25 54/100",
+   "source": "Session 1 slides, p. 29",
+   "note": "Ćwiczenie Chipotle, kolumny C, A, G, E: Kanada jest znacznie bliżej niż Hiszpania."
+  },
+  {
+   "id": "q8",
+   "text": "Formal and informal institutions („rules of the game”). Firm performance are determined partially by institutional environment (macro-environment)",
+   "source": "Session 1 slides, p. 31",
+   "note": "Instytucjonalna „noga” strategy tripod (Peng i in., 2008)."
+  },
+  {
+   "id": "q9",
+   "text": "Historically distinct and separate national markets are merging. It no longer makes sense to talk about the “German market” or the “American market”. Instead, there is the “global market”",
+   "source": "Session 1 slides, p. 46",
+   "note": "Globalizacja rynków."
+  },
+  {
+   "id": "q10",
+   "text": "Equity stake of at least 10% in a foreign-based enterprise giving full control over foreign operations (OECD and United Nations)",
+   "source": "Session 1 slides, p. 59",
+   "note": "Próg oddzielający FDI od inwestycji portfelowych."
+  },
+  {
+   "id": "q11",
+   "text": "Closer integration brought about by cost and trade barriers reduction which is unable to keep going in one direction because of the backlash",
+   "source": "Session 1 slides, p. 70",
+   "note": "Ujęcie globalizacji jako wahadła."
+  },
+  {
+   "id": "q12",
+   "text": "Research findings: Companies lose by paying bribes because it leads to perceiving the environment as hostile and increases the cost of operation (a vicious circle)",
+   "source": "Session 1 slides, p. 37",
+   "note": "Verbeke i in. (2018), omawiane przy case'ie The Shakedown."
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "f1",
+   "tag": "benefits",
+   "front": "Dlaczego według klasycznego założenia firmy zyskują na internacjonalizacji?",
+   "back": "Firmy z unikalnymi aktywami lub zasobami rozkładają koszty stałe na więcej rynków, co poprawia rentowność (ROA)."
+  },
+  {
+   "id": "f2",
+   "tag": "benefits",
+   "front": "Co ogranicza zyski z dalszej internacjonalizacji?",
+   "back": "Większa działalność za granicą podnosi koszty (liabilities): złożoność zarządzania, koordynacja, wyobcowanie, dystans psychiczny i geograficzny."
+  },
+  {
+   "id": "f3",
+   "tag": "benefits",
+   "front": "Co mówi hipoteza krzywej S (S-curve, Lu i Beamish, 2004)?",
+   "back": "Wraz ze wzrostem DOI wyniki najpierw spadają (koszty uczenia się, liabilities), potem rosną (korzyści skali i zakresu), a potem znów spadają, gdy koszty koordynacji przewyższają zyski."
+  },
+  {
+   "id": "f4",
+   "tag": "benefits",
+   "front": "Jak Lu i Beamish (2004) mierzyli stopień internacjonalizacji (DOI)?",
+   "back": "Liczbą filii zagranicznych i liczbą krajów, w których się znajdowały (1059 japońskich korporacji wielonarodowych, 1986–1997)."
+  },
+  {
+   "id": "f5",
+   "tag": "benefits",
+   "front": "Co oznacza Q Tobina (Tobin's Q) powyżej 1?",
+   "back": "Wartość rynkowa jest wyższa niż koszt odtworzenia aktywów: inwestorzy wysoko cenią wartości niematerialne firmy (markę, technologię) albo akcje są przewartościowane."
+  },
+  {
+   "id": "f6",
+   "tag": "liabilities",
+   "front": "Liability of foreignness (koszty obcości): skąd się bierze?",
+   "back": "Z różnic w instytucjach (prawnych, behawioralnych), np. z psychic distance (dystansu psychicznego) (Zaheer, 1995). Stawia firmę zagraniczną w gorszej pozycji wobec firm lokalnych."
+  },
+  {
+   "id": "f7",
+   "tag": "liabilities",
+   "front": "Wymień cztery źródła kosztów liability of foreignness.",
+   "back": "Odległość geograficzna (transport, strefy czasowe); nieznajomość otoczenia i brak lokalnego zakorzenienia; warunki w kraju goszczącym (brak legitymizacji, nacjonalizm gospodarczy); warunki w kraju macierzystym (ograniczenia działalności za granicą)."
+  },
+  {
+   "id": "f8",
+   "tag": "liabilities",
+   "front": "Liability of outsidership",
+   "back": "Bycie „poza siecią firm” (koszty bycia outsiderem): firmie zagranicznej brakuje relacji z lokalnymi partnerami biznesowymi."
+  },
+  {
+   "id": "f9",
+   "tag": "liabilities",
+   "front": "Liability of origin",
+   "back": "Koszty wynikające z negatywnych skojarzeń z krajem pochodzenia firmy lub marki (koszty pochodzenia)."
+  },
+  {
+   "id": "f10",
+   "tag": "cage",
+   "front": "Co oznacza skrót CAGE i kto go zaproponował?",
+   "back": "Cultural, Administrative, Geographic i Economic distance (dystans kulturowy, administracyjny, geograficzny i ekonomiczny). Ghemawat (2001), „Distance Still Matters”, Harvard Business Review."
+  },
+  {
+   "id": "f11",
+   "tag": "cage",
+   "front": "Brak więzi kolonialnych, wrogość polityczna, słabość instytucji: który wymiar CAGE?",
+   "back": "Dystans administracyjny (administrative distance)."
+  },
+  {
+   "id": "f12",
+   "tag": "cage",
+   "front": "Które branże najbardziej cierpią z powodu dystansu geograficznego?",
+   "back": "Niska wartość w stosunku do masy (cement), towary kruche lub łatwo psujące się (szkło, owoce), branże, w których liczy się łączność (usługi finansowe), oraz te wymagające lokalnego nadzoru (wiele usług)."
+  },
+  {
+   "id": "f13",
+   "tag": "cage",
+   "front": "Dlaczego żywność i wina są wrażliwe na dystans kulturowy?",
+   "back": "Żywność wiąże się z tożsamością kulturową lub narodową; wina niosą skojarzenia jakościowe związane z krajem."
+  },
+  {
+   "id": "f14",
+   "tag": "cage",
+   "front": "Co tworzy dystans ekonomiczny?",
+   "back": "Różnice w dochodach konsumentów oraz w kosztach i jakości zasobów naturalnych, finansowych i ludzkich, infrastruktury, dóbr pośrednich i informacji."
+  },
+  {
+   "id": "f15",
+   "tag": "template",
+   "front": "Jak ważony jest szablon CAGE prowadzącego?",
+   "back": "Każdy wymiar waży 25% (razem 100). Każdy element ocenia się od 1 (blisko) do 5 (daleko) i waży w ramach swojego wymiaru."
+  },
+  {
+   "id": "f16",
+   "tag": "template",
+   "front": "Elementy dystansu kulturowego i ich wagi w szablonie",
+   "back": "Język 10%, religia 5%, inne różnice kulturowe, takie jak zwyczaje i więzi społeczne, 10%."
+  },
+  {
+   "id": "f17",
+   "tag": "template",
+   "front": "Który element ma wagę 10% w każdym z trzech pozostałych wymiarów?",
+   "back": "Administracyjny: łatwość prowadzenia biznesu. Geograficzny: odległość fizyczna. Ekonomiczny: penetracja internetu/telefonii komórkowej."
+  },
+  {
+   "id": "f18",
+   "tag": "template",
+   "front": "Indeks językowy Dowa (L1): co oznaczają 5 i 1?",
+   "back": "5: różne rodziny językowe. 1: ten sam język. Wartości pośrednie oznaczają bliższe gałęzie jednej rodziny."
+  },
+  {
+   "id": "f19",
+   "tag": "template",
+   "front": "Na jakie źródła danych wskazuje szablon?",
+   "back": "Indeks Dowa (język, religia, system polityczny, CPI), wymiary Hofstedego dla innych różnic kulturowych, World Bank Doing Business (EoDB)."
+  },
+  {
+   "id": "f20",
+   "tag": "template",
+   "front": "Ćwiczenie Chipotle: jakie były sumy CAGE?",
+   "back": "Kanada 24/100 (8, 8, 4, 4). Hiszpania 54/100 (8, 14, 16, 16). Ten sam wynik kulturowy; Hiszpania jest znacznie dalej w wymiarach A, G i E."
+  },
+  {
+   "id": "f21",
+   "tag": "tripod",
+   "front": "Jakie są trzy „nogi” strategy tripod (trójnogu strategii)?",
+   "back": "Perspektywa branżowa, zasobowa i instytucjonalna (industry-based, resource-based, institution-based; Peng i in., 2008)."
+  },
+  {
+   "id": "f22",
+   "tag": "tripod",
+   "front": "Institution-based view w jednym zdaniu",
+   "back": "Formalne i nieformalne instytucje, „reguły gry”, częściowo decydują o wynikach firmy."
+  },
+  {
+   "id": "f23",
+   "tag": "globalization",
+   "front": "Globalizacja rynków a globalizacja produkcji",
+   "back": "Rynki: rynki krajowe łączą się w rynek globalny. Produkcja: firmy pozyskują zasoby na całym świecie, aby wykorzystać różnice w kosztach i jakości czynników produkcji."
+  },
+  {
+   "id": "f24",
+   "tag": "globalization",
+   "front": "Dwie główne siły napędowe globalizacji",
+   "back": "Spadek barier dla handlu i inwestycji (średnie cła na wyroby przemysłowe ok. 4%, otwarcie na FDI) oraz zmiana technologiczna (ICT, transport)."
+  },
+  {
+   "id": "f25",
+   "tag": "globalization",
+   "front": "FDI a zagraniczne inwestycje portfelowe",
+   "back": "FDI: kontrolowanie i zarządzanie działalnością tworzącą wartość za granicą, co najmniej 10% udziałów (OECD, ONZ). Portfelowe: posiadanie zagranicznych papierów wartościowych bez pakietu kontrolnego."
+  },
+  {
+   "id": "f26",
+   "tag": "globalization",
+   "front": "Ujęcie globalizacji jako wahadła",
+   "back": "Integracja nie może postępować w jednym kierunku z powodu reakcji sprzeciwu (backlash); odpowiedzią są sceptycyzm, protekcjonizm i deglobalizacja."
+  },
+  {
+   "id": "f27",
+   "tag": "globalization",
+   "front": "Jak MNE reagują na sceptycyzm wobec handlu transgranicznego? (Cuervo-Cazurra i in., 2020)",
+   "back": "Bardziej elastyczne globalne łańcuchy wartości, przebudowana lokalizacja, lobbing, „unarodowiona” kadra, ochrona wiedzy."
+  },
+  {
+   "id": "f28",
+   "tag": "strategy",
+   "front": "Cztery pytania strategii internacjonalizacji",
+   "back": "Jak? (forma wejścia), Gdzie? (lokalizacja), Kiedy? (tempo i moment), Co? (oferta, adaptacja)."
+  },
+  {
+   "id": "f29",
+   "tag": "shakedown",
+   "front": "Verbeke i in. (2018): czy firmy zyskują na płaceniu łapówek?",
+   "back": "Nie. Firmy, które płacą, postrzegają otoczenie jako wrogie, a ich koszty operacyjne rosną: błędne koło. Odmowa prowadzi do bardziej pozytywnego postrzegania otoczenia."
+  },
+  {
+   "id": "f30",
+   "tag": "globalization",
+   "front": "Debata o globalizacji: co mówią krytycy i zwolennicy o miejscach pracy oraz o standardach pracy i środowiska?",
+   "back": "Krytycy: spadek barier handlowych niszczy miejsca pracy w przemyśle w krajach rozwiniętych, a firmy przenoszą produkcję do krajów, gdzie regulacje dotyczące pracy i środowiska nie istnieją lub nie są egzekwowane. Zwolennicy: korzyści przewyższają koszty, kraje się specjalizują i wszyscy zyskują, a bogatsze kraje przyjmują ostrzejsze standardy."
+  }
+ ],
+ "quiz": [
+  {
+   "id": "x1",
+   "tag": "benefits",
+   "q": "Dlaczego według klasycznego założenia z zajęć 1 internacjonalizacja poprawia rentowność?",
+   "options": [
+    "Rynki zagraniczne mają zwykle niższe podatki",
+    "Firmy z unikalnymi aktywami rozkładają koszty stałe na więcej rynków",
+    "Liabilities of foreignness znikają po wejściu na rynek",
+    "Klienci zagraniczni płacą wyższe ceny"
+   ],
+   "answer": 1,
+   "explain": "Unikalne aktywa lub zasoby pozwalają firmie rozłożyć koszty stałe na więcej rynków, co podnosi ROA.",
+   "source": "Session 1 slides, p. 11"
+  },
+  {
+   "id": "x2",
+   "tag": "liabilities",
+   "q": "Co z poniższych najmniej prawdopodobnie jest źródłem liability of foreignness (kosztów obcości)?",
+   "options": [
+    "Koordynacja między różnymi strefami czasowymi",
+    "Brak legitymizacji firm zagranicznych w kraju goszczącym",
+    "Ograniczenia kraju macierzystego dotyczące działalności za granicą",
+    "Rozkładanie kosztów stałych na więcej rynków"
+   ],
+   "answer": 3,
+   "explain": "Rozkładanie kosztów stałych to korzyść z internacjonalizacji. Pozostałe trzy to źródła kosztów wymienione dla liability of foreignness.",
+   "source": "Session 1 slides, p. 11, 18"
+  },
+  {
+   "id": "x3",
+   "tag": "liabilities",
+   "q": "Konsumenci za granicą nie ufają marce z powodu negatywnych stereotypów o produktach z jej kraju macierzystego. To przede wszystkim…",
+   "options": [
+    "liability of origin",
+    "liability of outsidership",
+    "dystans ekonomiczny",
+    "dystans geograficzny"
+   ],
+   "answer": 0,
+   "explain": "Liability of origin (koszty pochodzenia) wynika z negatywnych skojarzeń z krajem pochodzenia firmy lub marki.",
+   "source": "Session 1 slides, p. 19"
+  },
+  {
+   "id": "x4",
+   "tag": "liabilities",
+   "q": "Firma weszła na rynek zagraniczny, ale nie ma żadnych powiązań z lokalnymi dostawcami, dystrybutorami ani partnerami biznesowymi. Z jakim obciążeniem się mierzy?",
+   "options": [
+    "Liability of origin",
+    "Liability of foreignness wynikające z przepisów kraju macierzystego",
+    "Liability of outsidership",
+    "Dystans ekonomiczny"
+   ],
+   "answer": 2,
+   "explain": "Liability of outsidership (koszty bycia outsiderem) oznacza bycie „poza siecią firm”.",
+   "source": "Session 1 slides, p. 19"
+  },
+  {
+   "id": "x5",
+   "tag": "cage",
+   "q": "Który atrybut w modelu CAGE Ghemawata tworzy dystans administracyjny?",
+   "options": [
+    "Różne religie",
+    "Brak wspólnej granicy",
+    "Różnice w dochodach konsumentów",
+    "Brak wspólnego związku walutowego lub politycznego"
+   ],
+   "answer": 3,
+   "explain": "Wspólna waluta lub związek polityczny (albo ich brak) to wymiar administracyjny. Religia jest kulturowa, granice geograficzne, dochody ekonomiczne.",
+   "source": "Session 1 slides, p. 21"
+  },
+  {
+   "id": "x6",
+   "tag": "cage",
+   "q": "Który produkt jest najbardziej narażony na dystans geograficzny?",
+   "options": [
+    "Cement",
+    "Programy telewizyjne",
+    "Leki",
+    "Telefony komórkowe"
+   ],
+   "answer": 0,
+   "explain": "Cement ma niską wartość w stosunku do masy, więc transport na odległość jest kosztowny. TV to dystans kulturowy, leki administracyjny, telefony komórkowe ekonomiczny.",
+   "source": "Session 1 slides, p. 21"
+  },
+  {
+   "id": "x7",
+   "tag": "cage",
+   "q": "Która z poniższych branż najmniej prawdopodobnie jest szczególnie wrażliwa na dystans administracyjny?",
+   "options": [
+    "Energia elektryczna",
+    "Telekomunikacja",
+    "Odzież",
+    "Ropa i górnictwo"
+   ],
+   "answer": 2,
+   "explain": "Odzież jest wymieniona przy dystansie ekonomicznym (różnice w kosztach pracy). Pozostałe to branże z dużym zaangażowaniem państwa.",
+   "source": "Session 1 slides, p. 21"
+  },
+  {
+   "id": "x8",
+   "tag": "template",
+   "q": "Który element w ważonym szablonie CAGE prowadzącego ma wagę 10%?",
+   "options": [
+    "Różnice religijne",
+    "Łatwość prowadzenia biznesu",
+    "Różnice czasu",
+    "Różnice w PKB per capita"
+   ],
+   "answer": 1,
+   "explain": "Łatwość prowadzenia biznesu to 10% wymiaru administracyjnego. Pozostałe trzy mają po 5%.",
+   "source": "Session 1 slides, p. 22"
+  },
+  {
+   "id": "x9",
+   "tag": "template",
+   "q": "W indeksie językowym Dowa (L1) wynik dystansu 5 oznacza, że dwa główne języki…",
+   "options": [
+    "są tym samym językiem",
+    "należą do tej samej podgałęzi",
+    "należą do tej samej gałęzi",
+    "należą do różnych rodzin językowych"
+   ],
+   "answer": 3,
+   "explain": "5 = różne rodziny językowe; 1 = ten sam język.",
+   "source": "Session 1 slides, p. 23"
+  },
+  {
+   "id": "x10",
+   "tag": "template",
+   "q": "W ćwiczeniu Chipotle Kanada uzyskała 24/100, a Hiszpania 54/100. Który wniosek zgadza się ze slajdem?",
+   "options": [
+    "Kanada jest rynkiem bardziej odległym",
+    "Hiszpania jest bliżej geograficznie",
+    "Oba kraje są kulturowo równie bliskie, ale Hiszpania jest znacznie dalej w pozostałych wymiarach",
+    "Hiszpania jest rynkiem bardziej atrakcyjnym"
+   ],
+   "answer": 2,
+   "explain": "Oba mają 8/25 w dystansie kulturowym; Hiszpania ma 14, 16 i 16 wobec 8, 4 i 4 Kanady. Sam dystans nic nie mówi o atrakcyjności.",
+   "source": "Session 1 slides, p. 29"
+  },
+  {
+   "id": "x11",
+   "tag": "tripod",
+   "q": "Która perspektywa strategy tripod skupia się na „regułach gry”?",
+   "options": [
+    "Industry-based view (perspektywa branżowa)",
+    "Resource-based view (podejście zasobowe)",
+    "Institution-based view (perspektywa instytucjonalna)",
+    "Product life cycle view (perspektywa cyklu życia produktu)"
+   ],
+   "answer": 2,
+   "explain": "Institution-based view zajmuje się formalnymi i nieformalnymi instytucjami, czyli regułami gry.",
+   "source": "Session 1 slides, p. 31"
+  },
+  {
+   "id": "x12",
+   "tag": "globalization",
+   "q": "Co z poniższych najmniej prawdopodobnie jest siłą napędową globalizacji?",
+   "options": [
+    "Spadek średnich stawek celnych",
+    "Otwieranie się kolejnych krajów na FDI",
+    "Postęp w ICT i transporcie",
+    "Rosnąca liczba środków protekcjonistycznych"
+   ],
+   "answer": 3,
+   "explain": "Protekcjonizm jest częścią reakcji sprzeciwu (backlash, wahadło wracające w drugą stronę), a nie siłą napędową.",
+   "source": "Session 1 slides, p. 49–54, 74"
+  },
+  {
+   "id": "x13",
+   "tag": "globalization",
+   "q": "Co odróżnia bezpośrednie inwestycje zagraniczne (FDI) od zagranicznych inwestycji portfelowych?",
+   "options": [
+    "FDI oznaczają kontrolowanie i zarządzanie działalnością za granicą, zwykle przy co najmniej 10% udziałów",
+    "FDI są zawsze mniejsze niż inwestycje portfelowe",
+    "FDI obejmują wyłącznie akcje i obligacje",
+    "FDI dokonują wyłącznie firmy z rynków wschodzących"
+   ],
+   "answer": 0,
+   "explain": "FDI dają kontrolę nad działalnością tworzącą wartość za granicą (co najmniej 10% udziałów, OECD i ONZ). Inwestycje portfelowe to posiadanie papierów wartościowych bez kontroli.",
+   "source": "Session 1 slides, p. 59"
+  },
+  {
+   "id": "x14",
+   "tag": "shakedown",
+   "q": "Co ustalili Verbeke i in. (2018) na temat firm płacących łapówki?",
+   "options": [
+    "Zyskują trwałą przewagę konkurencyjną",
+    "Tracą: postrzegają otoczenie jako wrogie, a ich koszty rosną",
+    "Łapówki nie mają wpływu na wyniki",
+    "Na łapówkach tracą tylko małe firmy"
+   ],
+   "answer": 1,
+   "explain": "Wbrew typowym oczekiwaniom płacenie łapówek uruchamia błędne koło: wrogie postrzeganie otoczenia i wyższe koszty operacyjne.",
+   "source": "Session 1 slides, p. 37"
+  }
+ ],
+ "tool": {
+  "homeLabel": "Rynek macierzysty",
+  "targetLabel": "Rynek docelowy",
+  "countryHint": "Wybierz z listy lub wpisz dowolny kraj.",
+  "presetsLabel": "Wczytaj przykład ze slajdu",
+  "presetNoteTitle": "Przykład ze slajdu",
+  "presetNote": "Wyniki czterech wymiarów i suma pochodzą ze slajdu (s. 29). Slajd pokazuje tylko te sumy, a nie sposób punktowania, więc punktacja elementów poniżej to nasz poglądowy podział, a nie prowadzącego. Jedna niezgodność: gdy każdy element ma od 1 do 5 punktów, wymiar nie może w szablonie spaść poniżej 5/25, a slajd daje Kanadzie 4/25 za G i za E. Przesuń dowolny suwak, aby przejść do własnej punktacji; dla Kanady obliczona suma zacznie się wtedy od 26, a nie 24.",
+  "customNote": "Twoja własna punktacja: każda liczba poniżej jest obliczona z suwaków.",
+  "slideMarker": "slajd",
+  "scoreOf": "{score}/25",
+  "totalLabel": "Dystans łączny",
+  "totalOf": "{score}/100",
+  "itemPoints": "{points} pkt",
+  "scoreWord": "Ocena",
+  "weightWord": "Waga",
+  "close": "1 blisko",
+  "far": "5 daleko",
+  "largestGap": "Największy dystans: {dim}.",
+  "readingHint": "Niżej znaczy bliżej. Używaj wyniku do porównywania rynków docelowych dla tego samego rynku macierzystego, a nie jako werdyktu o atrakcyjności.",
+  "compareTitle": "Porównanie",
+  "compareAdd": "Dodaj do porównania",
+  "compareRemove": "Usuń",
+  "compareSourceSlide": "slajd",
+  "compareSourceYou": "Twoje",
+  "comparePair": "Rynki",
+  "compareSource": "Źródło",
+  "compareEmpty": "Brak wierszy.",
+  "resetTool": "Resetuj kalkulator",
+  "editItems": "Punktacja elementów",
+  "defaultHome": "Stany Zjednoczone",
+  "defaultTarget": "Kanada",
+  "dims": [
+   {
+    "id": "C",
+    "name": "Kulturowy",
+    "short": "C"
+   },
+   {
+    "id": "A",
+    "name": "Administracyjny",
+    "short": "A"
+   },
+   {
+    "id": "G",
+    "name": "Geograficzny",
+    "short": "G"
+   },
+   {
+    "id": "E",
+    "name": "Ekonomiczny",
+    "short": "E"
+   }
+  ],
+  "items": [
+   {
+    "id": "lang",
+    "dim": "C",
+    "weight": 10,
+    "label": "Różnice językowe",
+    "hint": "Indeks Dowa L1: 5 = różne rodziny językowe, 1 = ten sam język."
+   },
+   {
+    "id": "relig",
+    "dim": "C",
+    "weight": 5,
+    "label": "Różnice religijne",
+    "hint": "Indeks Dowa R1: 5 = różne tradycje religijne, 1 = to samo wyznanie."
+   },
+   {
+    "id": "othercult",
+    "dim": "C",
+    "weight": 10,
+    "label": "Inne różnice kulturowe (zwyczaje, więzi społeczne)",
+    "hint": "Na przykład wymiary Hofstedego. Slajd ostrzega, że średnia ukrywa kluczowe różnice."
+   },
+   {
+    "id": "polsys",
+    "dim": "A",
+    "weight": 5,
+    "label": "Różnice w systemach politycznych",
+    "hint": "Indeks Dowa."
+   },
+   {
+    "id": "trade",
+    "dim": "A",
+    "weight": 5,
+    "label": "Różnice w polityce handlowej",
+    "hint": "Cła i dostęp do rynku, np. baza danych UE Access2Markets."
+   },
+   {
+    "id": "cpi",
+    "dim": "A",
+    "weight": 5,
+    "label": "Jakość instytucji (CPI)",
+    "hint": "Indeks Percepcji Korupcji (Corruption Perceptions Index), indeks Dowa."
+   },
+   {
+    "id": "eodb",
+    "dim": "A",
+    "weight": 10,
+    "label": "Łatwość prowadzenia biznesu (EoDB)",
+    "hint": "Rankingi World Bank Doing Business."
+   },
+   {
+    "id": "phys",
+    "dim": "G",
+    "weight": 10,
+    "label": "Odległość fizyczna",
+    "hint": "Kilometry między rynkami."
+   },
+   {
+    "id": "time",
+    "dim": "G",
+    "weight": 5,
+    "label": "Różnice czasu (strefy czasowe)",
+    "hint": "Godziny różnicy przy koordynacji."
+   },
+   {
+    "id": "access",
+    "dim": "G",
+    "weight": 5,
+    "label": "Dostępność geograficzna",
+    "hint": "Wspólna granica, dostęp do morza lub rzeki, połączenia transportowe."
+   },
+   {
+    "id": "size",
+    "dim": "G",
+    "weight": 5,
+    "label": "Wielkość kraju",
+    "hint": "Duże kraje trudniej obsłużyć."
+   },
+   {
+    "id": "gdp",
+    "dim": "E",
+    "weight": 5,
+    "label": "Różnice w PKB per capita",
+    "hint": "Siła nabywcza konsumentów."
+   },
+   {
+    "id": "energy",
+    "dim": "E",
+    "weight": 5,
+    "label": "Zużycie energii",
+    "hint": "Przybliżona miara poziomu rozwoju gospodarczego."
+   },
+   {
+    "id": "nonagri",
+    "dim": "E",
+    "weight": 5,
+    "label": "Zatrudnienie w sektorach pozarolniczych",
+    "hint": "Przybliżona miara struktury gospodarki."
+   },
+   {
+    "id": "internet",
+    "dim": "E",
+    "weight": 10,
+    "label": "Penetracja internetu/telefonii komórkowej",
+    "hint": "Odsetek osób korzystających z internetu lub mających telefon komórkowy."
+   }
+  ],
+  "presets": [
+   {
+    "id": "can",
+    "label": "Chipotle: USA → Kanada",
+    "home": "Stany Zjednoczone",
+    "target": "Kanada",
+    "dims": {
+     "C": 8,
+     "A": 8,
+     "G": 4,
+     "E": 4
+    },
+    "scores": {
+     "lang": 1,
+     "relig": 2,
+     "othercult": 2,
+     "polsys": 2,
+     "trade": 1,
+     "cpi": 1,
+     "eodb": 2,
+     "phys": 1,
+     "time": 1,
+     "access": 1,
+     "size": 1,
+     "gdp": 1,
+     "energy": 1,
+     "nonagri": 1,
+     "internet": 1
+    }
+   },
+   {
+    "id": "esp",
+    "label": "Chipotle: USA → Hiszpania",
+    "home": "Stany Zjednoczone",
+    "target": "Hiszpania",
+    "dims": {
+     "C": 8,
+     "A": 14,
+     "G": 16,
+     "E": 16
+    },
+    "scores": {
+     "lang": 2,
+     "relig": 2,
+     "othercult": 1,
+     "polsys": 2,
+     "trade": 2,
+     "cpi": 2,
+     "eodb": 4,
+     "phys": 4,
+     "time": 4,
+     "access": 2,
+     "size": 2,
+     "gdp": 4,
+     "energy": 3,
+     "nonagri": 3,
+     "internet": 3
+    }
+   }
+  ],
+  "countries": [
+   "Australia",
+   "Austria",
+   "Belgia",
+   "Brazylia",
+   "Bułgaria",
+   "Kanada",
+   "Chiny",
+   "Czechy",
+   "Dania",
+   "Finlandia",
+   "Francja",
+   "Niemcy",
+   "Węgry",
+   "Indie",
+   "Indonezja",
+   "Irlandia",
+   "Włochy",
+   "Japonia",
+   "Litwa",
+   "Meksyk",
+   "Holandia",
+   "Norwegia",
+   "Polska",
+   "Portugalia",
+   "Rumunia",
+   "Arabia Saudyjska",
+   "Słowacja",
+   "Republika Południowej Afryki",
+   "Korea Południowa",
+   "Hiszpania",
+   "Szwecja",
+   "Szwajcaria",
+   "Turcja",
+   "Ukraina",
+   "Zjednoczone Emiraty Arabskie",
+   "Wielka Brytania",
+   "Stany Zjednoczone",
+   "Wietnam"
+  ],
+  "match": {
+   "pickFirst": "Najpierw wybierz branżę.",
+   "selected": "Wybrano: {item}. Teraz wybierz wymiar.",
+   "correct": "Dobrze: {item} → {dim}. {why}",
+   "wrong": "Niezupełnie: {item} należy do wymiaru: {dim}. {why}",
+   "score": "{right} z {total} dobrze za pierwszym razem",
+   "done": "Wszystko umieszczone. Zresetuj, aby spróbować ponownie w nowej kolejności.",
+   "left": "Branże do umieszczenia",
+   "missed": "błąd",
+   "reset": "Resetuj ćwiczenie",
+   "source": "Session 1 slides, p. 21 (based on Ghemawat, 2001)",
+   "items": [
+    {
+     "id": "m1",
+     "label": "Programy telewizyjne",
+     "dim": "C",
+     "why": "Duża zawartość językowa."
+    },
+    {
+     "id": "m2",
+     "label": "Żywność",
+     "dim": "C",
+     "why": "Wiąże się z tożsamością kulturową lub narodową."
+    },
+    {
+     "id": "m3",
+     "label": "Wina",
+     "dim": "C",
+     "why": "Niosą skojarzenia jakościowe związane z krajem."
+    },
+    {
+     "id": "m4",
+     "label": "Energia elektryczna",
+     "dim": "A",
+     "why": "Dobro podstawowe z dużym zaangażowaniem państwa."
+    },
+    {
+     "id": "m5",
+     "label": "Przemysł lotniczo-kosmiczny",
+     "dim": "A",
+     "why": "Narodowi czempioni są chronieni przez rządy."
+    },
+    {
+     "id": "m6",
+     "label": "Ropa i górnictwo",
+     "dim": "A",
+     "why": "Firmy eksploatujące zasoby naturalne podlegają dużemu zaangażowaniu państwa."
+    },
+    {
+     "id": "m7",
+     "label": "Cement",
+     "dim": "G",
+     "why": "Niska wartość w stosunku do masy lub objętości."
+    },
+    {
+     "id": "m8",
+     "label": "Świeże owoce",
+     "dim": "G",
+     "why": "Produkty łatwo psujące się źle znoszą długi transport."
+    },
+    {
+     "id": "m9",
+     "label": "Usługi finansowe",
+     "dim": "G",
+     "why": "Ważne są komunikacja i łączność."
+    },
+    {
+     "id": "m10",
+     "label": "Odzież",
+     "dim": "E",
+     "why": "Różnice w kosztach pracy i innych czynników produkcji są znaczące."
+    },
+    {
+     "id": "m11",
+     "label": "Telefony komórkowe",
+     "dim": "E",
+     "why": "Ważne są korzyści skali lub standaryzacji."
+    },
+    {
+     "id": "m12",
+     "label": "Ubezpieczenia",
+     "dim": "E",
+     "why": "Systemy dystrybucji i biznesowe się różnią."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,967 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script src="../gate.js"></script>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IBS 5 Integration vs responsiveness</title>
+<meta name="claude:search" content="Study page for Session 5 of the International Business Strategy course at Kozminski University: global integration versus local responsiveness. It has a mind map of the session, key slide quotes, an I–R grid where you sort industries into Bartlett and Ghoshal's four strategies, and a pressure checker modelled on the lecturer's sample question. Flashcards and a practice quiz help with revision for the final test.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@800&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:dark;
+  --ground:#0b1433; --panel:#141f4a; --panel2:#1b2858; --text:#eef1ff; --muted:#b9c0e6;
+  --accent:#9b7bf0; --on-accent:#0b1433;
+  --ok:#4fc1c6; --bad:#e8452c; --yellow:#f7e463;
+  --display:"Red Hat Display",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --body:"Red Hat Text",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+[data-theme]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--ground)}
+body{margin:0;background:var(--ground);color:var(--text);font-family:var(--body);font-size:17px;line-height:1.5;overflow-x:clip}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+.band{padding:40px 0}
+.band + .band{padding-top:8px}
+h1,h2,h3{font-family:var(--display);font-weight:800;line-height:1.05;margin:0}
+h1{font-size:clamp(32px,6vw,48px)}
+h2{font-size:clamp(28px,4vw,36px);margin-bottom:10px}
+h3{font-size:20px;line-height:1.2}
+p{margin:0 0 12px}
+.lead{max-width:70ch;color:var(--muted)}
+.small{font-size:14px;color:var(--muted)}
+.src{font-size:14px;color:var(--muted)}
+a{color:var(--text)}
+button,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+.btn{min-height:44px;padding:8px 16px;border-radius:10px;border:0;background:var(--panel2);color:var(--text);font-weight:500}
+.btn:hover{background:#25346c}
+.btn.primary{background:var(--accent);color:var(--on-accent);font-weight:700}
+.btn.primary:hover{background:#ad93f4}
+.btn[disabled]{opacity:.5;cursor:default}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.panel{background:var(--panel);border-radius:14px;padding:18px}
+#loading{padding:24px clamp(16px,4vw,32px)}
+
+/* header */
+.head{background:var(--panel);padding:22px 0 26px}
+.toprow{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center;margin-bottom:18px}
+.course{margin:0;font-size:15px;color:var(--muted)}
+.langs{display:flex;gap:4px}
+.langs button{min-height:44px;min-width:48px;border:0;border-radius:10px;background:var(--panel2);font-weight:700;font-size:15px}
+.langs button[aria-pressed="true"]{background:var(--accent);color:var(--on-accent)}
+.head .sub{max-width:70ch;margin-top:12px;font-size:18px;color:var(--muted)}
+.pages{display:flex;flex-wrap:wrap;gap:6px 8px;margin-top:18px;padding:0;list-style:none}
+.pages a{display:inline-flex;align-items:center;min-height:44px;padding:6px 14px;border-radius:999px;background:var(--panel2);text-decoration:none;font-size:15px}
+.pages a:hover{background:#25346c}
+
+/* mind map */
+.mapgrid{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:16px;align-items:start;margin-top:16px}
+.mapwrap{overflow-x:auto;background:var(--panel);border-radius:14px;padding:8px;-webkit-overflow-scrolling:touch}
+#map{display:block;max-width:none}
+#map .node{cursor:pointer}
+#map .node text{font-family:var(--body);font-size:14px;font-weight:500;fill:var(--text);pointer-events:none}
+#map .node .box{fill:var(--ground);stroke-width:2}
+#map .node:hover .box{fill:#1e2b5e}
+#map .node.sel .box{fill:var(--c)}
+#map .node.sel text{fill:#0b1433}
+#map .node:focus{outline:none}
+#map .node:focus-visible .box{stroke:var(--yellow);stroke-width:3}
+#map .link{fill:none;stroke-width:2;opacity:.75}
+.mpanel{position:sticky;top:12px}
+.mpanel h3{margin-bottom:10px}
+.mpanel p{max-width:70ch}
+
+/* quotes */
+.quotes{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;margin-top:16px}
+.quote{margin:0;background:var(--panel);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.quote blockquote{margin:0;font-size:16px;line-height:1.5}
+.quote blockquote::before{content:"\201C"}
+.quote blockquote::after{content:"\201D"}
+.quote .note{margin:0;font-size:15px;color:var(--muted)}
+.quote figcaption{font-size:14px;color:var(--accent);font-weight:700}
+.tablewrap{overflow-x:auto;margin-top:12px;border-radius:14px;background:var(--panel)}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:15px}
+caption{text-align:left;padding:12px 14px 0;font-size:14px;color:var(--muted)}
+th,td{padding:10px 14px;text-align:left;vertical-align:top}
+thead th{font-family:var(--display);font-weight:800;font-size:16px;color:var(--accent)}
+tbody th{font-weight:700;color:var(--muted);width:20%}
+tbody tr:nth-child(odd){background:rgba(255,255,255,.03)}
+.strats{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px;margin-top:14px}
+.strat h3{margin-bottom:4px}
+.strat .where{font-size:14px;color:var(--accent);font-weight:700;margin-bottom:8px}
+.strat h4{margin:12px 0 4px;font-size:15px}
+.strat ul{margin:0;padding-left:20px;font-size:15px}
+.strat li{margin-bottom:4px}
+
+/* grid sorter */
+.tool{margin-top:16px}
+.tray{display:flex;flex-wrap:wrap;gap:8px;background:var(--panel);border-radius:14px;padding:12px;min-height:68px}
+.tray .empty{color:var(--muted);font-size:15px;align-self:center}
+.chip{min-height:44px;padding:8px 14px;border-radius:10px;border:2px solid transparent;background:var(--panel2);color:var(--text);font-weight:500;font-size:15px;text-align:left;touch-action:manipulation}
+.chip[aria-pressed="true"]{border-color:var(--accent);background:#2a2560}
+.chip.ok{background:rgba(79,193,198,.18);border-color:var(--ok)}
+.chip.no{background:rgba(232,69,44,.16);border-color:var(--bad)}
+.chip .mark{display:inline-block;font-weight:700;margin-left:6px}
+.tag{display:inline-block;margin-left:6px;font-size:13px;padding:1px 6px;border-radius:6px;background:var(--yellow);color:#0b1433;font-weight:700}
+.irwrap{display:grid;grid-template-columns:24px minmax(0,1fr);gap:6px;margin-top:14px}
+.yaxis{writing-mode:vertical-rl;transform:rotate(180deg);text-align:center;font-size:14px;color:var(--muted);font-weight:700}
+.quads{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.quad{background:var(--panel);border-radius:14px;padding:10px;display:flex;flex-direction:column;gap:8px;min-height:170px;border:2px dashed transparent}
+.quad.drop{border-color:var(--accent)}
+.quad.armed .qbtn{background:var(--accent);color:var(--on-accent)}
+.qbtn{min-height:44px;border:0;border-radius:10px;background:var(--panel2);padding:8px 10px;text-align:left;font-weight:700;font-size:15px;line-height:1.25}
+.qbtn small{display:block;font-weight:400;font-size:13px;opacity:.85}
+.qlevel{font-size:13px;color:var(--muted)}
+.placed{display:flex;flex-direction:column;gap:6px;margin:0;padding:0;list-style:none}
+.placed .chip{width:100%;overflow-wrap:anywhere;hyphens:auto}
+.qnote{font-size:13px;color:var(--muted);margin:0}
+.xaxis{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:4px;font-size:14px;color:var(--muted);text-align:center}
+.xaxis .title{grid-column:1/-1;font-weight:700}
+.feedback{margin-top:12px;background:var(--panel);border-radius:14px;padding:14px 16px;min-height:56px}
+.feedback .verdict{font-weight:700}
+.feedback .verdict.ok{color:var(--ok)}
+.feedback .verdict.no{color:#ff8a76}
+.score{font-weight:700}
+.bar{height:8px;border-radius:99px;background:var(--panel2);overflow:hidden;margin:8px 0}
+.bar span{display:block;height:100%;background:var(--accent);width:0;transition:width .3s}
+
+/* pressure checker */
+.sample{background:var(--panel);border-radius:14px;padding:16px;margin-top:14px}
+.sample .lab{font-size:14px;color:var(--accent);font-weight:700;margin-bottom:6px}
+.sample blockquote{margin:0 0 8px;font-size:17px;font-weight:500}
+.factors{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+.factor{background:var(--panel);border-radius:14px;padding:12px 14px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 14px;align-items:center}
+.factor .ftext{font-weight:500}
+.factor .choices{display:flex;gap:6px;flex-wrap:wrap}
+.factor .choices button{min-height:44px;padding:6px 12px;border-radius:10px;border:2px solid transparent;background:var(--panel2);font-size:15px;font-weight:500}
+.factor .choices button[aria-pressed="true"].ok{border-color:var(--ok);background:rgba(79,193,198,.18)}
+.factor .choices button[aria-pressed="true"].no{border-color:var(--bad);background:rgba(232,69,44,.16)}
+.factor .fb{grid-column:1/-1;font-size:15px;color:var(--muted);margin:0}
+.factor .fb b.ok{color:var(--ok)} .factor .fb b.no{color:#ff8a76}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--muted);margin-top:10px}
+
+/* flashcards */
+.fc-controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:14px}
+.fc-controls label{display:flex;gap:8px;align-items:center;font-size:15px;color:var(--muted)}
+.fc-controls select{min-height:44px;border-radius:10px;border:0;background:var(--panel2);padding:6px 10px;max-width:100%}
+.fcard{display:flex;flex-direction:column;justify-content:center;gap:10px;width:100%;max-width:760px;min-height:220px;margin-top:14px;padding:24px;border:0;border-radius:16px;background:var(--panel);text-align:left;font-size:19px;line-height:1.45}
+.fcard.back{background:#211c52}
+.fcard .side{font-size:14px;font-weight:700;color:var(--accent)}
+.fcard .hint{font-size:13px;color:var(--muted)}
+.fcard .mk{font-size:13px;color:var(--muted)}
+.fc-nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;max-width:760px}
+.fc-progress{margin-top:10px;font-size:15px;color:var(--muted);max-width:760px}
+
+/* quiz */
+.quizbox{background:var(--panel);border-radius:14px;padding:20px;max-width:820px;margin-top:14px}
+.qstem{font-family:var(--body);font-weight:700;font-size:19px;line-height:1.35;margin:6px 0 14px}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{display:flex;gap:10px;align-items:flex-start;min-height:44px;padding:10px 14px;border-radius:10px;border:2px solid transparent;background:var(--panel2);text-align:left;font-size:16px}
+.opt .l{font-weight:700;color:var(--accent);flex:none;width:1.4em}
+.opt.ok{border-color:var(--ok);background:rgba(79,193,198,.18)}
+.opt.no{border-color:var(--bad);background:rgba(232,69,44,.16)}
+.opt[disabled]{cursor:default}
+.qfb{margin-top:14px}
+.qfb .verdict{font-weight:700}
+.qfb .verdict.ok{color:var(--ok)} .qfb .verdict.no{color:#ff8a76}
+
+footer{background:var(--panel);margin-top:24px;padding:32px 0}
+footer ul{padding-left:20px;margin:8px 0 16px;max-width:90ch;font-size:15px;color:var(--muted)}
+footer h2{font-size:22px}
+
+@media (max-width:900px){
+  .mapgrid{grid-template-columns:minmax(0,1fr)}
+  .mpanel{position:static}
+}
+@media (max-width:560px){
+  body{font-size:16px}
+  .band{padding:28px 0}
+  .factor{grid-template-columns:minmax(0,1fr)}
+  .quad{padding:6px;min-height:150px}
+  .qbtn{font-size:14px;padding:8px}
+  .quads .chip{font-size:14px;padding:8px}
+  .fcard{font-size:17px;padding:18px;min-height:200px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+</head>
+<body>
+<p id="loading">Loading the study page…</p>
+<div id="app" hidden>
+<header class="head">
+  <div class="wrap">
+    <div class="toprow">
+      <p class="course" id="course"></p>
+      <div class="langs" role="group" id="langs">
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        <button type="button" data-lang="tr" aria-pressed="false">TR</button>
+        <button type="button" data-lang="uk" aria-pressed="false">UA</button>
+        <button type="button" data-lang="pl" aria-pressed="false">PL</button>
+      </div>
+    </div>
+    <h1 id="title"></h1>
+    <p class="sub" id="subtitle"></p>
+    <nav id="pagesNav">
+      <ul class="pages">
+        <li><a data-page="01-globalisation" href="../01-globalisation/"></a></li>
+        <li><a data-page="02-internationalization" href="../02-internationalization/"></a></li>
+        <li><a data-page="03-entry-modes" href="../03-entry-modes/"></a></li>
+        <li><a data-page="04-outsourcing-ethics" href="../04-outsourcing-ethics/"></a></li>
+        <li><a data-page="06-final-test" href="../06-final-test/"></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="band" id="mindmap" aria-labelledby="mapTitle">
+    <div class="wrap">
+      <h2 id="mapTitle"></h2>
+      <p class="lead" id="mapIntro"></p>
+      <div class="mapgrid">
+        <div class="mapwrap" id="mapwrap"><svg id="map" role="group"></svg></div>
+        <aside class="panel mpanel" id="mpanel" aria-live="polite">
+          <h3 id="mpTitle"></h3>
+          <p id="mpDetail"></p>
+          <p class="src" id="mpSrc"></p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="slides" aria-labelledby="quotesTitle">
+    <div class="wrap">
+      <h2 id="quotesTitle"></h2>
+      <p class="lead" id="quotesIntro"></p>
+      <div class="quotes" id="quotes"></div>
+      <h3 id="summaryTitle" style="margin-top:28px"></h3>
+      <div class="tablewrap"><table id="summary"></table></div>
+      <h3 id="strategiesTitle" style="margin-top:28px"></h3>
+      <div class="strats" id="strats"></div>
+    </div>
+  </section>
+
+  <section class="band" id="grid" aria-labelledby="gridTitle">
+    <div class="wrap">
+      <h2 id="gridTitle"></h2>
+      <p class="lead" id="gridIntro"></p>
+      <div class="tool">
+        <div class="tray" id="tray" role="group"></div>
+        <div class="irwrap">
+          <div class="yaxis" id="yaxis"></div>
+          <div>
+            <div class="quads" id="quads"></div>
+            <div class="xaxis" id="xaxis"></div>
+          </div>
+        </div>
+        <div class="feedback" id="gridFb" aria-live="polite"></div>
+        <div class="row" style="margin-top:10px">
+          <span class="score" id="gridScore"></span>
+          <button type="button" class="btn" id="gridShow"></button>
+          <button type="button" class="btn" id="gridReset"></button>
+        </div>
+        <div class="bar" aria-hidden="true"><span id="gridBar"></span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="pressure" aria-labelledby="pressureTitle">
+    <div class="wrap">
+      <h2 id="pressureTitle"></h2>
+      <p class="lead" id="pressureIntro"></p>
+      <div class="sample">
+        <p class="lab" id="sampleLabel"></p>
+        <blockquote id="sampleQ"></blockquote>
+        <p class="src" id="sampleSrc"></p>
+        <p class="small" id="sampleHint" style="margin:0"></p>
+      </div>
+      <div class="legend" id="legend"></div>
+      <ol class="factors" id="factors"></ol>
+      <div class="row" style="margin-top:12px">
+        <span class="score" id="pScore"></span>
+        <button type="button" class="btn" id="pReset"></button>
+      </div>
+      <div class="bar" aria-hidden="true"><span id="pBar"></span></div>
+    </div>
+  </section>
+
+  <section class="band" id="cards" aria-labelledby="cardsTitle">
+    <div class="wrap">
+      <h2 id="cardsTitle"></h2>
+      <p class="lead" id="cardsIntro"></p>
+      <div class="fc-controls">
+        <label><span id="filterLabel"></span><select id="fcTag"></select></label>
+        <button type="button" class="btn" id="fcShuffle"></button>
+        <button type="button" class="btn" id="fcClear"></button>
+      </div>
+      <button type="button" class="fcard" id="fcCard" aria-live="polite">
+        <span class="side" id="fcSide"></span>
+        <span id="fcText"></span>
+        <span class="mk" id="fcMark"></span>
+        <span class="hint" id="fcHint"></span>
+      </button>
+      <div class="fc-nav">
+        <button type="button" class="btn" id="fcPrev"></button>
+        <button type="button" class="btn" id="fcAgain"></button>
+        <button type="button" class="btn primary" id="fcKnew"></button>
+        <button type="button" class="btn" id="fcNext"></button>
+      </div>
+      <p class="fc-progress" id="fcProgress"></p>
+      <div class="bar" aria-hidden="true" style="max-width:760px"><span id="fcBar"></span></div>
+    </div>
+  </section>
+
+  <section class="band" id="quiz" aria-labelledby="quizTitle">
+    <div class="wrap">
+      <h2 id="quizTitle"></h2>
+      <p class="lead" id="quizIntro"></p>
+      <p class="small" id="quizHonesty"></p>
+      <div class="quizbox" id="quizBox">
+        <p class="small" id="qCount" style="margin:0"></p>
+        <div class="bar" aria-hidden="true"><span id="qBar"></span></div>
+        <h3 class="qstem" id="qStem"></h3>
+        <div class="opts" id="qOpts" role="group"></div>
+        <div class="qfb" id="qFb" aria-live="polite"></div>
+        <div class="row" style="margin-top:12px"><button type="button" class="btn primary" id="qNext" hidden></button></div>
+      </div>
+      <div class="quizbox" id="quizEnd" hidden>
+        <h3 id="qScore"></h3>
+        <p id="qScoreNote" class="small" style="margin-top:8px"></p>
+        <div class="row">
+          <button type="button" class="btn primary" id="qRetry"></button>
+          <button type="button" class="btn" id="qRestart"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <h2 id="footerSourcesTitle"></h2>
+    <ul id="footerSources"></ul>
+    <p class="small" id="footerNote"></p>
+  </div>
+</footer>
+</div>
+
+<script>
+{
+  const FOLDER = '05-integration-responsiveness';
+  const LANGS = ['en', 'tr', 'uk', 'pl'];
+  const STATE_KEY = 'ibs-' + FOLDER + '-state';
+  const CARDS_KEY = 'ibs-' + FOLDER + '-cards';
+  const QUADS = ['global', 'transnational', 'homerep', 'multidomestic'];
+  const SVGNS = 'http://www.w3.org/2000/svg';
+  const BRANCH_COLORS = { mnc: '#6f80f0', dilemma: '#4fc1c6', bg: '#9b7bf0', structure: '#f7e463', hq: '#e8452c', inclass: '#c9cff0' };
+  const ACCENT = '#9b7bf0';
+
+  const $ = (id) => document.getElementById(id);
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+  const fmt = (s, o) => String(s == null ? '' : s).replace(/\{(\w+)\}/g, (m, k) => (k in o ? o[k] : m));
+  const lsGet = (k) => { try { return JSON.parse(localStorage.getItem(k) || 'null'); } catch (e) { return null; } };
+  const lsSet = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
+
+  const dicts = {};
+  let D = null;
+  let state = null;
+  let cardMarks = lsGet(CARDS_KEY) || {};
+  let selectedNode = 'root';
+
+  const defaultState = () => ({
+    lang: null,
+    grid: { placed: { chips: 'global' }, sel: null, last: 'chips', example: 'chips', reveal: false },
+    pressure: { answers: { tastes: 'R' }, example: 'tastes' },
+    fc: { order: null, i: 0, flipped: false, tag: 'all' },
+    quiz: { order: null, i: 0, answers: {}, done: false }
+  });
+
+  const save = () => lsSet(STATE_KEY, state);
+
+  /* ---------- i18n ---------- */
+  async function loadLang(l) {
+    if (dicts[l]) return dicts[l];
+    const r = await fetch('i18n/' + l + '.json', { cache: 'no-cache' });
+    if (!r.ok) throw new Error('missing ' + l);
+    const j = await r.json();
+    if (!j || !j.ui || !Array.isArray(j.quiz)) throw new Error('bad ' + l);
+    dicts[l] = j;
+    return j;
+  }
+
+  function preferredLang() {
+    let l = null;
+    try { l = localStorage.getItem('ibs-lang'); } catch (e) {}
+    if (l && LANGS.includes(l)) return l;
+    const nav = (navigator.language || '').toLowerCase();
+    for (const c of ['tr', 'uk', 'pl']) if (nav.startsWith(c)) return c;
+    return 'en';
+  }
+
+  function setLang(l) {
+    if (!dicts[l]) return;
+    D = dicts[l];
+    state.lang = l;
+    try { localStorage.setItem('ibs-lang', l); } catch (e) {}
+    document.documentElement.lang = l;
+    renderAll();
+    save();
+  }
+
+  /* ---------- static text ---------- */
+  function renderStatic() {
+    const u = D.ui;
+    document.title = D.meta.title;
+    $('course').textContent = u.course;
+    $('title').textContent = D.meta.title;
+    $('subtitle').textContent = D.meta.subtitle;
+    $('langs').setAttribute('aria-label', u.langLabel);
+    $('pagesNav').setAttribute('aria-label', u.pagesLabel);
+    document.querySelectorAll('#langs button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.lang === state.lang)));
+    document.querySelectorAll('a[data-page]').forEach((a) => { a.textContent = (u.pages && u.pages[a.dataset.page]) || a.dataset.page; });
+    const ids = ['mapTitle', 'mapIntro', 'quotesTitle', 'quotesIntro', 'summaryTitle', 'strategiesTitle', 'gridTitle', 'gridIntro', 'pressureTitle', 'pressureIntro', 'sampleLabel', 'sampleHint', 'cardsTitle', 'cardsIntro', 'filterLabel', 'quizTitle', 'quizIntro', 'quizHonesty', 'footerSourcesTitle', 'footerNote'];
+    ids.forEach((id) => { if (u[id] != null) $(id).textContent = u[id]; });
+    $('sampleSrc').textContent = u.sampleSource;
+    $('sampleQ').textContent = D.tool.sampleQuestion;
+    $('map').setAttribute('aria-label', u.mapLabel);
+    $('tray').setAttribute('aria-label', D.tool.trayLabel);
+    $('gridShow').textContent = D.tool.showAnswers;
+    $('gridReset').textContent = u.reset;
+    $('pReset').textContent = u.reset;
+    $('fcShuffle').textContent = u.shuffle;
+    $('fcClear').textContent = u.clearMarks;
+    $('fcPrev').textContent = u.prev;
+    $('fcNext').textContent = u.next;
+    $('fcKnew').textContent = u.knew;
+    $('fcAgain').textContent = u.again;
+    $('qRetry').textContent = u.retryWrong;
+    $('qRestart').textContent = u.restart;
+    const fs = $('footerSources'); fs.textContent = '';
+    (u.footerSources || []).forEach((s) => fs.appendChild(el('li', null, s)));
+  }
+
+  /* ---------- quotes, table, strategies ---------- */
+  function renderQuotes() {
+    const box = $('quotes'); box.textContent = '';
+    D.quotes.forEach((q) => {
+      const f = el('figure', 'quote');
+      f.appendChild(el('blockquote', null, q.text));
+      if (q.note) f.appendChild(el('p', 'note', q.note));
+      f.appendChild(el('figcaption', null, q.source));
+      box.appendChild(f);
+    });
+    const t = $('summary'); t.textContent = '';
+    const sm = D.tool.summary;
+    t.appendChild(el('caption', null, D.ui.summaryCaption));
+    const thead = el('thead'); const hr = el('tr');
+    const h0 = el('th', null, D.ui.summaryRowHead); h0.scope = 'col'; hr.appendChild(h0);
+    sm.columns.forEach((c) => { const th = el('th', null, c); th.scope = 'col'; hr.appendChild(th); });
+    thead.appendChild(hr); t.appendChild(thead);
+    const tb = el('tbody');
+    sm.rows.forEach((r) => {
+      const tr = el('tr'); const th = el('th', null, r.label); th.scope = 'row'; tr.appendChild(th);
+      r.cells.forEach((c) => tr.appendChild(el('td', null, c)));
+      tb.appendChild(tr);
+    });
+    t.appendChild(tb);
+    const sb = $('strats'); sb.textContent = '';
+    D.tool.strategies.forEach((s) => {
+      const qd = D.tool.quadrants[s.id];
+      const card = el('article', 'panel strat');
+      card.appendChild(el('h3', null, qd.name));
+      card.appendChild(el('p', 'where', qd.where + ' · ' + qd.alt));
+      card.appendChild(el('p', 'small', D.ui.examplesLabel + ': ' + s.examples));
+      card.appendChild(el('h4', null, D.ui.prosLabel));
+      const ul1 = el('ul'); s.pros.forEach((p) => ul1.appendChild(el('li', null, p))); card.appendChild(ul1);
+      card.appendChild(el('h4', null, D.ui.consLabel));
+      const ul2 = el('ul'); s.cons.forEach((p) => ul2.appendChild(el('li', null, p))); card.appendChild(ul2);
+      card.appendChild(el('p', 'src', D.ui.sourceLabel + ': ' + s.source));
+      card.lastChild.style.marginTop = '10px';
+      sb.appendChild(card);
+    });
+  }
+
+  /* ---------- mind map ---------- */
+  function seeded(seed) { let s = seed % 2147483647; if (s <= 0) s += 2147483646; return () => (s = (s * 16807) % 2147483647) / 2147483647; }
+  function hash(str) { let h = 7; for (const ch of str) h = (h * 31 + ch.charCodeAt(0)) % 100000; return h + 1; }
+  function roughRect(x, y, w, h, rnd) {
+    const j = () => (rnd() - 0.5) * 2.4;
+    const r = 9;
+    return 'M' + (x + r) + ',' + (y + j()) +
+      ' L' + (x + w - r) + ',' + (y + j()) +
+      ' Q' + (x + w + j()) + ',' + (y + j()) + ' ' + (x + w + j()) + ',' + (y + r) +
+      ' L' + (x + w + j()) + ',' + (y + h - r) +
+      ' Q' + (x + w + j()) + ',' + (y + h + j()) + ' ' + (x + w - r) + ',' + (y + h + j()) +
+      ' L' + (x + r) + ',' + (y + h + j()) +
+      ' Q' + (x + j()) + ',' + (y + h + j()) + ' ' + (x + j()) + ',' + (y + h - r) +
+      ' L' + (x + j()) + ',' + (y + r) +
+      ' Q' + (x + j()) + ',' + (y + j()) + ' ' + (x + r) + ',' + (y + j()) + ' Z';
+  }
+
+  function drawMap() {
+    const svg = $('map');
+    svg.textContent = '';
+    const nodes = D.mindmap;
+    const byId = {}; nodes.forEach((n) => { byId[n.id] = n; });
+    const kids = {}; nodes.forEach((n) => { if (n.parent && byId[n.parent]) (kids[n.parent] = kids[n.parent] || []).push(n.id); });
+    const root = nodes.find((n) => !n.parent || !byId[n.parent]);
+    const depth = {}; const branchOf = {};
+    const walk = (id, d, br) => { depth[id] = d; branchOf[id] = br; (kids[id] || []).forEach((k) => walk(k, d + 1, d === 0 ? k : br)); };
+    walk(root.id, 0, null);
+    const color = (id) => (depth[id] === 0 ? ACCENT : BRANCH_COLORS[branchOf[id]] || ACCENT);
+
+    // measure labels
+    const layerLinks = document.createElementNS(SVGNS, 'g');
+    const layerNodes = document.createElementNS(SVGNS, 'g');
+    svg.appendChild(layerLinks); svg.appendChild(layerNodes);
+    const groups = {}; const widths = {};
+    nodes.forEach((n) => {
+      if (depth[n.id] == null) return;
+      const g = document.createElementNS(SVGNS, 'g');
+      g.setAttribute('class', 'node' + (n.id === selectedNode ? ' sel' : ''));
+      g.setAttribute('tabindex', '0');
+      g.setAttribute('role', 'button');
+      g.setAttribute('aria-label', n.label);
+      g.setAttribute('aria-pressed', String(n.id === selectedNode));
+      g.dataset.id = n.id;
+      g.style.setProperty('--c', color(n.id));
+      const t = document.createElementNS(SVGNS, 'text');
+      t.textContent = n.label;
+      if (depth[n.id] < 2) t.style.fontWeight = '700';
+      g.appendChild(t);
+      layerNodes.appendChild(g);
+      let w = 0;
+      try { w = t.getComputedTextLength(); } catch (e) { w = 0; }
+      if (!w) w = n.label.length * 7.6;
+      widths[n.id] = Math.ceil(w) + 26;
+      groups[n.id] = g;
+    });
+
+    const colW = [0, 0, 0];
+    Object.keys(widths).forEach((id) => { const d = Math.min(depth[id], 2); colW[d] = Math.max(colW[d], widths[id]); });
+    const GAP = 46, M = 12, ROW = 42, H = 32;
+    const colX = [M, M + colW[0] + GAP, M + colW[0] + GAP + colW[1] + GAP];
+    const pos = {};
+    let row = 0;
+    const branches = kids[root.id] || [];
+    branches.forEach((b, bi) => {
+      const ch = kids[b] || [];
+      if (bi > 0) row += 0.35;
+      if (ch.length === 0) { pos[b] = { y: M + row * ROW }; row += 1; return; }
+      const start = row;
+      ch.forEach((c) => { pos[c] = { y: M + row * ROW }; row += 1; });
+      pos[b] = { y: M + ((start + row - 1) / 2) * ROW };
+    });
+    const by = branches.map((b) => pos[b].y);
+    pos[root.id] = { y: by.length ? (Math.min(...by) + Math.max(...by)) / 2 : M };
+    Object.keys(pos).forEach((id) => { pos[id].x = colX[Math.min(depth[id], 2)]; });
+    const totalW = colX[2] + colW[2] + M;
+    const totalH = M * 2 + Math.max(row, 1) * ROW;
+    svg.setAttribute('width', totalW); svg.setAttribute('height', totalH);
+    svg.setAttribute('viewBox', '0 0 ' + totalW + ' ' + totalH);
+
+    Object.keys(pos).forEach((id) => {
+      const n = byId[id]; const g = groups[id]; if (!g) return;
+      const p = pos[id]; const w = widths[id];
+      const rnd = seeded(hash(id));
+      const box = document.createElementNS(SVGNS, 'path');
+      box.setAttribute('class', 'box');
+      box.setAttribute('d', roughRect(p.x, p.y, w, H, rnd));
+      box.setAttribute('stroke', color(id));
+      g.insertBefore(box, g.firstChild);
+      const t = g.querySelector('text');
+      t.setAttribute('x', p.x + 13); t.setAttribute('y', p.y + H / 2 + 5);
+      if (n.parent && pos[n.parent]) {
+        const pp = pos[n.parent];
+        const x1 = pp.x + widths[n.parent], y1 = pp.y + H / 2, x2 = p.x, y2 = p.y + H / 2;
+        const mx = (x1 + x2) / 2 + (rnd() - 0.5) * 6;
+        const path = document.createElementNS(SVGNS, 'path');
+        path.setAttribute('class', 'link');
+        path.setAttribute('stroke', color(id));
+        path.setAttribute('d', 'M' + x1 + ',' + y1 + ' C' + mx + ',' + (y1 + (rnd() - 0.5) * 4) + ' ' + mx + ',' + y2 + ' ' + x2 + ',' + y2);
+        layerLinks.appendChild(path);
+      }
+    });
+    showNode(selectedNode);
+  }
+
+  function showNode(id) {
+    const n = D.mindmap.find((m) => m.id === id) || D.mindmap[0];
+    selectedNode = n.id;
+    document.querySelectorAll('#map .node').forEach((g) => {
+      const on = g.dataset.id === n.id;
+      g.classList.toggle('sel', on);
+      g.setAttribute('aria-pressed', String(on));
+    });
+    $('mpTitle').textContent = n.label;
+    $('mpDetail').textContent = n.detail;
+    $('mpSrc').textContent = D.ui.sourceLabel + ': ' + n.source;
+  }
+
+  const revealPanel = () => { if (window.innerWidth < 900) { try { $('mpanel').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'nearest' }); } catch (err) {} } };
+  $('map').addEventListener('click', (e) => { const g = e.target.closest('.node'); if (g) { showNode(g.dataset.id); revealPanel(); } });
+  $('map').addEventListener('keydown', (e) => {
+    const g = e.target.closest('.node'); if (!g) return;
+    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); showNode(g.dataset.id); revealPanel(); }
+  });
+
+  /* ---------- I–R grid sorter ---------- */
+  const cardById = (id) => D.tool.cards.find((c) => c.id === id);
+  const qName = (q) => D.tool.quadrants[q].name;
+
+  function makeChip(c, inQuad) {
+    const g = state.grid;
+    const b = el('button', 'chip');
+    b.type = 'button';
+    b.dataset.card = c.id;
+    b.draggable = true;
+    b.setAttribute('aria-pressed', String(g.sel === c.id));
+    b.appendChild(document.createTextNode(c.label));
+    if (inQuad) {
+      const ok = g.placed[c.id] === c.answer;
+      b.classList.add(ok ? 'ok' : 'no');
+      const m = el('span', 'mark', ok ? '✓' : '✗');
+      m.setAttribute('aria-hidden', 'true');
+      b.appendChild(m);
+      b.setAttribute('aria-label', c.label + ', ' + fmt(ok ? D.tool.gridRight : D.tool.gridWrong, { c: '', q: qName(c.answer) }).replace(/^:\s*/, ''));
+    }
+    if (g.example === c.id) b.appendChild(el('span', 'tag', D.ui.exampleTag));
+    return b;
+  }
+
+  function renderGrid() {
+    const t = D.tool; const g = state.grid;
+    const tray = $('tray'); tray.textContent = '';
+    const unplaced = t.cards.filter((c) => !g.placed[c.id]);
+    unplaced.forEach((c) => tray.appendChild(makeChip(c, false)));
+    if (!unplaced.length) tray.appendChild(el('span', 'empty', t.trayEmpty));
+
+    const qs = $('quads'); qs.textContent = '';
+    QUADS.forEach((q) => {
+      const qd = t.quadrants[q];
+      const box = el('div', 'quad' + (g.sel ? ' armed' : ''));
+      box.dataset.q = q;
+      const btn = el('button', 'qbtn');
+      btn.type = 'button';
+      btn.dataset.q = q;
+      btn.appendChild(document.createTextNode(qd.name));
+      btn.appendChild(el('small', null, qd.alt));
+      btn.setAttribute('aria-label', qd.name + ' (' + qd.where + ')' + (g.sel ? '. ' + t.placeHere : ''));
+      box.appendChild(btn);
+      box.appendChild(el('span', 'qlevel', qd.where));
+      const ul = el('ul', 'placed');
+      t.cards.filter((c) => g.placed[c.id] === q).forEach((c) => { const li = el('li'); li.appendChild(makeChip(c, true)); ul.appendChild(li); });
+      box.appendChild(ul);
+      if (q === 'homerep') box.appendChild(el('p', 'qnote', t.homerepNote));
+      qs.appendChild(box);
+    });
+    $('yaxis').textContent = t.axisY + ' ↑';
+    const xa = $('xaxis'); xa.textContent = '';
+    xa.appendChild(el('span', null, t.weak));
+    xa.appendChild(el('span', null, t.strong));
+    xa.appendChild(el('span', 'title', t.axisX + ' →'));
+
+    renderGridFeedback();
+    const n = t.cards.length;
+    const s = t.cards.filter((c) => g.placed[c.id] === c.answer).length;
+    $('gridScore').textContent = fmt(t.gridScore, { s, n });
+    $('gridBar').style.width = (100 * s / n) + '%';
+  }
+
+  function renderGridFeedback() {
+    const t = D.tool; const g = state.grid; const fb = $('gridFb'); fb.textContent = '';
+    if (g.sel) {
+      const c = cardById(g.sel);
+      if (c) { fb.appendChild(el('p', null, fmt(t.selectedLabel, { c: c.label }))); fb.lastChild.style.margin = '0'; }
+      return;
+    }
+    const c = g.last && cardById(g.last);
+    if (!c || !g.placed[c.id]) { const p = el('p', 'small', t.pickFirst); p.style.margin = '0'; fb.appendChild(p); return; }
+    const ok = g.placed[c.id] === c.answer;
+    const v = el('p', 'verdict ' + (ok ? 'ok' : 'no'), fmt(ok ? t.gridRight : t.gridWrong, { c: c.label, q: qName(c.answer) }));
+    v.style.marginBottom = '6px';
+    fb.appendChild(v);
+    const w = el('p', null, c.why); w.style.marginBottom = '6px'; fb.appendChild(w);
+    const s = el('p', 'src', D.ui.sourceLabel + ': ' + c.source); s.style.margin = '0'; fb.appendChild(s);
+  }
+
+  function placeCard(id, q) {
+    const g = state.grid;
+    if (!cardById(id) || !QUADS.includes(q)) return;
+    g.placed[id] = q; g.last = id; g.sel = null;
+    if (g.example === id) g.example = null;
+    save(); renderGrid();
+    const again = document.querySelector('#quads .chip[data-card="' + id + '"]');
+    if (again) again.focus();
+  }
+
+  $('grid').addEventListener('click', (e) => {
+    const g = state.grid;
+    const chip = e.target.closest('.chip');
+    if (chip && chip.dataset.card) {
+      const id = chip.dataset.card;
+      if (g.sel === id) { g.sel = null; if (g.placed[id]) g.last = id; }
+      else { g.sel = id; if (g.placed[id]) g.last = id; }
+      save(); renderGrid();
+      const again = document.querySelector('#grid .chip[data-card="' + id + '"]'); if (again) again.focus();
+      return;
+    }
+    const qb = e.target.closest('.qbtn') || (e.target.closest('.quad') && !e.target.closest('button') ? e.target.closest('.quad') : null);
+    if (qb) {
+      if (g.sel) placeCard(g.sel, qb.dataset.q);
+      else { const fb = $('gridFb'); fb.textContent = ''; const p = el('p', null, D.tool.pickFirst); p.style.margin = '0'; fb.appendChild(p); }
+    }
+  });
+  $('grid').addEventListener('dragstart', (e) => {
+    const chip = e.target.closest && e.target.closest('.chip'); if (!chip) return;
+    try { e.dataTransfer.setData('text/plain', chip.dataset.card); e.dataTransfer.effectAllowed = 'move'; } catch (err) {}
+  });
+  $('quads').addEventListener('dragover', (e) => { const q = e.target.closest('.quad'); if (q) { e.preventDefault(); q.classList.add('drop'); } });
+  $('quads').addEventListener('dragleave', (e) => { const q = e.target.closest('.quad'); if (q && !q.contains(e.relatedTarget)) q.classList.remove('drop'); });
+  $('quads').addEventListener('drop', (e) => {
+    const q = e.target.closest('.quad'); if (!q) return;
+    e.preventDefault(); q.classList.remove('drop');
+    let id = ''; try { id = e.dataTransfer.getData('text/plain'); } catch (err) {}
+    if (id) placeCard(id, q.dataset.q);
+  });
+  $('gridShow').addEventListener('click', () => {
+    const g = state.grid;
+    D.tool.cards.forEach((c) => { g.placed[c.id] = c.answer; });
+    g.sel = null; g.example = null; save(); renderGrid();
+  });
+  $('gridReset').addEventListener('click', () => {
+    state.grid = { placed: {}, sel: null, last: null, example: null, reveal: false };
+    save(); renderGrid();
+  });
+
+  /* ---------- pressure checker ---------- */
+  function renderPressure() {
+    const t = D.tool; const p = state.pressure;
+    const lg = $('legend'); lg.textContent = '';
+    lg.appendChild(el('span', null, t.integration + ': ' + t.integrationLong));
+    lg.appendChild(el('span', null, t.responsiveness + ': ' + t.responsivenessLong));
+    const ol = $('factors'); ol.textContent = '';
+    t.factors.forEach((f) => {
+      const li = el('li', 'factor');
+      const txt = el('span', 'ftext', f.text);
+      if (p.example === f.id) txt.appendChild(el('span', 'tag', D.ui.exampleTag));
+      txt.id = 'f-' + f.id;
+      li.appendChild(txt);
+      const ch = el('div', 'choices'); ch.setAttribute('role', 'group'); ch.setAttribute('aria-labelledby', 'f-' + f.id);
+      [['I', t.integration, t.integrationLong], ['R', t.responsiveness, t.responsivenessLong]].forEach(([code, lab, long]) => {
+        const b = el('button', null, lab); b.type = 'button';
+        b.dataset.f = f.id; b.dataset.v = code; b.title = long;
+        const on = p.answers[f.id] === code;
+        b.setAttribute('aria-pressed', String(on));
+        if (on) b.classList.add(code === f.answer ? 'ok' : 'no');
+        ch.appendChild(b);
+      });
+      li.appendChild(ch);
+      if (p.answers[f.id]) {
+        const ok = p.answers[f.id] === f.answer;
+        const word = f.answer === 'I' ? t.pIntegrationWord : t.pResponsivenessWord;
+        const fb = el('p', 'fb');
+        fb.setAttribute('aria-live', 'polite');
+        fb.appendChild(el('b', ok ? 'ok' : 'no', fmt(ok ? t.pressureRight : t.pressureWrong, { p: word })));
+        fb.appendChild(document.createTextNode(' ' + f.why + ' (' + f.source + ')'));
+        li.appendChild(fb);
+      }
+      ol.appendChild(li);
+    });
+    const n = t.factors.length;
+    const d = t.factors.filter((f) => p.answers[f.id]).length;
+    const s = t.factors.filter((f) => p.answers[f.id] === f.answer).length;
+    $('pScore').textContent = fmt(t.pressureScore, { s, n, d });
+    $('pBar').style.width = (100 * s / n) + '%';
+  }
+  $('factors').addEventListener('click', (e) => {
+    const b = e.target.closest('button[data-f]'); if (!b) return;
+    const p = state.pressure;
+    p.answers[b.dataset.f] = b.dataset.v;
+    if (p.example === b.dataset.f) p.example = null;
+    save(); renderPressure();
+    const again = document.querySelector('#factors button[data-f="' + b.dataset.f + '"][data-v="' + b.dataset.v + '"]'); if (again) again.focus();
+  });
+  $('pReset').addEventListener('click', () => { state.pressure = { answers: {}, example: null }; save(); renderPressure(); });
+
+  /* ---------- flashcards ---------- */
+  function fcList() {
+    const fc = state.fc;
+    const ids = D.flashcards.map((c) => c.id);
+    if (!Array.isArray(fc.order) || fc.order.length !== ids.length || !fc.order.every((id) => ids.includes(id))) fc.order = ids.slice();
+    return fc.order.map((id) => D.flashcards.find((c) => c.id === id)).filter((c) => fc.tag === 'all' || c.tag === fc.tag);
+  }
+  function renderCards() {
+    const u = D.ui; const fc = state.fc;
+    const sel = $('fcTag'); sel.textContent = '';
+    const tags = [];
+    D.flashcards.forEach((c) => { if (!tags.includes(c.tag)) tags.push(c.tag); });
+    if (fc.tag !== 'all' && !tags.includes(fc.tag)) fc.tag = 'all';
+    const o0 = el('option', null, u.filterAll); o0.value = 'all'; sel.appendChild(o0);
+    tags.forEach((tg) => { const o = el('option', null, (u.tags && u.tags[tg]) || tg); o.value = tg; sel.appendChild(o); });
+    sel.value = fc.tag;
+    const list = fcList();
+    const n = list.length;
+    if (fc.i >= n) fc.i = 0;
+    const card = list[fc.i];
+    const known = list.filter((c) => cardMarks[c.id] === 'k').length;
+    const again = list.filter((c) => cardMarks[c.id] === 'a').length;
+    const box = $('fcCard');
+    ['fcPrev', 'fcNext', 'fcKnew', 'fcAgain'].forEach((id) => { $(id).disabled = !card; });
+    if (!card) {
+      $('fcSide').textContent = ''; $('fcText').textContent = u.noCards; $('fcMark').textContent = ''; $('fcHint').textContent = '';
+      $('fcProgress').textContent = ''; $('fcBar').style.width = '0'; box.classList.remove('back'); return;
+    }
+    box.classList.toggle('back', !!fc.flipped);
+    $('fcSide').textContent = (fc.flipped ? u.back : u.front) + ' · ' + ((u.tags && u.tags[card.tag]) || card.tag);
+    $('fcText').textContent = fc.flipped ? card.back : card.front;
+    $('fcMark').textContent = cardMarks[card.id] === 'k' ? u.knew : cardMarks[card.id] === 'a' ? u.again : '';
+    $('fcHint').textContent = u.flipHint;
+    $('fcProgress').textContent = fmt(u.cardProgress, { i: fc.i + 1, n, k: known, a: again });
+    $('fcBar').style.width = (100 * known / n) + '%';
+  }
+  const fcMove = (d) => { const n = fcList().length; if (!n) return; state.fc.i = (state.fc.i + d + n) % n; state.fc.flipped = false; save(); renderCards(); };
+  $('fcCard').addEventListener('click', () => { state.fc.flipped = !state.fc.flipped; save(); renderCards(); });
+  $('fcPrev').addEventListener('click', () => fcMove(-1));
+  $('fcNext').addEventListener('click', () => fcMove(1));
+  const fcMark = (m) => { const c = fcList()[state.fc.i]; if (!c) return; cardMarks[c.id] = m; lsSet(CARDS_KEY, cardMarks); fcMove(1); };
+  $('fcKnew').addEventListener('click', () => fcMark('k'));
+  $('fcAgain').addEventListener('click', () => fcMark('a'));
+  $('fcTag').addEventListener('change', (e) => { state.fc.tag = e.target.value; state.fc.i = 0; state.fc.flipped = false; save(); renderCards(); });
+  $('fcShuffle').addEventListener('click', () => {
+    const o = D.flashcards.map((c) => c.id);
+    for (let i = o.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [o[i], o[j]] = [o[j], o[i]]; }
+    state.fc.order = o; state.fc.i = 0; state.fc.flipped = false; save(); renderCards();
+  });
+  $('fcClear').addEventListener('click', () => { cardMarks = {}; lsSet(CARDS_KEY, cardMarks); renderCards(); });
+
+  /* ---------- quiz ---------- */
+  const LETTERS = ['A', 'B', 'C', 'D', 'E', 'F'];
+  function quizOrder() {
+    const q = state.quiz; const ids = D.quiz.map((x) => x.id);
+    if (!Array.isArray(q.order) || !q.order.length || !q.order.every((id) => ids.includes(id))) { q.order = ids.slice(); q.i = 0; q.answers = {}; q.done = false; }
+    return q.order;
+  }
+  function renderQuiz() {
+    const u = D.ui; const q = state.quiz; const order = quizOrder();
+    if (q.done) {
+      $('quizBox').hidden = true; $('quizEnd').hidden = false;
+      const s = order.filter((id) => q.answers[id] === D.quiz.find((x) => x.id === id).answer).length;
+      $('qScore').textContent = fmt(u.scoreLine, { s, n: order.length });
+      $('qScoreNote').textContent = s === order.length ? u.allRight : '';
+      $('qRetry').hidden = s === order.length;
+      return;
+    }
+    $('quizBox').hidden = false; $('quizEnd').hidden = true;
+    if (q.i >= order.length) q.i = 0;
+    const item = D.quiz.find((x) => x.id === order[q.i]);
+    $('qCount').textContent = fmt(u.questionOf, { i: q.i + 1, n: order.length });
+    $('qBar').style.width = (100 * q.i / order.length) + '%';
+    $('qStem').textContent = item.q;
+    const opts = $('qOpts'); opts.textContent = '';
+    opts.setAttribute('aria-label', item.q);
+    const ans = q.answers[item.id];
+    item.options.forEach((o, i) => {
+      const b = el('button', 'opt'); b.type = 'button'; b.dataset.i = i;
+      b.appendChild(el('span', 'l', LETTERS[i]));
+      b.appendChild(el('span', null, o));
+      if (ans != null) {
+        b.disabled = true;
+        if (i === item.answer) b.classList.add('ok');
+        else if (i === ans) b.classList.add('no');
+      }
+      opts.appendChild(b);
+    });
+    const fb = $('qFb'); fb.textContent = '';
+    if (ans != null) {
+      const ok = ans === item.answer;
+      fb.appendChild(el('p', 'verdict ' + (ok ? 'ok' : 'no'), ok ? u.correct : fmt(u.incorrect, { l: LETTERS[item.answer] })));
+      fb.appendChild(el('p', null, item.explain));
+      fb.appendChild(el('p', 'src', u.sourceLabel + ': ' + item.source));
+      $('qNext').hidden = false;
+      $('qNext').textContent = q.i === order.length - 1 ? u.seeScore : u.nextQuestion;
+    } else { $('qNext').hidden = true; }
+  }
+  $('qOpts').addEventListener('click', (e) => {
+    const b = e.target.closest('.opt'); if (!b || b.disabled) return;
+    const q = state.quiz; const id = quizOrder()[q.i];
+    if (q.answers[id] != null) return;
+    q.answers[id] = Number(b.dataset.i); save(); renderQuiz(); $('qNext').focus();
+  });
+  $('qNext').addEventListener('click', () => {
+    const q = state.quiz; const order = quizOrder();
+    if (q.i >= order.length - 1) q.done = true; else q.i += 1;
+    save(); renderQuiz();
+    if (!q.done) { const first = document.querySelector('#qOpts .opt'); if (first) first.focus(); } else $('qRestart').focus();
+  });
+  $('qRetry').addEventListener('click', () => {
+    const q = state.quiz;
+    const wrong = q.order.filter((id) => q.answers[id] !== D.quiz.find((x) => x.id === id).answer);
+    q.order = wrong.length ? wrong : D.quiz.map((x) => x.id);
+    q.answers = {}; q.i = 0; q.done = false; save(); renderQuiz();
+    const first = document.querySelector('#qOpts .opt'); if (first) first.focus();
+  });
+  $('qRestart').addEventListener('click', () => {
+    state.quiz = { order: D.quiz.map((x) => x.id), i: 0, answers: {}, done: false }; save(); renderQuiz();
+    const first = document.querySelector('#qOpts .opt'); if (first) first.focus();
+  });
+
+  /* ---------- glue ---------- */
+  function renderAll() {
+    renderStatic();
+    renderQuotes();
+    drawMap();
+    renderGrid();
+    renderPressure();
+    renderCards();
+    renderQuiz();
+  }
+
+  document.querySelectorAll('#langs button').forEach((b) => b.addEventListener('click', () => setLang(b.dataset.lang)));
+
+  function mergeState(base, data) {
+    const s = defaultState();
+    [base, data].forEach((src) => {
+      if (!src || typeof src !== 'object') return;
+      ['grid', 'pressure', 'fc', 'quiz'].forEach((k) => { if (src[k] && typeof src[k] === 'object') s[k] = Object.assign({}, s[k], src[k]); });
+      if (src.lang) s.lang = src.lang;
+    });
+    if (!s.grid.placed || typeof s.grid.placed !== 'object') s.grid.placed = {};
+    if (!s.pressure.answers || typeof s.pressure.answers !== 'object') s.pressure.answers = {};
+    if (!s.quiz.answers || typeof s.quiz.answers !== 'object') s.quiz.answers = {};
+    return s;
+  }
+
+  async function start(data) {
+    state = mergeState(lsGet(STATE_KEY), data && typeof data === 'object' && Object.keys(data).length ? data : null);
+    try { window.claude?.hot?.snapshot?.(() => state); } catch (e) {}
+    const want = preferredLang();
+    const results = await Promise.allSettled(LANGS.map((l) => loadLang(l)));
+    results.forEach((r, i) => {
+      const b = document.querySelector('#langs button[data-lang="' + LANGS[i] + '"]');
+      if (b) b.hidden = r.status !== 'fulfilled';
+    });
+    const lang = dicts[want] ? want : dicts.en ? 'en' : Object.keys(dicts)[0];
+    if (!lang) { $('loading').textContent = 'Could not load the page text. Please reload.'; return; }
+    D = dicts[lang];
+    state.lang = lang;
+    document.documentElement.lang = lang;
+    $('loading').hidden = true;
+    $('app').hidden = false;
+    renderAll();
+    save();
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { try { drawMap(); } catch (e) {} });
+  }
+
+  window.claude?.hot?.ready ? window.claude.hot.ready(start) : start(window.claude?.hot?.data ?? {});
+}
+</script>
+</body>
+</html>

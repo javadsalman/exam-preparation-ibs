@@ -1,0 +1,1347 @@
+{
+ "meta": {
+  "lang": "tr",
+  "title": "IBS final testi alıştırması",
+  "subtitle": "Beş oturumun hepsinden sorular içeren bir sınav simülatörü: süreli bir test çözün ya da oturumları tek tek çalışın.",
+  "search": "Kozminski Üniversitesi International Business Strategy final testi için, hocaların 1–5. oturum slaytlarından hazırlanmış sınav simülatörü. 60 dakikalık sayaçla 25 soruluk süreli bir sınav çözün ve her cevabı ayrıntılı inceleyin ya da seçtiğiniz oturumları anında geri bildirimle çalışın. Önceki denemeler ve oturum bazında puanlar tarayıcıda saklanır."
+ },
+ "ui": {
+  "langLabel": "Dil",
+  "otherPages": "Oturumlara göre çalışma sayfaları",
+  "pages": {
+   "01-globalisation": "Küreselleşme ve mesafe",
+   "02-internationalization": "Uluslararasılaşma süreci",
+   "03-entry-modes": "Giriş modları",
+   "04-outsourcing-ethics": "Offshoring ve etik",
+   "05-integration-responsiveness": "Entegrasyon ve yerel duyarlılık"
+  },
+  "sessions": {
+   "1": "Küreselleşme ve mesafe",
+   "2": "Uluslararasılaşma süreci",
+   "3": "Yabancı pazara giriş modları",
+   "4": "Offshoring ve etik",
+   "5": "Entegrasyon ve yerel duyarlılık"
+  },
+  "sessionLabel": "{n}. oturum",
+  "sessionShort": "O{n}",
+  "letters": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "startTitle": "Bir mod seçin",
+  "examTitle": "Sınav",
+  "examDesc": "Rastgele 25 soru, 60:00 sayaç, sona kadar geri bildirim yok.",
+  "examFormat": "Gerçek final testi 25 soru ve 60 dakikadır. Burada da aynı format: tek doğru cevaplı, dört şıklı, geçme notu %60. Sorular her oturumdan, bankadaki paylarıyla orantılı olarak seçilir.",
+  "examStart": "Sınavı başlat",
+  "practiceTitle": "Alıştırma",
+  "practiceDesc": "Oturumları seçin, her cevaptan sonra anında geri bildirim alın.",
+  "practiceSessions": "Oturumlar",
+  "practiceCount": "Soru sayısı",
+  "practiceAll": "Tümü ({n})",
+  "practiceStart": "Alıştırmayı başlat",
+  "noSessionSelected": "En az bir oturum seçin.",
+  "bankTitle": "Soru bankası",
+  "bankTotal": "Toplam {n} soru",
+  "bankCount": "{n} soru",
+  "honesty": "Alıştırma soruları hocaların slaytlarından yazılmıştır; gerçek sınav soruları bilinmiyor.",
+  "resumeTitle": "Devam eden sınav",
+  "resumeText": "{total} sorudan {answered} tanesi cevaplandı, {time} kaldı. Sayaç işlemeye devam ediyor.",
+  "resume": "Sınava devam et",
+  "discard": "Sınavı iptal et",
+  "discardTitle": "Devam eden sınav iptal edilsin mi?",
+  "discardText": "Bu sınavdaki cevaplarınız kaybolacak ve denemeleriniz arasına kaydedilmeyecek.",
+  "replaceTitle": "Yeni bir sınav başlatılsın mı?",
+  "replaceText": "Devam eden bir sınavınız var. Yenisini başlatırsanız o sınav iptal edilir.",
+  "historyTitle": "Denemeleriniz",
+  "historyEmpty": "Henüz sınav yok. Sonuçlarınız burada görünecek.",
+  "historyClear": "Denemeleri temizle",
+  "historyClearTitle": "Kaydedilen tüm denemeler temizlensin mi?",
+  "historyClearText": "Bu işlem, geçmiş sınav sonuçlarının listesini bu tarayıcıdan siler.",
+  "historyScore": "{score}/{total} (%{pct})",
+  "historyTimeout": "süre doldu",
+  "historyBest": "En iyi: %{pct}",
+  "pass": "Geçti",
+  "fail": "Kaldı",
+  "question": "Soru {n}/{total}",
+  "prev": "Önceki",
+  "next": "Sonraki",
+  "finish": "Bitir",
+  "flag": "İncelemek için işaretle",
+  "unflag": "İşareti kaldır",
+  "navigator": "Sorular",
+  "navItem": "Soru {n}",
+  "legendAnswered": "Cevaplandı",
+  "legendFlagged": "İşaretli",
+  "legendCurrent": "Şu anki",
+  "legendOpen": "Cevaplanmadı",
+  "answeredCount": "{total} sorudan {n} tanesi cevaplandı",
+  "timeLeft": "Kalan süre",
+  "submit": "Sınavı gönder",
+  "confirmTitle": "Sınav gönderilsin mi?",
+  "confirmText": "{total} sorudan {answered} tanesini cevapladınız.",
+  "confirmUnanswered": "Cevaplanmayan (yanlış sayılacak): {n}.",
+  "confirmFlagged": "Hâlâ inceleme için işaretli: {n}.",
+  "confirmYes": "Gönder",
+  "confirmNo": "Devam et",
+  "cancel": "Vazgeç",
+  "yesDiscard": "İptal et",
+  "yesClear": "Temizle",
+  "yesNewExam": "Yeni sınav başlat",
+  "leaveExam": "Başa dön (sayaç işlemeye devam eder)",
+  "timeUp": "Süre doldu. Sınavınız otomatik olarak gönderildi.",
+  "warn5": "5 dakika kaldı.",
+  "warn1": "1 dakika kaldı.",
+  "keysHintExam": "Tuşlar: A–D seç, N sonraki, P önceki, F işaretle.",
+  "keysHintPractice": "Tuşlar: A–D seç, N sonraki.",
+  "resultTitle": "Sonucunuz",
+  "practiceResultTitle": "Alıştırma bitti",
+  "passLine": "Geçme notu: %60 ({total} sorudan {n} doğru)",
+  "passed": "Geçti",
+  "failed": "Geçemedi",
+  "perSession": "Oturumlara göre puan",
+  "perSessionValue": "{c}/{t}",
+  "passMarker": "%60 geçme notu",
+  "review": "Cevapları incele",
+  "filterAll": "Tümü",
+  "filterWrong": "Yanlışlar",
+  "filterFlagged": "İşaretliler",
+  "reviewEmpty": "Bu filtreyle gösterilecek bir şey yok.",
+  "yourAnswer": "Sizin cevabınız",
+  "correctAnswer": "Doğru cevap",
+  "noAnswer": "Cevap yok",
+  "explanation": "Neden",
+  "source": "Kaynak",
+  "retryWrong": "Yanlışları tekrar çöz",
+  "noneWrong": "Tekrar çözülecek yanlış cevap yok.",
+  "newExam": "Yeni sınav",
+  "newPractice": "Yeni alıştırma",
+  "backStart": "Başa dön",
+  "correct": "Doğru",
+  "wrong": "Pek değil. Doğru cevap {letter}.",
+  "practiceScore": "Şu ana kadar {n} doğru",
+  "endPractice": "Alıştırmayı bitir",
+  "endPracticeTitle": "Bu alıştırma turu bitirilsin mi?",
+  "endPracticeText": "Şu ana kadar cevaplanan soruların puanını göreceksiniz.",
+  "yesEnd": "Alıştırmayı bitir",
+  "topic": "Konu",
+  "loadError": "Sayfa metinleri yüklenemedi.",
+  "footerSources": "Kaynaklar: P. Wójcik, D. Dikova ve M. Krzyżanowska'nın 1. oturum (küreselleşme ve strateji), 2. oturum (uluslararasılaşma süreci), 3. oturum (yabancı pazarlara hizmet modları), 4. oturum (offshore outsourcing, uluslararası iş etiği) ve 5. oturum (global integration vs local responsiveness) slaytları; ders kitabı Morschett, Schramm-Klein & Zentes (2015), Strategic International Management.",
+  "footerNote": "Ders slaytlarından hazırlanmış gayriresmî çalışma materyali. Üniversiteyle bağlantılı değildir."
+ },
+ "mindmap": [],
+ "quotes": [],
+ "flashcards": [],
+ "quiz": [
+  {
+   "id": "s1-01",
+   "session": 1,
+   "tag": "liabilities",
+   "q": "Aşağıdakilerden hangisi 1. oturumda sunulan üç uluslararasılaşma dezavantajından (liabilities of internationalization) biri DEĞİLDİR?",
+   "options": [
+    "Liability of foreignness",
+    "Liability of outsidership",
+    "Liability of smallness",
+    "Liability of origin"
+   ],
+   "answer": 2,
+   "explain": "Slaytlar üç dezavantaj sayar: foreignness (yabancılık; kurumlardaki farklar, Zaheer 1995), outsidership (dışarıda kalma; firmalar ağının dışında olmak) ve origin (menşe; firmanın ya da markanın menşe ülkesine dair olumsuz çağrışımlar). Liability of smallness (küçüklük dezavantajı) bunlardan biri değildir.",
+   "source": "Session 1 slides, p. 19"
+  },
+  {
+   "id": "s1-02",
+   "session": 1,
+   "tag": "liability of origin",
+   "q": "Yurtdışındaki alıcılar bir firmanın ürünlerine, esas olarak markanın geldiği ülkeye dair olumsuz kalıp yargılar yüzünden güvenmiyor. Bu hangi dezavantajı gösterir?",
+   "options": [
+    "Liability of outsidership",
+    "Liability of origin",
+    "Liability of newness",
+    "Koordinasyon maliyetleri"
+   ],
+   "answer": 1,
+   "explain": "Liability of origin (menşe dezavantajı), firmanın ya da markanın menşe ülkesine dair olumsuz çağrışımlardan doğar. Outsidership ağ bağlarının eksikliğiyle, newness (yenilik dezavantajı) ise genç, denenmemiş bir birim olmakla ilgilidir.",
+   "source": "Session 1 slides, p. 19"
+  },
+  {
+   "id": "s1-03",
+   "session": 1,
+   "tag": "liability of outsidership",
+   "q": "Bir firma, yerel tedarikçiler, distribütörler ya da ortak firmalarla hiçbir ilişkisi olmadan yeni bir ülkeye giriyor. Bu durumu en iyi hangi dezavantaj tanımlar?",
+   "options": [
+    "Liability of origin",
+    "Ekonomik milliyetçilik",
+    "Psychic distance paradox",
+    "Liability of outsidership"
+   ],
+   "answer": 3,
+   "explain": "Liability of outsidership (dışarıda kalma dezavantajı), 'firmalar ağının dışında' olmak demektir. Revize edilmiş Uppsala model (Johanson & Vahlne 2009) odağı liability of foreignness'tan liability of outsidership'e kaydırdı.",
+   "source": "Session 1 slides, p. 19; Session 2 slides, p. 68"
+  },
+  {
+   "id": "s1-04",
+   "session": 1,
+   "tag": "liability of foreignness",
+   "q": "Aşağıdakilerden hangisinin liability of foreignness'ın (yabancılık dezavantajı) bir kaynağı olma olasılığı DAHA DÜŞÜKTÜR?",
+   "options": [
+    "Taşıma maliyetleri ve farklı saat dilimleri arasında uzaktan koordinasyon",
+    "Yerel çevreye aşinalık eksikliği",
+    "Ev sahibi ülkede yabancı firmaların meşruiyet eksikliği ve ekonomik milliyetçilik",
+    "Sabit maliyetleri daha fazla pazara yaymak"
+   ],
+   "answer": 3,
+   "explain": "Sabit maliyetleri daha fazla pazara yaymak, uluslararasılaşmanın klasik bir faydasıdır, ek bir maliyet değildir. Diğer üçü slaytta sayılan liability of foreignness kaynaklarıdır.",
+   "source": "Session 1 slides, p. 11, 18"
+  },
+  {
+   "id": "s1-05",
+   "session": 1,
+   "tag": "CAGE administrative",
+   "q": "Ghemawat'ın CAGE çerçevesinde hangi özellik İDARİ (administrative) mesafe yaratır?",
+   "options": [
+    "Farklı diller",
+    "Ortak bir para birliği ya da siyasi birliğin olmaması",
+    "Ortak sınırın olmaması",
+    "Tüketici gelirlerindeki farklar"
+   ],
+   "answer": 1,
+   "explain": "İdari mesafe; sömürge bağlarının olmamasından, ortak para birliği ya da siyasi birliğin olmamasından, siyasi düşmanlıktan, hükümet politikalarından ve kurumsal zayıflıktan doğar. Diller kültürel, ortak sınır coğrafi, gelirler ise ekonomik mesafeye aittir.",
+   "source": "Session 1 slides, p. 21"
+  },
+  {
+   "id": "s1-06",
+   "session": 1,
+   "tag": "CAGE geographic",
+   "q": "CAGE çerçevesine göre bir çimento üreticisi en çok hangi mesafe türüne duyarlıdır?",
+   "options": [
+    "Kültürel (cultural)",
+    "İdari (administrative)",
+    "Coğrafi (geographic)",
+    "Ekonomik (economic)"
+   ],
+   "answer": 2,
+   "explain": "Çimento gibi ağırlığına ya da hacmine göre değeri düşük ürünler, coğrafi mesafeden en çok etkilenen sektörler arasında sayılır.",
+   "source": "Session 1 slides, p. 21"
+  },
+  {
+   "id": "s1-07",
+   "session": 1,
+   "tag": "CAGE cultural",
+   "q": "CAGE çerçevesine göre hangi ürün KÜLTÜREL mesafeden en çok etkilenir?",
+   "options": [
+    "Dil içeriği yüksek TV programları",
+    "Taze meyve",
+    "Elektrik arzı",
+    "Ülkeler arasında işçilik maliyetlerinin çok farklı olduğu hazır giyim"
+   ],
+   "answer": 0,
+   "explain": "Dil içeriği yüksek ürünler (TV) kültürel mesafeden etkilenir. Meyve (çabuk bozulan) coğrafi, elektrik (devletin yoğun müdahil olduğu temel bir mal) idari, hazır giyim (faktör maliyeti farkları) ise ekonomik mesafeye aittir.",
+   "source": "Session 1 slides, p. 21"
+  },
+  {
+   "id": "s1-08",
+   "session": 1,
+   "tag": "CAGE economic",
+   "q": "Bir hazır giyim üreticisi, ülkeler arasındaki işçilik maliyeti farklarından yararlanmak için üretimini taşıyor. Bu sektör için en önemli CAGE boyutu hangisidir?",
+   "options": [
+    "Kültürel mesafe",
+    "İdari mesafe",
+    "Coğrafi mesafe",
+    "Ekonomik mesafe"
+   ],
+   "answer": 3,
+   "explain": "İşçilik ve diğer faktör maliyeti farklarının önemli olduğu sektörler (hazır giyim) ekonomik mesafe altında sayılır.",
+   "source": "Session 1 slides, p. 21"
+  },
+  {
+   "id": "s1-10",
+   "session": 1,
+   "tag": "strategy tripod",
+   "q": "Aşağıdakilerden hangisi uluslararası pazarlardaki performansı açıklayan 'strategy tripod'un (strateji üçayağı; Peng et al. 2008) üç bakış açısından biri DEĞİLDİR?",
+   "options": [
+    "Industry-based perspective (sektör temelli bakış)",
+    "Resource-based perspective (kaynak temelli bakış)",
+    "Institution-based perspective (kurum temelli bakış)",
+    "Product life-cycle perspective (ürün yaşam döngüsü bakışı)"
+   ],
+   "answer": 3,
+   "explain": "Strategy tripod uluslararası performansı sektörle, firmanın kaynak ve yetenekleriyle ve kurumlarla ('oyunun kuralları') açıklar. Ürün yaşam döngüsü, 2. oturumdaki bir ticaret teorisidir.",
+   "source": "Session 1 slides, p. 31"
+  },
+  {
+   "id": "s1-11",
+   "session": 1,
+   "tag": "institutional perspective",
+   "q": "Strategy tripod'da, firma performansının kısmen resmî ve gayriresmî 'oyunun kuralları' tarafından belirlendiği görüşü hangisidir?",
+   "options": [
+    "Institution-based perspective",
+    "Resource-based perspective",
+    "Industry-based perspective",
+    "Network perspective"
+   ],
+   "answer": 0,
+   "explain": "Kurumsal bakış açısı: resmî ve gayriresmî kurumlar (makro çevre) performansı kısmen belirler. Yurtdışındaki farklı kurumlar, yabancı firmalar için ek maliyetler (liabilities, dezavantajlar) yaratır.",
+   "source": "Session 1 slides, p. 31–32"
+  },
+  {
+   "id": "s1-12",
+   "session": 1,
+   "tag": "FDI",
+   "q": "OECD ve Birleşmiş Milletler'e göre foreign direct investment (FDI, doğrudan yabancı yatırım), yurtdışındaki bir işletmede en az ne kadarlık bir sermaye payına sahip olmak demektir?",
+   "options": [
+    "%5",
+    "%10",
+    "%25",
+    "%50"
+   ],
+   "answer": 1,
+   "explain": "FDI, yurtdışındaki bir işletmede en az %10'luk sermaye payıdır (OECD ve BM). Başka ülkelerdeki katma değer yaratan faaliyetlere yatırım yapmak, onları kontrol etmek ve yönetmek anlamına gelir.",
+   "source": "Session 1 slides, p. 59"
+  },
+  {
+   "id": "s1-13",
+   "session": 1,
+   "tag": "FDI vs FPI",
+   "q": "Bir yatırım fonu, kontrol payı elde etmeden yabancı şirketlerin hisse senetlerini ve tahvillerini satın alıyor. Bu nedir?",
+   "options": [
+    "Foreign direct investment (doğrudan yabancı yatırım)",
+    "Bir greenfield yatırım",
+    "Foreign portfolio investment (yabancı portföy yatırımı)",
+    "Uluslararası bir joint venture"
+   ],
+   "answer": 2,
+   "explain": "Foreign portfolio (dolaylı) yatırım, kontrol payı olmadan başka ülkelerdeki firmaların menkul kıymetlerine (hisse senedi ve tahvil) sahip olmaktır. FDI ise yurtdışındaki faaliyetleri kontrol etmeyi ve yönetmeyi içerir.",
+   "source": "Session 1 slides, p. 59"
+  },
+  {
+   "id": "s1-14",
+   "session": 1,
+   "tag": "globalization drivers",
+   "q": "Aşağıdakilerden hangisi slaytlarda küreselleşmenin itici güçlerinden biri olarak sunulan bir etken DEĞİLDİR?",
+   "options": [
+    "Mal, hizmet ve sermayenin serbest dolaşımının önündeki engellerin azalması",
+    "Ülkelerin pazarlarını FDI'a açması",
+    "Bilgi-iletişim teknolojileri (ICT) ve ulaşımdaki teknolojik değişim",
+    "Mamul mallara uygulanan ortalama gümrük tarifelerinin artması"
+   ],
+   "answer": 3,
+   "explain": "Slaytlar azalan ticaret ve yatırım engellerini (mamul mallardaki ortalama gümrük tarifeleri 1950'den bu yana yaklaşık %4'e düştü) ve teknolojik değişimi (ICT, ulaşım) sayar. Artan tarifeler ters yönde iter.",
+   "source": "Session 1 slides, p. 49–54"
+  },
+  {
+   "id": "s1-15",
+   "session": 1,
+   "tag": "globalization of markets",
+   "q": "'Pazarların küreselleşmesini' (globalization of markets) en iyi hangi ifade tanımlar?",
+   "options": [
+    "Tarihsel olarak ayrı olan ulusal pazarların tek bir küresel pazarda birleşmesi",
+    "Faktör maliyetlerindeki ulusal farklardan yararlanmak için malların dünyanın her yerinden tedarik edilmesi",
+    "Hükümetlerin ulusal şampiyonları korumak için engelleri artırması",
+    "Firmaların her ürünü her ulusal pazara tamamen uyarlaması"
+   ],
+   "answer": 0,
+   "explain": "Pazarların küreselleşmesi: birbirinden ayrı ulusal pazarlar küresel bir pazarda birleşir; buna azalan ticaret engelleri, yakınsayan tüketici zevkleri ve aynı temel ürünleri dünya çapında sunan firmalar yardımcı olur. İkinci şık üretimin küreselleşmesini (globalization of production) tanımlar.",
+   "source": "Session 1 slides, p. 46–47"
+  },
+  {
+   "id": "s1-16",
+   "session": 1,
+   "tag": "DOI and performance",
+   "q": "Lu ve Beamish (2004), uluslararasılaşma derecesi (DOI) ile performans arasındaki ilişkiyi nasıl tanımlar?",
+   "options": [
+    "Düz, pozitif bir çizgi: daha fazla DOI her zaman daha yüksek ROA demektir",
+    "Bir S eğrisi: düşük DOI'de zayıf ya da negatif sonuçlar, genişleme sürdükçe yükselen performans, çok yüksek DOI'de ise yeniden düşen getiriler",
+    "Hiçbir ilişki yoktur",
+    "Düz, negatif bir çizgi: daha fazla DOI her zaman ROA'yı düşürür"
+   ],
+   "answer": 1,
+   "explain": "S eğrisi hipotezi: ilk genişleme öğrenme maliyetleri ve dezavantajlar getirir (net kazanç düşük ya da negatiftir), sonraki genişleme ölçek ve deneyim getirir (performans yükselir), optimum noktanın ötesinde ise koordinasyon maliyetleri ve mesafe getirileri yeniden düşürür.",
+   "source": "Session 1 slides, p. 14; Session 3 slides, p. 8, 13"
+  },
+  {
+   "id": "s1-17",
+   "session": 1,
+   "tag": "bribery",
+   "q": "1. oturumda gösterilen Verbeke et al. (2018) araştırması rüşvet ödeyen firmalar hakkında ne buldu?",
+   "options": [
+    "Kalıcı bir rekabet avantajı elde ederler",
+    "Etkilenmezler, çünkü rüşvet iş yapmanın olağan bir maliyetidir",
+    "Kaybederler, çünkü çevreyi düşmanca algılamaya başlarlar ve faaliyet maliyetleri artar",
+    "Yalnızca devlet kurumlarının güçlü olduğu yerlerde kazanırlar"
+   ],
+   "answer": 2,
+   "explain": "Genel beklenti, rüşvetin avantaj sağladığıdır. Araştırma ise firmaların kaybettiğini buldu: rüşvet ödemek, çevreyi düşmanca algılamalarına yol açar ve faaliyet maliyetlerini artırır (kısır döngü). Rüşveti reddetmek ise çevrenin daha olumlu algılanmasını sağlar.",
+   "source": "Session 1 slides, p. 37"
+  },
+  {
+   "id": "s2-01",
+   "session": 2,
+   "tag": "mercantilism",
+   "q": "Hangi teori dış ticareti, bir ulusun değerli maden biriktirmek için ticaret fazlası hedeflediği sıfır toplamlı bir oyun olarak görür?",
+   "options": [
+    "Absolute advantage theory (mutlak üstünlük teorisi)",
+    "Mercantilism (merkantilizm)",
+    "Comparative advantage theory (karşılaştırmalı üstünlük teorisi)",
+    "New trade theory (yeni ticaret teorisi)"
+   ],
+   "answer": 1,
+   "explain": "Merkantilizm (16. yüzyıl): ulusal zenginlik, değerli maden stokudur; bu yüzden ihracatı en üst düzeye çıkar (sübvansiyonlar), ithalatı en aza indir (gümrük tarifeleri, kotalar). Ticaret sıfır toplamlı bir oyundur.",
+   "source": "Session 2 slides, p. 6"
+  },
+  {
+   "id": "s2-02",
+   "session": 2,
+   "tag": "absolute advantage",
+   "q": "Kolombiya bir birim kahveyi 2 saatte, ABD 10 saatte üretiyor; ABD bir birim buğdayı 2 saatte, Kolombiya 10 saatte üretiyor. Adam Smith'e göre ne olmalıdır?",
+   "options": [
+    "ABD buğdayda, Kolombiya kahvede uzmanlaşmalı ve ticaret yapmalıdır",
+    "Kolombiya iki malı da üretmelidir",
+    "Hiçbir ülke ticaretten kazanç sağlamaz",
+    "İki ülke de kendi kendine yetmek için iki malı da üretmelidir"
+   ],
+   "answer": 0,
+   "explain": "Her ülkenin bir malda mutlak üstünlüğü (absolute advantage) vardır (ABD: buğday, Kolombiya: kahve). Smith: uzmanlaş ve ticaret yap; ticaret iki ortak için de net pozitif bir oyundur.",
+   "source": "Session 2 slides, p. 7–8"
+  },
+  {
+   "id": "s2-03",
+   "session": 2,
+   "tag": "comparative advantage",
+   "q": "Ricardo'nun comparative advantage (karşılaştırmalı üstünlük) teorisi neyi söyler?",
+   "options": [
+    "Ticaret yalnızca tüm mallarda daha verimli olan ülkeye fayda sağlar",
+    "Ülkeler en yüksek maliyetle ürettikleri malları ihraç etmelidir",
+    "Biri tüm mallarda daha verimli olsa bile, fırsat maliyetlerinin daha düşük olduğu alanda uzmanlaşarak iki ülke de ticaretten kazanç sağlayabilir",
+    "Ticareti esas olarak ölçek ekonomileri ve ilk hareket eden avantajları yönlendirir"
+   ],
+   "answer": 2,
+   "explain": "Ricardo (1817): önemli olan göreli maliyettir. Biri her şeyde daha verimli olsa bile iki ülke de ticaretten kazanç sağlar; her biri karşılaştırmalı üstünlüğüne (daha düşük fırsat maliyeti) göre uzmanlaşmalıdır. Son şık new trade theory'dir.",
+   "source": "Session 2 slides, p. 9–10"
+  },
+  {
+   "id": "s2-04",
+   "session": 2,
+   "tag": "Heckscher-Ohlin",
+   "q": "Bol emeğe ama az toprağa sahip bir ülke emek yoğun mallar ihraç ediyor ve toprak yoğun mallar ithal ediyor. Bunu hangi teori öngörür?",
+   "options": [
+    "Heckscher-Ohlin teorisi",
+    "Product life-cycle (ürün yaşam döngüsü) teorisi",
+    "Merkantilizm",
+    "Porter's diamond (Porter'ın elması)"
+   ],
+   "answer": 0,
+   "explain": "Heckscher-Ohlin: karşılaştırmalı üstünlük, ulusal faktör donanımlarındaki (toprak, emek, sermaye) farklardan doğar. Ülkeler bol olan faktörlerini yoğun kullanan malları ihraç eder, kıt olan faktörlerini yoğun kullanan malları ithal eder.",
+   "source": "Session 2 slides, p. 11"
+  },
+  {
+   "id": "s2-05",
+   "session": 2,
+   "tag": "Leontief paradox",
+   "q": "Leontief paradoksu nedir?",
+   "options": [
+    "Yoksul ülkeler zengin ülkelerden daha fazla sermaye yoğun mal ihraç eder",
+    "Emek yoğun hizmetlerin maliyetleri imalattakinden daha hızlı artar",
+    "Ülkeler benzer ülkelerden çok farklı ülkelerle ticaret yapar",
+    "Sermayesi bol olan ABD'nin emek yoğun mallar ihraç ettiği ve sermaye yoğun mallar ithal ettiği bulundu"
+   ],
+   "answer": 3,
+   "explain": "Leontief 1947'de ABD'nin Heckscher-Ohlin'e aykırı olarak emek yoğun mallar ihraç ettiğini ve sermaye yoğun mallar ithal ettiğini buldu. Bu, ABD'deki daha yüksek emek verimliliğiyle (nitelikli emek, beşerî sermaye) açıklandı. İkinci şık Baumol etkisidir.",
+   "source": "Session 2 slides, p. 11–13"
+  },
+  {
+   "id": "s2-06",
+   "session": 2,
+   "tag": "product life cycle",
+   "q": "Vernon'un product life-cycle (ürün yaşam döngüsü) teorisinde standartlaşmış ürün aşamasında ne olur?",
+   "options": [
+    "Üretim, yenilikçi firmanın ana ülkedeki müşterilerine yakın kalır",
+    "Fiyat rekabeti artar ve üretim düşük ücretli ülkelere kayar",
+    "Ürünün az sayıda üreticisi vardır ve ikamesi yoktur",
+    "Talep fiyat esnek değildir ve birim maliyetler yüksektir"
+   ],
+   "answer": 1,
+   "explain": "Yeni ürün: standartlaşma yok, yüksek maliyet, az üretici, fiyat esnekliği düşük talep, üretim ana ülkedeki müşterilere yakın. Olgunlaşan ürün: seri üretim, ölçek ekonomileri, yurtdışında üretim. Standartlaşmış ürün: fiyat rekabeti, üretim düşük ücretli ülkelere kayar.",
+   "source": "Session 2 slides, p. 17–18"
+  },
+  {
+   "id": "s2-07",
+   "session": 2,
+   "tag": "product life cycle critique",
+   "q": "Aşağıdakilerden hangisi product life-cycle teorisine yönelik bir eleştiri DEĞİLDİR?",
+   "options": [
+    "İnovasyon çok uluslu işletmelerin içinde dağınıktır",
+    "Ürünler çoğu zaman birçok pazarda aynı anda piyasaya sürülür",
+    "Uluslararası ticaretin büyük kısmı genel merkez ile yan kuruluşlar arasında gerçekleşir",
+    "İnovasyon her zaman ana şirketin ana ülkesinde gerçekleşir"
+   ],
+   "answer": 3,
+   "explain": "İnovasyonun ana şirketin ülkesinde gerçekleşmesi teorinin geleneksel varsayımıdır, bir eleştiri değildir. Son araştırmalar dağınık inovasyonu, eşzamanlı lansmanları ve firma içi ticareti gösterir.",
+   "source": "Session 2 slides, p. 22"
+  },
+  {
+   "id": "s2-08",
+   "session": 2,
+   "tag": "new trade theory",
+   "q": "Ölçek ekonomilerine ulaşmak için gereken üretimin dünya talebinin büyük bir payı olduğu bir sektörde, küresel pazar yalnızca birkaç firmayı kaldırabilir ve erken girenler maliyet avantajı kazanır. Bunu hangi teori söyler?",
+   "options": [
+    "Merkantilizm",
+    "Heckscher-Ohlin teorisi",
+    "New trade theory (yeni ticaret teorisi)",
+    "Absolute advantage theory"
+   ],
+   "answer": 2,
+   "explain": "New trade theory ölçek ekonomilerini ve ilk hareket eden (first-mover) avantajlarını vurgular. Uluslar için sonucu stratejik ticarettir: belirli sektörlere devlet müdahalesi, bu sektörlerin uluslararası başarı şansını artırabilir.",
+   "source": "Session 2 slides, p. 24–25"
+  },
+  {
+   "id": "s2-09",
+   "session": 2,
+   "tag": "Porter's diamond",
+   "q": "Aşağıdakilerden hangisi Porter's diamond'ın (Porter'ın elması) dört köşesinden biri DEĞİLDİR?",
+   "options": [
+    "Faktör donanımları",
+    "Yurtiçi talep koşulları",
+    "İlgili ve destekleyici sektörler",
+    "İhracatı ucuzlatan zayıf bir para birimi"
+   ],
+   "answer": 3,
+   "explain": "Dört köşe: faktör donanımları; yurtiçi talep koşulları; ilgili ve destekleyici sektörler; firma stratejisi, yapısı ve rekabeti. Porter ayrıca rekabet gücünün düşük ücretler ya da zayıf bir para birimi OLMADIĞINI vurgular.",
+   "source": "Session 2 slides, p. 28, 31"
+  },
+  {
+   "id": "s2-10",
+   "session": 2,
+   "tag": "clusters",
+   "q": "Bir alanda şirketlerin, tedarikçilerin ve ilgili kurumların verimliliği ve inovasyonu teşvik eden coğrafi yoğunlaşmasına ne denir?",
+   "options": [
+    "Cluster (kümelenme)",
+    "Serbest ticaret bölgesi",
+    "Stratejik ittifak (strategic alliance)",
+    "Küresel değer zinciri (global value chain)"
+   ],
+   "answer": 0,
+   "explain": "Bu, Porter'ın cluster (kümelenme) tanımıdır (ör. Kaliforniya şarap kümesi). Güçlü kümeler istihdam ve ücretlerde, patentlerde ve yeni firmalarda büyümeyi yönlendirir.",
+   "source": "Session 2 slides, p. 32–35"
+  },
+  {
+   "id": "s2-11",
+   "session": 2,
+   "tag": "Uppsala model",
+   "q": "Aşağıdakilerden hangisi Uppsala model'in (Johanson & Vahlne 1977) varsayımlarından biri DEĞİLDİR?",
+   "options": [
+    "Firmalar psikolojik olarak yakın pazarlarda başlar ve aşamalı olarak daha uzak pazarlara geçer",
+    "Firmalar kuruluşlarından kısa süre sonra birçok uzak pazara aynı anda girer",
+    "Her pazardaki kaynak taahhüdü küçük, aşamalı adımlarla artar",
+    "Deneyimsel öğrenme (firmanın kendi deneyiminden gelen örtük bilgi) merkezidir"
+   ],
+   "answer": 1,
+   "explain": "Kuruluştan hemen sonra birçok pazara hızla girmek, aşamalı Uppsala sürecinin tam tersi olan born global firmaları tanımlar.",
+   "source": "Session 2 slides, p. 55"
+  },
+  {
+   "id": "s2-12",
+   "session": 2,
+   "tag": "establishment chain",
+   "q": "Hangi sıra, Uppsala model'in tek bir pazarda artan taahhüt zincirine (establishment chain) uyar?",
+   "options": [
+    "Üretim yan kuruluşu → satış yan kuruluşu → ihracat acentesi → düzensiz ihracat",
+    "Düzensiz ihracat → ihracat acentesi → satış yan kuruluşu → üretim yan kuruluşu",
+    "İhracat acentesi → üretim yan kuruluşu → düzensiz ihracat → satış yan kuruluşu",
+    "Satış yan kuruluşu → düzensiz ihracat → üretim yan kuruluşu → ihracat acentesi"
+   ],
+   "answer": 1,
+   "explain": "Taahhüt ve pazar bilgisi adım adım artar: düzensiz ihracat, sonra bir ihracat acentesi, sonra bir satış yan kuruluşu, sonra bir üretim yan kuruluşu (FDI).",
+   "source": "Session 2 slides, p. 59–60"
+  },
+  {
+   "id": "s2-13",
+   "session": 2,
+   "tag": "psychic distance",
+   "q": "Psychic distance (psikolojik mesafe) en iyi nasıl tanımlanır?",
+   "options": [
+    "İki başkent arasındaki kilometre cinsinden fiziksel mesafe",
+    "Ana ülke ile ev sahibi ülke arasındaki kişi başına GSYH farkı",
+    "Yöneticilerin algıladığı, yabancı koşulları anlamayı zorlaştıran ve belirsizliği artıran pazarlar arası farklar",
+    "Bir firmanın yabancı bir pazarda başa baş noktasına ulaşması için gereken süre"
+   ],
+   "answer": 2,
+   "explain": "Psychic distance: yöneticilerin algıladığı, yabancı pazar koşullarını anlamayı zorlaştıran ve belirsizliği artıran pazarlar arası farklar (CAGE). Hedef pazarları, giriş sırasını, giriş modlarını ve uyarlamayı şekillendirir.",
+   "source": "Session 2 slides, p. 56"
+  },
+  {
+   "id": "s2-14",
+   "session": 2,
+   "tag": "psychic distance paradox",
+   "q": "'Psychic distance paradox' (psikolojik mesafe paradoksu; O'Grady & Lane 1996) ne söyler?",
+   "options": [
+    "Uluslararasılaşmaya psikolojik olarak yakın ülkelerde başlamak performansa zarar verebilir",
+    "Psikolojik olarak uzak pazarlar her zaman en kârlı pazarlardır",
+    "Yöneticiler tüm yabancı pazarları eşit derecede uzak algılar",
+    "İki ülke arasındaki psikolojik mesafe her iki yönde de her zaman aynıdır"
+   ],
+   "answer": 0,
+   "explain": "Firmalar yakın görünen pazarlardaki farkları küçümseyebilir (ör. ABD'deki Kanadalı firmalar). Slaytlar psikolojik mesafedeki asimetrilere de değinir, bu yüzden son şık yanlıştır.",
+   "source": "Session 2 slides, p. 57"
+  },
+  {
+   "id": "s2-15",
+   "session": 2,
+   "tag": "revised Uppsala",
+   "q": "Revize edilmiş Uppsala model (Johanson & Vahlne 2009), uluslararasılaşmanın önündeki temel engeli neden neye kaydırır?",
+   "options": [
+    "Liability of origin'den liability of newness'a",
+    "Liability of outsidership'ten liability of foreignness'a",
+    "Koordinasyon maliyetlerinden işlem maliyetlerine (transaction costs)",
+    "Liability of foreignness'tan liability of outsidership'e"
+   ],
+   "answer": 3,
+   "explain": "2009 revizyonu iş ağlarını vurgular: temel sorun yalnızca yabancı olmak değil, ilgili ağların dışında kalmaktır (outsidership).",
+   "source": "Session 2 slides, p. 68"
+  },
+  {
+   "id": "s2-16",
+   "session": 2,
+   "tag": "born globals",
+   "q": "Aşağıdakilerden hangisi bir born global firmanın tipik bir özelliği DEĞİLDİR?",
+   "options": [
+    "Kuruluştan sonraki yaklaşık 3–6 yıl içinde uluslararasılaşma",
+    "Gelirlerin en az %25'inin yurtdışı satışlardan gelmesi",
+    "Yakın pazarlara yavaşça açılmadan önce onlarca yıl yurtiçinde büyüme",
+    "Kaynaklara sahip olmadan onları kontrol edebilme"
+   ],
+   "answer": 2,
+   "explain": "Born global firmalar hızla uluslararasılaşır (kuruluştan 3–6 yıl sonra), yurtdışı satışları toplam satışların en az %25'idir, hızlı büyür ve kaynakları sahip olmadan kontrol eder. Yavaş, aşamalı genişleme Uppsala model'e uyar.",
+   "source": "Session 2 slides, p. 69"
+  },
+  {
+   "id": "s2-17",
+   "session": 2,
+   "tag": "born globals",
+   "q": "Aşağıdakilerden hangisinin born global firmaların gelişimini hızlandırma olasılığı DAHA DÜŞÜKTÜR (Madsen 1997)?",
+   "options": [
+    "Firmanın ürününe yeterli talep olan büyük bir iç pazar",
+    "Dar bir niş ürün için küçük bir iç pazar",
+    "Küresel pazarda homojen müşteri ihtiyaçları",
+    "Uluslararası bilgi ve deneyime sahip kurucular"
+   ],
+   "answer": 0,
+   "explain": "Hızlandırıcı etkenler: küçük bir iç pazar (bir niş için yetersiz yurtiçi talep), kaynakları ülkeler arasında birbirine bağlayan sektörler, homojen küresel ihtiyaçlar, ucuzlayan teknoloji ve deneyimli kurucular. Büyük bir iç pazar, erken yurtdışına açılma baskısını azaltır.",
+   "source": "Session 2 slides, p. 70"
+  },
+  {
+   "id": "s2-18",
+   "session": 2,
+   "tag": "IKEA",
+   "q": "IKEA'nın 'flexible replication' (esnek kopyalama) aşamasında hangi unsurlar yerel pazarlar için değiştirilebilir?",
+   "options": [
+    "IKEA Idea Concept'in temel değerleri",
+    "Ürün yelpazesi, fiyatlar ve mağaza formatı gibi alt düzey unsurlar",
+    "Hiçbiri: her mağaza birebir kopya olmalıdır",
+    "Yalnızca şirketin adı"
+   ],
+   "answer": 1,
+   "explain": "IKEA katı bir çekirdeği (Idea Concept: değiştirilemez kurallar ve değerler) esnek özelliklerle (Concept in Practice) birleştirir. Ürün yelpazesi, fiyatlar, mağaza formatı ve bazı prosedürler gibi alt düzey unsurlar değişebilir. Rigid replication (katı kopyalama) daha önceki aşamaydı (1985–1990'lar).",
+   "source": "Session 2 slides, p. 51–53"
+  },
+  {
+   "id": "s3-01",
+   "session": 3,
+   "tag": "entry modes and control",
+   "q": "Hangi giriş modu (entry mode) firmaya yurtdışı faaliyetler üzerinde en yüksek kontrolü verir ama en büyük kaynak taahhüdünü gerektirir ve en az esnekliği sunar?",
+   "options": [
+    "Exporting (ihracat)",
+    "Licensing (lisanslama)",
+    "Azınlık hisseli equity joint venture (sermaye ortaklı ortak girişim)",
+    "Wholly owned subsidiary (tamamen sahip olunan yan kuruluş)"
+   ],
+   "answer": 3,
+   "explain": "Kontrol yelpazesinde ihracat alt uçtadır (sınırlı taahhüt, en yüksek esneklik, düşük risk), tamamen sahip olunan yan kuruluşlar ise üst uçta (en yüksek kontrol, büyük taahhüt, en düşük esneklik, yüksek risk).",
+   "source": "Session 3 slides, p. 24"
+  },
+  {
+   "id": "s3-03",
+   "session": 3,
+   "tag": "licensing",
+   "q": "Bir firma, yabancı bir üreticinin patentli teknolojisini ve ticari markasını beş yıl boyunca bir royalty (lisans) ücreti karşılığında kullanmasına izin veriyor. Bu giriş modu hangisidir?",
+   "options": [
+    "Franchising",
+    "Licensing (lisanslama)",
+    "Bir greenfield yatırım",
+    "Bir equity joint venture"
+   ],
+   "answer": 1,
+   "explain": "Licensing: lisans veren (licensor), maddi olmayan mülkiyet haklarını (patentler, ticari markalar, know-how) belirli bir süre için lisans alana (licensee) verir ve royalty alır. Franchising ise bütün bir iş sistemini aktarırdı.",
+   "source": "Session 3 slides, p. 25"
+  },
+  {
+   "id": "s3-04",
+   "session": 3,
+   "tag": "franchising",
+   "q": "Franchising ile licensing arasındaki temel fark nedir?",
+   "options": [
+    "Franchising'de franchisor'a hiçbir ödeme yapılmaz",
+    "Franchising her zaman franchisor'ın yurtdışındaki satış noktalarına sahip olmasını gerektirir",
+    "Franchising bütün bir iş sistemini kullanma hakkı verir ve süregelen bir ilişkidir",
+    "Franchising yalnızca üretim teknolojisini aktarır"
+   ],
+   "answer": 2,
+   "explain": "Franchising, licensing'in gelişmiş bir biçimidir: franchisor süregelen bir ilişki içinde bütün bir iş sistemini (mülkiyet hakları artı işin yürütülme biçimi) kullanma hakkı verir. Geleneksel licensing ise üretim teknolojisinin aktarılmasına odaklanır.",
+   "source": "Session 3 slides, p. 25, 27"
+  },
+  {
+   "id": "s3-05",
+   "session": 3,
+   "tag": "IJV theories",
+   "q": "Bir firma, ev sahibi ülkede esas olarak yerel otoriteler nezdinde meşruiyet kazanmak için ve rakipleri de aynısını yaptığı için bir joint venture (ortak girişim) kuruyor. IJV'lerin hangi açıklaması en uygunudur?",
+   "options": [
+    "Transaction cost theory (işlem maliyeti teorisi)",
+    "Resource-based view (kaynak temelli görüş)",
+    "Institutional theory (kurumsal teori)",
+    "Strategic behaviour / market power theory (stratejik davranış / pazar gücü teorisi)"
+   ],
+   "answer": 2,
+   "explain": "Institutional theory: firmalar ev sahibi ülkenin kurumsal çevresinde meşruiyet kazanmak için ya da IJV kurmuş firmaları taklit ederek (isomorphic pressures, eşbiçimlilik baskıları) IJV kurar.",
+   "source": "Session 3 slides, p. 32"
+  },
+  {
+   "id": "s3-07",
+   "session": 3,
+   "tag": "IJV pros and cons",
+   "q": "Aşağıdakilerden hangisinin uluslararası bir joint venture'ın (IJV) dezavantajı olma olasılığı DAHA DÜŞÜKTÜR?",
+   "options": [
+    "Riskin ortak şirketler arasında paylaşılması",
+    "Bir ortağın fırsatçı davranışı",
+    "Kalite, maliyetler ya da çalışanlar üzerindeki kontrolün kaybı",
+    "Bilgi aktarımı yoluyla geleceğin rakibini yetiştirmeye yardım etmek"
+   ],
+   "answer": 0,
+   "explain": "Riskin paylaşılması IJV'lerin bir avantajı olarak sayılır. Dezavantajlar arasında farklı hedefler, kültür çatışmaları, fırsatçılık, kontrol kaybı, eşit olmayan faydalar ve rakip yetiştirmek vardır.",
+   "source": "Session 3 slides, p. 34"
+  },
+  {
+   "id": "s3-08",
+   "session": 3,
+   "tag": "IJV termination",
+   "q": "3. oturumda gösterilen 140 İskandinav IJV'si üzerine yapılan çalışmada, bir IJV en sık hangi yolla sona erdi?",
+   "options": [
+    "Liquidation (tasfiye)",
+    "Sell-off (üçüncü tarafa satış)",
+    "Buy-out (bir ortağın satın alması)",
+    "Bir lisans anlaşmasına dönüştürülmesi"
+   ],
+   "answer": 2,
+   "explain": "Buy-out %51, sell-off %31, liquidation %18. Buy-out'lar daha yüksek varlık özgüllüğüyle (asset specificity), tasfiye ise ortaklar arası çatışma ve siyasi riskle ilişkiliydi.",
+   "source": "Session 3 slides, p. 35"
+  },
+  {
+   "id": "s3-09",
+   "session": 3,
+   "tag": "M&A",
+   "q": "Slaytlara göre birleşme ve satın almalar (M&A) hakkında hangi ifade doğrudur?",
+   "options": [
+    "Anlaşmaların büyük çoğunluğu birleşmelerdir (mergers)",
+    "Satın alma (acquisition), başka bir şirket üzerinde sermaye kontrolü elde etmek demektir ve anlaşmaların yaklaşık %97'si satın almadır",
+    "Birleşme, bir rakipte azınlık payı satın almak demektir",
+    "Satın almalar hiçbir zaman düzenleyici onay gerektirmez"
+   ],
+   "answer": 1,
+   "explain": "Birleşmeler (yaklaşık %3) iki örgütü yeni bir varlıkta birleştirir; satın almalar (yaklaşık %97) başka bir şirket üzerinde sermaye kontrolü sağlar. Düzenleyici onay, kapanıştan önceki standart bir adımdır.",
+   "source": "Session 3 slides, p. 37, 50"
+  },
+  {
+   "id": "s3-10",
+   "session": 3,
+   "tag": "M&A rationale",
+   "q": "Kişi başı tüketimi düşen bira üreticileri, maliyetleri azaltmak ve atıl kapasiteyi ortadan kaldırmak için AB InBev–SABMiller gibi anlaşmalarla konsolide oluyor. Bu esas olarak hangisidir?",
+   "options": [
+    "Scope-driven M&A (kapsam odaklı)",
+    "Skills-driven M&A (beceri odaklı)",
+    "Scale-driven M&A (ölçek odaklı)",
+    "Bir greenfield yatırım"
+   ],
+   "answer": 2,
+   "explain": "Scale-driven M&A: olgun sektörler, konsolidasyon, atıl kapasitenin ortadan kaldırılması, ana odak olarak maliyet, kâr marjının korunması. Bira, slayttaki örneklerden biridir.",
+   "source": "Session 3 slides, p. 46–47"
+  },
+  {
+   "id": "s3-11",
+   "session": 3,
+   "tag": "M&A rationale",
+   "q": "P&G, Gillette'i satın aldı ve küresel varlığını Gillette ürünlerini yeni pazarlara daha hızlı taşımak için kullandı. Bu hangi M&A gerekçesidir?",
+   "options": [
+    "Esas olarak atıl kapasiteyi ortadan kaldırmayı amaçlayan scale-driven M&A",
+    "Scope-driven M&A ('white space', boş pazar alanı arayışı)",
+    "Teknoloji açıklarını kapatmaya yönelik skills-driven M&A",
+    "Bir lisans anlaşması"
+   ],
+   "answer": 1,
+   "explain": "Scope-driven M&A büyümeyi ve yeni 'white space'i (yeni ürünler, pazarlar ya da segmentler) hedefler. Slayt P&G–Gillette, Pepsi–Amacoco ve Kraft–Cadbury örneklerini verir.",
+   "source": "Session 3 slides, p. 46, 48"
+  },
+  {
+   "id": "s3-12",
+   "session": 3,
+   "tag": "M&A rationale",
+   "q": "Cisco, teknolojilerindeki açıkları kapatmak ve tek bir ürün hattından kilit bir internet ekipmanı oyuncusuna büyümek için satın almaları kullandı. Bu hangi M&A gerekçesidir?",
+   "options": [
+    "Skills-driven: becerileri ya da teknolojileri kendin geliştirmekten daha hızlı ya da ucuza edinmek",
+    "Scale-driven",
+    "Scope-driven 'white space'",
+    "Pazar gücünü korumak için bir rakibi ortadan kaldırmak"
+   ],
+   "answer": 0,
+   "explain": "Skills and smarts M&A: becerileri ya da teknolojileri firma içinde geliştirmekten daha hızlı ya da daha düşük maliyetle edinmek veya hedef şirketin performansını iyileştirmek (özel sermaye fonları arasında yaygın).",
+   "source": "Session 3 slides, p. 49"
+  },
+  {
+   "id": "s3-13",
+   "session": 3,
+   "tag": "M&A failure",
+   "q": "Aşağıdakilerden hangisi M&A'lerin beklenen sonucu vermemesinin nedenleri arasında sayılan bir neden DEĞİLDİR?",
+   "options": [
+    "Hedef şirkete fazla ödeme yapmak",
+    "Sinerjileri olduğundan büyük tahmin etmek",
+    "Zayıf due diligence (durum tespiti)",
+    "Kültüre ve değişim yönetimine yakından dikkat etmek"
+   ],
+   "answer": 3,
+   "explain": "Slayt şunları sayar: fazla ödeme, abartılan sinerjiler, zayıf due diligence, entegrasyon eksiklikleri, kültüre ve değişim yönetimine AZ dikkat, kötü iletişim, sinerjileri gerçekleştirememe ve beklenmedik anlaşma maliyetleri.",
+   "source": "Session 3 slides, p. 52"
+  },
+  {
+   "id": "s3-15",
+   "session": 3,
+   "tag": "greenfield",
+   "q": "Aşağıdakilerden hangisi bir greenfield (sıfırdan) yatırımın DEZAVANTAJIDIR?",
+   "options": [
+    "Satın alma primi ya da devralınan yükümlülükler yoktur",
+    "Örgütsel rutinlerin ve kültürün daha kolay aktarılması",
+    "Pazara ulaşmanın en yavaş yoludur",
+    "En uygun konumu seçme özgürlüğü"
+   ],
+   "answer": 2,
+   "explain": "Greenfield'ın dezavantajları: pazara ulaşmanın en yavaş yolu, büyük başlangıç sermayesi, yerel bilgi ve ağların sıfırdan kurulması gereği, liability of foreignness'a daha fazla maruz kalma, batık maliyet riski ve onay gecikmeleri. Diğer şıklar avantajdır.",
+   "source": "Session 3 slides, p. 56"
+  },
+  {
+   "id": "s3-16",
+   "session": 3,
+   "tag": "greenfield",
+   "q": "Tesla, üretim teknolojisini kopyalamak ve süreçleri üzerindeki kontrolü korumak için Berlin Gigafactory'yi sıfırdan inşa etti. Bu hangi giriş modudur?",
+   "options": [
+    "Acquisition (satın alma)",
+    "Greenfield yatırım",
+    "Licensing",
+    "Azınlık hisseli equity joint venture"
+   ],
+   "answer": 1,
+   "explain": "Greenfield yatırım yeni bir varlık, tesisler, işgücü ve ilişkiler yaratır: yüksek kontrol, yüksek taahhüt, daha yavaş giriş ve ana şirketin teknolojisini ve rutinlerini kopyalama konusunda yüksek kabiliyet.",
+   "source": "Session 3 slides, p. 55, 57"
+  },
+  {
+   "id": "s3-17",
+   "session": 3,
+   "tag": "liability of newness",
+   "q": "Yerel bir tüzel kişilik kurmak, personel işe alıp eğitmek ve bir işlem geçmişi oluşturmak, hangisinden kaynaklanan maliyetlere örnektir?",
+   "options": [
+    "Liability of newness (yenilik dezavantajı)",
+    "Liability of origin",
+    "Psychic distance paradox",
+    "Hassle factor (zahmet faktörü)"
+   ],
+   "answer": 0,
+   "explain": "Liability of newness: seçilim süreçleri daha eski, daha güvenilir örgütleri kayırır; bu yüzden yeni bir birimin önce tüzel kişiliğini, ofislerini, personelini, süreçlerini ve geçmiş kaydını oluşturması gerekir.",
+   "source": "Session 3 slides, p. 10"
+  },
+  {
+   "id": "s3-18",
+   "session": 3,
+   "tag": "hassle factor",
+   "q": "Schotter ve Beamish'e (2013) göre 'hassle factor' (zahmet faktörü) konum seçiminde ne zaman özellikle önemlidir?",
+   "options": [
+    "Yalnızca born global firmalar için",
+    "Yalnızca firma licensing yoluyla girdiğinde",
+    "Bir ülkenin yatırım potansiyeli açıkça çok daha yüksek olduğunda",
+    "Yatırım potansiyeli benzer olan ülkeler arasında seçim yaparken"
+   ],
+   "answer": 3,
+   "explain": "Hassle factor, bir konumun yöneticiler için ne kadar kolay ve hoş olduğunu kapsar (vizeler, oteller, iklim, yemek, güvenlik, sağlık). En çok, ülkeler benzer yatırım potansiyeli sunduğunda önem taşır.",
+   "source": "Session 3 slides, p. 20–21"
+  },
+  {
+   "id": "s3-19",
+   "session": 3,
+   "tag": "first-mover",
+   "q": "Aşağıdakilerden hangisi bir first-mover (ilk hareket eden) DEZAVANTAJIDIR?",
+   "options": [
+    "Rakiplerin önüne geçmek ve müşterileri güvenceye almak",
+    "Müşteriler için geçiş maliyetleri (switching costs) oluşturmak",
+    "Ölçek ve deneyim sayesinde daha düşük birim maliyetler",
+    "Müşterileri eğitmenin ve talep yaratmanın maliyetine katlanmak"
+   ],
+   "answer": 3,
+   "explain": "First-mover dezavantajları (öncülük maliyetleri): takipçilerin kaçındığı yerel öğrenme maliyetleri, pazar geliştirme (müşterileri eğitmek) ve belirsizlik altında yapılan pahalı hatalar. Diğer şıklar first-mover avantajlarıdır.",
+   "source": "Session 3 slides, p. 22"
+  },
+  {
+   "id": "s3-21",
+   "session": 3,
+   "tag": "own brand vs private label",
+   "q": "Bir mobilya üreticisi, büyük bir perakendecinin markasıyla satılan ürünler üretiyor ve tüketiciye yönelik konumlandırmayı perakendeci yönetiyor. Bu hangisidir?",
+   "options": [
+    "Own-brand (kendi markası) stratejisi",
+    "Private-label (özel marka) üretimi",
+    "Franchising",
+    "Tamamen sahip olunan bir yan kuruluş"
+   ],
+   "answer": 1,
+   "explain": "Private-label üretimde ürünler perakendecinin ya da distribütörün markasını taşır ve tüketici pazarlamasını alıcı yönetir; üretici ise yeteneklerini kurumsal müşterilere pazarlar. Marka sahipliği yabancı pazara giriş modunu belirlemez.",
+   "source": "Session 3 slides, p. 59–60"
+  },
+  {
+   "id": "s4-01",
+   "session": 4,
+   "tag": "value chain design",
+   "q": "Değer zincirinin bazı parçaları üzerindeki mülkiyet kontrolünün yerine iş birliğini koymaya ne denir?",
+   "options": [
+    "Vertical integration (dikey entegrasyon)",
+    "Outsourcing (dış kaynak kullanımı)",
+    "Quasi-integration (yarı entegrasyon)",
+    "Offshoring (yurtdışına taşıma)"
+   ],
+   "answer": 2,
+   "explain": "Üç tür değer zinciri tasarımı: entegrasyon (mülkiyet kontrolünü üstlenmek), outsourcing (mülkiyet kontrolünden vazgeçmek) ve quasi-integration (mülkiyet kontrolünün yerine iş birliğini koymak).",
+   "source": "Session 4 slides, p. 4"
+  },
+  {
+   "id": "s4-02",
+   "session": 4,
+   "tag": "vertical integration",
+   "q": "Apple'ın kendi perakende mağazalarını işletmesi neye örnektir?",
+   "options": [
+    "Backward vertical integration (geriye doğru dikey entegrasyon)",
+    "Forward vertical integration (ileriye doğru dikey entegrasyon)",
+    "Outsourcing",
+    "Captive offshoring"
+   ],
+   "answer": 1,
+   "explain": "İleriye doğru entegrasyon: firma değer zincirinin son halkalarını kontrol eder (ör. Apple mağazaları). Geriye doğru entegrasyon: firma değer zincirinin başlangıcını kontrol eder (ör. BP ya da Shell'in petrol çıkarması).",
+   "source": "Session 4 slides, p. 8"
+  },
+  {
+   "id": "s4-03",
+   "session": 4,
+   "tag": "institutions",
+   "q": "Aşağıdakilerden hangisi GAYRİRESMÎ (informal) bir kurumdur?",
+   "options": [
+    "Sözleşme hukuku",
+    "Vergi düzenlemesi",
+    "Güven ve dürüst iş yapma normları",
+    "WTO uyuşmazlık çözüm kuralları"
+   ],
+   "answer": 2,
+   "explain": "Kurumlar, resmî ve gayriresmî 'oyunun kurallarıdır' (North 1990). Resmî olanlar yazılı ve uygulanabilirdir (yasalar, düzenlemeler, sözleşmeler, WTO kuralları); gayriresmî olanlar toplumsal olarak paylaşılır (normlar, güven, gelenekler, etik uygulamalar).",
+   "source": "Session 4 slides, p. 10–11"
+  },
+  {
+   "id": "s4-04",
+   "session": 4,
+   "tag": "institutional pillars",
+   "q": "Scott'ın (1995) kurumların üç sütunu modelinde, hangi sütun 'Ne yapmalıyız?' (değerler, yükümlülükler, meşruiyet) sorusunu yanıtlar?",
+   "options": [
+    "Regulative pillar (düzenleyici sütun)",
+    "Cultural-cognitive pillar (kültürel-bilişsel sütun)",
+    "Economic pillar (ekonomik sütun)",
+    "Normative pillar (normatif sütun)"
+   ],
+   "answer": 3,
+   "explain": "Regulative: ne yapmak ZORUNDAYIZ (yasalar, yaptırımlar). Normative: ne YAPMALIYIZ (değerler, yükümlülükler, meşruiyet). Cultural-cognitive: ne VERİ KABUL EDİLİR (paylaşılan inançlar, rutinler). Ekonomik bir sütun yoktur.",
+   "source": "Session 4 slides, p. 10"
+  },
+  {
+   "id": "s4-06",
+   "session": 4,
+   "tag": "corruption",
+   "q": "Bir firmadan kontrol eden hissedarların yararına varlık ya da mülk aktarılmasına ne denir?",
+   "options": [
+    "Tunneling (varlık boşaltma)",
+    "Embezzlement (zimmete para geçirme)",
+    "Extortion (haraç/şantaj)",
+    "Nepotism (kayırmacılık)"
+   ],
+   "answer": 0,
+   "explain": "Tunneling kontrol eden hissedarlara yarar. Embezzlement devletten ya da sahiplerden hırsızlıktır; extortion yıldırma yoluyla para elde etmektir; nepotism aileye ya da arkadaşlara kayırmacılıktır.",
+   "source": "Session 4 slides, p. 13"
+  },
+  {
+   "id": "s4-07",
+   "session": 4,
+   "tag": "transaction costs",
+   "q": "Aşağıdakilerden hangisi EX-POST (anlaşma sonrası) bir işlem maliyetidir (transaction cost)?",
+   "options": [
+    "Olası ortakları aramak ve elemek",
+    "Sözleşme şartlarını hazırlamak",
+    "Anlaşmadan sonra teslimatı, kaliteyi ve ödemeyi izlemek",
+    "Sözleşmeyi müzakere etmek ve imzalamak"
+   ],
+   "answer": 2,
+   "explain": "Ex-ante maliyetler (anlaşmadan önce): arama ve eleme, sözleşme tasarımı, müzakere. Ex-post maliyetler (anlaşmadan sonra): izleme ve koordinasyon, uygulatma, uyarlama. İşlem maliyetleri yüksek olduğunda dikey entegrasyon daha verimli olabilir.",
+   "source": "Session 4 slides, p. 15"
+  },
+  {
+   "id": "s4-08",
+   "session": 4,
+   "tag": "vertical integration and institutions",
+   "q": "Acemoglu, Johnson ve Mitton (2009), 93 ülkedeki 750.000 firma üzerine yaptıkları çalışmada ne buldu?",
+   "options": [
+    "Dikey entegrasyonun kurumsal çevreyle ilgisi yoktur",
+    "Zayıf kurumlar her zaman daha fazla dikey entegrasyona yol açar",
+    "Piyasada sözleşme yapmanın maliyetli olduğu yerlerde firmaların entegre olma güdüsü daha güçlüdür, ama bunu yapabilmeleri finansmana erişime de bağlıdır",
+    "Yavaş mahkemelerle karşılaşan firmalar girdilerinin daha fazlasını dış tedarikçilerden alır"
+   ],
+   "answer": 2,
+   "explain": "Dikey entegrasyonun düzeyi kurumsal çevreye bağlıdır, ama zayıf kurumlar her zaman daha fazla entegrasyon demek değildir: finansman da gerekir. İlgili bulgu: Hindistan'da mahkemelerin daha yavaş olduğu yerlerde tesisler işin daha fazlasını kendi içinde yaptı (Boehm & Oberfield 2020), bu yüzden son şık yanlıştır.",
+   "source": "Session 4 slides, p. 9, 16, 18"
+  },
+  {
+   "id": "s4-09",
+   "session": 4,
+   "tag": "limits of vertical integration",
+   "q": "Aşağıdakilerden hangisinin dikey entegrasyonun bir sınırı olma olasılığı DAHA DÜŞÜKTÜR?",
+   "options": [
+    "Daha büyük örgütsel katılık ve çıkış engelleri",
+    "Koordinasyon sorunları ve daha yüksek hiyerarşi maliyetleri",
+    "Rekabet baskısından yoksun, verimsiz iş birimleri",
+    "Sözleşme yapmanın zor olduğu yerlerde daha düşük işlem maliyetleri"
+   ],
+   "answer": 3,
+   "explain": "Piyasada sözleşme yapmanın maliyetli olduğu yerlerde işlem maliyetlerinden tasarruf etmek, dikey entegrasyonun LEHİNE bir nedendir. Sınırları ise katılık, koordinasyon sorunları, hiyerarşi maliyetleri ve rekabet baskısından yoksun birimlerdir.",
+   "source": "Session 4 slides, p. 15, 19"
+  },
+  {
+   "id": "s4-10",
+   "session": 4,
+   "tag": "offshoring motives",
+   "q": "4. oturumdaki güncel bulgulara göre offshoring motivasyonları nasıl değişti?",
+   "options": [
+    "Yetenek ve beceriye erişim ana itici güç haline geldi, maliyet tasarrufu ise ikincil bir rol oynuyor",
+    "Maliyet düşürme artık tek motivasyon",
+    "Firmalar artık yalnızca rutin, düşük değerli işleri offshore ediyor",
+    "Ölçeklenebilirlik artık firmalar için önemli değil"
+   ],
+   "answer": 0,
+   "explain": "Mantık, işçilik maliyeti arbitrajından yeteneğe, ölçeklenebilirliğe ve kabiliyetlere kaydı. Yeteneğe erişim (%51) ve ölçeklenebilirlik (%50) listenin başında, maliyet düşürme %32; firmalar giderek daha yüksek değerli işleri offshore ediyor.",
+   "source": "Session 4 slides, p. 20–21"
+  },
+  {
+   "id": "s4-11",
+   "session": 4,
+   "tag": "outsourcing/offshoring matrix",
+   "q": "Bir banka, işlemleri yürütmek için Hindistan'da tamamen kendisine ait bir arka ofis merkezi kuruyor. Outsourcing/offshoring matrisinde bu hangisidir?",
+   "options": [
+    "Domestic in-house (yurtiçinde, firma içinde)",
+    "Domestic outsourcing (yurtiçinde dış kaynak kullanımı)",
+    "Captive offshoring (kendi yan kuruluşuyla offshoring)",
+    "Offshore outsourcing (yurtdışında dış kaynak kullanımı)"
+   ],
+   "answer": 2,
+   "explain": "Faaliyet firma içinde kalır (yüksek içselleştirme avantajı) ama yurtdışına taşınır (yüksek yabancı konuma özgü avantaj): captive offshoring. İşi Hindistan'daki bir hizmet sağlayıcıya vermek offshore outsourcing olurdu.",
+   "source": "Session 4 slides, p. 27"
+  },
+  {
+   "id": "s4-12",
+   "session": 4,
+   "tag": "smile curve",
+   "q": "Apple'ın küresel değer 'gülümsemesinde' (smile curve; Mudambi 2008'den uyarlanmış) hangi faaliyet EN AZ değeri katar?",
+   "options": [
+    "Ar-Ge ve tasarım",
+    "Son montaj",
+    "Marka ve pazarlama",
+    "Satış ve hizmetler"
+   ],
+   "answer": 1,
+   "explain": "Smile curve yüksek katma değeri iki uca koyar (Ar-Ge ve tasarım, kilit bileşenler; marka, pazarlama, satış ve hizmetler), en düşüğü ise ortaya: son montaj (Çin, Hindistan, Vietnam). Apple tasarım, fikrî mülkiyet ve marka üzerindeki kontrolü elinde tutar.",
+   "source": "Session 4 slides, p. 24"
+  },
+  {
+   "id": "s4-13",
+   "session": 4,
+   "tag": "CSR pyramid",
+   "q": "Carroll'un CSR (kurumsal sosyal sorumluluk) piramidinde hangi sorumluluklar toplum tarafından zorunlu tutulan ya da beklenen değil, 'arzu edilen' (desired) sorumluluklardır?",
+   "options": [
+    "Ekonomik",
+    "Yasal",
+    "Etik",
+    "Hayırseverlik (philanthropic)"
+   ],
+   "answer": 3,
+   "explain": "Ekonomik (kârlı ol) ve yasal (yasaya uy) sorumluluklar zorunludur (required); etik (doğru olanı yap, zarardan kaçın) beklenir (expected); hayırseverlik (iyi bir kurumsal vatandaş ol) arzu edilir (desired).",
+   "source": "Session 4 slides, p. 31"
+  },
+  {
+   "id": "s4-14",
+   "session": 4,
+   "tag": "EU AI Act",
+   "q": "4. oturumda gösterilen EU AI Act risk kategorilerine göre, işe alım ve CV taraması için kullanılan bir yapay zekâ sistemi hangi kategoridedir?",
+   "options": [
+    "High-risk (yüksek risk)",
+    "Prohibited / unacceptable risk (yasak / kabul edilemez risk)",
+    "Transparency risk (şeffaflık riski)",
+    "Minimal risk (asgari risk)"
+   ],
+   "answer": 0,
+   "explain": "Yüksek risk örnekleri: işe alım ve CV taraması, eğitimde sınav ve değerlendirme, kredi puanlaması, sınır ve kolluk kullanımları. Sosyal puanlama yasaktır, sohbet robotları ve deepfake'ler şeffaflık yükümlülüğü taşır, spam filtreleri asgari risktir.",
+   "source": "Session 4 slides, p. 38"
+  },
+  {
+   "id": "s4-15",
+   "session": 4,
+   "tag": "AI regulation models",
+   "q": "Hangi tanım, 4. oturumda sunulan ABD'nin yapay zekâ düzenleme yaklaşımına uyar?",
+   "options": [
+    "Bağlayıcı yükümlülükleri olan kapsamlı, risk temelli bir AI Act",
+    "Sektörel ve parçalı: mevcut düzenleyiciler ve sektör hukuku, gönüllü bir NIST çerçevesi ve bağlayıcı eyalet yasaları",
+    "Katmanlı ve devlet denetimli; hizmet sağlayıcılara kayıt ve içerik etiketleme yükümlülükleri",
+    "WTO tarafından yürütülen tek bir küresel antlaşma"
+   ],
+   "answer": 1,
+   "explain": "AB: kapsamlı ve risk temelli (riske göre düzenle). ABD: sektörel ve parçalı (sektöre ya da kullanıma göre düzenle). Çin: katmanlı ve devlet denetimli (hizmetleri ve sağlayıcıları düzenle).",
+   "source": "Session 4 slides, p. 37, 39"
+  },
+  {
+   "id": "s4-16",
+   "session": 4,
+   "tag": "corruption risk",
+   "q": "4. oturuma göre yolsuzluk riskinin yönetimi hakkında hangi ifade doğrudur?",
+   "options": [
+    "Rüşveti yerel bir acente aracılığıyla ödemek firmayı sorumluluktan korur",
+    "Hayır amaçlı ya da siyasi bağışlar hiçbir zaman rüşvet kanalı olamaz",
+    "Sektördeki diğer firmalarla kolektif eylem esas olarak yozlaşmış uygulamaları olağanlaştırır",
+    "Rüşveti yerel aracılara 'outsource etmek' firmayı korumaz"
+   ],
+   "answer": 3,
+   "explain": "Firmalar maruziyeti azaltmalı, uygunsuz taleplere direnmeli, üçüncü tarafları kontrol etmeli, bir uyum (compliance) sistemi kurmalı ve kolektif eylemi kullanmalıdır. Aracı kullanmak firmayı korumaz ve bağışlar rüşvet kanalı olabilir.",
+   "source": "Session 4 slides, p. 30"
+  },
+  {
+   "id": "s5-01",
+   "session": 5,
+   "tag": "local responsiveness",
+   "q": "Aşağıdakilerden hangisinin, bir firmanın yerel duyarlı olma (locally responsive) baskısını artırma olasılığı daha düşüktür?",
+   "options": [
+    "Tüketici zevk ve tercihlerindeki ulusal farklar",
+    "Altyapı ve geleneksel uygulamalardaki farklar",
+    "Tüketiciler için geçiş maliyetleri (switching costs)",
+    "Ev sahibi ülke hükümetinin talepleri"
+   ],
+   "answer": 2,
+   "explain": "Bu, hocanın örnek sorusudur. Local responsiveness (yerel duyarlılık) baskısı; zevklerdeki, geleneksel uygulamalar ve altyapıdaki, dağıtım kanallarındaki farklardan ve ev sahibi ülke hükümetinin taleplerinden gelir. Geçiş maliyetleri diğer listeye aittir: güçlü olan ve düşük geçiş maliyetleriyle karşılaşan tüketiciler maliyet düşürme baskısını artırır.",
+   "source": "Session 1 slides, p. 3; Session 5 slides, p. 14, 16"
+  },
+  {
+   "id": "s5-02",
+   "session": 5,
+   "tag": "cost pressure",
+   "q": "Hangi durumda maliyet düşürme baskısının yüksek olma olasılığı DAHA DÜŞÜKTÜR?",
+   "options": [
+    "Sektör evrensel ihtiyaçları karşılayan emtia tipi ürünler üretiyorsa",
+    "Her ülkedeki tüketicilerin zevkleri çok farklıysa ve uyarlanmış ürünlere para ödemeye hazırlarsa",
+    "Başlıca rakipler düşük maliyetli yerlerde bulunuyorsa",
+    "Sektörde atıl (fazla) kapasite varsa"
+   ],
+   "answer": 1,
+   "explain": "Maliyet baskısı; evrensel ihtiyaçları karşılayan emtia ürünlerde, başlıca rakipler düşük maliyetli yerlerdeyken, atıl kapasite varken ve tüketiciler güçlü ve geçiş maliyetleri düşükken en yüksektir. Farklı zevkler yerel duyarlılık baskısı yaratır.",
+   "source": "Session 5 slides, p. 14, 16"
+  },
+  {
+   "id": "s5-03",
+   "session": 5,
+   "tag": "standardisation",
+   "q": "Aşağıdakilerden hangisi standardizasyonun bir faydası DEĞİLDİR?",
+   "options": [
+    "Ölçek ve kapsam ekonomileri",
+    "Tutarlı bir kurumsal imaj",
+    "Yeni kavram ve ürünlerin daha hızlı yayılması",
+    "Her yerel pazarla daha iyi uyum ve buna bağlı artan yerel gelir"
+   ],
+   "answer": 3,
+   "explain": "Pazarla daha iyi uyum, yerel uyarlamanın bir faydasıdır. Standardizasyon ölçek ve kapsam ekonomileri, tutarlı imaj, entegrasyon ve koordinasyon, daha hızlı yayılma, öğrenme etkileri ve daha hızlı getiri sağlar.",
+   "source": "Session 5 slides, p. 13, 18"
+  },
+  {
+   "id": "s5-04",
+   "session": 5,
+   "tag": "OLI",
+   "q": "Dunning'in eclectic (OLI) paradigm'inde 'I' avantajı ne demektir?",
+   "options": [
+    "Piyasa işlemlerine dayanmak yerine firmanın kendi hiyerarşisi içinde faaliyet göstermek (FDI)",
+    "Eşsiz bir marka ya da teknolojiye sahip olmak",
+    "Faaliyetleri kaynakların daha ucuz ya da talebin güçlü olduğu yerlere konumlandırmak",
+    "Esas olarak internet tabanlı iş modellerine yatırım yapmak"
+   ],
+   "answer": 0,
+   "explain": "O: eşsiz kaynaklara sahiplik (firmaya özgü avantaj). L: erişilebilir, eşsiz ya da daha ucuz kaynak veya talep sunan konum (ülkeye özgü avantaj). I: internalization (içselleştirme), piyasa işlemleri yerine hiyerarşi içinde faaliyet göstermek (FDI).",
+   "source": "Session 5 slides, p. 5"
+  },
+  {
+   "id": "s5-05",
+   "session": 5,
+   "tag": "OLI",
+   "q": "Bir firma, nitelikli mühendislerin daha ucuz ve kilit müşterilerin yakın olduğu bir ülkede fabrika açıyor. OLI açısından bu neyi yansıtır?",
+   "options": [
+    "Bir ownership (sahiplik) avantajı (FSA)",
+    "Bir location (konum) avantajı (CSA)",
+    "Bir internalization (içselleştirme) avantajı",
+    "Bir liability of origin"
+   ],
+   "answer": 1,
+   "explain": "Konum avantajları ülkeye özgü avantajlardır (CSA): ev sahibi ülkede erişilebilir, eşsiz ya da daha ucuz kaynaklar veya talep.",
+   "source": "Session 5 slides, p. 5"
+  },
+  {
+   "id": "s5-06",
+   "session": 5,
+   "tag": "springboard",
+   "q": "Luo ve Tung'a (2007) göre gelişmekte olan pazar MNE'leri nasıl 'springboard' (sıçrama tahtası) yapar?",
+   "options": [
+    "İhracat yoluyla psikolojik olarak yakın pazarlara yavaşça açılarak",
+    "Teknolojilerini Batılı firmalara lisanslayarak",
+    "Gelişmiş pazarlardan tamamen uzak durarak",
+    "Zayıflıklarını telafi etmek ve geç gelen (latecomer) dezavantajlarını aşmak için sistematik ve tekrarlanan biçimde hızlı sınır ötesi satın almalar kullanarak"
+   ],
+   "answer": 3,
+   "explain": "Springboard perspektifi: gelişmekte olan pazar MNE'leri zayıflıklarını telafi etmek, geç gelen dezavantajlarını aşmak, küresel rakiplere karşı saldırıya geçmek, gelişmiş pazarlara giriş engellerini aşmak ve diğer gelişmekte olan pazarlardaki avantajlardan yararlanmak için hızlı satın almalar kullanır.",
+   "source": "Session 5 slides, p. 4, 10"
+  },
+  {
+   "id": "s5-07",
+   "session": 5,
+   "tag": "springboard",
+   "q": "Springboard perspektifinde aşağıdakilerden hangisi zorlayıcı (forcing) değil, TEŞVİK EDİCİ (encouraging) bir etkendir?",
+   "options": [
+    "Uluslararası pazarlarda geç gelen (late-mover) konumu",
+    "Küresel oyuncuların ana ülke pazarında güçlü bir yer edinmiş olması",
+    "Ana ülke hükümetinin küreselleşmeye verdiği destek",
+    "Temel yetkinliklerde ve stratejik varlıklarda eksiklikler"
+   ],
+   "answer": 2,
+   "explain": "Teşvik edici etkenler: ana ülke hükümetinin desteği, kaynaklarını paylaşmaya ya da satmaya istekli küresel oyuncular, erişilebilir standart teknoloji, kilit pazarlara ulaşma isteği, girişimci liderlik. Diğer şıklar zorlayıcı etkenlerdir.",
+   "source": "Session 5 slides, p. 10"
+  },
+  {
+   "id": "s5-08",
+   "session": 5,
+   "tag": "multidomestic",
+   "q": "Bir gıda şirketi, ürünleri, tarifleri ve pazarlamayı her ülke yöneticisinin bağımsız olarak belirlemesine izin veriyor ve yerel zevklere özenle uyum sağlıyor. Bu hangi Bartlett & Ghoshal stratejisidir?",
+   "options": [
+    "Global",
+    "Home replication",
+    "Transnational",
+    "Multidomestic"
+   ],
+   "answer": 3,
+   "explain": "Multidomestic: genel merkez (HQ) ülke yöneticilerine geniş özerklik tanır, yan kuruluşlar bağımsız hareket eder ve ürünleri her ülkeye uyarlar. Maliyet baskıları çok yoğun olmadığında mümkündür.",
+   "source": "Session 5 slides, p. 23–24"
+  },
+  {
+   "id": "s5-10",
+   "session": 5,
+   "tag": "global strategy",
+   "q": "GM, Chevy Nova'yı İspanyolca konuşulan pazarlarda adını değiştirmeden sattı; bu ad 'gitmiyor' diye okunabilir. Bu, hangisinin bir dezavantajını gösterir?",
+   "options": [
+    "Multidomestic strategy",
+    "Global strategy (aşırı standardizasyon)",
+    "Transnational strategy",
+    "Licensing"
+   ],
+   "answer": 1,
+   "explain": "Global strategy dünyayı büyük ölçüde tek bir pazar olarak görür. Dezavantajları arasında azalan duyarlılık ve farklılıkların hâkim olduğu yerlerde aşırı ürün ve pazarlama standardizasyonu vardır (Chevy Nova, adı Montero olarak değiştirilen Mitsubishi Pajero).",
+   "source": "Session 5 slides, p. 26–29"
+  },
+  {
+   "id": "s5-11",
+   "session": 5,
+   "tag": "transnational",
+   "q": "Transnational stratejiyi en iyi hangi ifade tanımlar?",
+   "options": [
+    "Yan kuruluşlar bağımsızdır ve bilgi yerelde kalır",
+    "Bilgi genel merkezde geliştirilir ve yan kuruluşlara tek yönlü akar",
+    "Mümkün olan yerde standartlaştır, uygun olan yerde uyarla; birbirine bağımlı yan kuruluşlar bilgiyi birçok yönde paylaşır",
+    "Dünya, aynı ürünlerle hizmet verilen tek bir pazardır"
+   ],
+   "answer": 2,
+   "explain": "Transnational: duyarlılık, ölçek ve öğrenmeyi dengele; rollerine göre farklılaşmış, birbirine bağımlı yan kuruluşlar (yetkinlik merkezleri); yan kuruluşlarda yaratılan ve aralarında paylaşılan bilgi; global matrix yapısı.",
+   "source": "Session 5 slides, p. 31–34"
+  },
+  {
+   "id": "s5-12",
+   "session": 5,
+   "tag": "organizational structure",
+   "q": "Bartlett & Ghoshal özetinde hangi örgüt yapısı global stratejiyle eşleşir?",
+   "options": [
+    "International division",
+    "Worldwide area structure",
+    "Global matrix",
+    "Worldwide product division"
+   ],
+   "answer": 3,
+   "explain": "Home replication: international division. Multidomestic: worldwide area structure. Global: worldwide product division (küresel uzmanlaşma, ölçek ekonomileri). Transnational: global matrix.",
+   "source": "Session 5 slides, p. 34, 36–40"
+  },
+  {
+   "id": "s5-13",
+   "session": 5,
+   "tag": "home replication",
+   "q": "Home replication stratejisinde yurtdışı yan kuruluşlar esas olarak nedir?",
+   "options": [
+    "Ana pazara yapılmış, genel merkezin yetkinliklerini uyarlayan ve kullanan eklemeler",
+    "Kendi kuralları olan bağımsız 'serbest elektronlar' (free electrons)",
+    "Tüm ağ için bilgi yaratan mükemmeliyet merkezleri",
+    "Tek bir küresel ürün bölümünden dünyaya hizmet veren birimler"
+   ],
+   "answer": 0,
+   "explain": "Home replication: yurtdışı yan kuruluşlar ana pazara yapılmış, genel merkez (HQ) tarafından koordine edilen 'eklemelerdir'; bilgi genel merkezde geliştirilir ve yan kuruluşlara aktarılır. 'Free electrons' multidomestic yan kuruluşları tanımlar.",
+   "source": "Session 5 slides, p. 22, 34"
+  },
+  {
+   "id": "s5-14",
+   "session": 5,
+   "tag": "subsidiary roles",
+   "q": "Bir yan kuruluş, şirketin geri kalanından çok bilgi alıyor ama geriye az bilgi gönderiyor. Gupta ve Govindarajan'ın (1991) modelinde hangi rolü oynar?",
+   "options": [
+    "Global innovator",
+    "Integrated player",
+    "Implementer",
+    "Local innovator"
+   ],
+   "answer": 2,
+   "explain": "Yüksek giriş, düşük çıkış: implementer (uygulayıcı). Yüksek çıkış, düşük giriş: global innovator. İkisi de yüksek: integrated player. İkisi de düşük: local innovator.",
+   "source": "Session 5 slides, p. 42"
+  },
+  {
+   "id": "s5-15",
+   "session": 5,
+   "tag": "subsidiary roles",
+   "q": "Bir yan kuruluş, şirketin geri kalanının yaygın olarak kullandığı know-how geliştiriyor, diğer birimlerden ise az bilgi alıyor. Gupta ve Govindarajan'ın (1991) modelinde bu hangisidir?",
+   "options": [
+    "Global innovator",
+    "Implementer",
+    "Local innovator",
+    "Integrated player"
+   ],
+   "answer": 0,
+   "explain": "Yüksek bilgi çıkışı ve düşük bilgi girişi: global innovator (küresel yenilikçi). Çok bilgi de alsaydı integrated player olurdu.",
+   "source": "Session 5 slides, p. 42"
+  }
+ ],
+ "tool": {
+  "examSize": 25,
+  "examMinutes": 60,
+  "passPct": 60,
+  "practiceCounts": [
+   10,
+   20
+  ]
+ }
+}

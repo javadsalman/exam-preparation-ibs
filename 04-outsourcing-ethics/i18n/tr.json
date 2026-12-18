@@ -1,0 +1,1190 @@
+{
+  "meta": {
+    "lang": "tr",
+    "title": "IBS 4 Offshoring ve etik",
+    "subtitle": "International Business Strategy dersinin 4. oturumu: üret ya da satın al (make or buy), faaliyetlerin nerede yapılacağı, kurumlar, yolsuzluk, CSR ve yapay zekâ yönetişimi.",
+    "search": "Kozminski Üniversitesi International Business Strategy dersinin 4. oturumu için etkileşimli çalışma sayfası: offshore outsourcing ve uluslararası iş etiği. Oturumun zihin haritasını inceler, slaytlardan önemli alıntıları okur, make-or-buy aracıyla bir faaliyeti outsourcing/offshoring matrisine yerleştirir, etik ikilem kartlarını çözer, bilgi kartları ve mini testle alıştırma yaparsınız."
+  },
+  "ui": {
+    "loading": "Yükleniyor…",
+    "langLabel": "Dil",
+    "navLabel": "Diğer çalışma sayfaları",
+    "pages": {
+      "01-globalisation": "IBS 1 Küreselleşme ve mesafe",
+      "02-internationalization": "IBS 2 Uluslararasılaşma süreci",
+      "03-entry-modes": "IBS 3 Yabancı pazara giriş modları",
+      "05-integration-responsiveness": "IBS 5 Entegrasyon ve yerel duyarlılık",
+      "06-final-test": "IBS final testi alıştırması"
+    },
+    "sessionLine": "4. oturum · Offshore outsourcing, International business ethics · Prof. Desislava Dikova",
+    "mapTitle": "Oturumun zihin haritası",
+    "mapHint": "Ne anlama geldiğini ve slaytlarda nerede geçtiğini görmek için bir düğüm seçin. Küçük ekranlarda harita yana kayar.",
+    "mapEmpty": "Burada okumak için haritadan bir düğüm seçin.",
+    "sourceLabel": "Kaynak",
+    "quotesTitle": "Slaytlardan",
+    "quotesIntro": "Hocanın kendi ifadeleriyle kısa tanımlar ve önemli cümleler, slayt sayfasıyla birlikte.",
+    "toolTitle": "Kaynak sağlama (sourcing) matrisi ve make-or-buy aracı",
+    "toolIntro": "Bir faaliyet seçin, beş kısa soruyu cevaplayın ve slaytlardaki outsourcing/offshoring matrisinde nereye düştüğünü görün. İlk cevaplar çözümlü bir örnektir.",
+    "ethicsTitle": "Etik ikilem kartları",
+    "ethicsIntro": "Oturumun kavramlarından kurulmuş sekiz kısa durum. Seçeceğiniz tepkiyi işaretleyin, sonra hangi bakış açısını yansıttığını ve slaytların ne dediğini görün.",
+    "cardsTitle": "Bilgi kartları",
+    "cardsIntro": "Kartı çevirin, sonra işaretleyin. İşaretleriniz bu tarayıcıda kalır.",
+    "cardFront": "Soru",
+    "cardBack": "Cevap",
+    "cardFlipHint": "Çevirmek için karta tıklayın ya da Boşluk tuşuna basın.",
+    "cardCount": "Kart {n}/{total}",
+    "cardStats": "Biliyordum: {k} · Tekrar: {a} · İşaretsiz: {u}",
+    "cardsEmpty": "Bu konuda kart yok.",
+    "prev": "Önceki",
+    "next": "Sonraki",
+    "flip": "Çevir",
+    "knew": "Biliyordum",
+    "again": "Tekrar",
+    "shuffle": "Karıştır",
+    "unshuffle": "Özgün sıra",
+    "filterLabel": "Konu",
+    "filterAll": "Tüm konular",
+    "onlyAgain": "Yalnızca Tekrar işaretli kartlar",
+    "clearMarks": "İşaretleri temizle",
+    "quizTitle": "Mini test",
+    "quizNote": "4. oturum slaytlarından yazılmış alıştırma soruları. Gerçek test soruları bilinmiyor.",
+    "quizProgress": "Soru {n}/{total}",
+    "quizCorrect": "Doğru.",
+    "quizWrong": "Pek değil. Doğru cevap {letter}.",
+    "quizNext": "Sonraki soru",
+    "quizFinish": "Puanımı gör",
+    "quizScore": "{total} sorudan {s} doğru.",
+    "quizAllRight": "Hepsi doğru.",
+    "quizRetryWrong": "Yanlışları tekrar çöz",
+    "quizRestart": "Baştan başla",
+    "quizRetryMode": "Yanlış cevaplar tekrar çözülüyor: {total}",
+    "reset": "Sıfırla",
+    "tags": {
+      "design": "Değer zinciri tasarımı",
+      "offshoring": "Outsourcing ve offshoring",
+      "institutions": "Kurumlar",
+      "corruption": "Yolsuzluk",
+      "csr": "Etik ve CSR",
+      "ai": "Yapay zekâ yönetişimi",
+      "cases": "Vakalar"
+    },
+    "footerSourcesTitle": "Kaynaklar",
+    "footerSources": [
+      "4. oturum slaytları: Offshore outsourcing, International Business Ethics, Prof. Desislava Dikova, Kozminski Üniversitesi, 2026 güz dönemi. Sayfa numaraları PDF sayfalarıdır.",
+      "Ders kitabı: Morschett, D., Schramm-Klein, H. & Zentes, J. (2015). Strategic International Management, 3. baskı. Springer Gabler. Bölüm 13 (CSR) ve bölüm 16 (outsourcing ve offshoring). Sayfa numaraları basılı kitabın sayfalarıdır.",
+      "IBS tutorial okumaları ve ödevleri 2026–2027 (PT02), USTech ve The Shakedown vakaları için."
+    ],
+    "footerNote": "Ders slaytlarından hazırlanmış gayriresmî çalışma materyali. Hocalar ya da üniversite tarafından onaylanmamıştır."
+  },
+  "mindmap": [
+    {
+      "id": "root",
+      "parent": "",
+      "label": "Offshoring ve iş etiği",
+      "detail": "4. oturum birbirine bağlı iki soru sorar. Bir firma hangi değer zinciri (value chain) faaliyetlerine sahip olmalı ve bunlar nerede yapılmalı? Ülkeler arasında yasalar, normlar ve etik beklentiler farklıysa çok uluslu bir işletme (MNE) nasıl davranmalı?",
+      "source": "Session 4 slides, p. 2"
+    },
+    {
+      "id": "design",
+      "parent": "root",
+      "label": "Değer zinciri tasarımı",
+      "detail": "Üç tür değer zinciri (value chain) tasarımı: integration (entegrasyon; değer zincirinin unsurları üzerinde mülkiyet kontrolü almak), outsourcing (dış kaynak kullanımı; mülkiyet kontrolünden vazgeçmek) ve quasi-integration (yarı entegrasyon; mülkiyet kontrolünün yerine iş birliği koymak).",
+      "source": "Session 4 slides, p. 4"
+    },
+    {
+      "id": "vi",
+      "parent": "design",
+      "label": "Vertical integration (dikey entegrasyon)",
+      "detail": "Türleri: tam (tüm süreç tek bir örgütün içinde, iç işlemlerle) ya da kısmi (bazı işlemler dış firmalarla yapılır). Yönleri: forward (ileriye doğru), firma değer zincirinin sonunu kontrol eder (ör. Apple mağazaları); backward (geriye doğru), firma zincirin başlangıcını kontrol eder (ör. BP ya da Shell'in petrol çıkarması).",
+      "source": "Session 4 slides, p. 8"
+    },
+    {
+      "id": "cost",
+      "parent": "design",
+      "label": "Maliyet analizi ve cost drivers (maliyet etkenleri)",
+      "detail": "Grant'in adımları: firmanın birincil faaliyetlerini listele, her birine toplam maliyeti dağıt, cost driver'ları (maliyet etkenlerini) bul. Örnekte en büyük maliyet havuzları montaj (524 milyon $), satın alma (410 milyon $) ve satış ve pazarlamadır (384 milyon $). Ardından büyük havuzlara öncelik ver, bağlantılardan (linkages) yararlan ve ödünleşimleri (trade-offs) yönet: tek tek faaliyetleri kesmek yerine değer zincirini yeniden tasarla.",
+      "source": "Session 4 slides, pp. 5–7"
+    },
+    {
+      "id": "vilimits",
+      "parent": "design",
+      "label": "Entegrasyonun sınırları ve performansı",
+      "detail": "Sınırlar: örgütsel katılık ve çıkış engelleri, koordinasyon sorunları, hiyerarşi maliyetleri ve rekabet baskısı olmamasından doğan verimsizlik. Performansla ilgili kanıtlar karışıktır; Rothaermel ve ark. (2006) outsourcing ile vertical integration'ın dengeli ve eş zamanlı kullanılmasını önerir. Şirketler ikisini aynı anda kullanır.",
+      "source": "Session 4 slides, pp. 19, 23"
+    },
+    {
+      "id": "offshoring",
+      "parent": "root",
+      "label": "Outsourcing ve offshoring",
+      "detail": "Outsourcing (dış kaynak kullanımı) bir şirket sınırı kararıdır (make or buy, yani üret ya da satın al). Offshoring (faaliyeti yurtdışına taşıma) bir konum kararıdır (faaliyeti yurtdışına taşımak); firmanın mülkiyeti koruyup korumamasından bağımsızdır. İkisinin birleşimi dört seçenek verir.",
+      "source": "Textbook ch. 16, p. 372; Session 4 slides, p. 27"
+    },
+    {
+      "id": "matrix",
+      "parent": "offshoring",
+      "label": "Outsourcing/offshoring matrisi",
+      "detail": "Dört hücre: domestic in-house (yurtiçinde, firma içinde), captive offshore (yurtdışında, firmanın kendi biriminde), domestic outsource (yurtiçinde dış kaynak) ve offshore outsource (yurtdışında dış kaynak). Bir eksen internalization advantage (içselleştirme avantajı; yüksekse firma içinde tut, düşükse dışarıya ver), diğeri foreign location-specific advantage (yabancı konuma özgü avantaj; düşükse onshore, yüksekse offshore).",
+      "source": "Session 4 slides, p. 27"
+    },
+    {
+      "id": "motives",
+      "parent": "offshoring",
+      "label": "Motivasyonlar: dün ve bugün",
+      "detail": "Klasik motivasyonlar: maliyet düşürme, kalite iyileştirme, teknolojiye ya da yeni pazarlara erişim ve core competence'lara (temel yetkinliklere) odaklanma (Deloitte 2021). Yeni kanıtlar: mantık, işgücü maliyeti arbitrajından yeteneğe (talent), ölçeklenebilirliğe ve yetkinliklere kaymıştır: önce yetenek gelir, maliyet hâlâ önemlidir ama ikincil rol oynar ve firmalar daha yüksek değerli işleri yurtdışına taşır.",
+      "source": "Session 4 slides, pp. 20–21"
+    },
+    {
+      "id": "rule",
+      "parent": "offshoring",
+      "label": "Pratik kural: core ve non-core",
+      "detail": "Core (çekirdek) süreçleri firma içinde tut; veri işleme, idari işlemler ve çağrı merkezleri gibi non-core (çekirdek dışı) süreçler outsourcing adaylarıdır. Slayta göre firma içinde tutmanın avantajları: operasyonel mükemmellik, finansal verimlilik, marka ve müşteri ilişkileri, örgütsel tepki hızı. Dışarıya vermenin avantajları: daha fazla pazar gücü, daha düşük sermaye maliyetleri ve yatırım riskleri, en son teknolojiye erişim, daha iyi hizmet düzeyi ve güvenlik.",
+      "source": "Session 4 slides, p. 22"
+    },
+    {
+      "id": "smile",
+      "parent": "offshoring",
+      "label": "Apple'ın değer gülümsemesi (value smile)",
+      "detail": "Katma değer zincirin uçlarında daha yüksek (Ar-Ge ve tasarım; marka, pazarlama, satış ve hizmetler), ortada daha düşüktür (Çin ve Hindistan'da nihai montaj, Watch ve AirPods için Vietnam). Kilit bileşenler Tayvan (TSMC), Japonya (Sony) ve Güney Kore'den (LG Display) gelir. Apple tasarım, fikrî mülkiyet (IP) ve marka üzerindeki kontrolü elinde tutarak küresel üretimi koordine eder.",
+      "source": "Session 4 slides, p. 24 (adapted from Mudambi 2008)"
+    },
+    {
+      "id": "risks",
+      "parent": "offshoring",
+      "label": "Zorluklar ve riskler",
+      "detail": "Kalite sorunları; yetersiz ya da düşük vasıflı işçiler; belirsiz hukuki ortam; rakip yaratma riski; esneklik ve teslimat sorunları (pandemi); ana ülkedeki çalışanların moralinin düşmesi; bilginin ortağa aktarılması; operasyonları geri getirmenin karmaşık olması; stratejik uyumun azalması.",
+      "source": "Session 4 slides, p. 28"
+    },
+    {
+      "id": "ustech",
+      "parent": "offshoring",
+      "label": "Vaka: USTech",
+      "detail": "Bu konunun okuması (okuma listesi onu \"Session 5\" başlığı altında, 22.11.2026 tarihiyle veriyor): Ming-Hui Huang (2006), \"USTech – eliminate the middleman?\". Tartışma sorusu: \"What should USTech's sourcing strategy be?\" Vaka metni bu çalışma sayfalarında yok; yalnızca başlığı ve sorusu okuma listesinden alınmıştır.",
+      "source": "Tutorial readings list, p. 1"
+    },
+    {
+      "id": "institutions",
+      "parent": "root",
+      "label": "Kurumlar (institutions)",
+      "detail": "Kurumlar, toplumsal ve ekonomik etkileşimi yapılandıran biçimsel (formal) ve biçimsel olmayan (informal) \"oyunun kurallarıdır\". Davranışı daha öngörülebilir kılarak belirsizliği azaltırlar. Kurumsal ortamlar ülkelere, sektörlere ve bağlamlara göre değişir.",
+      "source": "Session 4 slides, p. 10"
+    },
+    {
+      "id": "formal",
+      "parent": "institutions",
+      "label": "Formal ve informal (North)",
+      "detail": "Formal (biçimsel) kurumlar yazılı, kodlanmış ve yaptırımı olan kurallardır: yasalar, düzenlemeler, sözleşmeler, standartlar. Informal (biçimsel olmayan) kurumlar toplumca paylaşılır ve toplumca yaptırıma bağlanır: normlar, kültürel beklentiler, gelenekler, etik uygulamalar. Kurumlar kurallardır; hükümetler, WTO ya da IMF gibi örgütler (organizations) bu kuralları oluşturur, yorumlar ya da uygular.",
+      "source": "Session 4 slides, pp. 10–11"
+    },
+    {
+      "id": "pillars",
+      "parent": "institutions",
+      "label": "Üç sütun (Scott)",
+      "detail": "Regulative (düzenleyici): ne yapmak ZORUNDAYIZ? (yasalar, yaptırımlar, resmî uygulama). Normative (normatif): ne YAPMALIYIZ? (değerler, yükümlülükler, meşruiyet). Cultural-cognitive (kültürel-bilişsel): ne SORGULANMADAN KABUL EDİLİR? (ortak inançlar, zihinsel modeller, rutinler).",
+      "source": "Session 4 slides, p. 10"
+    },
+    {
+      "id": "tc",
+      "parent": "institutions",
+      "label": "Transaction costs (işlem maliyetleri)",
+      "detail": "Bir değişimi düzenlemenin, yönetmenin, uygulatmanın ve uyarlamanın maliyetleri. Ex ante (anlaşmadan önce): arama ve eleme, sözleşme tasarımı, müzakere. Ex post (anlaşmadan sonra): izleme ve koordinasyon, uygulatma, uyarlama. Transaction cost'lar yüksek olduğunda dikey entegre örgütler daha verimli olabilir. 93 ülkede 750.000 firmayı kapsayan bir çalışma, entegrasyonun kurumsal ortama ve finansmana erişime bağlı olduğunu buldu.",
+      "source": "Session 4 slides, pp. 15, 18"
+    },
+    {
+      "id": "voids",
+      "parent": "institutions",
+      "label": "Institutional voids (kurumsal boşluklar)",
+      "detail": "Firmalar iddiaları doğrulamak, güven kurmak ya da anlaşmaları uygulatmak için güvenilir kurallardan ya da ortak normlardan yoksun olduğunda bir boşluk (void) ortaya çıkar. Slayttaki kanıtlar: Hindistan'da mahkemelerin daha yavaş olduğu yerlerde fabrikalar daha çok işi kendi içinde yaptı; Meksika ABD ve Kanada güvenlik sertifikalarını kabul ettikten sonra kapsanan ürünlerin ihracatı yaklaşık %23 arttı; bir standart sapma daha fazla güven, farklılaştırılmış mallarda %39 daha fazla ticaret demekti.",
+      "source": "Session 4 slides, p. 16"
+    },
+    {
+      "id": "corruption",
+      "parent": "root",
+      "label": "Yolsuzluk",
+      "detail": "Gelişmemiş kurumlar kendini yolsuzluk olarak gösterir. Yolsuzluk kamu hizmetlerinin süresi ve maliyeti konusundaki belirsizliği artırır ve firmaların maliyetlerini yükseltir.",
+      "source": "Session 4 slides, pp. 12–13, 17"
+    },
+    {
+      "id": "acts",
+      "parent": "corruption",
+      "label": "Altı yolsuzluk eylemi",
+      "detail": "Bribery (rüşvet; yetkilileri ya da özel bir örgütte güç sahibi kişileri etkilemek için para ya da kayırma), fraud (dolandırıcılık; ödenmesi gerekenden kaçmak için aldatma), embezzlement (zimmete para geçirme; devletin ya da sahiplerin malını çalmak), tunneling (varlıkları kontrol eden hissedarlar yararına firmadan dışarı aktarmak), extortion (haraç/şantaj; yıldırma yoluyla para sağlamak; zarar vermekten kaçınmaya \"koruma\" denir), nepotism (kayırmacılık; aileyi ya da yakın arkadaşları kayırmak).",
+      "source": "Session 4 slides, p. 13 (Doh et al., 2003; Rodriguez, 2006)"
+    },
+    {
+      "id": "effects",
+      "parent": "corruption",
+      "label": "Yolsuzluğun etkileri",
+      "detail": "107 ülkedeki firma anketleri: rüşvet beklendiğini ya da istendiğini bildiren firmalar inşaat izni, işletme ruhsatı ya da elektrik bağlantısı için yaklaşık %50 daha uzun bekledi. Maputo'da haraç riskiyle karşılaşan ithalatçılar Durban üzerinden 319 km fazla yol gitmeye razıydı. Extortion (haraç) maliyetleri artırır; gizli anlaşmalı rüşvet (collusive bribery) ise gümrük vergisinden kaçmaya yardım ederek bir ithalatçının maliyetlerini düşürebilir.",
+      "source": "Session 4 slides, p. 17"
+    },
+    {
+      "id": "strategies",
+      "parent": "corruption",
+      "label": "Yolsuzluk riskini yönetmek",
+      "detail": "Beş strateji: maruz kalmayı azalt; uygunsuz taleplere direnç göster; üçüncü tarafları kontrol et; etkili bir uyum (compliance) sistemi kur; kolektif eylem kullan. Rüşveti yerel aracılara \"outsource etmek\" firmayı korumaz; hayır amaçlı ya da siyasi bağışlar da rüşvet kanalı olabilir.",
+      "source": "Session 4 slides, p. 30"
+    },
+    {
+      "id": "shakedown",
+      "parent": "corruption",
+      "label": "Vaka: The Shakedown",
+      "detail": "Bodrock (2005), okuma listesinde 1. oturum altında yer alır. Tartışma soruları arasında \"Should customer strategy solutions pay off the tax officials?\" vardır. Vaka metni bu çalışma sayfalarında yok; burada yalnızca okuma listesindeki başlık ve sorular kullanılmıştır.",
+      "source": "Tutorial readings list, p. 1"
+    },
+    {
+      "id": "ethics",
+      "parent": "root",
+      "label": "Etik ve CSR",
+      "detail": "Yerel yasa, ana ülke standartları ve daha geniş etik beklentiler örtüşmediğinde çok uluslu bir işletme (MNE) ne yapmalı? Standartlar yargı alanları arasında farklıysa yasaya uymak etik soruyu çözmeyebilir.",
+      "source": "Session 4 slides, p. 29"
+    },
+    {
+      "id": "issues",
+      "parent": "ethics",
+      "label": "MNE'ler için beş etik sorun",
+      "detail": "Yolsuzluk ve rüşvet (FCPA, OECD Anti-Bribery); çevresel sorumluluk (ev sahibi ülke ve ana ülke standartları); yasal uyumun ötesindeki sorumluluklar; istihdam uygulamaları ve insan hakları (ILO, UN Guiding Principles); yapay zekâ ve iş etiği (hesap verebilirlik, önyargı, şeffaflık, telafi).",
+      "source": "Session 4 slides, p. 29"
+    },
+    {
+      "id": "pyramid",
+      "parent": "ethics",
+      "label": "CSR piramidi (Carroll)",
+      "detail": "Dört katman: ekonomik (kârlı ol; toplum tarafından zorunlu tutulur), yasal (yasaya uy; zorunlu), etik (doğru, adil ve hakkaniyetli olanı yap, zarardan kaçın; beklenir) ve hayırseverlik / philanthropic (iyi bir kurumsal vatandaş ol; arzu edilir).",
+      "source": "Session 4 slides, p. 31 (Carroll 1979)"
+    },
+    {
+      "id": "rbc",
+      "parent": "ethics",
+      "label": "Responsible business conduct (sorumlu iş davranışı)",
+      "detail": "Beklentiler piramidin ötesine geçti: yasaya uy (gerekli ama artık yeterli değil), operasyonlardaki ve değer zincirindeki etkileri belirle, önle ve hafiflet, izle, açıkla ve paydaşlarla iletişim kur, firmanın neden olduğu ya da katkıda bulunduğu zararda telafi sağla.",
+      "source": "Session 4 slides, p. 32"
+    },
+    {
+      "id": "ai",
+      "parent": "root",
+      "label": "Yapay zekâ ve yönetişim",
+      "detail": "Yapay zekâ verimlilik, maliyet düşüşü, 7/24 erişilebilirlik ve daha iyi kararlar getirir. Etik konular: algoritmik önyargı, şeffaflık ve açıklanabilirlik, çevresel etki, mahremiyet ve gözetim, hesap verebilirlik. Firmalar farklı kurallar ve düzenleme boşlukları arasında yol bulmalı, inovasyon hızını etik güvencelerle dengelemelidir.",
+      "source": "Session 4 slides, pp. 34–36"
+    },
+    {
+      "id": "models",
+      "parent": "ai",
+      "label": "Üç yönetişim modeli",
+      "detail": "AB: kapsamlı ve risk temelli (riske göre düzenle). ABD: sektörel ve parçalı, AB tarzı federal bir AI Act yok, NIST AI RMF gönüllüdür ve eyaletler bağlayıcı kurallar ekler (sektöre ya da kullanıma göre düzenle). Çin: katmanlı ve devlet denetiminde (hizmetleri ve sağlayıcıları düzenle).",
+      "source": "Session 4 slides, pp. 37, 39"
+    },
+    {
+      "id": "eu",
+      "parent": "ai",
+      "label": "EU AI Act risk kademeleri",
+      "detail": "Yasak / kabul edilemez risk (ör. sosyal puanlama, iş yerinde ya da okulda duygu tanıma). Yüksek risk (ör. işe alım ve CV taraması, kredi puanlama): yaşam döngüsü, belgeleme, gözetim ve izleme konusunda katı yükümlülükler. Şeffaflık riski (sohbet botları, deepfake'ler): bilgilendirme yükümlülükleri. Asgari / sınırlı yük (spam filtreleri, stok tahmini).",
+      "source": "Session 4 slides, p. 38"
+    },
+    {
+      "id": "china",
+      "parent": "ai",
+      "label": "Çin'in katmanlı kuralları",
+      "detail": "Algoritma önerisi (2022), derin sentez / deep synthesis (2022), üretken yapay zekâ (2023) ve yapay zekâ içeriği etiketleme (2025) için bağlayıcı kurallar. Firmalar içerik ve değerleri, veri ve hakları, kayıt (filing) ve güvenlik değerlendirmesini ve tanımlamayı yönetir: yapay zekâ ile üretilmiş içerik öngörülen etiketleri taşımalıdır. Kapsamlı bir yapay zekâ yasası hazırlanmaktadır.",
+      "source": "Session 4 slides, pp. 37, 40"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "q1",
+      "text": "Integration: taking ownership control over elements of the value chain. Outsourcing: giving up ownership control over elements of the value chain. Quasi-integration: replacing ownership control with collaboration.",
+      "source": "Session 4 slides, p. 4",
+      "note": "Üç tür değer zinciri tasarımı. Quasi-integration (yarı entegrasyon), sahip olmak ile satın almak arasında durur."
+    },
+    {
+      "id": "q2",
+      "text": "Redesign the value chain to reduce major cost drivers, not simply cut individual activities.",
+      "source": "Session 4 slides, p. 7",
+      "note": "Maliyet analizinin dersi: öncelik ver, bağlantılardan yararlan, ödünleşimleri yönet."
+    },
+    {
+      "id": "q3",
+      "text": "When transaction costs are high, vertically integrated organizations may be more efficient.",
+      "source": "Session 4 slides, p. 15",
+      "note": "Satın almak yerine üretmeyi savunan transaction cost (işlem maliyeti) argümanı."
+    },
+    {
+      "id": "q4",
+      "text": "Where market contracting is costly, firms have stronger incentives to internalize transactions but their ability to vertically integrate also depends on access to finance",
+      "source": "Session 4 slides, p. 18",
+      "note": "Acemoglu, Johnson & Mitton (2009): zayıf kurumlar entegrasyona iter ama onu her zaman mümkün kılmaz."
+    },
+    {
+      "id": "q5",
+      "text": "The logic has shifted from labor-cost arbitrage toward talent, scalability and capabilities.",
+      "source": "Session 4 slides, p. 21",
+      "note": "Offshoring'i artık önce yetenek yönlendiriyor; maliyet hâlâ önemli ama ikincil."
+    },
+    {
+      "id": "q6",
+      "text": "Apple coordinates global production while retaining control of design, IP and brand.",
+      "source": "Session 4 slides, p. 24",
+      "note": "Gülümsemenin yüksek değerli uçları Apple'ın kontrolünde kalır; montajı yurtdışındaki ortaklar yapar."
+    },
+    {
+      "id": "q7",
+      "text": "Institutions are the formal and informal “rules of the game” that structure social and economic interaction.",
+      "source": "Session 4 slides, p. 10",
+      "note": "North'un tanımı. Formal kurallar yazılıdır ve yaptırımı vardır; informal olanlar toplumca paylaşılır."
+    },
+    {
+      "id": "q8",
+      "text": "REGULATIVE What MUST we do? NORMATIVE What SHOULD we do? CULTURAL–COGNITIVE What is TAKEN FOR GRANTED?",
+      "source": "Session 4 slides, p. 10",
+      "note": "Scott'ın kurumların üç sütunu, her biri kendi temel sorusuyla."
+    },
+    {
+      "id": "q9",
+      "text": "An institutional void arises when firms lack reliable rules or shared norms for verifying claims, building trust or enforcing agreements.",
+      "source": "Session 4 slides, p. 16",
+      "note": "Kurumsal boşluklar transaction cost'ları artırır; bu da firmaları daha çok işi kendi içinde yapmaya itebilir."
+    },
+    {
+      "id": "q10",
+      "text": "Bribery: A gift of money or favors given to influence the acts of public officials or one given power in a private organization.",
+      "source": "Session 4 slides, p. 13",
+      "note": "Rüşvet yalnızca kamu görevlilerini değil, özel örgütleri de hedef alabilir."
+    },
+    {
+      "id": "q11",
+      "text": "“Outsourcing” bribery to local intermediaries does not insulate the firm.",
+      "source": "Session 4 slides, p. 30",
+      "note": "\"Üçüncü tarafları kontrol et\" stratejisi bu yüzden var: aracılar için durum tespiti (due diligence), güvenceler ve izleme."
+    },
+    {
+      "id": "q12",
+      "text": "Legal compliance may not settle the ethical question when standards differ across jurisdictions.",
+      "source": "Session 4 slides, p. 29",
+      "note": "Uluslararası işletmecilikteki beş etik sorunun arkasındaki temel cümle."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "f1",
+      "tag": "design",
+      "front": "Üç tür değer zinciri tasarımı nedir?",
+      "back": "Integration: değer zincirinin unsurları üzerinde mülkiyet kontrolü almak. Outsourcing: mülkiyet kontrolünden vazgeçmek. Quasi-integration: mülkiyet kontrolünün yerine iş birliği koymak. (4. oturum slaytları, s. 4)"
+    },
+    {
+      "id": "f2",
+      "tag": "design",
+      "front": "Make-or-buy (üret ya da satın al) kararı nedir?",
+      "back": "İçselleştirme (faaliyeti firma içinde, hiyerarşiyle koordine ederek yapmak) ile dışsallaştırma (onu başka firmalardan satın almak, piyasayla koordine etmek) arasındaki seçim. İç bir faaliyeti dış bir firmaya taşımak outsourcing'dir; tersi insourcing'dir. (Ders kitabı bölüm 16, s. 365)"
+    },
+    {
+      "id": "f3",
+      "tag": "design",
+      "front": "Forward ve backward vertical integration: fark nedir?",
+      "back": "Forward (ileriye doğru): firma değer zincirinin son unsurlarını kontrol eder (ör. Apple mağazaları). Backward (geriye doğru): değer zincirinin başlangıcını kontrol eder (ör. BP ya da Shell'in petrol çıkarması). (4. oturum slaytları, s. 8)"
+    },
+    {
+      "id": "f4",
+      "tag": "design",
+      "front": "Slaytlardaki maliyet analizinin üç adımı nedir?",
+      "back": "1) Firmanın birincil faaliyetlerini belirle. 2) Her birine toplam maliyeti dağıt. 3) Cost driver'ları (maliyet etkenlerini) belirle. Örnekte en büyük havuzlar montaj 524 milyon $, satın alma 410 milyon $ ve satış ve pazarlama 384 milyon $'dır. (4. oturum slaytları, s. 6–7)"
+    },
+    {
+      "id": "f5",
+      "tag": "design",
+      "front": "Maliyet analizinden maliyet düşürmeye nasıl geçilir?",
+      "back": "En büyük maliyet havuzlarına öncelik ver, bağlantılardan yararlan (bir değişiklik birkaç maliyeti düşürür) ve ödünleşimleri yönet (maliyetleri sadece başka yere kaydırma). Tek tek faaliyetleri kesmek yerine değer zincirini yeniden tasarla. (4. oturum slaytları, s. 7)"
+    },
+    {
+      "id": "f6",
+      "tag": "design",
+      "front": "Vertical integration'ın sınırlarını sayın.",
+      "back": "Örgütsel katılık ve çıkış engelleri; koordinasyon sorunları; hiyerarşi maliyetleri (üst yönetim ile hat çalışanları arasındaki mesafe, yüksek idari maliyetler); rekabet baskısı olmadığı için iş birimlerinin verimsizliği. (4. oturum slaytları, s. 19)"
+    },
+    {
+      "id": "f7",
+      "tag": "design",
+      "front": "Vertical integration finansal performansı iyileştirir mi?",
+      "back": "Kanıtlar karışık: daha yüksek iflas riski (D'Aveni & Ilinitch, 1992) ve olumlu ilişki (Capon ve ark., 1990; Forbes & Lederman, 2010). Rothaermel ve ark. (2006): outsourcing ile entegrasyonun dengeli ve eş zamanlı kullanımı en uygun görünüyor. (4. oturum slaytları, s. 23)"
+    },
+    {
+      "id": "f8",
+      "tag": "offshoring",
+      "front": "Outsourcing ve offshoring: fark nedir?",
+      "back": "Outsourcing bir şirket sınırı kararıdır: faaliyeti kim yapar (make or buy). Offshoring bir konum kararıdır: faaliyet nerede yapılır (yurtdışında), firmanın içinde ya da dışında. (Ders kitabı bölüm 16, s. 372)"
+    },
+    {
+      "id": "f9",
+      "tag": "offshoring",
+      "front": "Outsourcing/offshoring matrisinin dört hücresi nedir?",
+      "back": "Domestic in-house, captive offshore, domestic outsource, offshore outsource. Eksenler: internalization advantage (içselleştirme avantajı; yüksekse in-house, düşükse outsource) ve foreign location-specific advantage (yabancı konuma özgü avantaj; düşükse onshore, yüksekse offshore). (4. oturum slaytları, s. 27)"
+    },
+    {
+      "id": "f10",
+      "tag": "offshoring",
+      "front": "Captive offshoring nedir?",
+      "back": "Faaliyet yurtdışına taşınır ama firmanın içinde, kendi yabancı biriminde kalır: yüksek içselleştirme avantajı artı yüksek yabancı konum avantajı. (4. oturum slaytları, s. 27)"
+    },
+    {
+      "id": "f11",
+      "tag": "offshoring",
+      "front": "Klasik offshoring motivasyonları nelerdir (Deloitte 2021)?",
+      "back": "Maliyet düşürme; kalite iyileştirme; teknolojiye ya da yeni pazarlara erişim; core competence'lara (temel yetkinliklere) odaklanma. (4. oturum slaytları, s. 20)"
+    },
+    {
+      "id": "f12",
+      "tag": "offshoring",
+      "front": "Dış BT sağlayıcılarını kullanmanın başlıca motivasyonları, Whitelane Research, Avrupa 2024/25?",
+      "back": "Yetenek ve kaynaklara erişim %51; iş ihtiyaçlarına göre ölçeklenebilirlik %50; çekirdek işe odaklanma %44; maliyet düşürme %32. (4. oturum slaytları, s. 21)"
+    },
+    {
+      "id": "f13",
+      "tag": "offshoring",
+      "front": "Reicheneder, Westner & Matschi (2025) hangi üç eğilimi buldu?",
+      "back": "Önce yetenek (beceri açığı baskın etken); maliyet hâlâ önemli ama maliyet farkları daraldıkça ikincil rol oynuyor; yalnızca rutin işler değil, daha yüksek değerli işler de yurtdışına taşınıyor. Büyük Alman firmalarındaki 33 CIO / BT yöneticisine dayanır. (4. oturum slaytları, s. 21)"
+    },
+    {
+      "id": "f14",
+      "tag": "offshoring",
+      "front": "Firma içinde tutulan ve dışarıya verilen süreçler için pratik kural nedir?",
+      "back": "Core (çekirdek) süreçler firma içinde kalır (avantajları: operasyonel mükemmellik, finansal verimlilik, marka ve müşteri ilişkileri, örgütsel tepki hızı). Veri işleme, idari işlemler ve çağrı merkezleri gibi non-core süreçler dışarıya verilir (avantajları: daha fazla pazar gücü, daha düşük sermaye maliyetleri ve yatırım riskleri, en son teknolojiye erişim, daha iyi hizmet düzeyi ve güvenlik). (4. oturum slaytları, s. 22)"
+    },
+    {
+      "id": "f15",
+      "tag": "offshoring",
+      "front": "Offshoring/outsourcing'in zorluklarını ve risklerini sayın.",
+      "back": "Kalite sorunları; yetersiz ya da düşük vasıflı işçiler; belirsiz hukuki ortam; rakip yaratma riski; esneklik ve teslimat sorunları (pandemi); ana ülkede moral kaybı; bilginin ortağa aktarılması; operasyonları geri getirmenin karmaşık olması; stratejik uyumun azalması. (4. oturum slaytları, s. 28)"
+    },
+    {
+      "id": "f16",
+      "tag": "offshoring",
+      "front": "Apple'ın değer \"gülümsemesi\" (smile) neyi gösterir?",
+      "back": "Her iki uçta yüksek katma değer (Ar-Ge ve tasarım; marka, pazarlama, satış ve hizmetler), ortada daha düşük (Çin, Hindistan, Vietnam'da montaj). Apple tasarım, fikrî mülkiyet (IP) ve marka üzerindeki kontrolü elinde tutar. (4. oturum slaytları, s. 24)"
+    },
+    {
+      "id": "f17",
+      "tag": "institutions",
+      "front": "Formal ve informal kurumlar (North 1990)?",
+      "back": "Formal: yazılı, kodlanmış, yaptırımı olan (yasalar, düzenlemeler, sözleşmeler, standartlar). Informal: toplumca paylaşılan, toplumca yaptırıma bağlanan (normlar, kültürel beklentiler, gelenekler, etik uygulamalar). (4. oturum slaytları, s. 10)"
+    },
+    {
+      "id": "f18",
+      "tag": "institutions",
+      "front": "Scott'ın üç sütunu ve soruları?",
+      "back": "Regulative (düzenleyici): ne yapmak zorundayız? Normative (normatif): ne yapmalıyız? Cultural-cognitive (kültürel-bilişsel): ne sorgulanmadan kabul edilir? (4. oturum slaytları, s. 10)"
+    },
+    {
+      "id": "f19",
+      "tag": "institutions",
+      "front": "Kurumlar (institutions) ve örgütler (organizations)?",
+      "back": "Kurumlar \"oyunun kurallarıdır\". Örgütler (ör. hükümetler, WTO, IMF) bu kuralları oluşturur, yorumlar ve/veya uygular. (4. oturum slaytları, s. 11)"
+    },
+    {
+      "id": "f20",
+      "tag": "institutions",
+      "front": "Ex-ante ve ex-post transaction cost'lar?",
+      "back": "Ex ante (anlaşmadan önce): arama ve eleme, sözleşme tasarımı, müzakere ve anlaşma. Ex post (anlaşmadan sonra): izleme ve koordinasyon, uygulatma, uyarlama. (4. oturum slaytları, s. 15)"
+    },
+    {
+      "id": "f21",
+      "tag": "institutions",
+      "front": "Slaytlardaki institutional voids (kurumsal boşluklar) kanıtlarını verin.",
+      "back": "Hindistan'da daha yavaş mahkemeler: daha çok iş firma içinde yapıldı. Meksika'nın ABD/Kanada güvenlik sertifikalarını kabul etmesi: ihracat yaklaşık %23 arttı. Jumia, çalışanlarını topluluklara göndererek Gana ve Nijerya'da güven kurdu. Avrupa ülkeleri arasında daha fazla güven: standart sapma başına farklılaştırılmış mallarda %39 daha fazla ticaret. (4. oturum slaytları, s. 16)"
+    },
+    {
+      "id": "f22",
+      "tag": "corruption",
+      "front": "Yaygın olarak yolsuzluk sayılan altı eylemi sayın.",
+      "back": "Bribery (rüşvet), fraud (dolandırıcılık), embezzlement (zimmete para geçirme), tunneling, extortion (haraç/şantaj), nepotism (kayırmacılık). (4. oturum slaytları, s. 13)"
+    },
+    {
+      "id": "f23",
+      "tag": "corruption",
+      "front": "Tunneling ve embezzlement?",
+      "back": "Tunneling: varlıkları ya da malları, kontrol eden hissedarlarının yararına firmalardan dışarı aktarmak. Embezzlement (zimmete para geçirme): devletin ya da özel bir örgütün sahiplerinin malını çalmak. (4. oturum slaytları, s. 13)"
+    },
+    {
+      "id": "f24",
+      "tag": "corruption",
+      "front": "Slaytlardaki rakamlar yolsuzluğun etkileri hakkında ne söylüyor?",
+      "back": "Rüşvet beklenen ya da istenen firmalar izin, ruhsat ya da elektrik için yaklaşık %50 daha uzun bekledi (107 ülke). Maputo'da haraca maruz kalan ithalatçılar Durban üzerinden 319 km fazla yol gitmeye razıydı. (4. oturum slaytları, s. 17)"
+    },
+    {
+      "id": "f25",
+      "tag": "corruption",
+      "front": "Yolsuzluk riskini yönetmek için beş strateji?",
+      "back": "Maruz kalmayı azalt; uygunsuz taleplere direnç göster; üçüncü tarafları kontrol et; etkili bir uyum (compliance) sistemi kur; kolektif eylem kullan. (4. oturum slaytları, s. 30)"
+    },
+    {
+      "id": "f26",
+      "tag": "csr",
+      "front": "Carroll'ın CSR piramidi, alttan üste?",
+      "back": "Ekonomik (kârlı ol; zorunlu), yasal (yasaya uy; zorunlu), etik (etik ol; beklenir), hayırseverlik / philanthropic (iyi bir kurumsal vatandaş ol; arzu edilir). (4. oturum slaytları, s. 31)"
+    },
+    {
+      "id": "f27",
+      "tag": "csr",
+      "front": "Responsible business conduct'ın (sorumlu iş davranışı) beş adımı?",
+      "back": "Yasaya uy (gerekli ama yeterli değil); etkileri belirle; önle ve hafiflet; izle, açıkla ve paydaşlarla iletişim kur; telafi sağla. (4. oturum slaytları, s. 32)"
+    },
+    {
+      "id": "f28",
+      "tag": "ai",
+      "front": "AB, ABD ve Çin'de yapay zekâ düzenlemesinin temel mantığı?",
+      "back": "AB: riske göre düzenle. ABD: sektöre ya da kullanıma göre düzenle. Çin: hizmetleri ve sağlayıcıları düzenle. (4. oturum slaytları, s. 37)"
+    },
+    {
+      "id": "f29",
+      "tag": "ai",
+      "front": "EU AI Act kademeleri, her biri için bir örnekle?",
+      "back": "Yasak / kabul edilemez: sosyal puanlama. Yüksek risk: işe alım ve CV taraması. Şeffaflık riski: sohbet botları, deepfake'ler. Asgari / sınırlı: spam filtreleri. (4. oturum slaytları, s. 38)"
+    },
+    {
+      "id": "f30",
+      "tag": "ai",
+      "front": "Çin'in yapay zekâ kuralları altında firmalar neyi yönetmeli?",
+      "back": "İçerik ve değerler; veri ve haklar; kamuoyu ya da toplumsal seferberlik niteliği taşıyan hizmetler için kayıt (filing) ve güvenlik değerlendirmesi; yapay zekâ ile üretilmiş içerikte tanımlama ve öngörülen etiketler. (4. oturum slaytları, s. 40)"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "x1",
+      "tag": "design",
+      "q": "Slaytlarda \"quasi-integration\" (yarı entegrasyon) ne anlama gelir?",
+      "options": [
+        "Değer zincirinin unsurları üzerinde mülkiyet kontrolü almak",
+        "Değer zincirinin unsurları üzerindeki mülkiyet kontrolünden vazgeçmek",
+        "Mülkiyet kontrolünün yerine iş birliği koymak",
+        "Bir faaliyeti düşük maliyetli bir ülkeye taşımak"
+      ],
+      "answer": 2,
+      "explain": "Integration mülkiyet kontrolü alır, outsourcing ondan vazgeçer, quasi-integration onun yerine iş birliği koyar.",
+      "source": "Session 4 slides, p. 4"
+    },
+    {
+      "id": "x2",
+      "tag": "offshoring",
+      "q": "Bir firma yazılım geliştirmesini başka bir ülkedeki tamamen kendisine ait bir birimine taşıyor. Outsourcing/offshoring matrisinde bu hangisidir?",
+      "options": [
+        "Domestic in-house",
+        "Captive offshore",
+        "Domestic outsource",
+        "Offshore outsource"
+      ],
+      "answer": 1,
+      "explain": "Faaliyet yurtdışındadır (offshore) ama firmanın içinde kalır (in-house); bu captive offshoring'dir.",
+      "source": "Session 4 slides, p. 27"
+    },
+    {
+      "id": "x3",
+      "tag": "offshoring",
+      "q": "Whitelane Research kanıtlarında (Avrupa 2024/25), dış BT sağlayıcılarını kullanma motivasyonlarından hangisi en az belirtilmiştir?",
+      "options": [
+        "Yetenek ve kaynaklara erişim",
+        "İş ihtiyaçlarına göre ölçeklenebilirlik",
+        "Çekirdek işe odaklanma",
+        "Maliyet düşürme"
+      ],
+      "answer": 3,
+      "explain": "Yetenek %51, ölçeklenebilirlik %50, çekirdek iş %44, maliyet düşürme %32.",
+      "source": "Session 4 slides, p. 21"
+    },
+    {
+      "id": "x4",
+      "tag": "offshoring",
+      "q": "Aşağıdakilerden hangisinin slaytlardaki yeni offshoring eğilimlerini tanımlama olasılığı daha düşüktür?",
+      "options": [
+        "Offshoring rutin, işlemsel işlerle sınırlıdır",
+        "Beceri açığı baskın etken hâline gelmiştir",
+        "Maliyet tasarrufu hâlâ önemlidir ama ikincil rol oynar",
+        "Firmalar giderek daha yüksek değerli faaliyetleri yurtdışına taşır"
+      ],
+      "answer": 0,
+      "explain": "Reicheneder, Westner & Matschi (2025): önce yetenek, maliyet hâlâ önemli ve firmalar yalnızca rutin görevleri değil, daha yüksek değerli işleri de yurtdışına taşıyor.",
+      "source": "Session 4 slides, p. 21"
+    },
+    {
+      "id": "x5",
+      "tag": "offshoring",
+      "q": "Aşağıdakilerden hangisinin offshoring/outsourcing riski olarak sayılma olasılığı daha düşüktür?",
+      "options": [
+        "Bilgi outsourcing ortağına aktarılır",
+        "Rakip yaratma riski",
+        "Daha yüksek örgütsel katılık ve çıkış engelleri",
+        "Ana ülkedeki çalışanların moralinin aşınması"
+      ],
+      "answer": 2,
+      "explain": "Katılık ve çıkış engelleri outsourcing'in bir riski değil (s. 28), vertical integration'ın bir sınırıdır (s. 19).",
+      "source": "Session 4 slides, pp. 19, 28"
+    },
+    {
+      "id": "x6",
+      "tag": "design",
+      "q": "Aşağıdakilerden hangisinin vertical integration'ın (dikey entegrasyon) bir sınırı olma olasılığı daha düşüktür?",
+      "options": [
+        "Örgütsel katılık ve çıkış engelleri",
+        "Koordinasyon sorunları",
+        "Hiyerarşi maliyetleri",
+        "İş birimleri üzerinde aşırı rekabet baskısı"
+      ],
+      "answer": 3,
+      "explain": "Slayt tersini söyler: entegre birimler rekabet baskısı olmadığı için verimsizleşebilir.",
+      "source": "Session 4 slides, p. 19"
+    },
+    {
+      "id": "x7",
+      "tag": "institutions",
+      "q": "Scott'ın çerçevesinde normative (normatif) sütunun sorusu nedir?",
+      "options": [
+        "Ne yapmalıyız?",
+        "Ne yapmak zorundayız?",
+        "Ne sorgulanmadan kabul edilir?",
+        "En kârlı olan nedir?"
+      ],
+      "answer": 0,
+      "explain": "Regulative: zorunda olmak. Normative: yapmalı olmak (değerler, yükümlülükler, meşruiyet). Cultural-cognitive: sorgulanmadan kabul edilen.",
+      "source": "Session 4 slides, p. 10"
+    },
+    {
+      "id": "x8",
+      "tag": "institutions",
+      "q": "Aşağıdakilerden hangisi informal (biçimsel olmayan) bir kurumdur?",
+      "options": [
+        "Sözleşme hukuku",
+        "WTO uyuşmazlık çözüm prosedürleri",
+        "Karşılıklılık ve iyi niyet normları",
+        "AB hukuku"
+      ],
+      "answer": 2,
+      "explain": "Normlar toplumca paylaşılır ve toplumca yaptırıma bağlanır. Diğer üçü yazılı, kodlanmış ve yaptırımı olan kurallardır, yani formaldir.",
+      "source": "Session 4 slides, pp. 10–11"
+    },
+    {
+      "id": "x9",
+      "tag": "institutions",
+      "q": "Aşağıdakilerden hangisi ex-post (anlaşma sonrası) bir transaction cost'tur?",
+      "options": [
+        "Sözleşme ihlalinden sonra uygulatma",
+        "Ortakların aranması ve elenmesi",
+        "Sözleşme tasarımı",
+        "Müzakere ve anlaşma"
+      ],
+      "answer": 0,
+      "explain": "Ex post maliyetler anlaşmadan sonra gelir: izleme ve koordinasyon, uygulatma, uyarlama.",
+      "source": "Session 4 slides, p. 15"
+    },
+    {
+      "id": "x10",
+      "tag": "institutions",
+      "q": "Aşağıdakilerden hangisinin Acemoglu, Johnson & Mitton (2009) çalışmasından çıkma olasılığı daha düşüktür?",
+      "options": [
+        "Vertical integration düzeyi kurumsal ortama bağlıdır",
+        "Piyasada sözleşme yapmanın pahalı olması firmalara içselleştirme için daha güçlü teşvikler verir",
+        "Entegre olabilme yeteneği finansmana erişime de bağlıdır",
+        "Zayıf kurumlar vertical integration'ı her zaman kolaylaştırır"
+      ],
+      "answer": 3,
+      "explain": "Zayıf kurumlar entegre olma teşvikini artırır, ama entegrasyon finansman da gerektirir; dolayısıyla onu zorlaştırabilirler de.",
+      "source": "Session 4 slides, pp. 9, 18"
+    },
+    {
+      "id": "x11",
+      "tag": "corruption",
+      "q": "\"Varlıkların ya da malların, kontrol eden hissedarlarının yararına firmalardan dışarı aktarılması\" hangisidir?",
+      "options": [
+        "Tunneling",
+        "Embezzlement",
+        "Extortion",
+        "Fraud"
+      ],
+      "answer": 0,
+      "explain": "Slayttaki tunneling tanımı budur. Embezzlement (zimmete para geçirme) devletin ya da sahiplerin malının çalınmasıdır.",
+      "source": "Session 4 slides, p. 13"
+    },
+    {
+      "id": "x12",
+      "tag": "corruption",
+      "q": "Aracılar, tedarikçiler ve JV (joint venture) ortakları için risk temelli due diligence (durum tespiti), yolsuzluk riskini yönetmenin hangi stratejisine aittir?",
+      "options": [
+        "Maruz kalmayı azalt",
+        "Uygunsuz taleplere direnç göster",
+        "Üçüncü tarafları kontrol et",
+        "Kolektif eylem kullan"
+      ],
+      "answer": 2,
+      "explain": "Üçüncü tarafları kontrol et: due diligence, sözleşmesel güvenceler, denetim hakları, aracıların sürekli izlenmesi.",
+      "source": "Session 4 slides, p. 30"
+    },
+    {
+      "id": "x13",
+      "tag": "ai",
+      "q": "Slaytlarda gösterildiği hâliyle EU AI Act'e göre işe alım ve CV taraması için kullanılan bir yapay zekâ aracı hangisidir?",
+      "options": [
+        "Yasak / kabul edilemez risk",
+        "Yüksek risk",
+        "Şeffaflık riski",
+        "Asgari / sınırlı yük"
+      ],
+      "answer": 1,
+      "explain": "İşe alım ve CV taraması bir yüksek risk örneğidir; yaşam döngüsü, belgeleme, gözetim ve izleme konusunda katı yükümlülükler getirir.",
+      "source": "Session 4 slides, p. 38"
+    },
+    {
+      "id": "x14",
+      "tag": "csr",
+      "q": "Carroll'ın CSR piramidinde hangi sorumluluk \"toplum tarafından arzu edilir\"?",
+      "options": [
+        "Ekonomik",
+        "Yasal",
+        "Etik",
+        "Hayırseverlik (philanthropic)"
+      ],
+      "answer": 3,
+      "explain": "Ekonomik ve yasal zorunludur, etik beklenir, hayırseverlik arzu edilir.",
+      "source": "Session 4 slides, p. 31"
+    }
+  ],
+  "tool": {
+    "sourcing": {
+      "presetsLabel": "Bir faaliyet seçin",
+      "exampleBadge": "Çözümlü örnek",
+      "illustrativeBadge": "Örnekleme",
+      "blankLabel": "Kendi faaliyetim",
+      "blankNote": "Denemek istediğiniz herhangi bir faaliyet için beş soruyu cevaplayın.",
+      "presets": [
+        {
+          "id": "testing",
+          "label": "Yazılım testi",
+          "note": "ABD'li bir BT firması kodun çoğunu kendi içinde yazıyor ama testi Hindistan'daki bağımsız sağlayıcılardan satın alıyor.",
+          "source": "Textbook ch. 16, pp. 374–375 (quoting Hill 2013)",
+          "answers": {
+            "core": -1,
+            "know": 0,
+            "ip": -1,
+            "cost": 1,
+            "talent": 1
+          }
+        },
+        {
+          "id": "design",
+          "label": "Ürün tasarımı ve Ar-Ge",
+          "note": "Apple tasarımı, fikrî mülkiyeti (IP) ve markayı kendi kontrolünde tutar.",
+          "source": "Session 4 slides, p. 24",
+          "answers": {
+            "core": 1,
+            "know": 1,
+            "ip": 1,
+            "cost": -1,
+            "talent": -1
+          }
+        },
+        {
+          "id": "devcentre",
+          "label": "Çekirdek yazılım mühendisliği, yurtiçinde yetenek kıt",
+          "note": "Önce yetenek ve daha yüksek değerli iş: firma yurtdışındaki kıt becerilere ihtiyaç duyuyor ama iş çekirdek (core).",
+          "source": "Session 4 slides, p. 21",
+          "answers": {
+            "core": 1,
+            "know": 1,
+            "ip": 1,
+            "cost": 0,
+            "talent": 1
+          }
+        },
+        {
+          "id": "payroll",
+          "label": "Bordro ya da tesis yönetimi",
+          "note": "Stratejik önemi düşük destek faaliyetleri tipik outsourcing adaylarıdır.",
+          "source": "Textbook ch. 16, p. 368",
+          "answers": {
+            "core": -1,
+            "know": -1,
+            "ip": -1,
+            "cost": -1,
+            "talent": -1
+          }
+        },
+        {
+          "id": "assembly",
+          "label": "Elektroniğin nihai montajı",
+          "note": "Apple'ın nihai montajı Çin ve Hindistan'da (Watch ve AirPods için Vietnam'da), gülümsemenin düşük değerli ortasında yapılır.",
+          "source": "Session 4 slides, p. 24",
+          "answers": {
+            "core": -1,
+            "know": 0,
+            "ip": 0,
+            "cost": 1,
+            "talent": 1
+          }
+        }
+      ],
+      "illustrativeIds": [
+        "devcentre"
+      ],
+      "answerLabels": {
+        "yes": "Evet",
+        "partly": "Kısmen",
+        "no": "Hayır"
+      },
+      "questions": [
+        {
+          "id": "core",
+          "axis": "gov",
+          "q": "Faaliyet rekabet avantajınız için çekirdek (core) mi?",
+          "reasons": {
+            "yes": "Çekirdek faaliyet: mülkiyet kontrolünü koruyun. Pratik kural: core süreçler firma içinde kalır.",
+            "partly": "Kısmen çekirdek: bu açıdan ne sahip olmak ne de satın almak açıkça daha iyi.",
+            "no": "Çekirdek dışı (non-core) faaliyet: veri işleme, idari işler ya da çağrı merkezleri gibi bir outsourcing adayı."
+          }
+        },
+        {
+          "id": "know",
+          "axis": "gov",
+          "q": "Firmaya özgü bilgi birikimi (know-how) ya da özelleştirilmiş girdiler gerektiriyor mu?",
+          "reasons": {
+            "yes": "Özgü know-how sözleşme yapmayı pahalılaştırır (arama, sözleşme tasarımı, izleme, uygulatma). Yüksek transaction cost'lar entegrasyonu destekler.",
+            "partly": "Bir miktar özgü know-how: transaction cost'lar orta düzeyde.",
+            "no": "Standart iş: bunun bir piyasası var ve sözleşme yapmak ucuz, dolayısıyla satın almak daha kolay."
+          }
+        },
+        {
+          "id": "ip",
+          "axis": "gov",
+          "q": "Bilgi ya da fikrî mülkiyet (IP) üzerindeki kontrolü kaybetmek size zarar verir mi?",
+          "reasons": {
+            "yes": "Yüksek IP riski: outsourcing bilgiyi ortağa aktarabilir, hatta bir rakip yaratabilir. İçeride tutun.",
+            "partly": "Bir miktar IP riski: dışarıya verirseniz sözleşmeler, kontroller ve izlemeyle koruyun.",
+            "no": "Söz konusu IP az: outsourcing'in bilgi kaybı riski küçük."
+          }
+        },
+        {
+          "id": "cost",
+          "axis": "loc",
+          "q": "Güçlü maliyet baskısı altındaki büyük bir maliyet havuzu mu?",
+          "reasons": {
+            "yes": "Güçlü maliyet baskısı: maliyet düşürme klasik bir offshoring motivasyonudur. Hâlâ önemlidir ama artık ikincil rol oynar.",
+            "partly": "Bir miktar maliyet baskısı: konumu tek başına maliyet belirlemeyecek.",
+            "no": "Gerçek bir maliyet baskısı yok: maliyet için yurtdışına taşınmanın pek nedeni yok."
+          }
+        },
+        {
+          "id": "talent",
+          "axis": "loc",
+          "q": "İhtiyacınız olan beceriler yurtiçinde kıt ama yurtdışında mevcut mu?",
+          "reasons": {
+            "yes": "Önce yetenek: beceri açığı artık nearshoring ve offshoring'in baskın etkenidir.",
+            "partly": "Yurtdışında bazı beceriler var: bir nearshore (yakın ülke) seçeneğini karşılaştırmaya değebilir.",
+            "no": "Beceriler yurtiçinde mevcut: yabancı konum avantajı düşük."
+          }
+        }
+      ],
+      "axes": {
+        "govTitle": "Internalization advantage (içselleştirme avantajı)",
+        "locTitle": "Foreign location-specific advantage (yabancı konuma özgü avantaj)",
+        "inhouse": "Yüksek: in-house",
+        "outsourced": "Düşük: outsource",
+        "domestic": "Düşük: onshore",
+        "offshore": "Yüksek: offshore",
+        "high": "Yüksek",
+        "low": "Düşük",
+        "balanced": "Dengeli"
+      },
+      "cells": {
+        "dom_in": {
+          "name": "Domestic in-house",
+          "desc": "Faaliyeti firmanın içinde ve yurtiçinde tutun. Tam mülkiyet kontrolü; taşınmaya değecek bir yabancı konum avantajı yok."
+        },
+        "cap_off": {
+          "name": "Captive offshore",
+          "desc": "Faaliyeti yurtdışına taşıyın ama firmanın içinde, kendi yabancı biriminizde tutun. Yabancı konum avantajını elde eder, bilginin kontrolünü korursunuz."
+        },
+        "dom_out": {
+          "name": "Domestic outsource",
+          "desc": "Faaliyeti ana ülkenizdeki dış bir sağlayıcıdan satın alın. Mülkiyet kontrolünden vazgeçersiniz ama tedarikçiye yakın kalırsınız."
+        },
+        "off_out": {
+          "name": "Offshore outsource",
+          "desc": "Faaliyeti yurtdışındaki dış bir sağlayıcıdan satın alın. Hem konum avantajından hem de uzman sağlayıcıdan yararlanılır."
+        }
+      },
+      "watch": {
+        "dom_in": "Vertical integration'ın sınırlarına dikkat: katılık ve çıkış engelleri, koordinasyon sorunları, hiyerarşi maliyetleri ve birim üzerinde daha az rekabet baskısı. (4. oturum slaytları, s. 19)",
+        "cap_off": "Yurtdışındaki belirsiz hukuki ortama, kalite sorunlarına ve beceri açıklarına (s. 28), ayrıca kendi biriminizi yürütmenin maliyetlerine (s. 19) dikkat. Kurumların zayıf olduğu yerlerde birime sahip olmak sözleşme sorunlarını azaltabilir. (4. oturum slaytları, s. 16, 19, 28)",
+        "dom_out": "Sağlayıcıya bağımlılığa, bilginin ortağa geçmesine ve stratejik uyumun azalmasına, ayrıca arama, sözleşme ve izleme maliyetlerine dikkat. (4. oturum slaytları, s. 15, 28)",
+        "off_out": "Risklerin tam listesine dikkat: kalite sorunları, düşük vasıflı işçiler, belirsiz hukuki ortam, rakip yaratma riski, teslimat sorunları (pandemi), ana ülkede düşük moral, bilgi kaybı, geri getirilmesi zor operasyonlar, stratejik uyumun azalması. (4. oturum slaytları, s. 28)"
+      },
+      "resultTitle": "Bu faaliyet nereye düşüyor",
+      "reasonsTitle": "Neden",
+      "watchTitle": "Dikkat",
+      "scoreGov": "İçselleştirme avantajı: {v}",
+      "scoreLoc": "Yabancı konum avantajı: {v}",
+      "borderGov": "Mülkiyet konusunda karar başa baş. Slaytlar iki orta yol sunar: mülkiyet kontrolünün yerine iş birliği koyan quasi-integration (s. 4) ve outsourcing ile entegrasyonu aynı anda kullanmak (s. 23).",
+      "borderLoc": "Konum konusunda karar başa baş. Yurtiçi ya da daha yakın bir seçenekle karşılaştırın: uluslararası maliyet farkları daralıyor (s. 21) ve offshoring'in kendi riskleri var (s. 28).",
+      "incomplete": "Sonucu görmek için beş sorunun hepsini cevaplayın. Cevaplanmamış: {n}.",
+      "caseTitle": "USTech sorusu için kullanmak",
+      "caseText": "Bu oturumun okuması \"USTech – eliminate the middleman?\" (Ming-Hui Huang, 2006) ve tek bir soru var: \"What should USTech's sourcing strategy be?\" Vaka metni burada yok. Hazırlanırken vakadaki her faaliyeti beş sorudan geçirin, hangi hücreye uyduğunu ve quasi-integration'ın nereye uyabileceğini tartışın.",
+      "caseSource": "Tutorial readings list, p. 1",
+      "matrixCaption": "Outsourcing/offshoring matrisi (4. oturum slaytları, s. 27). Işıklı hücre, cevaplarınızın sonucudur."
+    },
+    "ethics": {
+      "cardCount": "Durum {n}/{total}",
+      "pickPrompt": "Siz ne yapardınız?",
+      "lensLabel": "Bakış açısı",
+      "fitLabel": "Slaytlarla uyum",
+      "slidesLabel": "Slaytlar ne diyor",
+      "summary": "Cevaplanan: {a}/{total} · Slaytlara en yakın: {b}",
+      "changeHint": "Karşılaştırmak için başka bir cevap seçebilirsiniz.",
+      "fits": {
+        "best": "Slaytlara en yakın",
+        "partial": "Slaytlarla kısmen uyumlu",
+        "weak": "Slaytların yönlendirmesine aykırı"
+      },
+      "lenses": {
+        "regulative": {
+          "name": "Regulative (düzenleyici) sütun",
+          "q": "Ne yapmak zorundayız? Yasalar, yaptırımlar, resmî uygulama."
+        },
+        "normative": {
+          "name": "Normative (normatif) sütun",
+          "q": "Ne yapmalıyız? Değerler, yükümlülükler, meşruiyet."
+        },
+        "cognitive": {
+          "name": "Cultural-cognitive (kültürel-bilişsel) sütun",
+          "q": "Ne sorgulanmadan kabul edilir? Ortak inançlar, rutinler."
+        },
+        "economic": {
+          "name": "Yalnızca ekonomik sorumluluk",
+          "q": "Carroll piramidinin tabanı: kârlı ol."
+        },
+        "philanthropic": {
+          "name": "Hayırseverlik (philanthropic) sorumluluğu",
+          "q": "Carroll piramidinin tepesi: iyi bir kurumsal vatandaş ol."
+        },
+        "rbc": {
+          "name": "Responsible business conduct (sorumlu iş davranışı)",
+          "q": "Yasal uyumun ötesinde etkileri belirle, önle, izle ve telafi et."
+        },
+        "compliance": {
+          "name": "Yolsuzluk riski yönetimi",
+          "q": "Maruz kalmayı azalt, direnç göster, üçüncü tarafları kontrol et, uyum sağla, kolektif hareket et."
+        }
+      },
+      "cards": [
+        {
+          "id": "d1",
+          "title": "Limanda bir \"hızlandırma ücreti\"",
+          "scenario": "Firmanız bileşenleri, gümrük memurlarının gayriresmî bir \"hızlandırma ücreti\" önerdiği bir limandan ithal ediyor. Yerel yöneticiler her ithalatçının bunu ödediğini söylüyor. Ödenmezse konteynerler haftalarca bekliyor.",
+          "options": [
+            {
+              "text": "Öde. Burada işler böyle yürüyor.",
+              "lens": "cognitive",
+              "fit": "weak",
+              "why": "Bu, yolsuzluğu sorgulanmadan kabul edilen bir şey olarak görür. Slaytlara göre rüşvet talebiyle karşılaşan firmalar kamu hizmetleri için yaklaşık %50 daha uzun bekledi ve extortion (haraç) firmaların maliyetlerini artırır."
+            },
+            {
+              "text": "Açık bir rüşvet yasağı politikasına dayanarak reddet, talebi üst kademeye bildir ve gerekirse daha uzun ama temiz bir güzergâh kullan.",
+              "lens": "compliance",
+              "fit": "best",
+              "why": "Bu, \"uygunsuz taleplere direnç göster\" ve \"maruz kalmayı azalt\" stratejileridir. Slaytlardaki kanıtta Maputo'da haraç riskiyle karşılaşan ithalatçılar Durban üzerinden 319 km fazla yolu kabul etti."
+            },
+            {
+              "text": "Yerel bir gümrük acentesi tut ve acentenin işleri nasıl hallettiğini sorma.",
+              "lens": "cognitive",
+              "fit": "weak",
+              "why": "Rüşveti yerel aracılara \"outsource etmek\" firmayı korumaz. Acenteler için risk temelli due diligence (durum tespiti), denetim hakları ve izleme gerekir."
+            }
+          ],
+          "slides": "Slaytlardaki ilk etik sorun: kolaylaştırma ödemeleri (facilitating payments) yerelde olağan olduğu hâlde başka yerlerdeki yolsuzlukla mücadele ilkeleri ya da yasalarla çatıştığında nasıl tepki verilmeli (FCPA, OECD Anti-Bribery).",
+          "source": "Session 4 slides, pp. 17, 29–30"
+        },
+        {
+          "id": "d2",
+          "title": "Yurtdışında daha gevşek çevre kuralları",
+          "scenario": "Yeni offshore fabrikanız, ana ülkenizde yasak olacak atık suyu yasal olarak boşaltabiliyor.",
+          "options": [
+            {
+              "text": "Ev sahibi ülkenin yasasına uy. Orada yasal.",
+              "lens": "regulative",
+              "fit": "partial",
+              "why": "Yasaya uymak gereklidir ama artık yeterli değildir. Slaytlar, ev sahibi ülkenin düzenlemesi daha gevşekken hangi standardın izleneceğini sorar."
+            },
+            {
+              "text": "Her fabrikada ana ülkenin standardını uygula.",
+              "lens": "normative",
+              "fit": "partial",
+              "why": "Bu, \"ne yapmalıyız?\" sorusunu cevaplar ve yasanın ötesine geçer. Tek başına henüz daha geniş değer zincirindeki etkileri değerlendirmez."
+            },
+            {
+              "text": "Operasyonlardaki ve değer zincirindeki çevresel riskleri değerlendir, zararı önlemek için süreci değiştir, sonra sonuçları izle ve açıkla.",
+              "lens": "rbc",
+              "fit": "best",
+              "why": "Bunlar responsible business conduct'ın (sorumlu iş davranışı) adımlarıdır: etkileri belirle, önle ve hafiflet, izle, açıkla ve paydaşlarla iletişim kur."
+            }
+          ],
+          "slides": "Çevresel sorumluluk: ev sahibi ülkenin düzenlemesi kendi ana ülke standardından daha gevşekse bir MNE hangi standardı izlemeli? Beklentiler CSR piramidinden responsible business conduct'a kaymıştır.",
+          "source": "Session 4 slides, pp. 29, 32"
+        },
+        {
+          "id": "d3",
+          "title": "Bir tedarikçide uzun fazla mesai",
+          "scenario": "Offshore bir tedarikçideki işçiler, ev sahibi ülkede yasal olan ama uluslararası çalışma normlarının çok ötesinde fazla mesai yapıyor. Tedarikçi en ucuz seçeneğiniz.",
+          "options": [
+            {
+              "text": "Kabul et. Yasal ve maliyetleri düşük tutuyor.",
+              "lens": "economic",
+              "fit": "weak",
+              "why": "Bu, piramidin tabanında durur. Slaytlar firmalara hangi ölçütün yol göstermesi gerektiğini sorar: ev sahibi ülkenin yasası, ana ülke standartları ya da uluslararası normlar."
+            },
+            {
+              "text": "Tedarikçiyi hemen bırak ve hiçbir şey söyleme.",
+              "lens": "normative",
+              "fit": "partial",
+              "why": "Ortak değiştirmek zararı önlemenin bir yoludur, ama responsible business conduct firmanın katkıda bulunduğu zararda izleme, iletişim ve telafi de bekler."
+            },
+            {
+              "text": "Uluslararası normları ölçüt al (ILO, UN Guiding Principles), bir düzeltici plan üzerinde anlaş, onu izle ve hiçbir şey düzelmezse tedarikçiyi değiştir.",
+              "lens": "rbc",
+              "fit": "best",
+              "why": "Bu, uluslararası normları ölçüt olarak kullanır ve adımları izler: belirle, önle ve hafiflet, izle, telafi et."
+            }
+          ],
+          "slides": "İstihdam uygulamaları ve insan hakları: çalışma standartları ülkeler arasında farklıysa firmalara hangi ölçüt yol göstermeli? Slaytlar ILO'yu ve UN Guiding Principles'ı anar.",
+          "source": "Session 4 slides, pp. 29, 32"
+        },
+        {
+          "id": "d4",
+          "title": "Ruhsat kararından önce bir bağış",
+          "scenario": "Yerel bir ortak, firmanızın işletme ruhsatına karar verecek yetkiliyle bağlantılı bir hayır kurumuna bağış yapmasını öneriyor.",
+          "options": [
+            {
+              "text": "Bağış yap. Hayır kurumuna bağış iyi kurumsal vatandaşlıktır.",
+              "lens": "philanthropic",
+              "fit": "weak",
+              "why": "Hayırseverlik Carroll piramidinin tepesidir, ama slaytlar hayır amaçlı ya da siyasi bağışların kendilerinin de rüşvet kanalı olabileceği konusunda uyarır."
+            },
+            {
+              "text": "Yetkiliyle bağlantı konusunda genişletilmiş due diligence yap ve bağış kararı etkileyebilecekse reddet.",
+              "lens": "compliance",
+              "fit": "best",
+              "why": "Slaytlar bu tür bağışların genişletilmiş due diligence ve kontroller gerektirdiğini söyler."
+            },
+            {
+              "text": "Bağışı ortağın kendi adına yapmasına izin ver.",
+              "lens": "economic",
+              "fit": "weak",
+              "why": "Bu yalnızca ruhsatı almaya bakar. Bağışı üçüncü bir taraf üzerinden geçirmek firmayı korumaz; \"üçüncü tarafları kontrol et\" stratejisinin var olma nedeni budur."
+            }
+          ],
+          "slides": "Rüşvet (bribery), kamu görevlilerinin eylemlerini etkilemek için verilen para ya da kayırmadır. Hayır amaçlı ya da siyasi bağışlar rüşvet kanalı olabilir ve genişletilmiş due diligence ve kontroller gerektirir.",
+          "source": "Session 4 slides, pp. 13, 30"
+        },
+        {
+          "id": "d5",
+          "title": "Bir akrabaya sözleşme",
+          "scenario": "Bir bölge yöneticisi, bir lojistik sözleşmesini ihalesiz olarak yakın bir akrabasına ait bir şirkete vermek istiyor.",
+          "options": [
+            {
+              "text": "İzin ver. Aile içi güven yerel iş kültürünün bir parçası.",
+              "lens": "cognitive",
+              "fit": "weak",
+              "why": "Sözleşme verirken aileyi ya da yakın arkadaşları kayırmak nepotism'dir (kayırmacılık), yaygın olarak yolsuzluk sayılan altı eylemden biri."
+            },
+            {
+              "text": "Fiyat piyasa fiyatının altındaysa izin ver.",
+              "lens": "economic",
+              "fit": "weak",
+              "why": "İyi bir fiyat eylemi değiştirmez: bu yine de sözleşme verirken kayırmadır."
+            },
+            {
+              "text": "Açık ihale ve çıkar çatışması beyanı iste.",
+              "lens": "compliance",
+              "fit": "best",
+              "why": "İç kontroller, eğitim ve bildirim (speak-up) kanallarıyla birlikte etkili bir uyum sisteminin parçasıdır."
+            }
+          ],
+          "slides": "Nepotism (kayırmacılık): kamu ya da özel bir yetkilinin iş ya da sözleşme verirken aileye ya da yakın arkadaşlara gösterdiği belirgin kayırma.",
+          "source": "Session 4 slides, pp. 13, 30"
+        },
+        {
+          "id": "d6",
+          "title": "Her yerde adayları elemek için tek bir yapay zekâ aracı",
+          "scenario": "Genel merkez (HQ), tüm ülkelerde iş başvurularındaki CV'leri taramak için tek bir yapay zekâ aracı istiyor. Bazı ülkeler bunu sıkı düzenliyor, diğerleri neredeyse hiç düzenlemiyor.",
+          "options": [
+            {
+              "text": "Sıkı kontrolleri yalnızca yasanın gerektirdiği AB'de uygula.",
+              "lens": "regulative",
+              "fit": "partial",
+              "why": "AB için doğru: işe alım ve CV taraması AI Act'e göre yüksek risklidir. Ama önyargı ve hesap verebilirlik riskleri yasanın daha zayıf olduğu yerlerde ortadan kalkmaz."
+            },
+            {
+              "text": "Her ülkede yüksek risk düzeyinde gözetim, önyargı testi ve insan incelemesi uygula.",
+              "lens": "normative",
+              "fit": "best",
+              "why": "Bu, slaytların farklı düzeylerde yasal koruma olan yargı alanlarında hesap verebilirlik sorusunu cevaplar: hesap verebilirlik, önyargı, şeffaflık, telafi."
+            },
+            {
+              "text": "Aracı satıcı firma geliştirdi, dolayısıyla hesap verebilir olan satıcıdır.",
+              "lens": "cognitive",
+              "fit": "weak",
+              "why": "Slaytlar hesap verebilirliği açık bir soru olarak bırakır (geliştirici mi, kullanıcı mı, şirket mi?), bu yüzden firma bunun başkasının sorunu olduğunu varsayamaz."
+            }
+          ],
+          "slides": "Yapay zekâ ve iş etiği: farklı düzeylerde yasal koruma olan yargı alanlarında yapay zekâya dayalı kararlar çalışanlara, tüketicilere ya da diğer paydaşlara zarar verdiğinde kim hesap verir?",
+          "source": "Session 4 slides, pp. 29, 35, 38, 41"
+        },
+        {
+          "id": "d7",
+          "title": "İki pazarda yapay zekâ ile üretilmiş reklamlar",
+          "scenario": "Pazarlama ekibiniz AB'deki ve Çin'deki kampanyalar için ürün videolarını üretken yapay zekâ ile hazırlıyor.",
+          "options": [
+            {
+              "text": "Etikete gerek yok. Müşteriler umursamıyor.",
+              "lens": "cognitive",
+              "fit": "weak",
+              "why": "İki pazarda da bağlayıcı yükümlülükler var: Çin'de yapay zekâ ile üretilmiş içerik öngörülen etiketleri taşımalı; AB'de sentetik içerik için bilgilendirme yükümlülükleri var."
+            },
+            {
+              "text": "Yapay zekâ ile üretilmiş içeriği etiketle ve yayından önce her pazarın kurallarını kontrol et.",
+              "lens": "regulative",
+              "fit": "best",
+              "why": "AB: deepfake'ler ve yapay zekâ ile üretilmiş içerik için şeffaflık riski yükümlülükleri. Çin: yapay zekâ içeriği etiketleme kuralları (2025) ve sağlayıcı yükümlülükleri."
+            },
+            {
+              "text": "En gevşek pazara dayanan tek bir küresel politika yaz.",
+              "lens": "economic",
+              "fit": "weak",
+              "why": "Yargı alanları farklı mantıklar izler (AB riske göre, Çin hizmetlere ve sağlayıcılara göre). En düşük standart başka yerlerdeki bağlayıcı kuralları çiğneyebilir."
+            }
+          ],
+          "slides": "Aynı teknoloji çok farklı kurumsal mantıklarla düzenlenir: AB riske göre, ABD sektöre ya da kullanıma göre, Çin hizmetlere ve sağlayıcılara göre.",
+          "source": "Session 4 slides, pp. 37–38, 40"
+        },
+        {
+          "id": "d8",
+          "title": "Müfettişe herkes ödüyor",
+          "scenario": "Ev sahibi pazarlardan birinde sektörünüzdeki her firma müfettişlere küçük meblağlar ödüyor. Firmanız tek başına reddederse fabrikası dezavantajlı duruma düşebilir.",
+          "options": [
+            {
+              "text": "Herkes gibi öde. Tek başına reddetmek hiçbir şeyi değiştirmez.",
+              "lens": "cognitive",
+              "fit": "weak",
+              "why": "Bu, yolsuz bir uygulamayı normalleştirir. Slaytlar yolsuz uygulamaları normalleştirmek yerine kurumlarla etkileşime geçmeyi önerir."
+            },
+            {
+              "text": "Sektördeki diğer firmalar ve odalarla bir dürüstlük girişimi üzerinde çalış ve şeffaf prosedürler için baskı yap.",
+              "lens": "compliance",
+              "fit": "best",
+              "why": "Bu, \"kolektif eylem kullan\" stratejisidir: diğer firmalar, odalar ve dürüstlük girişimleriyle çalış; şeffaf satın alma süreçlerini ve ortak standartları destekle."
+            },
+            {
+              "text": "Pazardan çık.",
+              "lens": "compliance",
+              "fit": "partial",
+              "why": "\"Maruz kalmayı azalt\", etik faaliyetin mümkün olmadığı yerlerden çıkmayı da kapsar. Bu son çaredir; kolektif eylem önce kuralları değiştirebilir."
+            }
+          ],
+          "slides": "Yolsuzluk riskini yönetmek için beş strateji, sonuncusu kolektif eylem: yolsuz uygulamaları normalleştirmek yerine kurumlarla etkileşime geç.",
+          "source": "Session 4 slides, p. 30"
+        }
+      ]
+    }
+  }
+}

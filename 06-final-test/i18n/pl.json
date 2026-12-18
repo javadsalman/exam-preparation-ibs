@@ -1,0 +1,1347 @@
+{
+ "meta": {
+  "lang": "pl",
+  "title": "IBS trening przed testem końcowym",
+  "subtitle": "Symulator egzaminu z pytaniami ze wszystkich pięciu zajęć: napisz test na czas albo ćwicz po jednych zajęciach.",
+  "search": "Symulator egzaminu do testu końcowego z kursu International Business Strategy w Akademii Leona Koźmińskiego, przygotowany na podstawie slajdów prowadzących z zajęć 1–5. Napisz egzamin z 25 pytań z licznikiem 60 minut i pełnym przeglądem każdej odpowiedzi albo ćwicz wybrane zajęcia z natychmiastową informacją zwrotną. Wcześniejsze podejścia i wyniki dla poszczególnych zajęć są zapisywane w przeglądarce."
+ },
+ "ui": {
+  "langLabel": "Język",
+  "otherPages": "Strony do nauki według zajęć",
+  "pages": {
+   "01-globalisation": "Globalizacja i dystans",
+   "02-internationalization": "Proces internacjonalizacji",
+   "03-entry-modes": "Formy wejścia",
+   "04-outsourcing-ethics": "Offshoring i etyka",
+   "05-integration-responsiveness": "Integracja a dostosowanie lokalne"
+  },
+  "sessions": {
+   "1": "Globalizacja i dystans",
+   "2": "Proces internacjonalizacji",
+   "3": "Formy wejścia na rynki zagraniczne",
+   "4": "Offshoring i etyka",
+   "5": "Integracja a dostosowanie lokalne"
+  },
+  "sessionLabel": "Zajęcia {n}",
+  "sessionShort": "Z{n}",
+  "letters": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "startTitle": "Wybierz tryb",
+  "examTitle": "Egzamin",
+  "examDesc": "25 losowych pytań, licznik 60:00, bez informacji zwrotnej do końca.",
+  "examFormat": "Prawdziwy test końcowy ma 25 pytań i 60 minut. Tutaj format jest taki sam: jednokrotny wybór, cztery odpowiedzi, próg zaliczenia 60%. Pytania są losowane ze wszystkich zajęć proporcjonalnie do banku.",
+  "examStart": "Rozpocznij egzamin",
+  "practiceTitle": "Ćwiczenia",
+  "practiceDesc": "Wybierz zajęcia; informacja zwrotna po każdej odpowiedzi.",
+  "practiceSessions": "Zajęcia",
+  "practiceCount": "Liczba pytań",
+  "practiceAll": "Wszystkie ({n})",
+  "practiceStart": "Rozpocznij ćwiczenia",
+  "noSessionSelected": "Wybierz co najmniej jedne zajęcia.",
+  "bankTitle": "Bank pytań",
+  "bankTotal": "Łącznie pytań: {n}",
+  "bankCount": "Pytań: {n}",
+  "honesty": "Pytania treningowe zostały ułożone na podstawie slajdów prowadzących; prawdziwe pytania testowe nie są znane.",
+  "resumeTitle": "Egzamin w toku",
+  "resumeText": "Odpowiedziano na {answered} z {total}, pozostało {time}. Licznik czasu nadal działa.",
+  "resume": "Wróć do egzaminu",
+  "discard": "Porzuć egzamin",
+  "discardTitle": "Porzucić trwający egzamin?",
+  "discardText": "Twoje odpowiedzi w tym egzaminie zostaną utracone i nie zostanie on zapisany w podejściach.",
+  "replaceTitle": "Rozpocząć nowy egzamin?",
+  "replaceText": "Masz egzamin w toku. Rozpoczęcie nowego go porzuci.",
+  "historyTitle": "Twoje podejścia",
+  "historyEmpty": "Brak egzaminów. Tutaj pojawią się Twoje wyniki.",
+  "historyClear": "Wyczyść podejścia",
+  "historyClearTitle": "Wyczyścić wszystkie zapisane podejścia?",
+  "historyClearText": "To usunie listę wcześniejszych wyników egzaminów z tej przeglądarki.",
+  "historyScore": "{score}/{total} ({pct}%)",
+  "historyTimeout": "skończył się czas",
+  "historyBest": "Najlepszy: {pct}%",
+  "pass": "Zaliczony",
+  "fail": "Niezaliczony",
+  "question": "Pytanie {n} z {total}",
+  "prev": "Wstecz",
+  "next": "Dalej",
+  "finish": "Zakończ",
+  "flag": "Oznacz do przejrzenia",
+  "unflag": "Usuń oznaczenie",
+  "navigator": "Pytania",
+  "navItem": "Pytanie {n}",
+  "legendAnswered": "Z odpowiedzią",
+  "legendFlagged": "Oznaczone",
+  "legendCurrent": "Bieżące",
+  "legendOpen": "Bez odpowiedzi",
+  "answeredCount": "Odpowiedziano na {n} z {total}",
+  "timeLeft": "Pozostały czas",
+  "submit": "Oddaj egzamin",
+  "confirmTitle": "Oddać egzamin?",
+  "confirmText": "Odpowiedziano na {answered} z {total} pytań.",
+  "confirmUnanswered": "Bez odpowiedzi (liczone jako błędne): {n}.",
+  "confirmFlagged": "Nadal oznaczone do przejrzenia: {n}.",
+  "confirmYes": "Oddaj",
+  "confirmNo": "Pracuj dalej",
+  "cancel": "Anuluj",
+  "yesDiscard": "Porzuć",
+  "yesClear": "Wyczyść",
+  "yesNewExam": "Rozpocznij nowy egzamin",
+  "leaveExam": "Wróć do początku (licznik czasu nadal działa)",
+  "timeUp": "Czas minął. Egzamin został oddany automatycznie.",
+  "warn5": "Zostało 5 minut.",
+  "warn1": "Została 1 minuta.",
+  "keysHintExam": "Klawisze: A–D wybór, N dalej, P wstecz, F oznacz.",
+  "keysHintPractice": "Klawisze: A–D wybór, N dalej.",
+  "resultTitle": "Twój wynik",
+  "practiceResultTitle": "Ćwiczenia zakończone",
+  "passLine": "Próg zaliczenia: 60% ({n} z {total} poprawnych)",
+  "passed": "Zaliczone",
+  "failed": "Niezaliczone",
+  "perSession": "Wynik według zajęć",
+  "perSessionValue": "{c}/{t}",
+  "passMarker": "próg zaliczenia 60%",
+  "review": "Przegląd odpowiedzi",
+  "filterAll": "Wszystkie",
+  "filterWrong": "Błędne",
+  "filterFlagged": "Oznaczone",
+  "reviewEmpty": "Brak pozycji dla tego filtra.",
+  "yourAnswer": "Twoja odpowiedź",
+  "correctAnswer": "Prawidłowa odpowiedź",
+  "noAnswer": "Brak odpowiedzi",
+  "explanation": "Dlaczego",
+  "source": "Źródło",
+  "retryWrong": "Powtórz błędne",
+  "noneWrong": "Brak błędnych odpowiedzi do powtórzenia.",
+  "newExam": "Nowy egzamin",
+  "newPractice": "Nowe ćwiczenia",
+  "backStart": "Wróć do początku",
+  "correct": "Dobrze",
+  "wrong": "Niezupełnie. Prawidłowa odpowiedź to {letter}.",
+  "practiceScore": "Dotąd poprawnych: {n}",
+  "endPractice": "Zakończ ćwiczenia",
+  "endPracticeTitle": "Zakończyć tę rundę ćwiczeń?",
+  "endPracticeText": "Zobaczysz wynik dla pytań, na które już odpowiedziano.",
+  "yesEnd": "Zakończ ćwiczenia",
+  "topic": "Temat",
+  "loadError": "Nie udało się wczytać tekstów strony.",
+  "footerSources": "Źródła: slajdy prowadzących z zajęć 1 (globalizacja i strategia), zajęć 2 (proces internacjonalizacji), zajęć 3 (formy obsługi rynków zagranicznych), zajęć 4 (offshore outsourcing, etyka w biznesie międzynarodowym) i zajęć 5 (integracja globalna a dostosowanie lokalne), autorstwa P. Wójcika, D. Dikovej i M. Krzyżanowskiej; podręcznik kursu: Morschett, Schramm-Klein & Zentes (2015), Strategic International Management.",
+  "footerNote": "Nieoficjalna pomoc do nauki przygotowana na podstawie slajdów z kursu. Niezwiązana z uczelnią."
+ },
+ "mindmap": [],
+ "quotes": [],
+ "flashcards": [],
+ "quiz": [
+  {
+   "id": "s1-01",
+   "session": 1,
+   "tag": "liabilities",
+   "q": "Które z poniższych NIE jest jednym z trzech obciążeń (liabilities) internacjonalizacji przedstawionych na zajęciach 1?",
+   "options": [
+    "Liability of foreignness (koszty obcości)",
+    "Liability of outsidership (koszty bycia outsiderem)",
+    "Liability of smallness (koszty małej skali)",
+    "Liability of origin (koszty pochodzenia)"
+   ],
+   "answer": 2,
+   "explain": "Slajdy wymieniają trzy obciążenia: foreignness (różnice w instytucjach, Zaheer 1995), outsidership (bycie poza siecią firm) i origin (negatywne skojarzenia z krajem pochodzenia firmy lub marki). Liability of smallness nie należy do nich.",
+   "source": "Session 1 slides, p. 19"
+  },
+  {
+   "id": "s1-02",
+   "session": 1,
+   "tag": "liability of origin",
+   "q": "Nabywcy za granicą nie ufają produktom firmy głównie z powodu negatywnych stereotypów o kraju, z którego pochodzi marka. Które obciążenie to ilustruje?",
+   "options": [
+    "Liability of outsidership",
+    "Liability of origin",
+    "Liability of newness",
+    "Koszty koordynacji"
+   ],
+   "answer": 1,
+   "explain": "Liability of origin (koszty pochodzenia) wynika z negatywnych skojarzeń z krajem pochodzenia firmy lub marki. Outsidership dotyczy braku powiązań sieciowych; newness – bycia młodą, niesprawdzoną jednostką.",
+   "source": "Session 1 slides, p. 19"
+  },
+  {
+   "id": "s1-03",
+   "session": 1,
+   "tag": "liability of outsidership",
+   "q": "Firma wchodzi do nowego kraju bez żadnych relacji z lokalnymi dostawcami, dystrybutorami czy firmami partnerskimi. Które obciążenie najlepiej to opisuje?",
+   "options": [
+    "Liability of origin",
+    "Nacjonalizm gospodarczy",
+    "Psychic distance paradox (paradoks dystansu psychicznego)",
+    "Liability of outsidership"
+   ],
+   "answer": 3,
+   "explain": "Liability of outsidership (koszty bycia outsiderem) oznacza bycie „poza siecią firm”. Zrewidowany Uppsala model (Johanson i Vahlne 2009) przesunął nacisk z liability of foreignness na liability of outsidership.",
+   "source": "Session 1 slides, p. 19; Session 2 slides, p. 68"
+  },
+  {
+   "id": "s1-04",
+   "session": 1,
+   "tag": "liability of foreignness",
+   "q": "Co z poniższych NAJMNIEJ prawdopodobnie jest źródłem liability of foreignness (kosztów obcości)?",
+   "options": [
+    "Koszty transportu i zdalna koordynacja między strefami czasowymi",
+    "Brak znajomości lokalnego otoczenia",
+    "Brak legitymizacji firm zagranicznych i nacjonalizm gospodarczy w kraju goszczącym",
+    "Rozkładanie kosztów stałych na więcej rynków"
+   ],
+   "answer": 3,
+   "explain": "Rozkładanie kosztów stałych na więcej rynków to klasyczna korzyść z internacjonalizacji, a nie dodatkowy koszt. Pozostałe trzy to źródła liability of foreignness wymienione na slajdzie.",
+   "source": "Session 1 slides, p. 11, 18"
+  },
+  {
+   "id": "s1-05",
+   "session": 1,
+   "tag": "CAGE administrative",
+   "q": "Który atrybut w modelu CAGE Ghemawata tworzy dystans ADMINISTRACYJNY?",
+   "options": [
+    "Różne języki",
+    "Brak wspólnego związku walutowego lub politycznego",
+    "Brak wspólnej granicy",
+    "Różnice w dochodach konsumentów"
+   ],
+   "answer": 1,
+   "explain": "Dystans administracyjny wynika z braku więzi kolonialnych, braku wspólnego związku walutowego lub politycznego, wrogości politycznej, polityki rządu i słabości instytucji. Języki to wymiar kulturowy, wspólna granica geograficzny, a dochody ekonomiczny.",
+   "source": "Session 1 slides, p. 21"
+  },
+  {
+   "id": "s1-06",
+   "session": 1,
+   "tag": "CAGE geographic",
+   "q": "Według modelu CAGE producent cementu jest najbardziej wrażliwy na który rodzaj dystansu?",
+   "options": [
+    "Kulturowy",
+    "Administracyjny",
+    "Geograficzny",
+    "Ekonomiczny"
+   ],
+   "answer": 2,
+   "explain": "Produkty o niskiej wartości w stosunku do masy lub objętości, takie jak cement, należą do branż najbardziej dotkniętych dystansem geograficznym.",
+   "source": "Session 1 slides, p. 21"
+  },
+  {
+   "id": "s1-07",
+   "session": 1,
+   "tag": "CAGE cultural",
+   "q": "Który produkt według modelu CAGE jest najbardziej narażony na dystans KULTUROWY?",
+   "options": [
+    "Programy telewizyjne o dużej zawartości językowej",
+    "Świeże owoce",
+    "Dostawy energii elektrycznej",
+    "Odzież, gdzie koszty pracy bardzo różnią się między krajami"
+   ],
+   "answer": 0,
+   "explain": "Produkty o dużej zawartości językowej (TV) są narażone na dystans kulturowy. Owoce (łatwo psujące się) to wymiar geograficzny, energia elektryczna (dobro podstawowe z dużym zaangażowaniem państwa) administracyjny, a odzież (różnice w kosztach czynników produkcji) ekonomiczny.",
+   "source": "Session 1 slides, p. 21"
+  },
+  {
+   "id": "s1-08",
+   "session": 1,
+   "tag": "CAGE economic",
+   "q": "Producent odzieży przenosi produkcję, aby wykorzystać różnice w kosztach pracy między krajami. Który wymiar CAGE ma dla tej branży największe znaczenie?",
+   "options": [
+    "Dystans kulturowy",
+    "Dystans administracyjny",
+    "Dystans geograficzny",
+    "Dystans ekonomiczny"
+   ],
+   "answer": 3,
+   "explain": "Branże, w których różnice w kosztach pracy i innych czynników produkcji są znaczące (odzież), są wymienione przy dystansie ekonomicznym.",
+   "source": "Session 1 slides, p. 21"
+  },
+  {
+   "id": "s1-10",
+   "session": 1,
+   "tag": "strategy tripod",
+   "q": "Która z poniższych NIE jest jedną z trzech perspektyw „strategy tripod” (trójnogu strategii) wyjaśniającego wyniki na rynkach międzynarodowych (Peng i in. 2008)?",
+   "options": [
+    "Perspektywa branżowa (industry-based)",
+    "Perspektywa zasobowa (resource-based)",
+    "Perspektywa instytucjonalna (institution-based)",
+    "Perspektywa cyklu życia produktu (product life-cycle)"
+   ],
+   "answer": 3,
+   "explain": "Strategy tripod wyjaśnia wyniki międzynarodowe przez branżę, zasoby i zdolności firmy oraz instytucje („reguły gry”). Cykl życia produktu to teoria handlu z zajęć 2.",
+   "source": "Session 1 slides, p. 31"
+  },
+  {
+   "id": "s1-11",
+   "session": 1,
+   "tag": "institutional perspective",
+   "q": "W strategy tripod pogląd, że wyniki firmy są częściowo determinowane przez formalne i nieformalne „reguły gry”, to:",
+   "options": [
+    "Perspektywa instytucjonalna (institution-based)",
+    "Perspektywa zasobowa (resource-based)",
+    "Perspektywa branżowa (industry-based)",
+    "Perspektywa sieciowa (network)"
+   ],
+   "answer": 0,
+   "explain": "Perspektywa instytucjonalna: formalne i nieformalne instytucje (makrootoczenie) częściowo decydują o wynikach. Odmienne instytucje za granicą tworzą dodatkowe koszty (liabilities) dla firm zagranicznych.",
+   "source": "Session 1 slides, p. 31–32"
+  },
+  {
+   "id": "s1-12",
+   "session": 1,
+   "tag": "FDI",
+   "q": "Według OECD i ONZ bezpośrednia inwestycja zagraniczna (FDI) oznacza posiadanie udziałów w przedsiębiorstwie z siedzibą za granicą w wysokości co najmniej:",
+   "options": [
+    "5%",
+    "10%",
+    "25%",
+    "50%"
+   ],
+   "answer": 1,
+   "explain": "FDI to udział kapitałowy co najmniej 10% w przedsiębiorstwie z siedzibą za granicą (OECD i ONZ). Oznacza inwestowanie w działalność tworzącą wartość w innych krajach, jej kontrolowanie i zarządzanie nią.",
+   "source": "Session 1 slides, p. 59"
+  },
+  {
+   "id": "s1-13",
+   "session": 1,
+   "tag": "FDI vs FPI",
+   "q": "Fundusz inwestycyjny kupuje akcje i obligacje firm zagranicznych, nie uzyskując pakietu kontrolnego. To jest:",
+   "options": [
+    "Bezpośrednia inwestycja zagraniczna (FDI)",
+    "Inwestycja greenfield",
+    "Zagraniczna inwestycja portfelowa",
+    "Międzynarodowe joint venture"
+   ],
+   "answer": 2,
+   "explain": "Zagraniczna inwestycja portfelowa (pośrednia) oznacza posiadanie papierów wartościowych (akcji i obligacji) firm z innych krajów bez pakietu kontrolnego. FDI wiąże się z kontrolowaniem i zarządzaniem działalnością za granicą.",
+   "source": "Session 1 slides, p. 59"
+  },
+  {
+   "id": "s1-14",
+   "session": 1,
+   "tag": "globalization drivers",
+   "q": "Co z poniższych NIE jest przedstawione jako siła napędowa globalizacji?",
+   "options": [
+    "Spadek barier dla swobodnego przepływu towarów, usług i kapitału",
+    "Otwieranie przez kraje rynków na FDI",
+    "Zmiana technologiczna w ICT i transporcie",
+    "Rosnące średnie cła na wyroby przemysłowe"
+   ],
+   "answer": 3,
+   "explain": "Slajdy wymieniają spadek barier dla handlu i inwestycji (średnie cła na wyroby przemysłowe spadły od 1950 r. do ok. 4%) oraz zmianę technologiczną (ICT, transport). Rosnące cła działają w przeciwnym kierunku.",
+   "source": "Session 1 slides, p. 49–54"
+  },
+  {
+   "id": "s1-15",
+   "session": 1,
+   "tag": "globalization of markets",
+   "q": "Które stwierdzenie najlepiej opisuje „globalizację rynków”?",
+   "options": [
+    "Historycznie odrębne rynki krajowe łączą się w jeden rynek globalny",
+    "Pozyskiwanie dóbr z całego świata w celu wykorzystania różnic w kosztach czynników produkcji między krajami",
+    "Rządy podnoszą bariery, aby chronić narodowych czempionów",
+    "Firmy w pełni dostosowują każdy produkt do każdego rynku krajowego"
+   ],
+   "answer": 0,
+   "explain": "Globalizacja rynków: odrębne rynki krajowe łączą się w rynek globalny, czemu sprzyjają spadek barier handlowych, upodabnianie się gustów konsumentów i oferowanie przez firmy tych samych podstawowych produktów na całym świecie. Druga odpowiedź opisuje globalizację produkcji.",
+   "source": "Session 1 slides, p. 46–47"
+  },
+  {
+   "id": "s1-16",
+   "session": 1,
+   "tag": "DOI and performance",
+   "q": "Lu i Beamish (2004) opisują związek między stopniem internacjonalizacji (DOI) a wynikami jako:",
+   "options": [
+    "Prostą linię rosnącą: wyższy DOI zawsze oznacza wyższe ROA",
+    "Krzywą S: słabe lub ujemne wyniki przy niskim DOI, rosnące wyniki przy dalszej ekspansji, a potem znów malejące zwroty przy bardzo wysokim DOI",
+    "Brak jakiegokolwiek związku",
+    "Prostą linię malejącą: wyższy DOI zawsze obniża ROA"
+   ],
+   "answer": 1,
+   "explain": "Hipoteza krzywej S: wczesna ekspansja niesie koszty uczenia się i obciążenia (zyski netto są niskie lub ujemne), dalsza ekspansja daje skalę i doświadczenie (wyniki rosną), a po przekroczeniu optimum koszty koordynacji i dystans znów obniżają zwroty.",
+   "source": "Session 1 slides, p. 14; Session 3 slides, p. 8, 13"
+  },
+  {
+   "id": "s1-17",
+   "session": 1,
+   "tag": "bribery",
+   "q": "Co ustaliło badanie Verbeke i in. (2018), pokazane na zajęciach 1, na temat firm płacących łapówki?",
+   "options": [
+    "Zyskują trwałą przewagę konkurencyjną",
+    "Nie odczuwają skutków, bo łapówki to normalny koszt prowadzenia biznesu",
+    "Tracą, bo zaczynają postrzegać otoczenie jako wrogie, a ich koszty operacyjne rosną",
+    "Zyskują tylko tam, gdzie instytucje państwowe są silne"
+   ],
+   "answer": 2,
+   "explain": "Typowe oczekiwanie jest takie, że łapówki dają przewagę. Badanie wykazało, że firmy tracą: płacenie sprawia, że postrzegają otoczenie jako wrogie, i podnosi koszty operacyjne (błędne koło). Odmowa płacenia łapówek prowadzi do bardziej pozytywnego odczytania otoczenia.",
+   "source": "Session 1 slides, p. 37"
+  },
+  {
+   "id": "s2-01",
+   "session": 2,
+   "tag": "mercantilism",
+   "q": "Która teoria postrzega handel zagraniczny jako grę o sumie zerowej, w której państwo dąży do nadwyżki handlowej, aby gromadzić metale szlachetne?",
+   "options": [
+    "Teoria przewagi absolutnej",
+    "Merkantylizm",
+    "Teoria przewagi komparatywnej",
+    "Nowa teoria handlu (new trade theory)"
+   ],
+   "answer": 1,
+   "explain": "Merkantylizm (XVI w.): bogactwo narodu to zasób metali szlachetnych, więc należy maksymalizować eksport (subsydia) i minimalizować import (cła, kontyngenty). Handel jest grą o sumie zerowej.",
+   "source": "Session 2 slides, p. 6"
+  },
+  {
+   "id": "s2-02",
+   "session": 2,
+   "tag": "absolute advantage",
+   "q": "Kolumbia potrzebuje 2 godzin na wyprodukowanie jednostki kawy, a USA 10 godzin; USA potrzebują 2 godzin na jednostkę pszenicy, a Kolumbia 10 godzin. Co powinno się stać według Adama Smitha?",
+   "options": [
+    "USA powinny specjalizować się w pszenicy, a Kolumbia w kawie, i powinny handlować",
+    "Kolumbia powinna produkować oba dobra",
+    "Żaden kraj nie zyskuje na handlu",
+    "Oba kraje powinny produkować oba dobra, aby pozostać samowystarczalne"
+   ],
+   "answer": 0,
+   "explain": "Każdy kraj ma przewagę absolutną w jednym dobru (USA: pszenica, Kolumbia: kawa). Smith: specjalizujcie się i handlujcie; handel jest grą o dodatniej sumie dla obu partnerów.",
+   "source": "Session 2 slides, p. 7–8"
+  },
+  {
+   "id": "s2-03",
+   "session": 2,
+   "tag": "comparative advantage",
+   "q": "Teoria przewagi komparatywnej Ricarda głosi, że:",
+   "options": [
+    "Handel przynosi korzyści tylko krajowi, który jest efektywniejszy we wszystkich dobrach",
+    "Kraje powinny eksportować dobra, które produkują po najwyższym koszcie",
+    "Oba kraje mogą zyskać na handlu, nawet jeśli jeden jest efektywniejszy we wszystkich dobrach, specjalizując się tam, gdzie ich koszt alternatywny jest niższy",
+    "Handel jest napędzany głównie przez korzyści skali i przewagi pierwszego ruchu"
+   ],
+   "answer": 2,
+   "explain": "Ricardo (1817): liczy się koszt względny. Oba kraje zyskują na handlu, nawet jeśli jeden jest efektywniejszy we wszystkim; każdy powinien specjalizować się zgodnie ze swoją przewagą komparatywną (niższym kosztem alternatywnym). Ostatnia odpowiedź to nowa teoria handlu.",
+   "source": "Session 2 slides, p. 9–10"
+  },
+  {
+   "id": "s2-04",
+   "session": 2,
+   "tag": "Heckscher-Ohlin",
+   "q": "Kraj z dużymi zasobami pracy, ale małą ilością ziemi eksportuje dobra pracochłonne, a importuje dobra ziemiochłonne. Która teoria to przewiduje?",
+   "options": [
+    "Teoria Heckschera-Ohlina",
+    "Teoria cyklu życia produktu",
+    "Merkantylizm",
+    "Diament Portera"
+   ],
+   "answer": 0,
+   "explain": "Heckscher-Ohlin: przewaga komparatywna wynika z różnic w krajowym wyposażeniu w czynniki produkcji (ziemię, pracę, kapitał). Kraje eksportują dobra intensywnie wykorzystujące ich obfite czynniki, a importują dobra wykorzystujące czynniki rzadkie.",
+   "source": "Session 2 slides, p. 11"
+  },
+  {
+   "id": "s2-05",
+   "session": 2,
+   "tag": "Leontief paradox",
+   "q": "Czym jest paradoks Leontiefa?",
+   "options": [
+    "Biedne kraje eksportują więcej dóbr kapitałochłonnych niż kraje bogate",
+    "Koszty pracochłonnych usług rosną szybciej niż koszty w przemyśle",
+    "Kraje handlują więcej z krajami odmiennymi niż podobnymi",
+    "Okazało się, że bogate w kapitał USA eksportują dobra pracochłonne, a importują kapitałochłonne"
+   ],
+   "answer": 3,
+   "explain": "W 1947 r. Leontief stwierdził, że USA eksportują dobra pracochłonne, a importują kapitałochłonne, wbrew teorii Heckschera-Ohlina. Wyjaśniono to wyższą wydajnością pracy w USA (wykwalifikowana praca, kapitał ludzki). Druga odpowiedź to efekt Baumola.",
+   "source": "Session 2 slides, p. 11–13"
+  },
+  {
+   "id": "s2-06",
+   "session": 2,
+   "tag": "product life cycle",
+   "q": "Co dzieje się w fazie produktu standaryzowanego w teorii cyklu życia produktu Vernona?",
+   "options": [
+    "Produkcja pozostaje blisko klientów innowacyjnej firmy w kraju macierzystym",
+    "Rośnie konkurencja cenowa, a produkcja przenosi się do krajów o niskich płacach",
+    "Produkt ma niewielu producentów i brak substytutów",
+    "Popyt jest cenowo nieelastyczny, a koszty jednostkowe wysokie"
+   ],
+   "answer": 1,
+   "explain": "Nowy produkt: brak standaryzacji, wysoki koszt, niewielu producentów, cenowo nieelastyczny popyt, produkcja blisko klientów w kraju. Dojrzewanie: produkcja masowa, korzyści skali, produkcja za granicą. Standaryzacja: konkurencja cenowa, produkcja przenosi się do krajów o niskich płacach.",
+   "source": "Session 2 slides, p. 17–18"
+  },
+  {
+   "id": "s2-07",
+   "session": 2,
+   "tag": "product life cycle critique",
+   "q": "Co z poniższych NIE jest zarzutem wobec teorii cyklu życia produktu?",
+   "options": [
+    "Innowacje są rozproszone w ramach korporacji wielonarodowych",
+    "Produkty często wprowadza się na wiele rynków jednocześnie",
+    "Duża część handlu międzynarodowego odbywa się między centralą a filiami",
+    "Innowacje zawsze powstają w kraju macierzystym spółki-matki"
+   ],
+   "answer": 3,
+   "explain": "To, że innowacje powstają w kraju spółki-matki, jest tradycyjnym założeniem teorii, a nie zarzutem. Nowsze badania pokazują rozproszone innowacje, jednoczesne wprowadzanie produktów i handel wewnątrzfirmowy.",
+   "source": "Session 2 slides, p. 22"
+  },
+  {
+   "id": "s2-08",
+   "session": 2,
+   "tag": "new trade theory",
+   "q": "W branży, w której produkcja potrzebna do osiągnięcia korzyści skali stanowi dużą część światowego popytu, rynek globalny może utrzymać tylko kilka firm, a wcześni uczestnicy zyskują przewagę kosztową. Która teoria to głosi?",
+   "options": [
+    "Merkantylizm",
+    "Teoria Heckschera-Ohlina",
+    "Nowa teoria handlu (new trade theory)",
+    "Teoria przewagi absolutnej"
+   ],
+   "answer": 2,
+   "explain": "Nowa teoria handlu podkreśla korzyści skali i przewagi pierwszego ruchu (first-mover advantages). Jej implikacja dla państw to handel strategiczny: interwencja rządu w niektórych branżach może zwiększyć ich szanse na sukces międzynarodowy.",
+   "source": "Session 2 slides, p. 24–25"
+  },
+  {
+   "id": "s2-09",
+   "session": 2,
+   "tag": "Porter's diamond",
+   "q": "Co z poniższych NIE jest jednym z czterech wierzchołków diamentu Portera?",
+   "options": [
+    "Wyposażenie w czynniki produkcji",
+    "Warunki popytu krajowego",
+    "Branże pokrewne i wspierające",
+    "Słaba waluta, która obniża ceny eksportu"
+   ],
+   "answer": 3,
+   "explain": "Cztery wierzchołki: wyposażenie w czynniki produkcji; warunki popytu krajowego; branże pokrewne i wspierające; strategia, struktura i rywalizacja firm. Porter podkreśla też, że konkurencyjność to NIE niskie płace ani słaba waluta.",
+   "source": "Session 2 slides, p. 28, 31"
+  },
+  {
+   "id": "s2-10",
+   "session": 2,
+   "tag": "clusters",
+   "q": "Geograficzna koncentracja firm, dostawców i powiązanych instytucji w jednej dziedzinie, która sprzyja produktywności i innowacjom, to:",
+   "options": [
+    "Klaster",
+    "Strefa wolnego handlu",
+    "Alians strategiczny",
+    "Globalny łańcuch wartości"
+   ],
+   "answer": 0,
+   "explain": "To definicja klastra według Portera (np. kalifornijski klaster winiarski). Silne klastry napędzają wzrost zatrudnienia i płac, liczby patentów i nowych firm.",
+   "source": "Session 2 slides, p. 32–35"
+  },
+  {
+   "id": "s2-11",
+   "session": 2,
+   "tag": "Uppsala model",
+   "q": "Co z poniższych NIE jest postulatem Uppsala model (modelu uppsalskiego; Johanson i Vahlne 1977)?",
+   "options": [
+    "Firmy zaczynają od rynków bliskich psychicznie i stopniowo przechodzą do bardziej odległych",
+    "Firmy wchodzą na wiele odległych rynków naraz, wkrótce po założeniu",
+    "Zaangażowanie zasobów na każdym rynku rośnie małymi, stopniowymi krokami",
+    "Kluczowe jest uczenie się przez doświadczenie (wiedza ukryta z własnego doświadczenia firmy)"
+   ],
+   "answer": 1,
+   "explain": "Szybkie wejście na wiele rynków tuż po założeniu opisuje born globals, czyli przeciwieństwo stopniowego procesu z modelu Uppsala.",
+   "source": "Session 2 slides, p. 55"
+  },
+  {
+   "id": "s2-12",
+   "session": 2,
+   "tag": "establishment chain",
+   "q": "Która sekwencja odpowiada łańcuchowi rosnącego zaangażowania na jednym rynku (establishment chain) w modelu Uppsala?",
+   "options": [
+    "Filia produkcyjna → filia sprzedażowa → agent eksportowy → nieregularny eksport",
+    "Nieregularny eksport → agent eksportowy → filia sprzedażowa → filia produkcyjna",
+    "Agent eksportowy → filia produkcyjna → nieregularny eksport → filia sprzedażowa",
+    "Filia sprzedażowa → nieregularny eksport → filia produkcyjna → agent eksportowy"
+   ],
+   "answer": 1,
+   "explain": "Zaangażowanie i wiedza o rynku rosną krok po kroku: nieregularny eksport, potem agent eksportowy, potem filia sprzedażowa, potem filia produkcyjna (FDI).",
+   "source": "Session 2 slides, p. 59–60"
+  },
+  {
+   "id": "s2-13",
+   "session": 2,
+   "tag": "psychic distance",
+   "q": "Psychic distance (dystans psychiczny) najlepiej zdefiniować jako:",
+   "options": [
+    "Fizyczną odległość w kilometrach między dwiema stolicami",
+    "Różnicę w PKB per capita między krajem macierzystym a goszczącym",
+    "Postrzegane przez menedżerów różnice między rynkami, które utrudniają zrozumienie warunków za granicą i zwiększają niepewność",
+    "Czas, jakiego firma potrzebuje, aby osiągnąć próg rentowności na rynku zagranicznym"
+   ],
+   "answer": 2,
+   "explain": "Dystans psychiczny: postrzegane przez menedżerów różnice (CAGE) między rynkami, które utrudniają zrozumienie warunków na rynku zagranicznym i zwiększają niepewność. Wpływa na wybór rynków docelowych, kolejność wejścia, formy wejścia i adaptację.",
+   "source": "Session 2 slides, p. 56"
+  },
+  {
+   "id": "s2-14",
+   "session": 2,
+   "tag": "psychic distance paradox",
+   "q": "„Psychic distance paradox” (paradoks dystansu psychicznego; O'Grady i Lane 1996) mówi, że:",
+   "options": [
+    "Rozpoczęcie internacjonalizacji od krajów bliskich psychicznie może pogorszyć wyniki",
+    "Rynki odległe psychicznie są zawsze najbardziej rentowne",
+    "Menedżerowie postrzegają wszystkie rynki zagraniczne jako równie odległe",
+    "Dystans psychiczny między dwoma krajami jest zawsze taki sam w obu kierunkach"
+   ],
+   "answer": 0,
+   "explain": "Firmy mogą nie doceniać różnic na rynkach, które wydają się bliskie (np. firmy kanadyjskie w USA). Slajdy wskazują też asymetrie dystansu psychicznego, więc ostatnia odpowiedź jest błędna.",
+   "source": "Session 2 slides, p. 57"
+  },
+  {
+   "id": "s2-15",
+   "session": 2,
+   "tag": "revised Uppsala",
+   "q": "Zrewidowany Uppsala model (Johanson i Vahlne 2009) przesuwa główną przeszkodę internacjonalizacji z:",
+   "options": [
+    "Liability of origin na liability of newness",
+    "Liability of outsidership na liability of foreignness",
+    "Kosztów koordynacji na koszty transakcyjne",
+    "Liability of foreignness na liability of outsidership"
+   ],
+   "answer": 3,
+   "explain": "Rewizja z 2009 r. podkreśla sieci biznesowe: kluczowym problemem jest bycie poza odpowiednimi sieciami (outsidership), a nie tylko bycie zagranicznym.",
+   "source": "Session 2 slides, p. 68"
+  },
+  {
+   "id": "s2-16",
+   "session": 2,
+   "tag": "born globals",
+   "q": "Co z poniższych NIE jest typową cechą firmy born global?",
+   "options": [
+    "Internacjonalizacja w ciągu ok. 3–6 lat od założenia",
+    "Co najmniej 25% przychodów ze sprzedaży zagranicznej",
+    "Dziesięciolecia wzrostu na rynku krajowym przed powolnym wejściem na pobliskie rynki",
+    "Kontrolowanie zasobów bez konieczności ich posiadania"
+   ],
+   "answer": 2,
+   "explain": "Born globals umiędzynaradawiają się szybko (3–6 lat od powstania), mają sprzedaż zagraniczną na poziomie co najmniej 25% sprzedaży ogółem, szybko rosną i kontrolują zasoby bez ich posiadania. Powolna, stopniowa ekspansja pasuje do modelu Uppsala.",
+   "source": "Session 2 slides, p. 69"
+  },
+  {
+   "id": "s2-17",
+   "session": 2,
+   "tag": "born globals",
+   "q": "Co z poniższych NAJMNIEJ prawdopodobnie przyspiesza rozwój born globals (Madsen 1997)?",
+   "options": [
+    "Duży rynek krajowy z wystarczającym popytem na produkt firmy",
+    "Mały rynek krajowy dla wąskiego produktu niszowego",
+    "Jednorodne potrzeby klientów na rynku globalnym",
+    "Założyciele z wiedzą i doświadczeniem międzynarodowym"
+   ],
+   "answer": 0,
+   "explain": "Czynniki przyspieszające: mały rynek krajowy (niewystarczający popyt krajowy na niszę), branże łączące zasoby z wielu krajów, jednorodne potrzeby globalne, tańsza technologia i doświadczeni założyciele. Duży rynek krajowy zmniejsza presję na wczesne wyjście za granicę.",
+   "source": "Session 2 slides, p. 70"
+  },
+  {
+   "id": "s2-18",
+   "session": 2,
+   "tag": "IKEA",
+   "q": "Które elementy mogą być zmieniane dla rynków lokalnych w fazie „flexible replication” (elastycznej replikacji) IKEA?",
+   "options": [
+    "Podstawowe wartości IKEA Idea Concept",
+    "Elementy niższego poziomu, takie jak asortyment, ceny i format sklepu",
+    "Nic: każdy sklep musi być dokładną kopią",
+    "Tylko nazwa firmy"
+   ],
+   "answer": 1,
+   "explain": "IKEA łączy sztywny rdzeń (Idea Concept: niezmienne zasady i wartości) z elastycznymi atrybutami (Concept in Practice). Elementy niższego poziomu, takie jak asortyment, ceny, format sklepu i niektóre procedury, mogą się zmieniać. Sztywna replikacja (rigid replication) była wcześniejszą fazą (1985–lata 90.).",
+   "source": "Session 2 slides, p. 51–53"
+  },
+  {
+   "id": "s3-01",
+   "session": 3,
+   "tag": "entry modes and control",
+   "q": "Która forma wejścia daje firmie maksymalną kontrolę nad działalnością zagraniczną, ale wymaga największego zaangażowania zasobów i daje najmniejszą elastyczność?",
+   "options": [
+    "Eksport",
+    "Licencjonowanie",
+    "Joint venture kapitałowe z udziałem mniejszościowym",
+    "Spółka zależna w 100% (wholly owned subsidiary)"
+   ],
+   "answer": 3,
+   "explain": "Na kontinuum kontroli eksport jest na dolnym końcu (ograniczone zaangażowanie, maksymalna elastyczność, niskie ryzyko), a spółki zależne w 100% na górnym (maksymalna kontrola, duże zaangażowanie, minimalna elastyczność, wysokie ryzyko).",
+   "source": "Session 3 slides, p. 24"
+  },
+  {
+   "id": "s3-03",
+   "session": 3,
+   "tag": "licensing",
+   "q": "Firma pozwala zagranicznemu producentowi korzystać ze swojej opatentowanej technologii i znaku towarowego przez pięć lat w zamian za opłatę licencyjną (royalty). Ta forma wejścia to:",
+   "options": [
+    "Franczyza",
+    "Licencjonowanie",
+    "Inwestycja greenfield",
+    "Joint venture kapitałowe"
+   ],
+   "answer": 1,
+   "explain": "Licencjonowanie: licencjodawca przyznaje licencjobiorcy prawa do własności niematerialnej (patenty, znaki towarowe, know-how) na określony czas i otrzymuje opłatę licencyjną. Franczyza przekazywałaby cały system biznesowy.",
+   "source": "Session 3 slides, p. 25"
+  },
+  {
+   "id": "s3-04",
+   "session": 3,
+   "tag": "franchising",
+   "q": "Jaka jest główna różnica między franczyzą a licencjonowaniem?",
+   "options": [
+    "Franczyza nie wiąże się z żadną płatnością na rzecz franczyzodawcy",
+    "Franczyza zawsze wymaga, aby franczyzodawca był właścicielem placówek za granicą",
+    "Franczyza daje prawo do korzystania z całego systemu biznesowego i jest relacją ciągłą",
+    "Franczyza przekazuje wyłącznie technologię produkcji"
+   ],
+   "answer": 2,
+   "explain": "Franczyza to zaawansowana forma licencjonowania: franczyzodawca daje prawo do korzystania z całego systemu biznesowego (prawa własności plus sposób prowadzenia działalności) w ramach ciągłej relacji. Tradycyjne licencjonowanie koncentruje się na przekazaniu technologii produkcji.",
+   "source": "Session 3 slides, p. 25, 27"
+  },
+  {
+   "id": "s3-05",
+   "session": 3,
+   "tag": "IJV theories",
+   "q": "Firma tworzy joint venture w kraju goszczącym głównie po to, by zyskać legitymizację u władz lokalnych, i dlatego, że jej rywale zrobili to samo. Które wyjaśnienie IJV pasuje najlepiej?",
+   "options": [
+    "Teoria kosztów transakcyjnych",
+    "Podejście zasobowe (resource-based view)",
+    "Teoria instytucjonalna",
+    "Teoria zachowań strategicznych / siły rynkowej"
+   ],
+   "answer": 2,
+   "explain": "Teoria instytucjonalna: firmy tworzą IJV (międzynarodowe joint venture), aby uzyskać legitymizację w otoczeniu instytucjonalnym kraju goszczącego lub naśladując firmy, które już utworzyły IJV (presje izomorficzne).",
+   "source": "Session 3 slides, p. 32"
+  },
+  {
+   "id": "s3-07",
+   "session": 3,
+   "tag": "IJV pros and cons",
+   "q": "Co z poniższych NAJMNIEJ prawdopodobnie jest wadą międzynarodowego joint venture?",
+   "options": [
+    "Podział ryzyka między firmy partnerskie",
+    "Oportunistyczne zachowanie partnera",
+    "Utrata kontroli nad jakością, kosztami lub pracownikami",
+    "Wyhodowanie przyszłego konkurenta przez transfer wiedzy"
+   ],
+   "answer": 0,
+   "explain": "Podział ryzyka jest wymieniony jako zaleta IJV. Wady to m.in. odmienne cele, zderzenie kultur, oportunizm, utrata kontroli, nierówne korzyści i wspieranie przyszłych konkurentów.",
+   "source": "Session 3 slides, p. 34"
+  },
+  {
+   "id": "s3-08",
+   "session": 3,
+   "tag": "IJV termination",
+   "q": "W badaniu 140 nordyckich IJV pokazanym na zajęciach 3, jaki był najczęstszy sposób zakończenia IJV?",
+   "options": [
+    "Likwidacja",
+    "Sprzedaż udziałów (sell-off)",
+    "Wykup (buy-out, przejęcie przez partnera)",
+    "Przekształcenie w umowę licencyjną"
+   ],
+   "answer": 2,
+   "explain": "Wykup 51%, sprzedaż 31%, likwidacja 18%. Wykupy wiązały się z wyższą specyficznością aktywów; likwidacja z konfliktem między partnerami i ryzykiem politycznym.",
+   "source": "Session 3 slides, p. 35"
+  },
+  {
+   "id": "s3-09",
+   "session": 3,
+   "tag": "M&A",
+   "q": "Które stwierdzenie o fuzjach i przejęciach (M&A) jest prawdziwe według slajdów?",
+   "options": [
+    "Fuzje stanowią zdecydowaną większość transakcji",
+    "Przejęcie oznacza uzyskanie kontroli kapitałowej nad inną spółką, a przejęcia to ok. 97% transakcji",
+    "Fuzja oznacza zakup mniejszościowego pakietu udziałów konkurenta",
+    "Przejęcia nigdy nie wymagają zgody regulatora"
+   ],
+   "answer": 1,
+   "explain": "Fuzje (ok. 3%) łączą dwie organizacje w nowy podmiot; przejęcia (ok. 97%) dają kontrolę kapitałową nad inną spółką. Zgoda regulatora to standardowy etap przed zamknięciem transakcji.",
+   "source": "Session 3 slides, p. 37, 50"
+  },
+  {
+   "id": "s3-10",
+   "session": 3,
+   "tag": "M&A rationale",
+   "q": "Producenci piwa, którym spada spożycie na osobę, konsolidują się przez transakcje takie jak AB InBev–SABMiller, aby obniżyć koszty i usunąć nadwyżkę mocy produkcyjnych. To przede wszystkim:",
+   "options": [
+    "Scope-driven M&A (M&A nastawione na zakres)",
+    "Skills-driven M&A (M&A nastawione na umiejętności)",
+    "Scale-driven M&A (M&A nastawione na skalę)",
+    "Inwestycja greenfield"
+   ],
+   "answer": 2,
+   "explain": "Scale-driven M&A: dojrzałe branże, konsolidacja, usuwanie nadwyżki mocy produkcyjnych, koszty jako główny cel, ochrona marż. Piwo to jeden z przykładów na slajdzie.",
+   "source": "Session 3 slides, p. 46–47"
+  },
+  {
+   "id": "s3-11",
+   "session": 3,
+   "tag": "M&A rationale",
+   "q": "P&G przejął Gillette i wykorzystał swoją globalną obecność, aby szybciej wprowadzić produkty Gillette na nowe rynki. Jakie to uzasadnienie M&A?",
+   "options": [
+    "Scale-driven M&A, nastawione głównie na usunięcie nadwyżki mocy produkcyjnych",
+    "Scope-driven M&A (poszukiwanie „white space”, czyli niezagospodarowanej przestrzeni)",
+    "Skills-driven M&A w celu uzupełnienia luk technologicznych",
+    "Umowa licencyjna"
+   ],
+   "answer": 1,
+   "explain": "Scope-driven M&A służy wzrostowi i nowej „white space” (nowe produkty, rynki lub segmenty). Slajd podaje P&G–Gillette, Pepsi–Amacoco i Kraft–Cadbury.",
+   "source": "Session 3 slides, p. 46, 48"
+  },
+  {
+   "id": "s3-12",
+   "session": 3,
+   "tag": "M&A rationale",
+   "q": "Cisco wykorzystywało przejęcia, aby uzupełnić luki w swoich technologiach i z jednej linii produktów wyrosnąć na kluczowego dostawcę sprzętu internetowego. Jakie to uzasadnienie M&A?",
+   "options": [
+    "Skills-driven: zdobycie umiejętności lub technologii szybciej lub taniej niż ich samodzielne budowanie",
+    "Scale-driven",
+    "Scope-driven „white space”",
+    "Usunięcie rywala w celu ochrony siły rynkowej"
+   ],
+   "answer": 0,
+   "explain": "Skills and smarts M&A: pozyskanie umiejętności lub technologii szybciej lub taniej niż przez rozwój we własnym zakresie albo poprawa wyników przejmowanej firmy (częste wśród funduszy private equity).",
+   "source": "Session 3 slides, p. 49"
+  },
+  {
+   "id": "s3-13",
+   "session": 3,
+   "tag": "M&A failure",
+   "q": "Który z poniższych powodów NIE jest wymieniony jako przyczyna, dla której M&A nie przynoszą oczekiwanych efektów?",
+   "options": [
+    "Przepłacenie za przejmowaną firmę",
+    "Przeszacowanie synergii",
+    "Słabe due diligence",
+    "Duża uwaga poświęcona kulturze i zarządzaniu zmianą"
+   ],
+   "answer": 3,
+   "explain": "Slajd wymienia przepłacenie, przeszacowane synergie, słabe due diligence, niedociągnięcia integracji, MAŁĄ uwagę poświęconą kulturze i zarządzaniu zmianą, słabą komunikację, niezrealizowanie synergii i nieoczekiwane koszty transakcji.",
+   "source": "Session 3 slides, p. 52"
+  },
+  {
+   "id": "s3-15",
+   "session": 3,
+   "tag": "greenfield",
+   "q": "Co jest WADĄ inwestycji greenfield?",
+   "options": [
+    "Brak premii za przejęcie i odziedziczonych zobowiązań",
+    "Łatwiejsze przeniesienie rutyn organizacyjnych i kultury",
+    "To najwolniejsza droga wejścia na rynek",
+    "Swoboda wyboru optymalnej lokalizacji"
+   ],
+   "answer": 2,
+   "explain": "Wady greenfield: najwolniejsza droga wejścia na rynek, duży kapitał na start, konieczność zbudowania lokalnej wiedzy i sieci kontaktów, większa ekspozycja na liability of foreignness (koszty obcości), ryzyko kosztów utopionych i opóźnienia w uzyskaniu zgód. Pozostałe odpowiedzi to zalety.",
+   "source": "Session 3 slides, p. 56"
+  },
+  {
+   "id": "s3-16",
+   "session": 3,
+   "tag": "greenfield",
+   "q": "Tesla zbudowała od podstaw Gigafactory pod Berlinem, aby powielić swoją technologię produkcji i zachować kontrolę nad procesami. Jaka to forma wejścia?",
+   "options": [
+    "Przejęcie",
+    "Inwestycja greenfield",
+    "Licencjonowanie",
+    "Joint venture z udziałem mniejszościowym"
+   ],
+   "answer": 1,
+   "explain": "Inwestycja greenfield tworzy nowy podmiot, zakłady, załogę i relacje: wysoka kontrola, wysokie zaangażowanie, wolniejsze wejście i duża zdolność powielenia technologii i rutyn spółki matki.",
+   "source": "Session 3 slides, p. 55, 57"
+  },
+  {
+   "id": "s3-17",
+   "session": 3,
+   "tag": "liability of newness",
+   "q": "Utworzenie lokalnego podmiotu prawnego, zatrudnienie i przeszkolenie personelu oraz zbudowanie historii transakcji to przykłady kosztów wynikających z:",
+   "options": [
+    "Liability of newness (koszty nowości)",
+    "Liability of origin (koszty pochodzenia)",
+    "Psychic distance paradox (paradoksu dystansu psychicznego)",
+    "Hassle factor (czynnika uciążliwości)"
+   ],
+   "answer": 0,
+   "explain": "Liability of newness: procesy selekcji faworyzują starsze, bardziej wiarygodne organizacje, więc nowa jednostka musi najpierw utworzyć podmiot, biura, zespół, procesy i historię transakcji.",
+   "source": "Session 3 slides, p. 10"
+  },
+  {
+   "id": "s3-18",
+   "session": 3,
+   "tag": "hassle factor",
+   "q": "Według Schottera i Beamisha (2013), kiedy „hassle factor” (czynnik uciążliwości) jest szczególnie ważny przy wyborze lokalizacji?",
+   "options": [
+    "Tylko w przypadku firm born global",
+    "Tylko gdy firma wchodzi na rynek przez licencjonowanie",
+    "Gdy jeden kraj ma wyraźnie znacznie wyższy potencjał inwestycyjny",
+    "Przy wyborze między krajami o podobnym potencjale inwestycyjnym"
+   ],
+   "answer": 3,
+   "explain": "Hassle factor obejmuje to, jak łatwa i przyjemna jest lokalizacja dla menedżerów (wizy, hotele, klimat, jedzenie, bezpieczeństwo, zdrowie). Najważniejszy jest wtedy, gdy kraje oferują podobny potencjał inwestycyjny.",
+   "source": "Session 3 slides, p. 20–21"
+  },
+  {
+   "id": "s3-19",
+   "session": 3,
+   "tag": "first-mover",
+   "q": "Co z poniższych jest NIEKORZYŚCIĄ pierwszego gracza (first-mover disadvantage)?",
+   "options": [
+    "Wyprzedzenie rywali i pozyskanie klientów",
+    "Budowanie kosztów zmiany dostawcy (switching costs) dla klientów",
+    "Niższe koszty jednostkowe dzięki skali i doświadczeniu",
+    "Ponoszenie kosztów edukowania klientów i budowania popytu"
+   ],
+   "answer": 3,
+   "explain": "Niekorzyści pierwszego gracza (koszty pionierskie): koszty uczenia się rynku, których unikają naśladowcy, rozwój rynku (edukowanie klientów) i kosztowne błędy w warunkach niepewności. Pozostałe odpowiedzi to korzyści pierwszego gracza.",
+   "source": "Session 3 slides, p. 22"
+  },
+  {
+   "id": "s3-21",
+   "session": 3,
+   "tag": "own brand vs private label",
+   "q": "Producent mebli wytwarza produkty sprzedawane pod marką dużej sieci handlowej, a to sieć prowadzi pozycjonowanie wobec konsumentów. To:",
+   "options": [
+    "Strategia własnej marki (own brand)",
+    "Produkcja pod marką własną sieci handlowej (private label)",
+    "Franczyza",
+    "Spółka zależna w 100%"
+   ],
+   "answer": 1,
+   "explain": "W produkcji private label produkty noszą markę sieci lub dystrybutora, a nabywca prowadzi marketing wobec konsumentów; producent promuje swoje zdolności wśród klientów biznesowych. Własność marki nie przesądza o formie wejścia na rynek zagraniczny.",
+   "source": "Session 3 slides, p. 59–60"
+  },
+  {
+   "id": "s4-01",
+   "session": 4,
+   "tag": "value chain design",
+   "q": "Zastąpienie kontroli właścicielskiej nad częściami łańcucha wartości współpracą nazywa się:",
+   "options": [
+    "Vertical integration (integracja pionowa)",
+    "Outsourcing",
+    "Quasi-integration (quasi-integracja)",
+    "Offshoring"
+   ],
+   "answer": 2,
+   "explain": "Trzy typy projektowania łańcucha wartości: integracja (przejęcie kontroli właścicielskiej), outsourcing (rezygnacja z kontroli właścicielskiej) i quasi-integracja (zastąpienie kontroli właścicielskiej współpracą).",
+   "source": "Session 4 slides, p. 4"
+  },
+  {
+   "id": "s4-02",
+   "session": 4,
+   "tag": "vertical integration",
+   "q": "Prowadzenie przez Apple własnych sklepów detalicznych to przykład:",
+   "options": [
+    "Integracji pionowej wstecz (backward)",
+    "Integracji pionowej w przód (forward)",
+    "Outsourcingu",
+    "Captive offshoring (offshoringu we własnej jednostce)"
+   ],
+   "answer": 1,
+   "explain": "Integracja w przód: firma kontroluje końcowe ogniwa łańcucha wartości (np. sklepy Apple). Integracja wstecz: firma kontroluje początek łańcucha wartości (np. wydobycie ropy przez BP czy Shell).",
+   "source": "Session 4 slides, p. 8"
+  },
+  {
+   "id": "s4-03",
+   "session": 4,
+   "tag": "institutions",
+   "q": "Co z poniższych jest instytucją NIEFORMALNĄ?",
+   "options": [
+    "Prawo umów",
+    "Regulacje podatkowe",
+    "Normy zaufania i uczciwego postępowania",
+    "Zasady rozstrzygania sporów WTO"
+   ],
+   "answer": 2,
+   "explain": "Instytucje to formalne i nieformalne „reguły gry” (North 1990). Formalne są spisane i egzekwowalne (prawo, regulacje, umowy, zasady WTO); nieformalne są społecznie podzielane (normy, zaufanie, konwencje, praktyki etyczne).",
+   "source": "Session 4 slides, p. 10–11"
+  },
+  {
+   "id": "s4-04",
+   "session": 4,
+   "tag": "institutional pillars",
+   "q": "Który z trzech filarów instytucji Scotta (1995) odpowiada na pytanie „Co powinniśmy robić?” (wartości, zobowiązania, legitymizacja)?",
+   "options": [
+    "Regulative pillar (filar regulacyjny)",
+    "Cultural-cognitive pillar (filar kulturowo-poznawczy)",
+    "Economic pillar (filar ekonomiczny)",
+    "Normative pillar (filar normatywny)"
+   ],
+   "answer": 3,
+   "explain": "Regulacyjny: co MUSIMY robić (prawo, sankcje). Normatywny: co POWINNIŚMY robić (wartości, zobowiązania, legitymizacja). Kulturowo-poznawczy: co jest OCZYWISTE (wspólne przekonania, rutyny). Filaru ekonomicznego nie ma.",
+   "source": "Session 4 slides, p. 10"
+  },
+  {
+   "id": "s4-06",
+   "session": 4,
+   "tag": "corruption",
+   "q": "Wyprowadzanie aktywów lub majątku z firmy na korzyść jej akcjonariuszy kontrolujących to:",
+   "options": [
+    "Tunneling (tunelowanie)",
+    "Defraudacja (embezzlement)",
+    "Wymuszenie (extortion)",
+    "Nepotyzm"
+   ],
+   "answer": 0,
+   "explain": "Tunelowanie przynosi korzyść akcjonariuszom kontrolującym. Defraudacja to kradzież mienia państwa lub właścicieli; wymuszenie to zdobywanie pieniędzy przez zastraszanie; nepotyzm to faworyzowanie rodziny lub przyjaciół.",
+   "source": "Session 4 slides, p. 13"
+  },
+  {
+   "id": "s4-07",
+   "session": 4,
+   "tag": "transaction costs",
+   "q": "Co z poniższych jest kosztem transakcyjnym EX POST?",
+   "options": [
+    "Wyszukiwanie i weryfikacja potencjalnych partnerów",
+    "Opracowanie warunków umowy",
+    "Monitorowanie dostaw, jakości i płatności po zawarciu transakcji",
+    "Negocjowanie i podpisanie umowy"
+   ],
+   "answer": 2,
+   "explain": "Koszty ex ante (przed transakcją): wyszukiwanie i weryfikacja, projektowanie umowy, negocjacje. Koszty ex post (po transakcji): monitorowanie i koordynacja, egzekwowanie, dostosowanie. Gdy koszty transakcyjne są wysokie, integracja pionowa może być bardziej efektywna.",
+   "source": "Session 4 slides, p. 15"
+  },
+  {
+   "id": "s4-08",
+   "session": 4,
+   "tag": "vertical integration and institutions",
+   "q": "Co ustalili Acemoglu, Johnson i Mitton (2009) w badaniu 750 000 firm z 93 krajów?",
+   "options": [
+    "Integracja pionowa nie ma związku z otoczeniem instytucjonalnym",
+    "Słabe instytucje zawsze prowadzą do większej integracji pionowej",
+    "Tam, gdzie zawieranie umów rynkowych jest kosztowne, firmy mają silniejsze bodźce do integracji, ale ich zdolność do niej zależy też od dostępu do finansowania",
+    "Firmy, które mają do czynienia z powolnymi sądami, kupują więcej nakładów od zewnętrznych dostawców"
+   ],
+   "answer": 2,
+   "explain": "Poziom integracji pionowej zależy od otoczenia instytucjonalnego, ale słabe instytucje nie zawsze oznaczają więcej integracji: potrzebne jest też finansowanie. Powiązane dane: tam, gdzie indyjskie sądy działały wolniej, zakłady wykonywały więcej prac we własnym zakresie (Boehm i Oberfield 2020), więc ostatnia odpowiedź jest błędna.",
+   "source": "Session 4 slides, p. 9, 16, 18"
+  },
+  {
+   "id": "s4-09",
+   "session": 4,
+   "tag": "limits of vertical integration",
+   "q": "Co z poniższych NAJMNIEJ prawdopodobnie jest ograniczeniem integracji pionowej?",
+   "options": [
+    "Większa sztywność organizacyjna i bariery wyjścia",
+    "Problemy z koordynacją i wyższe koszty hierarchii",
+    "Nieefektywne jednostki biznesowe pozbawione presji konkurencyjnej",
+    "Niższe koszty transakcyjne tam, gdzie zawieranie umów jest trudne"
+   ],
+   "answer": 3,
+   "explain": "Oszczędność kosztów transakcyjnych tam, gdzie zawieranie umów rynkowych jest kosztowne, to powód ZA integracją pionową. Jej ograniczenia to sztywność, problemy z koordynacją, koszty hierarchii i jednostki pozbawione presji konkurencyjnej.",
+   "source": "Session 4 slides, p. 15, 19"
+  },
+  {
+   "id": "s4-10",
+   "session": 4,
+   "tag": "offshoring motives",
+   "q": "Jak według najnowszych danych z zajęć 4 zmieniły się motywy offshoringu?",
+   "options": [
+    "Dostęp do talentów i umiejętności stał się głównym motorem, a oszczędności kosztowe grają drugorzędną rolę",
+    "Redukcja kosztów jest teraz jedynym motywem",
+    "Firmy przenoszą za granicę już tylko rutynowe zadania o niskiej wartości",
+    "Skalowalność nie ma już dla firm znaczenia"
+   ],
+   "answer": 0,
+   "explain": "Logika przesunęła się od arbitrażu kosztów pracy do talentów, skalowalności i zdolności. Dostęp do talentów (51%) i skalowalność (50%) są na szczycie listy, redukcja kosztów to 32%, a firmy coraz częściej przenoszą prace o wyższej wartości.",
+   "source": "Session 4 slides, p. 20–21"
+  },
+  {
+   "id": "s4-11",
+   "session": 4,
+   "tag": "outsourcing/offshoring matrix",
+   "q": "Bank tworzy w Indiach własne, w pełni należące do niego centrum back-office do przetwarzania transakcji. W macierzy outsourcing/offshoring jest to:",
+   "options": [
+    "Domestic in-house (we własnym zakresie w kraju)",
+    "Domestic outsourcing (outsourcing krajowy)",
+    "Captive offshoring (offshoring we własnej jednostce)",
+    "Offshore outsourcing (outsourcing zagraniczny)"
+   ],
+   "answer": 2,
+   "explain": "Działalność zostaje w firmie (wysoka przewaga internalizacji), ale przenosi się za granicę (wysoka zagraniczna przewaga lokalizacyjna): captive offshoring. Przekazanie jej indyjskiemu dostawcy byłoby offshore outsourcing.",
+   "source": "Session 4 slides, p. 27"
+  },
+  {
+   "id": "s4-12",
+   "session": 4,
+   "tag": "smile curve",
+   "q": "Która działalność w globalnej „krzywej uśmiechu” (smile curve) Apple (wg Mudambiego 2008) dodaje NAJMNIEJ wartości?",
+   "options": [
+    "B+R i projektowanie",
+    "Montaż końcowy",
+    "Marka i marketing",
+    "Sprzedaż i usługi"
+   ],
+   "answer": 1,
+   "explain": "Krzywa uśmiechu umieszcza wysoką wartość dodaną na obu końcach (B+R i projektowanie, kluczowe podzespoły; marka, marketing, sprzedaż i usługi), a najniższą w środku: montaż końcowy (Chiny, Indie, Wietnam). Apple zachowuje kontrolę nad projektowaniem, własnością intelektualną i marką.",
+   "source": "Session 4 slides, p. 24"
+  },
+  {
+   "id": "s4-13",
+   "session": 4,
+   "tag": "CSR pyramid",
+   "q": "Które obowiązki w piramidzie CSR Carrolla są przez społeczeństwo „pożądane”, a nie wymagane czy oczekiwane?",
+   "options": [
+    "Ekonomiczne",
+    "Prawne",
+    "Etyczne",
+    "Filantropijne"
+   ],
+   "answer": 3,
+   "explain": "Ekonomiczne (bądź rentowny) i prawne (przestrzegaj prawa) są wymagane; etyczne (postępuj słusznie, unikaj szkód) są oczekiwane; filantropijne (bądź dobrym obywatelem korporacyjnym) są pożądane.",
+   "source": "Session 4 slides, p. 31"
+  },
+  {
+   "id": "s4-14",
+   "session": 4,
+   "tag": "EU AI Act",
+   "q": "Według kategorii ryzyka unijnego AI Act pokazanych na zajęciach 4 system AI używany w rekrutacji i do przesiewania CV to:",
+   "options": [
+    "Wysokie ryzyko",
+    "Zakazany / niedopuszczalne ryzyko",
+    "Ryzyko związane z przejrzystością",
+    "Minimalne ryzyko"
+   ],
+   "answer": 0,
+   "explain": "Przykłady wysokiego ryzyka: rekrutacja i przesiewanie CV, testy w edukacji, ocena zdolności kredytowej, zastosowania graniczne i w egzekwowaniu prawa. Social scoring jest zakazany, chatboty i deepfake'i mają obowiązki przejrzystości, filtry antyspamowe to ryzyko minimalne.",
+   "source": "Session 4 slides, p. 38"
+  },
+  {
+   "id": "s4-15",
+   "session": 4,
+   "tag": "AI regulation models",
+   "q": "Który opis odpowiada podejściu do regulacji AI w Stanach Zjednoczonych przedstawionemu na zajęciach 4?",
+   "options": [
+    "Kompleksowy, oparty na ryzyku AI Act z wiążącymi obowiązkami",
+    "Sektorowe i rozproszone: istniejący regulatorzy i prawo sektorowe, dobrowolne ramy NIST i wiążące ustawy stanowe",
+    "Wielowarstwowe i nadzorowane przez państwo, z obowiązkami rejestracji i oznaczania treści dla dostawców",
+    "Jeden globalny traktat administrowany przez WTO"
+   ],
+   "answer": 1,
+   "explain": "UE: kompleksowo i w oparciu o ryzyko (regulacja według ryzyka). USA: sektorowo i w rozproszeniu (regulacja według sektora lub zastosowania). Chiny: wielowarstwowo, pod nadzorem państwa (regulacja usług i dostawców).",
+   "source": "Session 4 slides, p. 37, 39"
+  },
+  {
+   "id": "s4-16",
+   "session": 4,
+   "tag": "corruption risk",
+   "q": "Które stwierdzenie o zarządzaniu ryzykiem korupcji jest prawdziwe według zajęć 4?",
+   "options": [
+    "Płacenie łapówek przez lokalnego agenta chroni firmę przed odpowiedzialnością",
+    "Darowizny charytatywne lub polityczne nigdy nie mogą być kanałem przekupstwa",
+    "Wspólne działania z innymi firmami z branży głównie normalizują praktyki korupcyjne",
+    "„Outsourcing” przekupstwa do lokalnych pośredników nie chroni firmy"
+   ],
+   "answer": 3,
+   "explain": "Firmy powinny ograniczać ekspozycję, opierać się niewłaściwym żądaniom, kontrolować podmioty trzecie, budować system compliance i podejmować wspólne działania (collective action). Korzystanie z pośredników nie chroni firmy, a darowizny mogą być kanałem przekupstwa.",
+   "source": "Session 4 slides, p. 30"
+  },
+  {
+   "id": "s5-01",
+   "session": 5,
+   "tag": "local responsiveness",
+   "q": "Który z poniższych czynników najmniej prawdopodobnie zwiększa presję na lokalne dostosowanie (local responsiveness) firmy?",
+   "options": [
+    "Różnice między krajami w gustach i preferencjach konsumentów",
+    "Różnice w infrastrukturze i tradycyjnych praktykach",
+    "Koszty zmiany dostawcy (switching costs) dla konsumentów",
+    "Żądania rządu kraju goszczącego"
+   ],
+   "answer": 2,
+   "explain": "To przykładowe pytanie prowadzącego. Presja na dostosowanie lokalne wynika z różnic w gustach, w tradycyjnych praktykach i infrastrukturze, w kanałach dystrybucji oraz z żądań rządu kraju goszczącego. Koszty zmiany dostawcy należą do drugiej listy: silni konsumenci z niskimi kosztami zmiany dostawcy zwiększają presję na redukcję kosztów.",
+   "source": "Session 1 slides, p. 3; Session 5 slides, p. 14, 16"
+  },
+  {
+   "id": "s5-02",
+   "session": 5,
+   "tag": "cost pressure",
+   "q": "Presja na redukcję kosztów NAJMNIEJ prawdopodobnie jest wysoka, gdy:",
+   "options": [
+    "Branża wytwarza produkty typu commodity zaspokajające uniwersalne potrzeby",
+    "Konsumenci w każdym kraju mają bardzo różne gusty i zapłacą za dostosowane produkty",
+    "Główni konkurenci działają w lokalizacjach o niskich kosztach",
+    "W branży występuje nadwyżka mocy produkcyjnych"
+   ],
+   "answer": 1,
+   "explain": "Presja kosztowa jest największa przy produktach typu commodity zaspokajających uniwersalne potrzeby, gdy główni konkurenci są w lokalizacjach o niskich kosztach, przy nadwyżce mocy produkcyjnych i gdy konsumenci są silni i mają niskie koszty zmiany dostawcy. Różne gusty tworzą presję na dostosowanie lokalne.",
+   "source": "Session 5 slides, p. 14, 16"
+  },
+  {
+   "id": "s5-03",
+   "session": 5,
+   "tag": "standardisation",
+   "q": "Co z poniższych NIE jest korzyścią ze standaryzacji?",
+   "options": [
+    "Korzyści skali i zakresu",
+    "Spójny wizerunek firmy",
+    "Szybsze upowszechnianie nowych koncepcji i produktów",
+    "Lepsze dopasowanie do każdego rynku lokalnego, zwiększające lokalne przychody"
+   ],
+   "answer": 3,
+   "explain": "Lepsze dopasowanie do rynku to korzyść z adaptacji lokalnej. Standaryzacja daje korzyści skali i zakresu, spójny wizerunek, integrację i koordynację, szybsze upowszechnianie, efekty uczenia się i szybszy zwrot z inwestycji.",
+   "source": "Session 5 slides, p. 13, 18"
+  },
+  {
+   "id": "s5-04",
+   "session": 5,
+   "tag": "OLI",
+   "q": "W paradygmacie eklektycznym Dunninga (OLI) przewaga „I” oznacza:",
+   "options": [
+    "Działanie w ramach własnej hierarchii firmy (FDI) zamiast polegania na transakcjach rynkowych",
+    "Posiadanie unikalnej marki lub technologii",
+    "Lokowanie działalności tam, gdzie zasoby są tańsze lub popyt jest silny",
+    "Inwestowanie głównie w internetowe modele biznesowe"
+   ],
+   "answer": 0,
+   "explain": "O: posiadanie unikalnych zasobów (przewaga specyficzna dla firmy). L: lokalizacja z dostępnymi, unikalnymi lub tańszymi zasobami albo popytem (przewaga specyficzna dla kraju). I: internalizacja, działanie w ramach hierarchii (FDI) zamiast transakcji rynkowych.",
+   "source": "Session 5 slides, p. 5"
+  },
+  {
+   "id": "s5-05",
+   "session": 5,
+   "tag": "OLI",
+   "q": "Firma otwiera zakład w kraju, bo wykwalifikowani inżynierowie są tam tańsi, a kluczowi klienci są blisko. W kategoriach OLI odzwierciedla to:",
+   "options": [
+    "Przewagę własności (FSA)",
+    "Przewagę lokalizacji (CSA)",
+    "Przewagę internalizacji",
+    "Liability of origin (koszty pochodzenia)"
+   ],
+   "answer": 1,
+   "explain": "Przewagi lokalizacji to przewagi specyficzne dla kraju (CSA): dostępne, unikalne lub tańsze zasoby albo popyt w kraju goszczącym.",
+   "source": "Session 5 slides, p. 5"
+  },
+  {
+   "id": "s5-06",
+   "session": 5,
+   "tag": "springboard",
+   "q": "Według Luo i Tunga (2007) MNE z rynków wschodzących „wybijają się” (springboard) poprzez:",
+   "options": [
+    "Powolną ekspansję na bliskie psychicznie rynki przez eksport",
+    "Licencjonowanie swojej technologii firmom zachodnim",
+    "Całkowite unikanie rynków rozwiniętych",
+    "Systematyczne i powtarzalne stosowanie szybkich przejęć transgranicznych, aby zrekompensować słabości i pokonać niekorzyści późnego wejścia"
+   ],
+   "answer": 3,
+   "explain": "Perspektywa springboard (teoria trampoliny): MNE z rynków wschodzących stosują szybkie przejęcia, aby zrekompensować słabości, pokonać niekorzyści późnego wejścia, kontratakować globalnych rywali, ominąć bariery wejścia na rynki rozwinięte i wykorzystać przewagi na innych rynkach wschodzących.",
+   "source": "Session 5 slides, p. 4, 10"
+  },
+  {
+   "id": "s5-07",
+   "session": 5,
+   "tag": "springboard",
+   "q": "Co z poniższych jest w perspektywie springboard czynnikiem ZACHĘCAJĄCYM, a nie wymuszającym?",
+   "options": [
+    "Pozycja późnego uczestnika (late mover) na rynkach międzynarodowych",
+    "Silna pozycja graczy globalnych na rynku krajowym",
+    "Wsparcie rządu kraju macierzystego dla ekspansji globalnej",
+    "Braki w kluczowych kompetencjach i aktywach strategicznych"
+   ],
+   "answer": 2,
+   "explain": "Czynniki zachęcające: wsparcie rządu kraju macierzystego, gracze globalni gotowi dzielić się zasobami lub je sprzedać, dostępna standaryzowana technologia, chęć dotarcia do kluczowych rynków, przedsiębiorcze przywództwo. Pozostałe odpowiedzi to czynniki wymuszające.",
+   "source": "Session 5 slides, p. 10"
+  },
+  {
+   "id": "s5-08",
+   "session": 5,
+   "tag": "multidomestic",
+   "q": "Firma spożywcza pozwala każdemu menedżerowi krajowemu samodzielnie decydować o produktach, recepturach i marketingu, starannie dostosowując się do lokalnych gustów. Która to strategia Bartletta i Ghoshala?",
+   "options": [
+    "Global",
+    "Home replication",
+    "Transnational",
+    "Multidomestic"
+   ],
+   "answer": 3,
+   "explain": "Multidomestic (strategia multikrajowa): centrala przekazuje menedżerom krajowym dużą autonomię, filie działają niezależnie i dostosowują produkty do każdego kraju. Jest możliwa, gdy presja kosztowa nie jest zbyt silna.",
+   "source": "Session 5 slides, p. 23–24"
+  },
+  {
+   "id": "s5-10",
+   "session": 5,
+   "tag": "global strategy",
+   "q": "GM sprzedawał Chevy Nova na rynkach hiszpańskojęzycznych bez zmiany nazwy, którą można odczytać jako „nie jedzie”. To ilustruje wadę:",
+   "options": [
+    "Strategii multidomestic",
+    "Strategii globalnej (nadmierna standaryzacja)",
+    "Strategii transnational",
+    "Licencjonowania"
+   ],
+   "answer": 1,
+   "explain": "Strategia globalna traktuje świat w dużej mierze jako jeden rynek. Jej wady to m.in. mniejsza zdolność dostosowania oraz nadmierna standaryzacja produktów i marketingu tam, gdzie dominują różnice (Chevy Nova, Mitsubishi Pajero przemianowane na Montero).",
+   "source": "Session 5 slides, p. 26–29"
+  },
+  {
+   "id": "s5-11",
+   "session": 5,
+   "tag": "transnational",
+   "q": "Które stwierdzenie najlepiej opisuje strategię transnational (transnarodową)?",
+   "options": [
+    "Filie są niezależne, a wiedza zostaje lokalnie",
+    "Wiedza powstaje w centrali i płynie jednokierunkowo do filii",
+    "Standaryzuj, gdzie to wykonalne, dostosowuj, gdzie to właściwe; współzależne filie dzielą się wiedzą w wielu kierunkach",
+    "Świat to jeden rynek obsługiwany identycznymi produktami"
+   ],
+   "answer": 2,
+   "explain": "Transnational: równowaga między dostosowaniem, skalą i uczeniem się; współzależne filie zróżnicowane według roli (centra kompetencji); wiedza tworzona w filiach i dzielona między nimi; struktura globalnej macierzy (global matrix).",
+   "source": "Session 5 slides, p. 31–34"
+  },
+  {
+   "id": "s5-12",
+   "session": 5,
+   "tag": "organizational structure",
+   "q": "Która struktura organizacyjna odpowiada strategii globalnej w podsumowaniu Bartletta i Ghoshala?",
+   "options": [
+    "International division (dział międzynarodowy)",
+    "Worldwide area structure (struktura regionalna)",
+    "Global matrix (globalna macierz)",
+    "Worldwide product division (światowe działy produktowe)"
+   ],
+   "answer": 3,
+   "explain": "Home replication: international division. Multidomestic: worldwide area structure. Global: worldwide product division (globalna specjalizacja, korzyści skali). Transnational: global matrix.",
+   "source": "Session 5 slides, p. 34, 36–40"
+  },
+  {
+   "id": "s5-13",
+   "session": 5,
+   "tag": "home replication",
+   "q": "W strategii home replication filie zagraniczne są przede wszystkim:",
+   "options": [
+    "Dodatkami do rynku macierzystego, które dostosowują i wykorzystują kompetencje centrali",
+    "Niezależnymi „wolnymi elektronami” (free electrons) z własnymi zasadami",
+    "Centrami doskonałości tworzącymi wiedzę dla całej sieci",
+    "Jednostkami obsługującymi świat z jednego globalnego działu produktowego"
+   ],
+   "answer": 0,
+   "explain": "Home replication: filie zagraniczne są „dodatkami” do rynku macierzystego, koordynowanymi przez centralę; wiedza powstaje w centrali i jest przekazywana filiom. „Wolne elektrony” opisują filie w strategii multidomestic.",
+   "source": "Session 5 slides, p. 22, 34"
+  },
+  {
+   "id": "s5-14",
+   "session": 5,
+   "tag": "subsidiary roles",
+   "q": "Filia otrzymuje dużo wiedzy od reszty korporacji, ale niewiele jej oddaje. Jaką rolę pełni w modelu Gupty i Govindarajana (1991)?",
+   "options": [
+    "Global innovator (globalny innowator)",
+    "Integrated player (zintegrowany uczestnik)",
+    "Implementer (wykonawca)",
+    "Local innovator (lokalny innowator)"
+   ],
+   "answer": 2,
+   "explain": "Duży napływ, mały odpływ: implementer. Duży odpływ, mały napływ: global innovator. Duże oba: integrated player. Małe oba: local innovator.",
+   "source": "Session 5 slides, p. 42"
+  },
+  {
+   "id": "s5-15",
+   "session": 5,
+   "tag": "subsidiary roles",
+   "q": "Filia rozwija know-how, z którego szeroko korzysta reszta korporacji, a sama otrzymuje niewiele wiedzy od innych jednostek. W modelu Gupty i Govindarajana (1991) jest to:",
+   "options": [
+    "Global innovator (globalny innowator)",
+    "Implementer (wykonawca)",
+    "Local innovator (lokalny innowator)",
+    "Integrated player (zintegrowany uczestnik)"
+   ],
+   "answer": 0,
+   "explain": "Duży odpływ i mały napływ wiedzy: global innovator. Gdyby również otrzymywała dużo wiedzy, byłaby integrated player.",
+   "source": "Session 5 slides, p. 42"
+  }
+ ],
+ "tool": {
+  "examSize": 25,
+  "examMinutes": 60,
+  "passPct": 60,
+  "practiceCounts": [
+   10,
+   20
+  ]
+ }
+}

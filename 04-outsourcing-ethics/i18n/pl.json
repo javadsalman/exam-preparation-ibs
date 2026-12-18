@@ -1,0 +1,1190 @@
+{
+ "meta": {
+  "lang": "pl",
+  "title": "IBS 4 Offshoring i etyka",
+  "subtitle": "Zajęcia 4 kursu International Business Strategy: produkować czy kupować, gdzie lokować działania, instytucje, korupcja, CSR i nadzór nad AI.",
+  "search": "Interaktywna strona do nauki do zajęć 4 (Session 4) kursu International Business Strategy w Akademii Leona Koźmińskiego: offshore outsourcing i etyka w biznesie międzynarodowym. Przeglądasz mapę myśli zajęć, czytasz kluczowe cytaty ze slajdów, umieszczasz działanie w macierzy outsourcing/offshoring za pomocą narzędzia make-or-buy, rozwiązujesz karty z dylematami etycznymi i ćwiczysz na fiszkach oraz w mini quizie."
+ },
+ "ui": {
+  "loading": "Wczytywanie…",
+  "langLabel": "Język",
+  "navLabel": "Inne strony do nauki",
+  "pages": {
+   "01-globalisation": "IBS 1 Globalizacja i dystans",
+   "02-internationalization": "IBS 2 Proces internacjonalizacji",
+   "03-entry-modes": "IBS 3 Formy wejścia na rynki zagraniczne",
+   "05-integration-responsiveness": "IBS 5 Integracja a dostosowanie lokalne",
+   "06-final-test": "IBS trening przed testem końcowym"
+  },
+  "sessionLine": "Zajęcia 4 · Offshore outsourcing, International business ethics · Prof. Desislava Dikova",
+  "mapTitle": "Mapa myśli zajęć",
+  "mapHint": "Wybierz węzeł, aby zobaczyć, co oznacza i gdzie jest na slajdach. Na małych ekranach mapa przewija się w bok.",
+  "mapEmpty": "Wybierz węzeł na mapie, aby przeczytać o nim tutaj.",
+  "sourceLabel": "Źródło",
+  "quotesTitle": "Ze slajdów",
+  "quotesIntro": "Krótkie definicje i kluczowe zdania słowami prowadzącej, z numerem strony slajdów.",
+  "toolTitle": "Macierz sourcingu i narzędzie make-or-buy",
+  "toolIntro": "Wybierz działanie, odpowiedz na pięć krótkich pytań i zobacz, gdzie trafia ono w macierzy outsourcing/offshoring ze slajdów. Pierwsze odpowiedzi to rozwiązany przykład.",
+  "ethicsTitle": "Karty z dylematami etycznymi",
+  "ethicsIntro": "Osiem krótkich sytuacji opartych na pojęciach z zajęć. Wybierz reakcję, którą byś wybrał(a), a potem zobacz, jaką perspektywę odzwierciedla i co mówią slajdy.",
+  "cardsTitle": "Fiszki",
+  "cardsIntro": "Odwróć kartę, a potem ją oznacz. Oznaczenia zostają w tej przeglądarce.",
+  "cardFront": "Pytanie",
+  "cardBack": "Odpowiedź",
+  "cardFlipHint": "Kliknij kartę lub naciśnij spację, aby ją odwrócić.",
+  "cardCount": "Karta {n} z {total}",
+  "cardStats": "Umiem: {k} · Jeszcze raz: {a} · Bez oznaczenia: {u}",
+  "cardsEmpty": "Brak kart w tym temacie.",
+  "prev": "Wstecz",
+  "next": "Dalej",
+  "flip": "Odwróć",
+  "knew": "Umiem",
+  "again": "Jeszcze raz",
+  "shuffle": "Przetasuj",
+  "unshuffle": "Pierwotna kolejność",
+  "filterLabel": "Temat",
+  "filterAll": "Wszystkie tematy",
+  "onlyAgain": "Tylko karty oznaczone „Jeszcze raz”",
+  "clearMarks": "Wyczyść oznaczenia",
+  "quizTitle": "Mini quiz",
+  "quizNote": "Pytania treningowe ułożone na podstawie slajdów z zajęć 4. Prawdziwe pytania testowe nie są znane.",
+  "quizProgress": "Pytanie {n} z {total}",
+  "quizCorrect": "Dobrze.",
+  "quizWrong": "Niezupełnie. Prawidłowa odpowiedź to {letter}.",
+  "quizNext": "Następne pytanie",
+  "quizFinish": "Zobacz wynik",
+  "quizScore": "Twój wynik: {s} z {total}.",
+  "quizAllRight": "Wszystko dobrze.",
+  "quizRetryWrong": "Powtórz błędne",
+  "quizRestart": "Zacznij od nowa",
+  "quizRetryMode": "Powtarzanie błędnych odpowiedzi: {total}",
+  "reset": "Resetuj",
+  "tags": {
+   "design": "Projektowanie łańcucha wartości",
+   "offshoring": "Outsourcing i offshoring",
+   "institutions": "Instytucje",
+   "corruption": "Korupcja",
+   "csr": "Etyka i CSR",
+   "ai": "Nadzór nad AI",
+   "cases": "Case studies"
+  },
+  "footerSourcesTitle": "Źródła",
+  "footerSources": [
+   "Slajdy z zajęć 4: Offshore outsourcing, International Business Ethics, Prof. Desislava Dikova, Akademia Leona Koźmińskiego, semestr zimowy 2026. Numery stron to strony pliku PDF.",
+   "Podręcznik: Morschett, D., Schramm-Klein, H. & Zentes, J. (2015). Strategic International Management, 3rd ed. Springer Gabler. Rozdział 13 (CSR) i rozdział 16 (outsourcing i offshoring). Numery stron to strony wydania drukowanego.",
+   "Lista lektur i zadań na ćwiczenia z IBS 2026–2027 (PT02), dla case studies USTech i The Shakedown."
+  ],
+  "footerNote": "Nieoficjalna pomoc do nauki przygotowana na podstawie slajdów z kursu. Nie jest zatwierdzona przez prowadzących ani uczelnię."
+ },
+ "mindmap": [
+  {
+   "id": "root",
+   "parent": "",
+   "label": "Offshoring i etyka biznesu",
+   "detail": "Zajęcia 4 stawiają dwa powiązane pytania. Które działania łańcucha wartości firma powinna posiadać na własność i gdzie powinny być wykonywane? I jak powinna zachowywać się korporacja wielonarodowa, gdy prawo, normy i oczekiwania etyczne różnią się między krajami?",
+   "source": "Session 4 slides, p. 2"
+  },
+  {
+   "id": "design",
+   "parent": "root",
+   "label": "Projektowanie łańcucha wartości",
+   "detail": "Trzy typy projektowania łańcucha wartości (value chain design): integration (integracja – przejęcie kontroli właścicielskiej nad elementami łańcucha wartości), outsourcing (rezygnacja z kontroli właścicielskiej) i quasi-integration (quasi-integracja – zastąpienie kontroli właścicielskiej współpracą).",
+   "source": "Session 4 slides, p. 4"
+  },
+  {
+   "id": "vi",
+   "parent": "design",
+   "label": "Integracja pionowa",
+   "detail": "Vertical integration (integracja pionowa). Typy: pełna (cały proces w jednej organizacji, transakcje wewnętrzne) lub częściowa (część transakcji z firmami zewnętrznymi). Kierunki: w przód (forward), gdy firma kontroluje koniec łańcucha wartości (np. sklepy Apple), i wstecz (backward), gdy kontroluje jego początek (np. wydobycie ropy przez BP lub Shell).",
+   "source": "Session 4 slides, p. 8"
+  },
+  {
+   "id": "cost",
+   "parent": "design",
+   "label": "Analiza kosztów i czynniki kosztowe",
+   "detail": "Kroki według Granta: wypisz podstawowe działania firmy, przypisz każdemu całkowity koszt, znajdź czynniki kosztowe (cost drivers). W przykładzie największe pule to montaż (524 mln USD), zakupy (410 mln USD) oraz sprzedaż i marketing (384 mln USD). Następnie nadaj priorytet dużym pulom, wykorzystaj powiązania i zarządzaj kompromisami: przeprojektuj łańcuch wartości, zamiast po prostu ciąć pojedyncze działania.",
+   "source": "Session 4 slides, pp. 5–7"
+  },
+  {
+   "id": "vilimits",
+   "parent": "design",
+   "label": "Ograniczenia i wyniki integracji",
+   "detail": "Ograniczenia: sztywność organizacyjna i bariery wyjścia, problemy z koordynacją, koszty hierarchii oraz nieefektywność wynikająca z braku presji konkurencyjnej. Dowody dotyczące wyników są niejednoznaczne; Rothaermel i in. (2006) sugerują zrównoważone, jednoczesne stosowanie outsourcingu i integracji pionowej. Korporacje stosują oba podejścia jednocześnie.",
+   "source": "Session 4 slides, pp. 19, 23"
+  },
+  {
+   "id": "offshoring",
+   "parent": "root",
+   "label": "Outsourcing i offshoring",
+   "detail": "Outsourcing to decyzja o granicach firmy (make or buy – produkować czy kupować). Offshoring to decyzja o lokalizacji (przeniesienie działania za granicę), niezależnie od tego, czy firma zachowuje własność. Połączenie obu daje cztery możliwości.",
+   "source": "Textbook ch. 16, p. 372; Session 4 slides, p. 27"
+  },
+  {
+   "id": "matrix",
+   "parent": "offshoring",
+   "label": "Macierz outsourcing/offshoring",
+   "detail": "Cztery pola: domestic in-house (w firmie, w kraju), captive offshore (we własnej jednostce za granicą), domestic outsource (outsourcing krajowy) i offshore outsource (outsourcing zagraniczny). Jedna oś to przewaga internalizacji (internalization advantage; wysoka: we własnym zakresie; niska: outsourcing), druga to przewaga specyficzna dla lokalizacji zagranicznej (foreign location-specific advantage; niska: w kraju; wysoka: za granicą).",
+   "source": "Session 4 slides, p. 27"
+  },
+  {
+   "id": "motives",
+   "parent": "offshoring",
+   "label": "Motywy dawniej i dziś",
+   "detail": "Klasyczne motywy: redukcja kosztów, poprawa jakości, dostęp do technologii lub nowych rynków oraz koncentracja na kluczowych kompetencjach (Deloitte 2021). Nowsze dowody: logika przesunęła się z arbitrażu kosztów pracy w stronę talentów, skalowalności i zdolności: najpierw talenty, koszty nadal się liczą, ale odgrywają drugorzędną rolę, a firmy przenoszą za granicę pracę o wyższej wartości.",
+   "source": "Session 4 slides, pp. 20–21"
+  },
+  {
+   "id": "rule",
+   "parent": "offshoring",
+   "label": "Zasada praktyczna: core i non-core",
+   "detail": "Procesy kluczowe (core) zostają w firmie; procesy niekluczowe (non-core), takie jak przetwarzanie danych, operacje administracyjne i contact center, są kandydatami do outsourcingu. Zalety realizacji we własnym zakresie według slajdu: doskonałość operacyjna, efektywność finansowa, marka i relacje z klientami, szybkość reakcji organizacji. Zalety outsourcingu: większa siła rynkowa, niższe koszty kapitałowe i ryzyko inwestycyjne, dostęp do najnowszej technologii, lepszy poziom usług i bezpieczeństwo.",
+   "source": "Session 4 slides, p. 22"
+  },
+  {
+   "id": "smile",
+   "parent": "offshoring",
+   "label": "„Uśmiech” wartości Apple",
+   "detail": "Wartość dodana jest wyższa na końcach łańcucha (B+R i projektowanie; marka, marketing, sprzedaż i usługi) i niższa w środku (montaż końcowy w Chinach i Indiach, w Wietnamie dla Watch i AirPods). Kluczowe podzespoły pochodzą z Tajwanu (TSMC), Japonii (Sony) i Korei Południowej (LG Display). Apple koordynuje globalną produkcję, zachowując kontrolę nad projektowaniem, własnością intelektualną (IP) i marką.",
+   "source": "Session 4 slides, p. 24 (adapted from Mudambi 2008)"
+  },
+  {
+   "id": "risks",
+   "parent": "offshoring",
+   "label": "Wyzwania i ryzyka",
+   "detail": "Problemy z jakością; nieodpowiedni lub nisko wykwalifikowani pracownicy; niepewne otoczenie prawne; ryzyko wykreowania konkurentów; problemy z elastycznością i dostawami (pandemia); niższe morale pracowników w kraju macierzystym; wiedza przekazana partnerowi; przywrócenie działalności jest skomplikowane; słabsze dopasowanie strategiczne.",
+   "source": "Session 4 slides, p. 28"
+  },
+  {
+   "id": "ustech",
+   "parent": "offshoring",
+   "label": "Case study: USTech",
+   "detail": "Lektura do tego tematu (na liście lektur pod nagłówkiem „Session 5”, 22.11.2026): Ming-Hui Huang (2006), „USTech – eliminate the middleman?”. Pytanie do dyskusji: „What should USTech's sourcing strategy be?” Tekstu case study nie ma na tych stronach; z listy lektur pochodzą tylko tytuł i pytanie.",
+   "source": "Tutorial readings list, p. 1"
+  },
+  {
+   "id": "institutions",
+   "parent": "root",
+   "label": "Instytucje",
+   "detail": "Instytucje to formalne i nieformalne „reguły gry”, które porządkują interakcje społeczne i gospodarcze. Zmniejszają niepewność, czyniąc zachowania bardziej przewidywalnymi. Otoczenie instytucjonalne różni się między krajami, sektorami i kontekstami.",
+   "source": "Session 4 slides, p. 10"
+  },
+  {
+   "id": "formal",
+   "parent": "institutions",
+   "label": "Formalne a nieformalne (North)",
+   "detail": "Instytucje formalne są spisane, skodyfikowane i egzekwowalne: prawo, regulacje, umowy, standardy. Instytucje nieformalne są społecznie podzielane i społecznie egzekwowane: normy, oczekiwania kulturowe, konwencje, praktyki etyczne. Instytucje to reguły; organizacje, takie jak rządy, WTO czy MFW, je tworzą, interpretują lub egzekwują.",
+   "source": "Session 4 slides, pp. 10–11"
+  },
+  {
+   "id": "pillars",
+   "parent": "institutions",
+   "label": "Trzy filary (Scott)",
+   "detail": "Regulative (regulacyjny): co musimy robić? (prawo, sankcje, formalne egzekwowanie). Normative (normatywny): co powinniśmy robić? (wartości, zobowiązania, legitymizacja). Cultural-cognitive (kulturowo-poznawczy): co jest uznawane za oczywiste? (wspólne przekonania, modele mentalne, rutyny).",
+   "source": "Session 4 slides, p. 10"
+  },
+  {
+   "id": "tc",
+   "parent": "institutions",
+   "label": "Koszty transakcyjne",
+   "detail": "Transaction costs (koszty transakcyjne): koszty organizowania, zarządzania, egzekwowania i dostosowywania wymiany. Ex ante: wyszukiwanie i selekcja, projektowanie umowy, negocjacje. Ex post: monitorowanie i koordynacja, egzekwowanie, dostosowanie. Gdy koszty transakcyjne są wysokie, organizacje zintegrowane pionowo mogą być bardziej efektywne. Badanie 750 000 firm w 93 krajach wykazało, że integracja zależy od otoczenia instytucjonalnego i dostępu do finansowania.",
+   "source": "Session 4 slides, pp. 15, 18"
+  },
+  {
+   "id": "voids",
+   "parent": "institutions",
+   "label": "Luki instytucjonalne",
+   "detail": "Institutional void (luka instytucjonalna) powstaje, gdy firmom brakuje wiarygodnych reguł lub wspólnych norm do weryfikowania deklaracji, budowania zaufania lub egzekwowania umów. Dowody ze slajdu: tam, gdzie indyjskie sądy działały wolniej, zakłady wykonywały więcej pracy we własnym zakresie; po uznaniu przez Meksyk amerykańskich i kanadyjskich certyfikatów bezpieczeństwa eksport objętych nimi produktów wzrósł o ok. 23%; zaufanie wyższe o jedno odchylenie standardowe oznaczało o 39% większy handel towarami zróżnicowanymi.",
+   "source": "Session 4 slides, p. 16"
+  },
+  {
+   "id": "corruption",
+   "parent": "root",
+   "label": "Korupcja",
+   "detail": "Niedorozwinięte instytucje przejawiają się w korupcji. Zwiększa ona niepewność co do czasu i kosztu usług publicznych oraz podnosi koszty firm.",
+   "source": "Session 4 slides, pp. 12–13, 17"
+  },
+  {
+   "id": "acts",
+   "parent": "corruption",
+   "label": "Sześć form korupcji",
+   "detail": "Bribery (łapownictwo – pieniądze lub przysługi, by wpłynąć na urzędników lub osoby mające władzę w organizacji prywatnej), fraud (oszustwo – podstęp, by uniknąć należnych płatności), embezzlement (sprzeniewierzenie – kradzież mienia państwa lub właścicieli), tunneling (tunelowanie – wyprowadzanie aktywów z firm na korzyść akcjonariuszy kontrolujących), extortion (wymuszenie – uzyskiwanie pieniędzy przez zastraszanie; powstrzymanie się od szkody nazywa się „ochroną”), nepotism (nepotyzm – faworyzowanie rodziny lub bliskich przyjaciół).",
+   "source": "Session 4 slides, p. 13 (Doh et al., 2003; Rodriguez, 2006)"
+  },
+  {
+   "id": "effects",
+   "parent": "corruption",
+   "label": "Skutki korupcji",
+   "detail": "Badania firm w 107 krajach: firmy, które zgłosiły oczekiwaną lub żądaną łapówkę, czekały o ok. 50% dłużej na pozwolenie na budowę, licencję operacyjną lub przyłącze elektryczne. Importerzy narażeni na ryzyko wymuszenia w Maputo byli gotowi pokonać dodatkowe 319 km przez Durban. Wymuszenie podnosi koszty; łapownictwo w zmowie może obniżyć koszty importera, pomagając mu uniknąć ceł.",
+   "source": "Session 4 slides, p. 17"
+  },
+  {
+   "id": "strategies",
+   "parent": "corruption",
+   "label": "Zarządzanie ryzykiem korupcji",
+   "detail": "Pięć strategii: ograniczyć ekspozycję; odpierać niewłaściwe żądania; kontrolować strony trzecie; zbudować skuteczny system compliance (zgodności); stosować działania zbiorowe (collective action). „Outsourcing” łapownictwa do lokalnych pośredników nie chroni firmy, a darowizny charytatywne lub polityczne mogą być kanałami łapownictwa.",
+   "source": "Session 4 slides, p. 30"
+  },
+  {
+   "id": "shakedown",
+   "parent": "corruption",
+   "label": "Case study: The Shakedown",
+   "detail": "Bodrock (2005), na liście lektur pod Session 1. Wśród pytań do dyskusji jest „Should customer strategy solutions pay off the tax officials?” Tekstu case study nie ma na tych stronach; wykorzystano tu tylko tytuł i pytania z listy lektur.",
+   "source": "Tutorial readings list, p. 1"
+  },
+  {
+   "id": "ethics",
+   "parent": "root",
+   "label": "Etyka i CSR",
+   "detail": "Co powinna zrobić korporacja wielonarodowa, gdy prawo lokalne, standardy kraju macierzystego i szersze oczekiwania etyczne nie są zgodne? Przestrzeganie prawa może nie rozstrzygać kwestii etycznej, gdy standardy różnią się między jurysdykcjami.",
+   "source": "Session 4 slides, p. 29"
+  },
+  {
+   "id": "issues",
+   "parent": "ethics",
+   "label": "Pięć kwestii etycznych dla MNE",
+   "detail": "Korupcja i łapownictwo (FCPA, OECD Anti-Bribery); odpowiedzialność środowiskowa (standardy kraju goszczącego a macierzystego); odpowiedzialność wykraczająca poza przestrzeganie prawa; praktyki zatrudnienia i prawa człowieka (MOP/ILO, Wytyczne ONZ – UN Guiding Principles); AI a etyka biznesu (rozliczalność, stronniczość, przejrzystość, naprawienie szkód).",
+   "source": "Session 4 slides, p. 29"
+  },
+  {
+   "id": "pyramid",
+   "parent": "ethics",
+   "label": "Piramida CSR (Carroll)",
+   "detail": "Cztery poziomy: ekonomiczny (bądź rentowny; wymagany przez społeczeństwo), prawny (przestrzegaj prawa; wymagany), etyczny (postępuj słusznie, sprawiedliwie i uczciwie, unikaj szkód; oczekiwany) i filantropijny (bądź dobrym obywatelem korporacyjnym; pożądany).",
+   "source": "Session 4 slides, p. 31 (Carroll 1979)"
+  },
+  {
+   "id": "rbc",
+   "parent": "ethics",
+   "label": "Odpowiedzialne prowadzenie biznesu",
+   "detail": "Responsible business conduct (odpowiedzialne prowadzenie biznesu): oczekiwania wyszły poza piramidę: przestrzegaj prawa (konieczne, ale już niewystarczające), identyfikuj wpływ w działalności i łańcuchu wartości, zapobiegaj i łagodź, monitoruj, ujawniaj i angażuj się oraz zapewnij naprawienie szkód tam, gdzie firma je spowodowała lub się do nich przyczyniła.",
+   "source": "Session 4 slides, p. 32"
+  },
+  {
+   "id": "ai",
+   "parent": "root",
+   "label": "AI i nadzór",
+   "detail": "AI daje efektywność, cięcie kosztów, dostępność 24/7 i lepsze decyzje. Kwestie etyczne: stronniczość algorytmów, przejrzystość i wyjaśnialność, wpływ na środowisko, prywatność i inwigilacja, rozliczalność. Firmy muszą poruszać się wśród zróżnicowanych reguł i luk regulacyjnych oraz równoważyć tempo innowacji z zabezpieczeniami etycznymi.",
+   "source": "Session 4 slides, pp. 34–36"
+  },
+  {
+   "id": "models",
+   "parent": "ai",
+   "label": "Trzy modele nadzoru",
+   "detail": "UE: kompleksowy i oparty na ryzyku (regulacja według ryzyka). USA: sektorowy i rozdrobniony, bez federalnego AI Act na wzór UE, NIST AI RMF jest dobrowolny, a stany dodają wiążące przepisy (regulacja według sektora lub zastosowania). Chiny: wielowarstwowy i nadzorowany przez państwo (regulacja usług i dostawców).",
+   "source": "Session 4 slides, pp. 37, 39"
+  },
+  {
+   "id": "eu",
+   "parent": "ai",
+   "label": "Poziomy ryzyka w EU AI Act",
+   "detail": "Zakazane / niedopuszczalne ryzyko (np. scoring społeczny, rozpoznawanie emocji w pracy lub szkole). Wysokie ryzyko (np. rekrutacja i selekcja CV, ocena zdolności kredytowej) ze ścisłymi obowiązkami w całym cyklu życia, dokumentacją, nadzorem i monitorowaniem. Ryzyko w zakresie przejrzystości (chatboty, deepfake’i) z obowiązkami informacyjnymi. Minimalne / ograniczone obciążenie (filtry spamu, prognozowanie zapasów).",
+   "source": "Session 4 slides, p. 38"
+  },
+  {
+   "id": "china",
+   "parent": "ai",
+   "label": "Wielowarstwowe przepisy Chin",
+   "detail": "Wiążące przepisy dotyczące rekomendacji algorytmicznych (2022), głębokiej syntezy (deep synthesis, 2022), generatywnej AI (2023) i oznaczania treści AI (2025). Firmy zarządzają treścią i wartościami, danymi i prawami, rejestracją i oceną bezpieczeństwa oraz identyfikacją: treści wygenerowane przez AI muszą mieć przepisowe oznaczenia. Trwają prace nad kompleksową ustawą o AI.",
+   "source": "Session 4 slides, pp. 37, 40"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "q1",
+   "text": "Integration: taking ownership control over elements of the value chain. Outsourcing: giving up ownership control over elements of the value chain. Quasi-integration: replacing ownership control with collaboration.",
+   "source": "Session 4 slides, p. 4",
+   "note": "Trzy typy projektowania łańcucha wartości. Quasi-integracja leży między posiadaniem a kupowaniem."
+  },
+  {
+   "id": "q2",
+   "text": "Redesign the value chain to reduce major cost drivers, not simply cut individual activities.",
+   "source": "Session 4 slides, p. 7",
+   "note": "Wniosek z analizy kosztów: nadaj priorytety, wykorzystaj powiązania, zarządzaj kompromisami."
+  },
+  {
+   "id": "q3",
+   "text": "When transaction costs are high, vertically integrated organizations may be more efficient.",
+   "source": "Session 4 slides, p. 15",
+   "note": "Argument z kosztów transakcyjnych za produkowaniem zamiast kupowania."
+  },
+  {
+   "id": "q4",
+   "text": "Where market contracting is costly, firms have stronger incentives to internalize transactions but their ability to vertically integrate also depends on access to finance",
+   "source": "Session 4 slides, p. 18",
+   "note": "Acemoglu, Johnson i Mitton (2009): słabe instytucje skłaniają do integracji, ale nie zawsze ją umożliwiają."
+  },
+  {
+   "id": "q5",
+   "text": "The logic has shifted from labor-cost arbitrage toward talent, scalability and capabilities.",
+   "source": "Session 4 slides, p. 21",
+   "note": "Offshoring napędzają dziś przede wszystkim talenty; koszty nadal się liczą, ale są drugorzędne."
+  },
+  {
+   "id": "q6",
+   "text": "Apple coordinates global production while retaining control of design, IP and brand.",
+   "source": "Session 4 slides, p. 24",
+   "note": "Końce „uśmiechu” o wysokiej wartości pozostają pod kontrolą Apple; montaż wykonują partnerzy za granicą."
+  },
+  {
+   "id": "q7",
+   "text": "Institutions are the formal and informal “rules of the game” that structure social and economic interaction.",
+   "source": "Session 4 slides, p. 10",
+   "note": "Definicja Northa. Reguły formalne są spisane i egzekwowane; nieformalne są społecznie podzielane."
+  },
+  {
+   "id": "q8",
+   "text": "REGULATIVE What MUST we do? NORMATIVE What SHOULD we do? CULTURAL–COGNITIVE What is TAKEN FOR GRANTED?",
+   "source": "Session 4 slides, p. 10",
+   "note": "Trzy filary instytucji według Scotta, każdy z kluczowym pytaniem."
+  },
+  {
+   "id": "q9",
+   "text": "An institutional void arises when firms lack reliable rules or shared norms for verifying claims, building trust or enforcing agreements.",
+   "source": "Session 4 slides, p. 16",
+   "note": "Luki instytucjonalne podnoszą koszty transakcyjne, co może skłaniać firmy do wykonywania więcej we własnym zakresie."
+  },
+  {
+   "id": "q10",
+   "text": "Bribery: A gift of money or favors given to influence the acts of public officials or one given power in a private organization.",
+   "source": "Session 4 slides, p. 13",
+   "note": "Łapownictwo może dotyczyć także organizacji prywatnych, nie tylko urzędników publicznych."
+  },
+  {
+   "id": "q11",
+   "text": "“Outsourcing” bribery to local intermediaries does not insulate the firm.",
+   "source": "Session 4 slides, p. 30",
+   "note": "Stąd strategia „kontroluj strony trzecie”: due diligence, zabezpieczenia i monitorowanie agentów."
+  },
+  {
+   "id": "q12",
+   "text": "Legal compliance may not settle the ethical question when standards differ across jurisdictions.",
+   "source": "Session 4 slides, p. 29",
+   "note": "Kluczowe zdanie stojące za pięcioma kwestiami etycznymi w biznesie międzynarodowym."
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "f1",
+   "tag": "design",
+   "front": "Jakie są trzy typy projektowania łańcucha wartości (value chain design)?",
+   "back": "Integration (integracja): przejęcie kontroli właścicielskiej nad elementami łańcucha wartości. Outsourcing: rezygnacja z kontroli właścicielskiej. Quasi-integration (quasi-integracja): zastąpienie kontroli właścicielskiej współpracą. (Slajdy Session 4, s. 4)"
+  },
+  {
+   "id": "f2",
+   "tag": "design",
+   "front": "Czym jest decyzja make-or-buy (produkować czy kupować)?",
+   "back": "Wybór między internalizacją (wykonanie działania wewnątrz firmy, koordynowane przez hierarchię) a eksternalizacją (zakup od innych firm, koordynowany przez rynek). Przeniesienie działania wewnętrznego do firmy zewnętrznej to outsourcing; odwrotny ruch to insourcing. (Podręcznik, rozdz. 16, s. 365)"
+  },
+  {
+   "id": "f3",
+   "tag": "design",
+   "front": "Integracja pionowa w przód (forward) a wstecz (backward): na czym polega różnica?",
+   "back": "W przód: firma kontroluje końcowe elementy łańcucha wartości (np. sklepy Apple). Wstecz: kontroluje początek łańcucha wartości (np. wydobycie ropy przez BP lub Shell). (Slajdy Session 4, s. 8)"
+  },
+  {
+   "id": "f4",
+   "tag": "design",
+   "front": "Jakie są trzy kroki analizy kosztów na slajdach?",
+   "back": "1) Zidentyfikuj podstawowe działania firmy. 2) Przypisz każdemu całkowity koszt. 3) Zidentyfikuj czynniki kosztowe (cost drivers). W przykładzie największe pule to montaż 524 mln USD, zakupy 410 mln USD oraz sprzedaż i marketing 384 mln USD. (Slajdy Session 4, s. 6–7)"
+  },
+  {
+   "id": "f5",
+   "tag": "design",
+   "front": "Jak przejść od analizy kosztów do redukcji kosztów?",
+   "back": "Nadaj priorytet największym pulom kosztów, wykorzystaj powiązania (jedna zmiana obniża kilka kosztów) i zarządzaj kompromisami (nie przesuwaj po prostu kosztów gdzie indziej). Przeprojektuj łańcuch wartości, zamiast ciąć pojedyncze działania. (Slajdy Session 4, s. 7)"
+  },
+  {
+   "id": "f6",
+   "tag": "design",
+   "front": "Wymień ograniczenia integracji pionowej.",
+   "back": "Sztywność organizacyjna i bariery wyjścia; problemy z koordynacją; koszty hierarchii (dystans między najwyższym kierownictwem a pracownikami liniowymi, wysokie koszty administracyjne); nieefektywność jednostek biznesowych z powodu braku presji konkurencyjnej. (Slajdy Session 4, s. 19)"
+  },
+  {
+   "id": "f7",
+   "tag": "design",
+   "front": "Czy integracja pionowa poprawia wyniki finansowe?",
+   "back": "Dowody są niejednoznaczne: wyższe ryzyko upadłości (D'Aveni i Ilinitch, 1992) wobec pozytywnego związku (Capon i in., 1990; Forbes i Lederman, 2010). Rothaermel i in. (2006): optymalne wydaje się zrównoważone, jednoczesne stosowanie outsourcingu i integracji. (Slajdy Session 4, s. 23)"
+  },
+  {
+   "id": "f8",
+   "tag": "offshoring",
+   "front": "Outsourcing a offshoring: na czym polega różnica?",
+   "back": "Outsourcing to decyzja o granicach firmy: kto wykonuje działanie (make or buy). Offshoring to decyzja o lokalizacji: gdzie jest wykonywane (za granicą), wewnątrz firmy lub poza nią. (Podręcznik, rozdz. 16, s. 372)"
+  },
+  {
+   "id": "f9",
+   "tag": "offshoring",
+   "front": "Jakie są cztery pola macierzy outsourcing/offshoring?",
+   "back": "Domestic in-house, captive offshore, domestic outsource, offshore outsource. Osie: przewaga internalizacji (wysoka: we własnym zakresie; niska: outsourcing) i przewaga specyficzna dla lokalizacji zagranicznej (niska: w kraju; wysoka: za granicą). (Slajdy Session 4, s. 27)"
+  },
+  {
+   "id": "f10",
+   "tag": "offshoring",
+   "front": "Czym jest captive offshoring?",
+   "back": "Działanie przenosi się za granicę, ale zostaje w firmie, we własnej jednostce zagranicznej: wysoka przewaga internalizacji plus wysoka przewaga lokalizacji zagranicznej. (Slajdy Session 4, s. 27)"
+  },
+  {
+   "id": "f11",
+   "tag": "offshoring",
+   "front": "Jakie są klasyczne motywy offshoringu (Deloitte 2021)?",
+   "back": "Redukcja kosztów; poprawa jakości; dostęp do technologii lub nowych rynków; koncentracja na kluczowych kompetencjach. (Slajdy Session 4, s. 20)"
+  },
+  {
+   "id": "f12",
+   "tag": "offshoring",
+   "front": "Najważniejsze motywy korzystania z zewnętrznych dostawców IT, Whitelane Research, Europa 2024/25?",
+   "back": "Dostęp do talentów i zasobów 51%; skalowalność do potrzeb biznesu 50%; koncentracja na podstawowej działalności 44%; redukcja kosztów 32%. (Slajdy Session 4, s. 21)"
+  },
+  {
+   "id": "f13",
+   "tag": "offshoring",
+   "front": "Jakie trzy trendy wskazali Reicheneder, Westner i Matschi (2025)?",
+   "back": "Najpierw talenty (niedobory kompetencji są dominującym czynnikiem); koszty nadal się liczą, ale odgrywają drugorzędną rolę, bo różnice kosztów maleją; za granicę przenosi się pracę o wyższej wartości, nie tylko zadania rutynowe. Na podstawie 33 CIO / menedżerów IT w dużych niemieckich firmach. (Slajdy Session 4, s. 21)"
+  },
+  {
+   "id": "f14",
+   "tag": "offshoring",
+   "front": "Jaka jest zasada praktyczna dla procesów realizowanych we własnym zakresie i outsourcowanych?",
+   "back": "Procesy kluczowe (core) zostają w firmie (zalety: doskonałość operacyjna, efektywność finansowa, marka i relacje z klientami, szybkość reakcji organizacji). Procesy niekluczowe (non-core), takie jak przetwarzanie danych, operacje administracyjne i contact center, są outsourcowane (zalety: większa siła rynkowa, niższe koszty kapitałowe i ryzyko inwestycyjne, dostęp do najnowszej technologii, lepszy poziom usług i bezpieczeństwo). (Slajdy Session 4, s. 22)"
+  },
+  {
+   "id": "f15",
+   "tag": "offshoring",
+   "front": "Wymień wyzwania i ryzyka offshoringu/outsourcingu.",
+   "back": "Problemy z jakością; nieodpowiedni lub nisko wykwalifikowani pracownicy; niepewne otoczenie prawne; ryzyko wykreowania konkurentów; problemy z elastycznością i dostawami (pandemia); spadek morale w kraju macierzystym; wiedza przekazana partnerowi; przywrócenie działalności jest skomplikowane; słabsze dopasowanie strategiczne. (Slajdy Session 4, s. 28)"
+  },
+  {
+   "id": "f16",
+   "tag": "offshoring",
+   "front": "Co pokazuje „uśmiech” wartości (smile) Apple?",
+   "back": "Wysoka wartość dodana na obu końcach (B+R i projektowanie; marka, marketing, sprzedaż i usługi), niższa w środku (montaż w Chinach, Indiach, Wietnamie). Apple zachowuje kontrolę nad projektowaniem, własnością intelektualną (IP) i marką. (Slajdy Session 4, s. 24)"
+  },
+  {
+   "id": "f17",
+   "tag": "institutions",
+   "front": "Instytucje formalne a nieformalne (North 1990)?",
+   "back": "Formalne: spisane, skodyfikowane, egzekwowalne (prawo, regulacje, umowy, standardy). Nieformalne: społecznie podzielane, społecznie egzekwowane (normy, oczekiwania kulturowe, konwencje, praktyki etyczne). (Slajdy Session 4, s. 10)"
+  },
+  {
+   "id": "f18",
+   "tag": "institutions",
+   "front": "Trzy filary Scotta i ich pytania?",
+   "back": "Regulative (regulacyjny): co musimy robić? Normative (normatywny): co powinniśmy robić? Cultural-cognitive (kulturowo-poznawczy): co jest uznawane za oczywiste? (Slajdy Session 4, s. 10)"
+  },
+  {
+   "id": "f19",
+   "tag": "institutions",
+   "front": "Instytucje a organizacje?",
+   "back": "Instytucje to „reguły gry”. Organizacje (np. rządy, WTO, MFW) tworzą, interpretują i/lub egzekwują te reguły. (Slajdy Session 4, s. 11)"
+  },
+  {
+   "id": "f20",
+   "tag": "institutions",
+   "front": "Koszty transakcyjne ex ante a ex post?",
+   "back": "Ex ante (przed transakcją): wyszukiwanie i selekcja, projektowanie umowy, negocjacje i porozumienie. Ex post (po transakcji): monitorowanie i koordynacja, egzekwowanie, dostosowanie. (Slajdy Session 4, s. 15)"
+  },
+  {
+   "id": "f21",
+   "tag": "institutions",
+   "front": "Podaj dowody ze slajdów dotyczące luk instytucjonalnych (institutional voids).",
+   "back": "Wolniejsze sądy w Indiach: więcej pracy wykonywanej we własnym zakresie. Uznanie przez Meksyk amerykańskich/kanadyjskich certyfikatów bezpieczeństwa: eksport wyższy o ok. 23%. Jumia buduje zaufanie w Ghanie i Nigerii, wysyłając pracowników do lokalnych społeczności. Większe zaufanie między krajami europejskimi: o 39% większy handel towarami zróżnicowanymi na jedno odchylenie standardowe. (Slajdy Session 4, s. 16)"
+  },
+  {
+   "id": "f22",
+   "tag": "corruption",
+   "front": "Wymień sześć działań powszechnie uznawanych za korupcję.",
+   "back": "Bribery (łapownictwo), fraud (oszustwo), embezzlement (sprzeniewierzenie), tunneling (tunelowanie), extortion (wymuszenie), nepotism (nepotyzm). (Slajdy Session 4, s. 13)"
+  },
+  {
+   "id": "f23",
+   "tag": "corruption",
+   "front": "Tunneling a embezzlement?",
+   "back": "Tunneling (tunelowanie): wyprowadzanie aktywów lub mienia z firm na korzyść ich akcjonariuszy kontrolujących. Embezzlement (sprzeniewierzenie): kradzież mienia państwa lub właścicieli organizacji prywatnej. (Slajdy Session 4, s. 13)"
+  },
+  {
+   "id": "f24",
+   "tag": "corruption",
+   "front": "Co mówią liczby ze slajdów o skutkach korupcji?",
+   "back": "Firmy, od których oczekiwano lub żądano łapówki, czekały o ok. 50% dłużej na pozwolenia, licencje lub przyłącze elektryczne (107 krajów). Importerzy narażeni na wymuszenia w Maputo pokonaliby dodatkowe 319 km przez Durban. (Slajdy Session 4, s. 17)"
+  },
+  {
+   "id": "f25",
+   "tag": "corruption",
+   "front": "Pięć strategii zarządzania ryzykiem korupcji?",
+   "back": "Ograniczyć ekspozycję; odpierać niewłaściwe żądania; kontrolować strony trzecie; zbudować skuteczny system compliance; stosować działania zbiorowe (collective action). (Slajdy Session 4, s. 30)"
+  },
+  {
+   "id": "f26",
+   "tag": "csr",
+   "front": "Piramida CSR Carrolla, od dołu do góry?",
+   "back": "Ekonomiczna (bądź rentowny; wymagana), prawna (przestrzegaj prawa; wymagana), etyczna (postępuj etycznie; oczekiwana), filantropijna (bądź dobrym obywatelem korporacyjnym; pożądana). (Slajdy Session 4, s. 31)"
+  },
+  {
+   "id": "f27",
+   "tag": "csr",
+   "front": "Pięć kroków odpowiedzialnego prowadzenia biznesu (responsible business conduct)?",
+   "back": "Przestrzegaj prawa (konieczne, ale niewystarczające); identyfikuj wpływ; zapobiegaj i łagodź; monitoruj, ujawniaj i angażuj się; zapewnij naprawienie szkód. (Slajdy Session 4, s. 32)"
+  },
+  {
+   "id": "f28",
+   "tag": "ai",
+   "front": "Podstawowa logika regulacji AI w UE, USA i Chinach?",
+   "back": "UE: regulacja według ryzyka. USA: regulacja według sektora lub zastosowania. Chiny: regulacja usług i dostawców. (Slajdy Session 4, s. 37)"
+  },
+  {
+   "id": "f29",
+   "tag": "ai",
+   "front": "Poziomy ryzyka w EU AI Act, z przykładem dla każdego?",
+   "back": "Zakazane / niedopuszczalne: scoring społeczny. Wysokie ryzyko: rekrutacja i selekcja CV. Ryzyko w zakresie przejrzystości: chatboty, deepfake’i. Minimalne / ograniczone: filtry spamu. (Slajdy Session 4, s. 38)"
+  },
+  {
+   "id": "f30",
+   "tag": "ai",
+   "front": "Czym muszą zarządzać firmy zgodnie z chińskimi przepisami o AI?",
+   "back": "Treścią i wartościami; danymi i prawami; rejestracją i oceną bezpieczeństwa usług o charakterze opiniotwórczym lub zdolnych do mobilizacji społecznej; identyfikacją i przepisowymi oznaczeniami treści wygenerowanych przez AI. (Slajdy Session 4, s. 40)"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "x1",
+   "tag": "design",
+   "q": "Na slajdach „quasi-integration” (quasi-integracja) oznacza:",
+   "options": [
+    "Przejęcie kontroli właścicielskiej nad elementami łańcucha wartości",
+    "Rezygnację z kontroli właścicielskiej nad elementami łańcucha wartości",
+    "Zastąpienie kontroli właścicielskiej współpracą",
+    "Przeniesienie działania do kraju o niskich kosztach"
+   ],
+   "answer": 2,
+   "explain": "Integracja przejmuje kontrolę właścicielską, outsourcing z niej rezygnuje, quasi-integracja zastępuje ją współpracą.",
+   "source": "Session 4 slides, p. 4"
+  },
+  {
+   "id": "x2",
+   "tag": "offshoring",
+   "q": "Firma przenosi rozwój oprogramowania do własnej, w pełni kontrolowanej jednostki w innym kraju. W macierzy outsourcing/offshoring jest to:",
+   "options": [
+    "Domestic in-house",
+    "Captive offshore",
+    "Domestic outsource",
+    "Offshore outsource"
+   ],
+   "answer": 1,
+   "explain": "Działanie jest za granicą (offshore), ale zostaje w firmie (in-house), czyli jest to captive offshoring.",
+   "source": "Session 4 slides, p. 27"
+  },
+  {
+   "id": "x3",
+   "tag": "offshoring",
+   "q": "Który motyw korzystania z zewnętrznych dostawców IT był najrzadziej wskazywany w danych Whitelane Research (Europa 2024/25)?",
+   "options": [
+    "Dostęp do talentów i zasobów",
+    "Skalowalność do potrzeb biznesu",
+    "Koncentracja na podstawowej działalności",
+    "Redukcja kosztów"
+   ],
+   "answer": 3,
+   "explain": "Talenty 51%, skalowalność 50%, podstawowa działalność 44%, redukcja kosztów 32%.",
+   "source": "Session 4 slides, p. 21"
+  },
+  {
+   "id": "x4",
+   "tag": "offshoring",
+   "q": "Co z poniższych najmniej prawdopodobnie opisuje najnowsze trendy offshoringu przedstawione na slajdach?",
+   "options": [
+    "Offshoring ogranicza się do rutynowej, transakcyjnej pracy",
+    "Niedobory kompetencji stały się dominującym czynnikiem",
+    "Oszczędności kosztowe nadal się liczą, ale odgrywają drugorzędną rolę",
+    "Firmy coraz częściej przenoszą za granicę działania o wyższej wartości"
+   ],
+   "answer": 0,
+   "explain": "Reicheneder, Westner i Matschi (2025): najpierw talenty, koszty nadal się liczą, a firmy przenoszą za granicę pracę o wyższej wartości, nie tylko zadania rutynowe.",
+   "source": "Session 4 slides, p. 21"
+  },
+  {
+   "id": "x5",
+   "tag": "offshoring",
+   "q": "Co z poniższych najmniej prawdopodobnie jest wymienione jako ryzyko offshoringu/outsourcingu?",
+   "options": [
+    "Wiedza zostaje przekazana partnerowi outsourcingowemu",
+    "Ryzyko wykreowania konkurentów",
+    "Większa sztywność organizacyjna i bariery wyjścia",
+    "Spadek morale pracowników w kraju macierzystym"
+   ],
+   "answer": 2,
+   "explain": "Sztywność i bariery wyjścia to ograniczenie integracji pionowej (s. 19), a nie ryzyko outsourcingu (s. 28).",
+   "source": "Session 4 slides, pp. 19, 28"
+  },
+  {
+   "id": "x6",
+   "tag": "design",
+   "q": "Co z poniższych najmniej prawdopodobnie jest ograniczeniem integracji pionowej?",
+   "options": [
+    "Sztywność organizacyjna i bariery wyjścia",
+    "Problemy z koordynacją",
+    "Koszty hierarchii",
+    "Zbyt duża presja konkurencyjna na jednostki biznesowe"
+   ],
+   "answer": 3,
+   "explain": "Slajd mówi coś odwrotnego: zintegrowane jednostki mogą stać się nieefektywne z powodu braku presji konkurencyjnej.",
+   "source": "Session 4 slides, p. 19"
+  },
+  {
+   "id": "x7",
+   "tag": "institutions",
+   "q": "W modelu Scotta filar normatywny (normative) pyta:",
+   "options": [
+    "Co powinniśmy robić?",
+    "Co musimy robić?",
+    "Co jest uznawane za oczywiste?",
+    "Co jest najbardziej rentowne?"
+   ],
+   "answer": 0,
+   "explain": "Regulacyjny: musimy. Normatywny: powinniśmy (wartości, zobowiązania, legitymizacja). Kulturowo-poznawczy: uznawane za oczywiste.",
+   "source": "Session 4 slides, p. 10"
+  },
+  {
+   "id": "x8",
+   "tag": "institutions",
+   "q": "Co z poniższych jest instytucją nieformalną?",
+   "options": [
+    "Prawo umów",
+    "Procedury rozstrzygania sporów WTO",
+    "Normy wzajemności i dobrej wiary",
+    "Prawo UE"
+   ],
+   "answer": 2,
+   "explain": "Normy są społecznie podzielane i społecznie egzekwowane. Pozostałe trzy są spisane, skodyfikowane i egzekwowalne, więc są formalne.",
+   "source": "Session 4 slides, pp. 10–11"
+  },
+  {
+   "id": "x9",
+   "tag": "institutions",
+   "q": "Co z poniższych jest kosztem transakcyjnym ex post?",
+   "options": [
+    "Egzekwowanie po naruszeniu umowy",
+    "Wyszukiwanie i selekcja partnerów",
+    "Projektowanie umowy",
+    "Negocjacje i porozumienie"
+   ],
+   "answer": 0,
+   "explain": "Koszty ex post pojawiają się po transakcji: monitorowanie i koordynacja, egzekwowanie, dostosowanie.",
+   "source": "Session 4 slides, p. 15"
+  },
+  {
+   "id": "x10",
+   "tag": "institutions",
+   "q": "Co z poniższych najmniej prawdopodobnie wynika z badania Acemoglu, Johnsona i Mittona (2009)?",
+   "options": [
+    "Poziom integracji pionowej zależy od otoczenia instytucjonalnego",
+    "Kosztowne kontraktowanie rynkowe daje firmom silniejsze bodźce do internalizacji",
+    "Zdolność do integracji zależy też od dostępu do finansowania",
+    "Słabe instytucje zawsze ułatwiają integrację pionową"
+   ],
+   "answer": 3,
+   "explain": "Słabe instytucje zwiększają bodziec do integracji, ale integracja wymaga też finansowania, więc mogą ją również utrudniać.",
+   "source": "Session 4 slides, pp. 9, 18"
+  },
+  {
+   "id": "x11",
+   "tag": "corruption",
+   "q": "„Wyprowadzanie aktywów lub mienia z firm na korzyść ich akcjonariuszy kontrolujących” to:",
+   "options": [
+    "Tunneling (tunelowanie)",
+    "Embezzlement (sprzeniewierzenie)",
+    "Extortion (wymuszenie)",
+    "Fraud (oszustwo)"
+   ],
+   "answer": 0,
+   "explain": "To definicja tunnelingu ze slajdu. Embezzlement to kradzież mienia państwa lub właścicieli.",
+   "source": "Session 4 slides, p. 13"
+  },
+  {
+   "id": "x12",
+   "tag": "corruption",
+   "q": "Do której strategii zarządzania ryzykiem korupcji należy due diligence oparte na ryzyku wobec agentów, dostawców i partnerów JV?",
+   "options": [
+    "Ograniczenie ekspozycji",
+    "Odpieranie niewłaściwych żądań",
+    "Kontrola stron trzecich",
+    "Działania zbiorowe (collective action)"
+   ],
+   "answer": 2,
+   "explain": "Kontrola stron trzecich: due diligence, zabezpieczenia umowne, prawo do audytu, stałe monitorowanie pośredników.",
+   "source": "Session 4 slides, p. 30"
+  },
+  {
+   "id": "x13",
+   "tag": "ai",
+   "q": "Zgodnie z EU AI Act w ujęciu ze slajdów narzędzie AI do rekrutacji i selekcji CV to:",
+   "options": [
+    "Zakazane / niedopuszczalne ryzyko",
+    "Wysokie ryzyko",
+    "Ryzyko w zakresie przejrzystości",
+    "Minimalne / ograniczone obciążenie"
+   ],
+   "answer": 1,
+   "explain": "Rekrutacja i selekcja CV to przykład wysokiego ryzyka, ze ścisłymi obowiązkami w całym cyklu życia, dokumentacją, nadzorem i monitorowaniem.",
+   "source": "Session 4 slides, p. 38"
+  },
+  {
+   "id": "x14",
+   "tag": "csr",
+   "q": "Która odpowiedzialność w piramidzie CSR Carrolla jest „pożądana przez społeczeństwo”?",
+   "options": [
+    "Ekonomiczna",
+    "Prawna",
+    "Etyczna",
+    "Filantropijna"
+   ],
+   "answer": 3,
+   "explain": "Ekonomiczna i prawna są wymagane, etyczna jest oczekiwana, filantropijna jest pożądana.",
+   "source": "Session 4 slides, p. 31"
+  }
+ ],
+ "tool": {
+  "sourcing": {
+   "presetsLabel": "Wybierz działanie",
+   "exampleBadge": "Rozwiązany przykład",
+   "illustrativeBadge": "Ilustracja",
+   "blankLabel": "Moje własne działanie",
+   "blankNote": "Odpowiedz na pięć pytań dla dowolnego działania, które chcesz sprawdzić.",
+   "presets": [
+    {
+     "id": "testing",
+     "label": "Testowanie oprogramowania",
+     "note": "Amerykańska firma IT pisze większość kodu we własnym zakresie, ale kupuje testowanie od niezależnych dostawców w Indiach.",
+     "source": "Textbook ch. 16, pp. 374–375 (quoting Hill 2013)",
+     "answers": {
+      "core": -1,
+      "know": 0,
+      "ip": -1,
+      "cost": 1,
+      "talent": 1
+     }
+    },
+    {
+     "id": "design",
+     "label": "Projektowanie produktu i B+R",
+     "note": "Apple zachowuje projektowanie, IP i markę pod własną kontrolą.",
+     "source": "Session 4 slides, p. 24",
+     "answers": {
+      "core": 1,
+      "know": 1,
+      "ip": 1,
+      "cost": -1,
+      "talent": -1
+     }
+    },
+    {
+     "id": "devcentre",
+     "label": "Kluczowa inżynieria oprogramowania, brak talentów w kraju",
+     "note": "Najpierw talenty i praca o wyższej wartości: firma potrzebuje rzadkich kompetencji za granicą, ale praca jest kluczowa.",
+     "source": "Session 4 slides, p. 21",
+     "answers": {
+      "core": 1,
+      "know": 1,
+      "ip": 1,
+      "cost": 0,
+      "talent": 1
+     }
+    },
+    {
+     "id": "payroll",
+     "label": "Obsługa płac lub zarządzanie obiektami",
+     "note": "Działania wspierające o niewielkim znaczeniu strategicznym to typowi kandydaci do outsourcingu.",
+     "source": "Textbook ch. 16, p. 368",
+     "answers": {
+      "core": -1,
+      "know": -1,
+      "ip": -1,
+      "cost": -1,
+      "talent": -1
+     }
+    },
+    {
+     "id": "assembly",
+     "label": "Montaż końcowy elektroniki",
+     "note": "Montaż końcowy Apple odbywa się w Chinach i Indiach (w Wietnamie dla Watch i AirPods), w środkowej części „uśmiechu” o niskiej wartości.",
+     "source": "Session 4 slides, p. 24",
+     "answers": {
+      "core": -1,
+      "know": 0,
+      "ip": 0,
+      "cost": 1,
+      "talent": 1
+     }
+    }
+   ],
+   "illustrativeIds": [
+    "devcentre"
+   ],
+   "answerLabels": {
+    "yes": "Tak",
+    "partly": "Częściowo",
+    "no": "Nie"
+   },
+   "questions": [
+    {
+     "id": "core",
+     "axis": "gov",
+     "q": "Czy to działanie jest kluczowe dla Twojej przewagi konkurencyjnej?",
+     "reasons": {
+      "yes": "Działanie kluczowe: zachowaj kontrolę właścicielską. Zasada praktyczna: procesy kluczowe zostają w firmie.",
+      "partly": "Częściowo kluczowe: w tym punkcie ani posiadanie, ani kupowanie nie jest wyraźnie lepsze.",
+      "no": "Działanie niekluczowe: kandydat do outsourcingu, jak przetwarzanie danych, administracja czy contact center."
+     }
+    },
+    {
+     "id": "know",
+     "axis": "gov",
+     "q": "Czy wymaga know-how specyficznego dla firmy lub dostosowanych nakładów?",
+     "reasons": {
+      "yes": "Specyficzne know-how sprawia, że kontraktowanie jest kosztowne (wyszukiwanie, projektowanie umowy, monitorowanie, egzekwowanie). Wysokie koszty transakcyjne sprzyjają integracji.",
+      "partly": "Trochę specyficznego know-how: koszty transakcyjne są umiarkowane.",
+      "no": "Standardowa praca: istnieje na nią rynek, a kontraktowanie jest tanie, więc łatwiej kupić."
+     }
+    },
+    {
+     "id": "ip",
+     "axis": "gov",
+     "q": "Czy utrata kontroli nad wiedzą lub IP by Ci zaszkodziła?",
+     "reasons": {
+      "yes": "Wysokie ryzyko dla IP: outsourcing może przekazać wiedzę partnerowi, a nawet wykreować konkurenta. Zachowaj to w firmie.",
+      "partly": "Pewne ryzyko dla IP: jeśli outsourcujesz, chroń je umowami, kontrolami i monitorowaniem.",
+      "no": "Niewiele IP jest zagrożone: ryzyko utraty wiedzy przy outsourcingu jest małe."
+     }
+    },
+    {
+     "id": "cost",
+     "axis": "loc",
+     "q": "Czy to duża pula kosztów pod silną presją kosztową?",
+     "reasons": {
+      "yes": "Silna presja kosztowa: redukcja kosztów to klasyczny motyw offshoringu. Nadal się liczy, ale obecnie odgrywa drugorzędną rolę.",
+      "partly": "Pewna presja kosztowa: same koszty nie przesądzą o lokalizacji.",
+      "no": "Brak realnej presji kosztowej: mało powodów, by przenosić się za granicę ze względu na koszty."
+     }
+    },
+    {
+     "id": "talent",
+     "axis": "loc",
+     "q": "Czy potrzebne kompetencje są rzadkie w kraju, ale dostępne za granicą?",
+     "reasons": {
+      "yes": "Najpierw talenty: niedobory kompetencji są dziś dominującym czynnikiem nearshoringu i offshoringu.",
+      "partly": "Część kompetencji za granicą: warto porównać opcję nearshore.",
+      "no": "Kompetencje są dostępne w kraju: przewaga lokalizacji zagranicznej jest niska."
+     }
+    }
+   ],
+   "axes": {
+    "govTitle": "Przewaga internalizacji",
+    "locTitle": "Przewaga specyficzna dla lokalizacji zagranicznej",
+    "inhouse": "Wysoka: we własnym zakresie",
+    "outsourced": "Niska: outsourcing",
+    "domestic": "Niska: w kraju",
+    "offshore": "Wysoka: za granicą",
+    "high": "Wysoka",
+    "low": "Niska",
+    "balanced": "Zrównoważona"
+   },
+   "cells": {
+    "dom_in": {
+     "name": "Domestic in-house",
+     "desc": "Zachowaj działanie w firmie i w kraju. Pełna kontrola właścicielska, brak przewagi lokalizacji zagranicznej wartej przeniesienia."
+    },
+    "cap_off": {
+     "name": "Captive offshore",
+     "desc": "Przenieś działanie za granicę, ale zachowaj je w firmie, we własnej jednostce zagranicznej. Zyskujesz przewagę lokalizacji zagranicznej i zachowujesz kontrolę nad wiedzą."
+    },
+    "dom_out": {
+     "name": "Domestic outsource",
+     "desc": "Kupuj działanie od zewnętrznego dostawcy w swoim kraju. Rezygnujesz z kontroli właścicielskiej, ale pozostajesz blisko dostawcy."
+    },
+    "off_out": {
+     "name": "Offshore outsource",
+     "desc": "Kupuj działanie od zewnętrznego dostawcy za granicą. Wykorzystujesz zarówno przewagę lokalizacji, jak i wyspecjalizowanego dostawcę."
+    }
+   },
+   "watch": {
+    "dom_in": "Uważaj na ograniczenia integracji pionowej: sztywność i bariery wyjścia, problemy z koordynacją, koszty hierarchii i mniejszą presję konkurencyjną na jednostkę. (Slajdy Session 4, s. 19)",
+    "cap_off": "Uważaj na niepewne otoczenie prawne, problemy z jakością i luki kompetencyjne za granicą (s. 28), a także na koszty prowadzenia własnej jednostki (s. 19). Tam, gdzie instytucje są słabe, posiadanie jednostki może ograniczyć problemy z kontraktowaniem. (Slajdy Session 4, s. 16, 19, 28)",
+    "dom_out": "Uważaj na zależność od dostawcy, przepływ wiedzy do partnera i słabsze dopasowanie strategiczne, a także na koszty wyszukiwania, umów i monitorowania. (Slajdy Session 4, s. 15, 28)",
+    "off_out": "Uważaj na pełną listę ryzyk: problemy z jakością, nisko wykwalifikowani pracownicy, niepewne otoczenie prawne, ryzyko wykreowania konkurentów, problemy z dostawami (pandemia), niższe morale w kraju macierzystym, utrata wiedzy, trudne do przywrócenia operacje, słabsze dopasowanie strategiczne. (Slajdy Session 4, s. 28)"
+   },
+   "resultTitle": "Gdzie trafia to działanie",
+   "reasonsTitle": "Dlaczego",
+   "watchTitle": "Uważaj",
+   "scoreGov": "Przewaga internalizacji: {v}",
+   "scoreLoc": "Przewaga lokalizacji zagranicznej: {v}",
+   "borderGov": "Kwestia własności jest nierozstrzygnięta. Slajdy proponują dwie drogi pośrednie: quasi-integrację, która zastępuje kontrolę właścicielską współpracą (s. 4), oraz jednoczesne stosowanie outsourcingu i integracji (s. 23).",
+   "borderLoc": "Kwestia lokalizacji jest nierozstrzygnięta. Porównaj opcję krajową lub bliższą: międzynarodowe różnice kosztów maleją (s. 21), a offshoring niesie własne ryzyka (s. 28).",
+   "incomplete": "Odpowiedz na wszystkie pięć pytań, aby zobaczyć wynik. Pozostało: {n}.",
+   "caseTitle": "Zastosowanie do pytania o USTech",
+   "caseText": "Lektura do tych zajęć to „USTech – eliminate the middleman?” (Ming-Hui Huang, 2006), z jednym pytaniem: „What should USTech's sourcing strategy be?” Tekstu case study tu nie ma. Przygotowując się, przepuść każde działanie z case study przez pięć pytań i uzasadnij, które pole pasuje oraz gdzie mogłaby pasować quasi-integracja.",
+   "caseSource": "Tutorial readings list, p. 1",
+   "matrixCaption": "Macierz outsourcing/offshoring (slajdy Session 4, s. 27). Podświetlone pole to wynik dla Twoich odpowiedzi."
+  },
+  "ethics": {
+   "cardCount": "Sytuacja {n} z {total}",
+   "pickPrompt": "Co byś zrobił(a)?",
+   "lensLabel": "Perspektywa",
+   "fitLabel": "Zgodność ze slajdami",
+   "slidesLabel": "Co mówią slajdy",
+   "summary": "Odpowiedziano: {a} z {total} · Najbliżej slajdów: {b}",
+   "changeHint": "Możesz wybrać inną odpowiedź, aby porównać.",
+   "fits": {
+    "best": "Najbliżej slajdów",
+    "partial": "Częściowo zgodne ze slajdami",
+    "weak": "Wbrew wskazówkom ze slajdów"
+   },
+   "lenses": {
+    "regulative": {
+     "name": "Filar regulacyjny",
+     "q": "Co musimy robić? Prawo, sankcje, formalne egzekwowanie."
+    },
+    "normative": {
+     "name": "Filar normatywny",
+     "q": "Co powinniśmy robić? Wartości, zobowiązania, legitymizacja."
+    },
+    "cognitive": {
+     "name": "Filar kulturowo-poznawczy",
+     "q": "Co jest uznawane za oczywiste? Wspólne przekonania, rutyny."
+    },
+    "economic": {
+     "name": "Tylko odpowiedzialność ekonomiczna",
+     "q": "Podstawa piramidy Carrolla: bądź rentowny."
+    },
+    "philanthropic": {
+     "name": "Odpowiedzialność filantropijna",
+     "q": "Szczyt piramidy Carrolla: bądź dobrym obywatelem korporacyjnym."
+    },
+    "rbc": {
+     "name": "Odpowiedzialne prowadzenie biznesu",
+     "q": "Identyfikuj, zapobiegaj, monitoruj i naprawiaj skutki, wykraczając poza przestrzeganie prawa."
+    },
+    "compliance": {
+     "name": "Zarządzanie ryzykiem korupcji",
+     "q": "Ogranicz ekspozycję, odpieraj żądania, kontroluj strony trzecie, przestrzegaj zasad, działaj zbiorowo."
+    }
+   },
+   "cards": [
+    {
+     "id": "d1",
+     "title": "Opłata za szybką odprawę w porcie",
+     "scenario": "Twoja firma importuje podzespoły przez port, w którym celnicy sugerują nieformalną „opłatę za szybką odprawę”. Lokalni menedżerowie mówią, że płaci ją każdy importer. Bez niej kontenery czekają tygodniami.",
+     "options": [
+      {
+       "text": "Zapłacić. Po prostu tak to tutaj działa.",
+       "lens": "cognitive",
+       "fit": "weak",
+       "why": "To traktowanie korupcji jako czegoś oczywistego. Według slajdów firmy, od których żądano łapówek, czekały o ok. 50% dłużej na usługi publiczne, a wymuszenia podnoszą koszty firm."
+      },
+      {
+       "text": "Odmówić, opierając się na jasnej polityce zakazu łapówek, zgłosić żądanie wyżej i w razie potrzeby wybrać dłuższą, ale czystą trasę.",
+       "lens": "compliance",
+       "fit": "best",
+       "why": "To „odpieranie niewłaściwych żądań” i „ograniczanie ekspozycji”. W danych ze slajdów importerzy narażeni na wymuszenia w Maputo akceptowali dodatkowe 319 km przez Durban."
+      },
+      {
+       "text": "Zatrudnić lokalnego agenta celnego i nie pytać, jak załatwia sprawy.",
+       "lens": "cognitive",
+       "fit": "weak",
+       "why": "„Outsourcing” łapownictwa do lokalnych pośredników nie chroni firmy. Agenci wymagają due diligence opartego na ryzyku, prawa do audytu i monitorowania."
+      }
+     ],
+     "slides": "Pierwsza kwestia etyczna na slajdach: jak reagować, gdy płatności ułatwiające (facilitating payments) są lokalnie zwyczajowe, ale sprzeczne z zasadami antykorupcyjnymi lub prawem w innych krajach (FCPA, OECD Anti-Bribery).",
+     "source": "Session 4 slides, pp. 17, 29–30"
+    },
+    {
+     "id": "d2",
+     "title": "Słabsze przepisy środowiskowe za granicą",
+     "scenario": "Twój nowy zakład za granicą może legalnie odprowadzać ścieki, które w Twoim kraju macierzystym byłyby zakazane.",
+     "options": [
+      {
+       "text": "Przestrzegać prawa kraju goszczącego. Tam jest to legalne.",
+       "lens": "regulative",
+       "fit": "partial",
+       "why": "Przestrzeganie prawa jest konieczne, ale już niewystarczające. Slajdy pytają, jaki standard stosować, gdy regulacje kraju goszczącego są mniej rygorystyczne."
+      },
+      {
+       "text": "Stosować standard kraju macierzystego we wszystkich zakładach.",
+       "lens": "normative",
+       "fit": "partial",
+       "why": "To odpowiada na pytanie „co powinniśmy robić?” i wykracza poza prawo. Samo w sobie nie ocenia jednak jeszcze wpływu w szerszym łańcuchu wartości."
+      },
+      {
+       "text": "Ocenić ryzyka środowiskowe w działalności i łańcuchu wartości, zmienić proces, by zapobiec szkodom, a następnie monitorować i ujawniać wyniki.",
+       "lens": "rbc",
+       "fit": "best",
+       "why": "To kroki odpowiedzialnego prowadzenia biznesu: identyfikuj wpływ, zapobiegaj i łagodź, monitoruj, ujawniaj i angażuj się."
+      }
+     ],
+     "slides": "Odpowiedzialność środowiskowa: jaki standard powinna stosować MNE, gdy regulacje kraju goszczącego są mniej rygorystyczne niż standard jej kraju macierzystego? Oczekiwania przesunęły się od piramidy CSR do odpowiedzialnego prowadzenia biznesu.",
+     "source": "Session 4 slides, pp. 29, 32"
+    },
+    {
+     "id": "d3",
+     "title": "Długie nadgodziny u dostawcy",
+     "scenario": "Pracownicy zagranicznego dostawcy pracują w nadgodzinach legalnych w kraju goszczącym, ale daleko wykraczających poza międzynarodowe normy pracy. Ten dostawca to Twoja najtańsza opcja.",
+     "options": [
+      {
+       "text": "Zaakceptować to. Jest legalne i obniża koszty.",
+       "lens": "economic",
+       "fit": "weak",
+       "why": "To zatrzymanie się na podstawie piramidy. Slajdy pytają, jaki punkt odniesienia powinien kierować firmami: prawo kraju goszczącego, standardy kraju macierzystego czy normy międzynarodowe."
+      },
+      {
+       "text": "Natychmiast zrezygnować z dostawcy i nic nie mówić.",
+       "lens": "normative",
+       "fit": "partial",
+       "why": "Zmiana partnerów to jeden ze sposobów zapobiegania szkodom, ale odpowiedzialne prowadzenie biznesu oczekuje też monitorowania, zaangażowania i naprawienia szkód tam, gdzie firma się do nich przyczyniła."
+      },
+      {
+       "text": "Przyjąć normy międzynarodowe (ILO, UN Guiding Principles) jako punkt odniesienia, uzgodnić plan naprawczy, monitorować go i zmienić dostawcę, jeśli nic się nie poprawi.",
+       "lens": "rbc",
+       "fit": "best",
+       "why": "To wykorzystuje normy międzynarodowe jako punkt odniesienia i realizuje kroki: identyfikuj, zapobiegaj i łagodź, monitoruj, naprawiaj."
+      }
+     ],
+     "slides": "Praktyki zatrudnienia i prawa człowieka: gdy standardy pracy różnią się między krajami, jaki punkt odniesienia powinien kierować firmami? Slajdy wymieniają MOP (ILO) i Wytyczne ONZ (UN Guiding Principles).",
+     "source": "Session 4 slides, pp. 29, 32"
+    },
+    {
+     "id": "d4",
+     "title": "Darowizna przed decyzją o licencji",
+     "scenario": "Lokalny partner sugeruje, by Twoja firma przekazała darowiznę na organizację charytatywną powiązaną z urzędnikiem, który zdecyduje o Waszej licencji operacyjnej.",
+     "options": [
+      {
+       "text": "Przekazać darowiznę. Dobroczynność to dobre obywatelstwo korporacyjne.",
+       "lens": "philanthropic",
+       "fit": "weak",
+       "why": "Filantropia to szczyt piramidy Carrolla, ale slajdy ostrzegają, że darowizny charytatywne lub polityczne same mogą być kanałami łapownictwa."
+      },
+      {
+       "text": "Przeprowadzić pogłębione due diligence powiązania z urzędnikiem i odmówić, jeśli darowizna mogłaby wpłynąć na decyzję.",
+       "lens": "compliance",
+       "fit": "best",
+       "why": "Slajdy mówią, że takie darowizny wymagają pogłębionego due diligence i kontroli."
+      },
+      {
+       "text": "Pozwolić partnerowi przekazać darowiznę we własnym imieniu.",
+       "lens": "economic",
+       "fit": "weak",
+       "why": "To patrzenie wyłącznie na uzyskanie licencji. Przekazanie darowizny przez stronę trzecią nie chroni firmy, dlatego „kontrola stron trzecich” jest jedną ze strategii."
+      }
+     ],
+     "slides": "Łapownictwo to dar w postaci pieniędzy lub przysług, mający wpłynąć na działania urzędników publicznych. Darowizny charytatywne lub polityczne mogą być kanałami łapownictwa i wymagają pogłębionego due diligence oraz kontroli.",
+     "source": "Session 4 slides, pp. 13, 30"
+    },
+    {
+     "id": "d5",
+     "title": "Umowa dla krewnego",
+     "scenario": "Menedżer regionalny chce bez przetargu przyznać umowę logistyczną firmie należącej do bliskiego krewnego.",
+     "options": [
+      {
+       "text": "Zgodzić się. Zaufanie w rodzinie jest częścią lokalnej kultury biznesowej.",
+       "lens": "cognitive",
+       "fit": "weak",
+       "why": "Faworyzowanie rodziny lub bliskich przyjaciół przy przyznawaniu umów to nepotyzm, jedno z sześciu działań powszechnie uznawanych za korupcję."
+      },
+      {
+       "text": "Zgodzić się, jeśli cena jest niższa od rynkowej.",
+       "lens": "economic",
+       "fit": "weak",
+       "why": "Dobra cena nie zmienia charakteru czynu: to nadal faworyzowanie przy przyznawaniu umowy."
+      },
+      {
+       "text": "Wymagać otwartego przetargu i oświadczenia o konflikcie interesów.",
+       "lens": "compliance",
+       "fit": "best",
+       "why": "Kontrole wewnętrzne są częścią skutecznego systemu compliance, obok szkoleń i kanałów zgłaszania nieprawidłowości."
+      }
+     ],
+     "slides": "Nepotyzm: wyraźne faworyzowanie przez urzędnika publicznego lub prywatnego rodziny lub bliskich przyjaciół przy przyznawaniu stanowisk lub umów.",
+     "source": "Session 4 slides, pp. 13, 30"
+    },
+    {
+     "id": "d6",
+     "title": "Jedno narzędzie AI do selekcji kandydatów wszędzie",
+     "scenario": "Centrala chce jednego narzędzia AI do selekcji CV kandydatów we wszystkich krajach. Niektóre kraje ściśle to regulują, inne prawie wcale.",
+     "options": [
+      {
+       "text": "Stosować ścisłe kontrole tylko w UE, gdzie wymaga ich prawo.",
+       "lens": "regulative",
+       "fit": "partial",
+       "why": "Słuszne dla UE: rekrutacja i selekcja CV to wysokie ryzyko według AI Act. Ale ryzyka stronniczości i rozliczalności nie znikają tam, gdzie prawo jest słabsze."
+      },
+      {
+       "text": "Stosować we wszystkich krajach nadzór na poziomie wysokiego ryzyka, testy stronniczości i weryfikację przez człowieka.",
+       "lens": "normative",
+       "fit": "best",
+       "why": "To odpowiada na pytanie ze slajdów o rozliczalność w jurysdykcjach o różnym poziomie ochrony prawnej: rozliczalność, stronniczość, przejrzystość, naprawienie szkód."
+      },
+      {
+       "text": "Narzędzie zbudował dostawca, więc to dostawca ponosi odpowiedzialność.",
+       "lens": "cognitive",
+       "fit": "weak",
+       "why": "Slajdy zostawiają kwestię rozliczalności otwartą (twórca, użytkownik, firma?), więc firma nie może zakładać, że to cudzy problem."
+      }
+     ],
+     "slides": "AI a etyka biznesu: kto ponosi odpowiedzialność, gdy decyzje oparte na AI szkodzą pracownikom, konsumentom lub innym interesariuszom w jurysdykcjach o różnym poziomie ochrony prawnej?",
+     "source": "Session 4 slides, pp. 29, 35, 38, 41"
+    },
+    {
+     "id": "d7",
+     "title": "Reklamy wygenerowane przez AI na dwóch rynkach",
+     "scenario": "Twój zespół marketingu używa generatywnej AI do tworzenia filmów produktowych na kampanie w UE i w Chinach.",
+     "options": [
+      {
+       "text": "Oznaczenia nie są potrzebne. Klientów to nie obchodzi.",
+       "lens": "cognitive",
+       "fit": "weak",
+       "why": "Na obu rynkach obowiązują wiążące wymogi: w Chinach treści wygenerowane przez AI muszą mieć przepisowe oznaczenia; w UE treści syntetyczne podlegają obowiązkom informacyjnym."
+      },
+      {
+       "text": "Oznaczać treści wygenerowane przez AI i przed startem sprawdzić przepisy każdego rynku.",
+       "lens": "regulative",
+       "fit": "best",
+       "why": "UE: obowiązki w zakresie przejrzystości dla deepfake’ów i treści wygenerowanych przez AI. Chiny: przepisy o oznaczaniu treści AI (2025) i obowiązki dostawców."
+      },
+      {
+       "text": "Napisać jedną globalną politykę opartą na najmniej rygorystycznym rynku.",
+       "lens": "economic",
+       "fit": "weak",
+       "why": "Jurysdykcje kierują się różnymi logikami (UE według ryzyka, Chiny według usług i dostawców). Najniższy standard może łamać wiążące przepisy gdzie indziej."
+      }
+     ],
+     "slides": "Ta sama technologia jest regulowana według bardzo różnych logik instytucjonalnych: UE według ryzyka, USA według sektora lub zastosowania, Chiny według usług i dostawców.",
+     "source": "Session 4 slides, pp. 37–38, 40"
+    },
+    {
+     "id": "d8",
+     "title": "Wszyscy płacą inspektorowi",
+     "scenario": "Na jednym z rynków goszczących każda firma z Twojej branży płaci inspektorom drobne kwoty. Jeśli Twoja firma odmówi jako jedyna, jej zakład może znaleźć się w gorszej sytuacji.",
+     "options": [
+      {
+       "text": "Płacić jak wszyscy. Samotna odmowa niczego nie zmieni.",
+       "lens": "cognitive",
+       "fit": "weak",
+       "why": "To normalizuje korupcyjną praktykę. Slajdy zalecają angażowanie instytucji zamiast normalizowania praktyk korupcyjnych."
+      },
+      {
+       "text": "Współpracować z firmami z branży i izbami przy inicjatywie na rzecz uczciwości i naciskać na przejrzyste procedury.",
+       "lens": "compliance",
+       "fit": "best",
+       "why": "To „działania zbiorowe” (collective action): współpraca z innymi firmami, izbami i inicjatywami na rzecz uczciwości; wspieranie przejrzystych zamówień i wspólnych standardów."
+      },
+      {
+       "text": "Wycofać się z rynku.",
+       "lens": "compliance",
+       "fit": "partial",
+       "why": "„Ograniczanie ekspozycji” obejmuje wycofanie się tam, gdzie etyczne działanie nie jest możliwe. To ostateczność; działania zbiorowe mogą najpierw zmienić reguły."
+      }
+     ],
+     "slides": "Pięć strategii zarządzania ryzykiem korupcji; ostatnia to działania zbiorowe: angażuj instytucje zamiast normalizować praktyki korupcyjne.",
+     "source": "Session 4 slides, p. 30"
+    }
+   ]
+  }
+ }
+}

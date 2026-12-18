@@ -1,0 +1,1083 @@
+{
+ "meta": {
+  "lang": "tr",
+  "title": "IBS 5 Entegrasyon ve yerel duyarlılık",
+  "subtitle": "Standartlaştırmak mı, uyarlamak mı? İki baskı, Bartlett & Ghoshal'ın dört stratejisi, genel merkez–yan kuruluş rolleri ve gelişmekte olan pazarlardan çıkan çok uluslu işletmeler.",
+  "search": "Kozminski Üniversitesi International Business Strategy dersinin 5. oturumu için çalışma sayfası: global integration (küresel entegrasyon) ve local responsiveness (yerel duyarlılık). Oturumun zihin haritası, slaytlardan kilit alıntılar, sektörleri Bartlett & Ghoshal'ın dört stratejisine yerleştirdiğiniz bir I–R tablosu, hocanın örnek sorusuna göre hazırlanmış bir baskı denetleyicisi, bilgi kartları ve bir alıştırma testi içerir."
+ },
+ "ui": {
+  "course": "International Business Strategy · 5. oturum · P. Wójcik, M. Krzyżanowska",
+  "langLabel": "Dil",
+  "pagesLabel": "Diğer çalışma sayfaları",
+  "pages": {
+   "01-globalisation": "Küreselleşme ve mesafe",
+   "02-internationalization": "Uluslararasılaşma süreci",
+   "03-entry-modes": "Yabancı pazara giriş modları",
+   "04-outsourcing-ethics": "Offshoring ve etik",
+   "06-final-test": "Final testi alıştırması"
+  },
+  "mapTitle": "Oturumun zihin haritası",
+  "mapIntro": "Slaytların bir konu hakkında ne dediğini okumak için bir düğüm seçin. Küçük ekranda haritayı yana kaydırın.",
+  "mapLabel": "5. oturumun zihin haritası. Her düğüm bir düğmedir.",
+  "panelEmpty": "Haritada bir düğüm seçin.",
+  "sourceLabel": "Kaynak",
+  "quotesTitle": "Slaytlardan",
+  "quotesIntro": "Hocaların kendi ifadeleriyle kısa alıntılar, slayt sayfasıyla birlikte.",
+  "summaryTitle": "Bartlett & Ghoshal: stratejilerin özeti",
+  "summaryCaption": "5. oturum slaytları, s. 34",
+  "summaryRowHead": "Strateji",
+  "strategiesTitle": "Dört strateji: artılar ve eksiler",
+  "prosLabel": "Artılar",
+  "consLabel": "Eksiler",
+  "examplesLabel": "Slayttaki örnekler",
+  "gridTitle": "I–R tablosu yerleştirme",
+  "gridIntro": "Her sektörü, 5. oturum slaytının (s. 20) onu koyduğu çeyreğe yerleştirin. Önce bir kart, sonra bir çeyrek seçin. Fareyle kartı sürükleyebilirsiniz de.",
+  "pressureTitle": "Baskı denetleyicisi",
+  "pressureIntro": "Her etken global integration (küresel entegrasyon; maliyet düşürme) baskısını mı, yoksa local responsiveness (yerel duyarlılık) baskısını mı artırır? Bu bölüm hocanın örnek sorusunu yansıtır.",
+  "sampleLabel": "Hocanın örnek sorusu",
+  "sampleSource": "Session 1 slides, p. 3",
+  "sampleHint": "Aşağıdaki ilk dört etken, sorunun dört şıkkıdır. Onları işaretlediğinizde cevabı bulmuş olursunuz.",
+  "exampleTag": "Örnek",
+  "reset": "Sıfırla",
+  "cardsTitle": "Bilgi kartları",
+  "cardsIntro": "Kartı çevirmek için üstüne dokunun ya da Boşluk tuşuna basın. Her kartı işaretleyin; işaretleriniz bu cihazda kalır.",
+  "filterLabel": "Konu",
+  "filterAll": "Tüm konular",
+  "shuffle": "Karıştır",
+  "clearMarks": "İşaretleri temizle",
+  "prev": "Önceki",
+  "next": "Sonraki",
+  "knew": "Biliyordum",
+  "again": "Tekrar",
+  "front": "Soru",
+  "back": "Cevap",
+  "flipHint": "Çevirmek için dokunun ya da Boşluk'a basın",
+  "cardProgress": "Kart {i}/{n} · bilinen {k} · tekrar {a}",
+  "noCards": "Bu konuda kart yok.",
+  "tags": {
+   "pressures": "Baskılar",
+   "standardisation": "Standardizasyon ve uyarlama",
+   "strategies": "Bartlett & Ghoshal stratejileri",
+   "lof": "Liability of foreignness",
+   "structure": "Örgüt yapısı",
+   "hq": "Genel merkez ve yan kuruluşlar",
+   "theories": "OLI ve gelişmekte olan pazar MNE'leri",
+   "cases": "Vakalar ve workshop"
+  },
+  "quizTitle": "Mini test",
+  "quizIntro": "Her seferinde bir soru, hocanın örnek sorusu tarzında.",
+  "quizHonesty": "Bu alıştırma soruları slaytlardan yazılmıştır. Gerçek sınav soruları bilinmiyor.",
+  "questionOf": "Soru {i}/{n}",
+  "correct": "Doğru.",
+  "incorrect": "Pek değil. Doğru cevap {l}.",
+  "nextQuestion": "Sonraki soru",
+  "seeScore": "Puanı gör",
+  "scoreLine": "{n} sorudan {s} doğru.",
+  "retryWrong": "Yanlışları tekrar çöz",
+  "restart": "Baştan başla",
+  "allRight": "Hepsi doğru. Tebrikler.",
+  "footerSourcesTitle": "Kaynaklar",
+  "footerSources": [
+   "5. oturum slaytları: Global integration vs. local responsiveness (P. Wójcik, M. Krzyżanowska), Güz 2026/2027.",
+   "1. oturum slaytları: örnek sınav sorusu, s. 3 (P. Wójcik).",
+   "Tutorial okumaları ve ödev listesi 2026–2027 (Volvo Trucks vaka soruları).",
+   "Morschett, D., Schramm-Klein, H. & Zentes, J. (2015). Strategic International Management. Springer. 2., 3. ve 5. bölümler."
+  ],
+  "footerNote": "Ders slaytlarından hazırlanmış gayriresmî çalışma materyali. Hocalar tarafından hazırlanmamış ve kontrol edilmemiştir.",
+  "loadError": "Sayfa metni yüklenemedi. Lütfen sayfayı yenileyin."
+ },
+ "mindmap": [
+  {
+   "id": "root",
+   "parent": "",
+   "label": "Entegrasyon ve yerel duyarlılık",
+   "detail": "5. oturum, çok uluslu bir işletmenin ne ölçüde standartlaştırması (global integration, küresel entegrasyon) ve ne ölçüde uyarlaması (local responsiveness, yerel duyarlılık) gerektiğini sorar. İki baskı ayrı boyutlardır. Birlikte Bartlett & Ghoshal'ın dört stratejisini verirler.",
+   "source": "Session 5 slides, pp. 12, 19"
+  },
+  {
+   "id": "mnc",
+   "parent": "root",
+   "label": "Çok uluslu işletme (MNC)",
+   "detail": "OECD: FDI (doğrudan yabancı yatırım) yapan ve birden fazla ülkede katma değer yaratan faaliyetleri kontrol eden işletme. FDI, yurtdışındaki bir işletmede en az %10'luk sermaye payı demektir (OECD ve Birleşmiş Milletler). MNC'lerin genellikle dünyanın dört bir yanında tesisleri vardır ve gelirlerinin büyük kısmını yurtdışından elde ederler.",
+   "source": "Session 5 slides, p. 3"
+  },
+  {
+   "id": "oli",
+   "parent": "mnc",
+   "label": "Eclectic paradigm (OLI)",
+   "detail": "Dunning (1993), gelişmiş pazarlardan çıkan MNE'ler için. O: marka ya da teknoloji gibi eşsiz kaynaklara sahip olmak (firm-specific advantage, firmaya özgü avantaj, FSA). L: faaliyetleri kaynakların ya da talebin erişilebilir, eşsiz ya da daha ucuz olduğu yerlere konumlandırmak (country-specific advantage, ülkeye özgü avantaj, CSA). I: piyasa işlemleri yerine firmanın kendi hiyerarşisi içinde faaliyet göstermek, yani FDI yoluyla genişleme.",
+   "source": "Session 5 slides, pp. 4–5"
+  },
+  {
+   "id": "springboard",
+   "parent": "mnc",
+   "label": "Springboard theory",
+   "detail": "Luo & Tung (2007, 2018), gelişmekte olan pazarlardan çıkan MNE'ler için (springboard, sıçrama tahtası). Zayıflıklarını telafi etmek ve geç gelen (latecomer) dezavantajlarını aşmak için hızlı, tekrarlanan sınır ötesi satın almalar yaparlar. Beş aşamalı yukarı doğru sarmal: içe doğru uluslararasılaşma, radikal dışa dönük FDI, yeteneklerin ana ülkeye aktarılması, yeteneklerin ana ülkede güçlendirilmesi, daha güçlü yeteneklerle küresel sıçrama (global catapulting).",
+   "source": "Session 5 slides, pp. 9–10"
+  },
+  {
+   "id": "emtypology",
+   "parent": "mnc",
+   "label": "Gelişmekte olan pazar MNE tipolojisi",
+   "detail": "Luo & Tung (2007). İki boyut: sahiplik (özel ya da devlete ait) ve uluslararası çeşitlendirme (dar ya da geniş). Global challengers (küresel meydan okuyucular): özel, geniş. Niche entrepreneurs (niş girişimciler): özel, dar. Transnational agents (ulusötesi ajanlar): devlete ait, geniş. Narrow specialists (dar uzmanlar): devlete ait, dar.",
+   "source": "Session 5 slides, p. 11"
+  },
+  {
+   "id": "cee",
+   "parent": "mnc",
+   "label": "Orta ve Doğu Avrupa (CEE) MNE'leri",
+   "detail": "Ders, Orta ve Doğu Avrupa (CEE) dahil gelişmekte olan pazarlardan çıkan çok uluslu işletmelere bakar. Tipoloji slaytı, tablonun yanında Polonyalı ve diğer CEE firmalarını gösterir; örneğin PKO Bank Polski, Orlen ve MOL devlete ait, dar tarafın yanındadır. Slaytlar ayrıca gelişmekte olan ekonomilerin Fortune 500'de ve FDI'da ağırlık kazandığını gösterir.",
+   "source": "Session 5 slides, pp. 6–8, 11"
+  },
+  {
+   "id": "dilemma",
+   "parent": "root",
+   "label": "Standardizasyon ve uyarlama",
+   "detail": "Oturumun temel ikilemi. Verimlilik ve tutarlılık için standartlaştırmak ya da her yerel pazara uyum için uyarlamak. Standardizasyonun önünde birden çok engel olabilir.",
+   "source": "Session 5 slides, pp. 12, 15"
+  },
+  {
+   "id": "stdbenefits",
+   "parent": "dilemma",
+   "label": "Standardizasyonun faydaları",
+   "detail": "Ölçek ve kapsam ekonomileri (economies of scale and scope: tek ürün, tek örgüt yapısı, tek kültür); tutarlı kurumsal imaj; uluslararası entegrasyon ve koordinasyon; yeni kavram ve ürünlerin daha hızlı yayılması; öğrenme etkileri; yatırımın daha hızlı geri dönmesi.",
+   "source": "Session 5 slides, p. 13"
+  },
+  {
+   "id": "costpressure",
+   "parent": "dilemma",
+   "label": "Maliyet düşürme baskısı",
+   "detail": "En yüksek olduğu durumlar: (1) evrensel ihtiyaçları karşılayan emtia tipi (commodity) ürünler üreten sektörlerde, (2) başlıca rakipler düşük maliyetli yerlerde bulunduğunda, (3) atıl (fazla) kapasite olduğunda, (4) tüketiciler güçlü olduğunda ve düşük geçiş maliyetleriyle (switching costs) karşılaştığında.",
+   "source": "Session 5 slides, p. 14"
+  },
+  {
+   "id": "respressure",
+   "parent": "dilemma",
+   "label": "Yerel duyarlılık baskısı",
+   "detail": "Kaynakları: (1) ülkeler arasında tüketici zevk ve tercihlerindeki belirgin farklar, (2) geleneksel uygulamalar ve altyapıdaki farklar, (3) dağıtım kanallarındaki farklar. Ev sahibi ülke hükümetinin talepleri de bu baskıyı artırır (hocanın örnek sorusundaki bir şık).",
+   "source": "Session 5 slides, p. 16; Session 1 slides, p. 3"
+  },
+  {
+   "id": "adaptbenefits",
+   "parent": "dilemma",
+   "label": "Yerel uyarlamanın faydaları",
+   "detail": "Pazarla daha iyi uyum, dolayısıyla artan gelir; yan kuruluşların inovasyon faaliyetleri; riskin çeşitlendirilmesi; artan rekabet gücü (slayttaki örnek: ABD ve Avrupa otomobilleri).",
+   "source": "Session 5 slides, p. 18"
+  },
+  {
+   "id": "bg",
+   "parent": "root",
+   "label": "Bartlett & Ghoshal çerçevesi",
+   "detail": "MNE stratejilerinin sınıflandırması (Bartlett & Ghoshal, 1989). Dikey eksen: küresel entegrasyon baskıları. Yatay eksen: yerel duyarlılık baskıları. Dört çeyrek: home replication, global, multidomestic, transnational.",
+   "source": "Session 5 slides, pp. 19–20"
+  },
+  {
+   "id": "global",
+   "parent": "bg",
+   "label": "Global strategy",
+   "detail": "Güçlü entegrasyon, zayıf duyarlılık. Dünyayı büyük ölçüde tek bir pazar ve tek bir tedarik kaynağı olarak görür, yerel farklılık azdır. Slayttaki örnekler: mikroçipler, tüketici elektroniği, sivil uçaklar. Yapı: worldwide product division (dünya çapında ürün bölümü). Peng (okuma listesindeki Global) buna global standardization (küresel standardizasyon) der.",
+   "source": "Session 5 slides, pp. 20, 26, 39"
+  },
+  {
+   "id": "homerep",
+   "parent": "bg",
+   "label": "Home replication strategy",
+   "detail": "Zayıf entegrasyon, zayıf duyarlılık (home replication, ana ülkeyi kopyalama). Yurtdışı yan kuruluşlar ana pazara yapılmış 'eklemeler'dir; genel merkez (HQ) tarafından koordine edilir ve yönetilir. Bilgi genel merkezde geliştirilir ve yan kuruluşlara aktarılır. Yapı: international division (uluslararası bölüm). Ders kitabı buna international strategy der.",
+   "source": "Session 5 slides, pp. 22, 34, 36"
+  },
+  {
+   "id": "multidomestic",
+   "parent": "bg",
+   "label": "Multidomestic strategy",
+   "detail": "Zayıf entegrasyon, güçlü duyarlılık (multidomestic, çok yurtiçili). Yan kuruluşlar bağımsızdır; genel merkez ülke yöneticilerine geniş özerklik tanır; ürünler her ülkeye uyarlanır. Maliyet baskıları çok yoğun olmadığında mümkündür. Dezavantajı: faaliyetlerin tekrarı ve azalan ölçek ekonomileri. Yapı: worldwide area (dünya çapında bölge yapısı). Peng (okuma listesindeki Global) buna localization (yerelleştirme) der.",
+   "source": "Session 5 slides, pp. 23–25, 38"
+  },
+  {
+   "id": "transnational",
+   "parent": "bg",
+   "label": "Transnational strategy",
+   "detail": "Güçlü entegrasyon, güçlü duyarlılık (transnational, ulusötesi). Duyarlılık, ölçek ve öğrenmeyi dengeler. Birbirine bağımlı yan kuruluşlar yetkinlik merkezi (competence centre) olarak çalışır; bilgi birçok yönde akar. 'Standardize where feasible; adapt where appropriate' (mümkün olan yerde standartlaştır, uygun olan yerde uyarla). Yapı: global matrix (küresel matris). Ders kitabı bu stratejinin karmaşık ve maliyetli olduğu konusunda uyarır.",
+   "source": "Session 5 slides, pp. 30–32, 40"
+  },
+  {
+   "id": "lof",
+   "parent": "bg",
+   "label": "Liability of foreignness",
+   "detail": "Global stratejinin bir dezavantajı (liability of foreignness, yabancılık dezavantajı): yerel kurumlar (normlar ve davranışlar) standartlaştırılmış iş modellerini zorlar ve bu da maliyet verimliliğini sınırlar. Örnekler: Disney'in Fransa'ya aktardığı personel politikaları yüzünden açılan davalar; İspanyolca konuşulan pazarlarda Chevy Nova adı; adı Montero olarak değiştirilen Mitsubishi Pajero.",
+   "source": "Session 5 slides, pp. 28–29"
+  },
+  {
+   "id": "overtime",
+   "parent": "bg",
+   "label": "Stratejiler zamanla değişir",
+   "detail": "Rakipler ortaya çıktıkça home replication ve multidomestic stratejiler daha az uygulanabilir hale gelir. Slayttaki oklar home replication'dan global'e ve transnational'a, multidomestic'ten de transnational'a gider.",
+   "source": "Session 5 slides, p. 33"
+  },
+  {
+   "id": "structure",
+   "parent": "root",
+   "label": "Örgüt yapısı",
+   "detail": "Raporlama ilişkileri, 'kutular ve çizgiler'. Temel seçim merkezileşme ile ademimerkeziyet arasındadır: karar alma yetkisinin ne kadarının genel merkezde kaldığı. International structural stages model (uluslararası yapısal aşamalar modeli), yapıyı yurtdışı ürün çeşitliliğine ve yurtdışı satışların toplam satışlar içindeki payına bağlar.",
+   "source": "Session 5 slides, pp. 35, 37"
+  },
+  {
+   "id": "intldiv",
+   "parent": "structure",
+   "label": "International division",
+   "detail": "Tüm yurtdışı faaliyetlerin sorumluluğu, kurumsal merkezde ayrı bir uluslararası bölüme (international division) devredilir. Home replication ile eşleşir.",
+   "source": "Session 5 slides, p. 36"
+  },
+  {
+   "id": "area",
+   "parent": "structure",
+   "label": "Worldwide area structure",
+   "detail": "Yan kuruluşlar bir coğrafi bölgeden sorumlu yöneticilere raporlar (worldwide area structure, dünya çapında bölge yapısı); her bölgenin ürün ve fonksiyon sorumlulukları vardır. Maliyeti: birçok pazarda personel, sistem ve sermayenin tekrarı. Multidomestic strateji ile eşleşir.",
+   "source": "Session 5 slides, p. 38"
+  },
+  {
+   "id": "product",
+   "parent": "structure",
+   "label": "Worldwide product division",
+   "detail": "Merkezdeki ürün bölümleri kendi ürünlerinden dünya çapında sorumludur (worldwide product division, dünya çapında ürün bölümü). Küresel uzmanlaşmaya ve ölçek ekonomilerine uygundur; yerel koşullara daha az duyarlıdır. Global strateji ile eşleşir.",
+   "source": "Session 5 slides, p. 39"
+  },
+  {
+   "id": "matrix",
+   "parent": "structure",
+   "label": "Global matrix",
+   "detail": "Ürün ve bölge hatlarını birleştiren 'ızgara' (global matrix, küresel matris). Transnational strateji ile eşleşir ve yapısal aşamalar modelinin son noktasıdır.",
+   "source": "Session 5 slides, pp. 37, 40"
+  },
+  {
+   "id": "hq",
+   "parent": "root",
+   "label": "Genel merkez–yan kuruluş ilişkileri",
+   "detail": "Genel merkez (HQ) ile yurtdışı yan kuruluşların rolleri nasıl paylaştığı ve bilginin aralarında nasıl hareket ettiği.",
+   "source": "Session 5 slides, p. 41"
+  },
+  {
+   "id": "knowflows",
+   "parent": "hq",
+   "label": "Knowledge flows model",
+   "detail": "Gupta & Govindarajan (1991) (knowledge flows, bilgi akışları): roller, yan kuruluştan dışarı çıkan ve yan kuruluşa giren bilgiye göre belirlenir. Global innovator (küresel yenilikçi): yüksek çıkış, düşük giriş. Integrated player (entegre oyuncu): yüksek, yüksek. Implementer (uygulayıcı): düşük çıkış, yüksek giriş. Local innovator (yerel yenilikçi): düşük, düşük.",
+   "source": "Session 5 slides, p. 42"
+  },
+  {
+   "id": "roledet",
+   "parent": "hq",
+   "label": "Yan kuruluş rolünün belirleyicileri",
+   "detail": "Birkinshaw & Hood (1998), Cantwell & Mudambi (2005): genel merkezin stratejisi (kaynak ve sorumlulukların dağıtımı), yan kuruluşun kendi kararları ve bunların gelişimi, makro ve rekabet ortamı. Rol ayrıca sektöre ve yan kuruluşun faaliyetlerine de bağlıdır.",
+   "source": "Session 5 slides, p. 43"
+  },
+  {
+   "id": "subroles",
+   "parent": "hq",
+   "label": "Stratejiye göre yan kuruluş rolleri",
+   "detail": "Home replication: genel merkezin yetkinliklerini uyarlar ve kullanır. Multidomestic: bağımsızdır, yerel fırsatları kullanır. Global: genel merkezin girişimlerini uygular. Transnational: yan kuruluşların farklılaşmış katkısı.",
+   "source": "Session 5 slides, p. 34"
+  },
+  {
+   "id": "inclass",
+   "parent": "root",
+   "label": "Derste",
+   "detail": "Bu oturuma iki etkinlik aitti: bir workshop (atölye) ve bir Harvard vaka tartışması.",
+   "source": "Course schedule; tutorial readings list"
+  },
+  {
+   "id": "kiori",
+   "parent": "inclass",
+   "label": "KIORI Strategy Room",
+   "detail": "Oturumun ikinci bölümü, çevrim içi modüller olarak yürütülen 'KIORI Strategy Room – Global Integration vs Local Responsiveness' workshop'uydu (M. Krzyżanowska). İçeriği slayt dosyasında olmadığı için bu sayfa onu kapsamaz.",
+   "source": "Course schedule"
+  },
+  {
+   "id": "volvo",
+   "parent": "inclass",
+   "label": "Volvo Trucks vakası",
+   "detail": "Porter & Sölvell, Volvo Trucks (A): Penetrating the US Market. Okuma listesinin soruları: ABD ve Avrupa'daki sektörü karşılaştırın; Volvo Trucks ABD'de neden ihracat yerine FDI yoluyla büyüdü (artıları ve eksileri); neden 2000'e kadar ABD'de başarılı olamadı (ipucu: Bartlett & Ghoshal çerçevesini kullanın); Volvo 2000'de ne yapmalı? Vaka metni burada mevcut değil.",
+   "source": "Tutorial readings list, Session 5"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "q1",
+   "text": "Pressure for costs reductions is the greatest: 1. In industries producing commodity-type products that fulfill universal needs 2. When major competitors are based in low-cost locations 3. In case of excess capacity 4. When consumers are powerful and face low switching costs",
+   "source": "Session 5 slides, p. 14",
+   "note": "Maliyet baskısının dört kaynağı. Düşük geçiş maliyetleri (switching costs) yerel duyarlılığa değil, buraya aittir."
+  },
+  {
+   "id": "q2",
+   "text": "Pressure for local responsiveness derives from: 1. Significant differences in consumer tastes and preferences between countries 2. Differences in traditional practices and infrastructure 3. Differences in distribution channels",
+   "source": "Session 5 slides, p. 16",
+   "note": "Slayttaki yerel duyarlılık baskısının üç kaynağı."
+  },
+  {
+   "id": "q3",
+   "text": "Economies of scale and scope – One product – One organisational structure – One organisational culture • Consistent corporate image (trust issue) • International integration and coordination • Faster diffusion of new concepts/products • Learning effects • Quicker returns on investment",
+   "source": "Session 5 slides, p. 13",
+   "note": "Standardizasyonun faydaları."
+  },
+  {
+   "id": "q4",
+   "text": "Local responsiveness means: – Better fit with the market → increased income – Subsidiary innovation activities – Diversification of risk – Increased competitiveness (US vs. European cars)",
+   "source": "Session 5 slides, p. 18",
+   "note": "Yerel uyarlamanın faydaları."
+  },
+  {
+   "id": "q5",
+   "text": "firms implementing a global strategy treat the world as largely one market and one source of supply with little local variation. Importantly, competitive advantage is developed largely on a global basis.",
+   "source": "Session 5 slides, p. 26",
+   "note": "Global strategy'nin tanımı."
+  },
+  {
+   "id": "q6",
+   "text": "Firms can experience a “liability of Foreignness” – where different local institutions (norms and behaviours) challenge standardized business models, corporate behaviour and systems. This limits the potential for cost efficiencies.",
+   "source": "Session 5 slides, p. 28",
+   "note": "Tam standardizasyonun neden başarısız olabileceği. Slayttaki örnek: Fransa'da Disney."
+  },
+  {
+   "id": "q7",
+   "text": "Managers have little incentive to share knowledge and experience with those in other countries, leading to duplication of activities and reduced economies of scale.",
+   "source": "Session 5 slides, p. 25",
+   "note": "Multidomestic stratejinin başlıca dezavantajı."
+  },
+  {
+   "id": "q8",
+   "text": "Structure: interdependent subsidiaries differentiated by role and capabilities (competence centers). … Thus, transnational strategy implies a flexible approach: standardize where feasible; adapt where appropriate.",
+   "source": "Session 5 slides, p. 32",
+   "note": "Tek satırda transnational çözüm."
+  },
+  {
+   "id": "q9",
+   "text": "As competitors emerge, these strategies become less viable",
+   "source": "Session 5 slides, p. 33",
+   "note": "Home replication ve multidomestic için söylenmiştir: ikisinde de entegrasyon zayıftır."
+  },
+  {
+   "id": "q10",
+   "text": "Internalization: Operating within an organizational hierarchy rather than relying on market transactions (expansion through FDI)",
+   "source": "Session 5 slides, p. 5",
+   "note": "Dunning'in OLI modelindeki 'I'. O firmaya özgü avantaj (FSA), L ülkeye özgü avantajdır (CSA)."
+  },
+  {
+   "id": "q11",
+   "text": "HQ’s strategy: Decisions undertaken by HQ regarding resource and responsibilities allocation between the subsidiaries",
+   "source": "Session 5 slides, p. 43",
+   "note": "Yan kuruluşun kendi kararları ve çevrenin yanında, yan kuruluş rolünün bir belirleyicisi."
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "f1",
+   "tag": "pressures",
+   "front": "Maliyet düşürme baskısı ne zaman en yüksektir? Dört koşulu sayın.",
+   "back": "Evrensel ihtiyaçları karşılayan emtia tipi (commodity) ürünler; düşük maliyetli yerlerdeki başlıca rakipler; atıl (fazla) kapasite; düşük geçiş maliyetli (switching costs) güçlü tüketiciler. (5. oturum slaytları, s. 14)"
+  },
+  {
+   "id": "f2",
+   "tag": "pressures",
+   "front": "Yerel duyarlılık baskısı nereden gelir?",
+   "back": "Tüketici zevk ve tercihlerindeki farklar; geleneksel uygulamalar ve altyapıdaki farklar; dağıtım kanallarındaki farklar (s. 16). Ev sahibi ülke hükümetinin talepleri de bu baskıyı artırır (1. oturumdaki örnek soru)."
+  },
+  {
+   "id": "f3",
+   "tag": "pressures",
+   "front": "Düşük geçiş maliyetleri (switching costs) firmayı entegrasyona mı, yerel duyarlılığa mı iter?",
+   "back": "Entegrasyona (maliyet düşürme). Kolayca tedarikçi değiştirebilen güçlü alıcılar fiyatları aşağı çeker. Bu yüzden 'switching costs', yerel duyarlılık baskısını artırma olasılığı en düşük olan şıktır."
+  },
+  {
+   "id": "f4",
+   "tag": "pressures",
+   "front": "Ders kitabındaki küresel entegrasyon güçlerinin dört grubunu sayın.",
+   "back": "Pazar etkenleri (market drivers), maliyet etkenleri (cost drivers), hükümet etkenleri (governmental drivers), rekabet etkenleri (competitive drivers) (Yip; Morschett et al. 2015, s. 30)."
+  },
+  {
+   "id": "f5",
+   "tag": "standardisation",
+   "front": "Standardizasyonun faydalarını sayın.",
+   "back": "Ölçek ve kapsam ekonomileri; tutarlı kurumsal imaj; entegrasyon ve koordinasyon; yeni ürünlerin daha hızlı yayılması; öğrenme etkileri; yatırımın daha hızlı geri dönmesi. (s. 13)"
+  },
+  {
+   "id": "f6",
+   "tag": "standardisation",
+   "front": "Yerel uyarlamanın faydalarını sayın.",
+   "back": "Pazarla daha iyi uyum ve daha fazla gelir; yan kuruluş inovasyonu; riskin çeşitlendirilmesi; artan rekabet gücü. (s. 18)"
+  },
+  {
+   "id": "f7",
+   "tag": "strategies",
+   "front": "Bartlett & Ghoshal çerçevesinin iki ekseni nedir?",
+   "back": "Global integration (küresel entegrasyon) baskıları (dikey) ve local responsiveness (yerel duyarlılık) baskıları (yatay). Tek bir çizgi değil, iki ayrı boyut olarak ele alınırlar."
+  },
+  {
+   "id": "f8",
+   "tag": "strategies",
+   "front": "Global strategy: hangi çeyrek ve slayttaki hangi sektörler?",
+   "back": "Güçlü entegrasyon, zayıf duyarlılık. Mikroçipler, tüketici elektroniği, sivil uçaklar. (s. 20)"
+  },
+  {
+   "id": "f9",
+   "tag": "strategies",
+   "front": "Transnational strategy: slayttaki hangi sektörler?",
+   "back": "İlaç, otomobil, telekomünikasyon, paketli gıda. Her iki eksende de güçlü baskı. (s. 20)"
+  },
+  {
+   "id": "f10",
+   "tag": "strategies",
+   "front": "Multidomestic strategy: slayttaki hangi sektörler?",
+   "back": "Bireysel bankacılık (retail banking), gıda perakendesi, kitaplar. Zayıf entegrasyon, güçlü duyarlılık. (s. 20)"
+  },
+  {
+   "id": "f11",
+   "tag": "strategies",
+   "front": "Home replication nedir?",
+   "back": "Her iki eksende de zayıf baskı. Yurtdışı yan kuruluşlar ana pazara yapılmış 'eklemeler'dir ve genel merkez (HQ) tarafından yönetilir; genel merkezin bilgisi yurtdışına aktarılır. Yapı: international division. Ders kitabındaki adı: international strategy. (s. 22, 34)"
+  },
+  {
+   "id": "f12",
+   "tag": "strategies",
+   "front": "Transnational sloganı tamamlayın: 'standardize where …; adapt where …'",
+   "back": "Standardize where feasible; adapt where appropriate (mümkün olan yerde standartlaştır, uygun olan yerde uyarla). (s. 32)"
+  },
+  {
+   "id": "f13",
+   "tag": "strategies",
+   "front": "Global stratejinin başlıca dezavantajları nelerdir?",
+   "back": "Faaliyetleri yoğunlaştırmanın riskleri; azalan esneklik ve duyarlılık; kur riskleri; istekler ya da kurallar farklıyken aşırı standardizasyon; entegre hamleler tek tek pazarlara zarar verebilir; liability of foreignness (yabancılık dezavantajı). (s. 27–28)"
+  },
+  {
+   "id": "f14",
+   "tag": "strategies",
+   "front": "Multidomestic stratejinin başlıca dezavantajları nelerdir?",
+   "back": "Yurtdışı yöneticiler genel merkezden farklı bir vizyon, kültür ve süreçler oluşturur; bilgi paylaşımı azdır, bu yüzden faaliyetler tekrarlanır ve ölçek ekonomileri azalır. (s. 25)"
+  },
+  {
+   "id": "f15",
+   "tag": "strategies",
+   "front": "Ders kitabına göre transnational stratejinin başlıca zayıflığı nedir?",
+   "back": "Son derece karmaşık, maliyetli ve uygulaması zordur; gerçekten bu noktaya ulaşan MNC sayısı azdır. Yalnızca iki güç de eşit derecede yüksek olduğunda önerilir. (Morschett et al. 2015, s. 34–35)"
+  },
+  {
+   "id": "f16",
+   "tag": "strategies",
+   "front": "Rakipler ortaya çıktıkça hangi stratejiler daha az uygulanabilir hale gelir?",
+   "back": "Home replication ve multidomestic: entegrasyonu zayıf olan iki strateji. (s. 33)"
+  },
+  {
+   "id": "f17",
+   "tag": "lof",
+   "front": "Disney örneği liability of foreignness'ı (yabancılık dezavantajı) nasıl gösterir?",
+   "back": "Disney personel politikalarını Fransa'ya aktardı; bu politikalar Fransız çalışanlara uymadı ve davalara yol açtı. Yerel kurumlar standartlaştırılmış bir modeli zorladı. (s. 28)"
+  },
+  {
+   "id": "f18",
+   "tag": "lof",
+   "front": "Chevy Nova ve Mitsubishi Pajero neyi gösterir?",
+   "back": "Standartlaştırılmış ürün adları yurtdışında başarısız olabilir: 'Nova' İspanyolcada 'gitmiyor' diye okunur; Pajero'nun adı Montero olarak değiştirildi. (s. 28–29)"
+  },
+  {
+   "id": "f19",
+   "tag": "structure",
+   "front": "Her stratejiyi kendi yapısıyla eşleştirin.",
+   "back": "Home replication: international division. Multidomestic: worldwide area. Global: worldwide product division. Transnational: global matrix. (s. 34–40)"
+  },
+  {
+   "id": "f20",
+   "tag": "hq",
+   "front": "Gupta & Govindarajan: dört yan kuruluş rolünü sayın.",
+   "back": "Global innovator (yüksek çıkış, düşük giriş); integrated player (yüksek, yüksek); implementer (düşük çıkış, yüksek giriş); local innovator (düşük, düşük). (s. 42)"
+  },
+  {
+   "id": "f21",
+   "tag": "hq",
+   "front": "Bir yan kuruluşun rolünü ne belirler?",
+   "back": "Genel merkezin stratejisi (kaynak ve sorumlulukların dağıtımı), yan kuruluşun yaşam döngüsü boyunca kendi kararları ve makro ve rekabet ortamı. (s. 43)"
+  },
+  {
+   "id": "f22",
+   "tag": "hq",
+   "front": "Bartlett & Ghoshal'ın dört stratejisinde bilgi nasıl akar?",
+   "back": "Home replication ve global: yoğun, genel merkez → yan kuruluş. Multidomestic: yerelde depolanır, akış sınırlıdır. Transnational: yan kuruluşlarda yaratılır ve aralarında paylaşılır, birçok yönde. (s. 34)"
+  },
+  {
+   "id": "f23",
+   "tag": "theories",
+   "front": "Dunning'in eclectic paradigm'inde O, L ve I neyi ifade eder?",
+   "back": "Ownership (sahiplik; eşsiz kaynaklar: FSA), Location (konum; erişilebilir, eşsiz ya da daha ucuz kaynak veya talep: CSA), Internalization (içselleştirme; piyasa işlemleri yerine kendi hiyerarşisi, yani FDI). (s. 5)"
+  },
+  {
+   "id": "f24",
+   "tag": "theories",
+   "front": "Springboard sarmalının beş aşaması nedir?",
+   "back": "İçe doğru uluslararasılaşma → radikal dışa dönük FDI → yeteneklerin ana ülkeye aktarılması → yeteneklerin ana ülkede güçlendirilmesi → daha güçlü yeteneklerle küresel sıçrama (global catapulting). (s. 9)"
+  },
+  {
+   "id": "f25",
+   "tag": "theories",
+   "front": "Sıçramaya zorlayan (forcing) ve teşvik eden (encouraging) etkenler: her birinden bir örnek.",
+   "back": "Zorlayan: geç gelen (late-mover) konumu, küresel oyuncuların ana ülkede güçlü olması, zayıf temel yetkinlikler. Teşvik eden: ana ülke hükümetinin desteği, kaynak satmaya istekli küresel oyuncular, girişimci liderlik. (s. 10)"
+  },
+  {
+   "id": "f26",
+   "tag": "theories",
+   "front": "Luo & Tung'a göre gelişmekte olan pazar MNE'lerinin dört türü nedir?",
+   "back": "Global challengers (özel, geniş); niche entrepreneurs (özel, dar); transnational agents (devlete ait, geniş); narrow specialists (devlete ait, dar). (s. 11)"
+  },
+  {
+   "id": "f27",
+   "tag": "cases",
+   "front": "Okuma listesi Volvo Trucks vakası hakkında ne soruyor?",
+   "back": "ABD ve Avrupa sektörünü karşılaştırın; ABD'de neden ihracat yerine FDI (artıları, eksileri); Bartlett & Ghoshal'ı kullanarak neden 2000'e kadar başarı gelmedi; Volvo 2000'de ne yapmalı. (Tutorial okuma listesi)"
+  },
+  {
+   "id": "f28",
+   "tag": "mnc",
+   "front": "Slaytlar çok uluslu işletmeyi (MNC) nasıl tanımlar?",
+   "back": "OECD: FDI (doğrudan yabancı yatırım) yapan ve birden fazla ülkede katma değer yaratan faaliyetleri kontrol eden işletme. FDI genellikle yurtdışındaki bir işletmede en az %10'luk sermaye payı demektir (OECD, BM). (5. oturum slaytları, s. 3)"
+  },
+  {
+   "id": "f29",
+   "tag": "springboard",
+   "front": "Springboard perspektifi (Luo & Tung 2007): gelişmekte olan pazar (EM) MNE'leri hızlı sınır ötesi satın almaları ne için kullanır?",
+   "back": "Rekabetçi zayıflıkları telafi etmek, geç gelen dezavantajlarını aşmak, küresel rakiplere karşı saldırıya geçmek, gelişmiş pazarlara giriş engellerini aşmak, ana ülke hükümetinin desteğini güvenceye almak ve diğer gelişmekte olan pazarlardaki avantajlardan yararlanmak için. (5. oturum slaytları, s. 10)"
+  },
+  {
+   "id": "f30",
+   "tag": "springboard",
+   "front": "Springboard perspektifi: EM MNE'lerinin iki motivasyonu ve iki özgün zorluğu",
+   "back": "Motivasyonlar: varlık arayışı (asset seeking) ve fırsat arayışı (opportunity seeking). Zorluklar: zayıf kurumsal yönetişim, sıçrama sonrası entegrasyon güçlükleri, küresel deneyim ve yönetsel yetkinlik eksikliği, zayıf ürün/süreç inovasyonu. (5. oturum slaytları, s. 10)"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "x1",
+   "tag": "pressures",
+   "q": "Aşağıdakilerden hangisinin, bir firmanın yerel duyarlı olma (locally responsive) baskısını artırma olasılığı daha düşüktür?",
+   "options": [
+    "Tüketici zevk ve tercihlerindeki ulusal farklar",
+    "Altyapı ve geleneksel uygulamalardaki farklar",
+    "Tüketiciler için geçiş maliyetleri (switching costs)",
+    "Ev sahibi ülke hükümetinin talepleri"
+   ],
+   "answer": 2,
+   "explain": "Zevkler, altyapı ve geleneksel uygulamalar ile ev sahibi ülke hükümetinin talepleri, firmayı uyarlamaya iter. Geçiş maliyetleri maliyet baskısına aittir: düşük geçiş maliyetli güçlü alıcılar fiyatları aşağı çeker (5. oturum slaytları, s. 14).",
+   "source": "Session 1 slides, p. 3 (lecturer's sample question)"
+  },
+  {
+   "id": "x2",
+   "tag": "pressures",
+   "q": "Aşağıdakilerden hangisinin maliyet düşürme baskısını artırma olasılığı daha düşüktür?",
+   "options": [
+    "Evrensel ihtiyaçları karşılayan emtia tipi ürünler",
+    "Düşük maliyetli yerlerde bulunan başlıca rakipler",
+    "Sektörde atıl (fazla) kapasite",
+    "Ülkeler arasında dağıtım kanallarındaki farklar"
+   ],
+   "answer": 3,
+   "explain": "Farklı dağıtım kanalları yerel duyarlılık baskısının bir kaynağıdır (s. 16). Diğer üçü, slayttaki maliyet baskısı koşulları listesindedir.",
+   "source": "Session 5 slides, pp. 14, 16"
+  },
+  {
+   "id": "x3",
+   "tag": "strategies",
+   "q": "5. oturumdaki Bartlett & Ghoshal çerçevesi slaytında hangi sektör multidomestic çeyreğe yerleştirilmiştir?",
+   "options": [
+    "Mikroçipler",
+    "Bireysel bankacılık (retail banking)",
+    "Sivil uçaklar",
+    "İlaç"
+   ],
+   "answer": 1,
+   "explain": "Bireysel bankacılık, gıda perakendesi ve kitaplar multidomestic'tir. Mikroçipler ve sivil uçaklar global; ilaç transnational'dır.",
+   "source": "Session 5 slides, p. 20"
+  },
+  {
+   "id": "x4",
+   "tag": "strategies",
+   "q": "Bir firma hem güçlü küresel entegrasyon baskılarıyla hem de güçlü yerel duyarlılık baskılarıyla karşı karşıyadır. Hangi strateji en uygunudur?",
+   "options": [
+    "Home replication",
+    "Multidomestic",
+    "Global",
+    "Transnational"
+   ],
+   "answer": 3,
+   "explain": "Transnational strateji, iki baskının da güçlü olduğu yerde durur: duyarlılık, ölçek ve öğrenmeyi dengeler.",
+   "source": "Session 5 slides, pp. 19, 32"
+  },
+  {
+   "id": "x5",
+   "tag": "standardisation",
+   "q": "Aşağıdakilerden hangisinin standardizasyonun bir faydası olma olasılığı daha düşüktür?",
+   "options": [
+    "Ölçek ve kapsam ekonomileri",
+    "Tutarlı kurumsal imaj",
+    "Pazarla daha iyi uyum ve buna bağlı artan gelir",
+    "Yeni kavram ve ürünlerin daha hızlı yayılması"
+   ],
+   "answer": 2,
+   "explain": "Pazarla daha iyi uyum, yerel uyarlamanın bir faydasıdır (s. 18). Diğerleri standardizasyon listesindedir (s. 13).",
+   "source": "Session 5 slides, pp. 13, 18"
+  },
+  {
+   "id": "x6",
+   "tag": "lof",
+   "q": "Disney, Fransa'ya aktardığı personel politikaları Fransız çalışanlara uymadığı için davalarla karşılaştı. Bu, neyin bir örneğidir?",
+   "options": [
+    "Liability of foreignness (yabancılık dezavantajı)",
+    "Springboard davranışı",
+    "Atıl (fazla) kapasite",
+    "Internalization (içselleştirme) avantajı"
+   ],
+   "answer": 0,
+   "explain": "Yerel kurumlar (normlar ve davranışlar) standartlaştırılmış bir iş modelini zorladı: liability of foreignness, global stratejinin bir dezavantajı.",
+   "source": "Session 5 slides, p. 28"
+  },
+  {
+   "id": "x7",
+   "tag": "strategies",
+   "q": "Aşağıdakilerden hangisi multidomestic stratejinin tipik bir dezavantajıdır?",
+   "options": [
+    "Tüm kararlar genel merkezde toplanır",
+    "Faaliyetlerin tekrarı ve azalan ölçek ekonomileri",
+    "Yoğunlaştırılmış üretimden kaynaklanan kur riskleri",
+    "Standart ürünler kârlı yerel segmentleri göz ardı eder"
+   ],
+   "answer": 1,
+   "explain": "Özerk yan kuruluşlar az bilgi paylaşır, bu yüzden faaliyetler tekrarlanır. C ve D şıkları global stratejinin dezavantajlarıdır; A ise multidomestic'in tam tersidir.",
+   "source": "Session 5 slides, pp. 25, 27"
+  },
+  {
+   "id": "x8",
+   "tag": "hq",
+   "q": "Gupta & Govindarajan'ın knowledge flows (bilgi akışları) modelinde, şirketin geri kalanına yüksek bilgi çıkışı olan ve oradan düşük bilgi girişi alan bir yan kuruluş hangisidir?",
+   "options": [
+    "Global innovator",
+    "Integrated player",
+    "Implementer",
+    "Local innovator"
+   ],
+   "answer": 0,
+   "explain": "Yüksek çıkış, düşük giriş: global innovator. İkisi de yüksek: integrated player. Düşük çıkış, yüksek giriş: implementer. İkisi de düşük: local innovator.",
+   "source": "Session 5 slides, p. 42"
+  },
+  {
+   "id": "x9",
+   "tag": "structure",
+   "q": "5. oturum dersi global stratejiyi hangi örgüt yapısıyla ilişkilendirir?",
+   "options": [
+    "International division",
+    "Worldwide area structure",
+    "Worldwide product division",
+    "Global matrix"
+   ],
+   "answer": 2,
+   "explain": "Worldwide product division'lar küresel uzmanlaşmaya ve ölçek ekonomilerine uygundur. International division home replication ile, area yapısı multidomestic ile, matrix transnational ile eşleşir.",
+   "source": "Session 5 slides, pp. 34, 39"
+  },
+  {
+   "id": "x10",
+   "tag": "theories",
+   "q": "Dunning'in eclectic paradigm'inde (OLI) 'L' avantajı neyi ifade eder?",
+   "options": [
+    "Eşsiz bir marka ya da teknolojiye sahip olmak",
+    "Faaliyetleri kaynakların ya da talebin erişilebilir, eşsiz ya da daha ucuz olduğu yerlere konumlandırmak",
+    "Piyasa yerine firmanın kendi hiyerarşisi içinde faaliyet göstermek",
+    "Uluslararası pazarlarda geç gelen (late-mover) konumu"
+   ],
+   "answer": 1,
+   "explain": "L, konum (ülkeye özgü) avantajıdır. A O'dur, C I'dır, D ise springboard'daki zorlayan bir etkendir.",
+   "source": "Session 5 slides, p. 5"
+  },
+  {
+   "id": "x11",
+   "tag": "theories",
+   "q": "Aşağıdakilerden hangisinin, gelişmekte olan pazar firmalarını yurtdışına 'sıçramaya' iten zorlayıcı (forcing) bir etken olma olasılığı daha düşüktür (Luo & Tung)?",
+   "options": [
+    "Uluslararası pazarlarda geç gelen (late-mover) konumu",
+    "Küresel oyuncuların ana ülke pazarında güçlü bir yer edinmiş olması",
+    "Temel yetkinliklerde ve stratejik varlıklarda eksiklikler",
+    "Ana ülke hükümetinin küreselleşmeye verdiği destek"
+   ],
+   "answer": 3,
+   "explain": "Ana ülke hükümetinin desteği teşvik eden (encouraging) bir etkendir. Diğer üçü slayttaki zorlayan etkenlerdir.",
+   "source": "Session 5 slides, p. 10"
+  },
+  {
+   "id": "x12",
+   "tag": "theories",
+   "q": "Luo & Tung'ın gelişmekte olan pazar çok uluslu işletmeleri tipolojisinde, geniş uluslararası çeşitlendirmeye sahip devlete ait bir firma hangisidir?",
+   "options": [
+    "Global challenger",
+    "Niche entrepreneur",
+    "Transnational agent",
+    "Narrow specialist"
+   ],
+   "answer": 2,
+   "explain": "Devlete ait ve geniş: transnational agent. Özel ve geniş: global challenger. Özel ve dar: niche entrepreneur. Devlete ait ve dar: narrow specialist.",
+   "source": "Session 5 slides, p. 11"
+  },
+  {
+   "id": "x13",
+   "tag": "hq",
+   "q": "Hangi stratejide bilgi yerel yan kuruluşlarda geliştirilip depolanır ve genel merkezle arasında sınırlı akış olur?",
+   "options": [
+    "Home replication",
+    "Multidomestic",
+    "Global",
+    "Transnational"
+   ],
+   "answer": 1,
+   "explain": "Multidomestic yan kuruluşlar bağımsızdır, bu yüzden bilgi yerelde kalır. Home replication ve global'de bilgi genel merkezden akar; transnational'da yan kuruluşlar arasında akar.",
+   "source": "Session 5 slides, p. 34"
+  },
+  {
+   "id": "x14",
+   "tag": "strategies",
+   "q": "5. oturum slaytlarına göre, rakipler ortaya çıktıkça hangi stratejiler daha az uygulanabilir hale gelir?",
+   "options": [
+    "Global ve transnational",
+    "Home replication ve multidomestic",
+    "Global ve multidomestic",
+    "Transnational ve home replication"
+   ],
+   "answer": 1,
+   "explain": "İkisinde de entegrasyon zayıftır. Rekabet arttıkça firmalar entegrasyon ekseninde yukarı, global ya da transnational'a doğru hareket eder.",
+   "source": "Session 5 slides, p. 33"
+  },
+  {
+   "id": "x15",
+   "tag": "springboard",
+   "q": "Springboard perspektifine (Luo & Tung 2007) göre, aşağıdakilerden hangisi gelişmekte olan pazar firmalarının hızlı sınır ötesi satın almalar yapma nedenlerinden biri DEĞİLDİR?",
+   "options": [
+    "Geç gelen (latecomer) dezavantajlarını aşmak",
+    "Rekabetçi zayıflıkları telafi etmek",
+    "Zaten güçlü olan küresel bir markanın ölçek ekonomilerinden yararlanmak",
+    "Gelişmiş pazarlara giriş engellerini aşmak"
+   ],
+   "answer": 2,
+   "explain": "Springboard firmaları, güçlü küresel markalar gibi stratejik varlıklardan yoksun oldukları için yurtdışında satın alma yapar; slayt zayıflıkları telafi etmeyi, geç gelen dezavantajlarını aşmayı ve gelişmiş pazarlara giriş engellerini aşmayı sayar, mevcut bir küresel markadan yararlanmayı değil.",
+   "source": "Session 5 slides, p. 10"
+  }
+ ],
+ "tool": {
+  "axisY": "Küresel entegrasyon baskısı",
+  "axisX": "Yerel duyarlılık baskısı",
+  "weak": "Zayıf",
+  "strong": "Güçlü",
+  "quadrants": {
+   "global": {
+    "name": "Global strategy",
+    "alt": "global standardization",
+    "where": "Güçlü entegrasyon · zayıf duyarlılık"
+   },
+   "transnational": {
+    "name": "Transnational strategy",
+    "alt": "integrated network",
+    "where": "Güçlü entegrasyon · güçlü duyarlılık"
+   },
+   "homerep": {
+    "name": "Home replication strategy",
+    "alt": "international",
+    "where": "Zayıf entegrasyon · zayıf duyarlılık"
+   },
+   "multidomestic": {
+    "name": "Multidomestic strategy",
+    "alt": "localization / multinational",
+    "where": "Zayıf entegrasyon · güçlü duyarlılık"
+   }
+  },
+  "homerepNote": "Slayttaki hiçbir sektör burada değil. Home replication multidomestic sektörlerde daha olasıdır ve rakipler ortaya çıktıkça zemin kaybeder (s. 19, 33).",
+  "trayLabel": "Yerleştirilecek kartlar",
+  "trayEmpty": "Tüm kartlar yerleştirildi.",
+  "placeHere": "Buraya yerleştir",
+  "selectedLabel": "Seçilen: {c}. Şimdi bir çeyrek seçin.",
+  "pickFirst": "Önce bir kart, sonra bir çeyrek seçin.",
+  "gridRight": "{c}: doğru, {q}.",
+  "gridWrong": "{c}: burası değil. Slayt onu {q} çeyreğine koyar.",
+  "gridScore": "{n} karttan {s} tanesi doğru yerde",
+  "showAnswers": "Cevapları göster",
+  "cards": [
+   {
+    "id": "chips",
+    "label": "Mikroçipler",
+    "answer": "global",
+    "why": "Tek bir standart ürün her yerde aynı ihtiyacı karşılar; araştırma ve fabrikalar çok pahalıdır, bu yüzden ölçek her şeyden önemlidir. Ülkeye göre uyarlamak için pek neden yoktur.",
+    "source": "Session 5 slides, p. 20"
+   },
+   {
+    "id": "electronics",
+    "label": "Tüketici elektroniği",
+    "answer": "global",
+    "why": "Talep dünya genelinde oldukça benzerdir, ürünler standarttır ve yalnızca birkaç küresel tedarikçi vardır. Ölçek ve hızlı teknoloji değişimi entegrasyonu destekler.",
+    "source": "Session 5 slides, p. 20; Morschett et al. 2015, pp. 44–45"
+   },
+   {
+    "id": "aircraft",
+    "label": "Sivil uçaklar",
+    "answer": "global",
+    "why": "Devasa geliştirme maliyetlerinin dünya satışlarına yayılması gerekir ve her yerdeki havayolları aşağı yukarı aynı uçakları alır.",
+    "source": "Session 5 slides, p. 20"
+   },
+   {
+    "id": "pharma",
+    "label": "İlaç",
+    "answer": "transnational",
+    "why": "Araştırma ve üretim maliyetleri küresel ölçek gerektirir, ama onay, fiyatlandırma ve tıbbi uygulamaya dair ulusal kurallar farklıdır; bu yüzden yerel uyarlama da gerekir.",
+    "source": "Session 5 slides, p. 20"
+   },
+   {
+    "id": "autos",
+    "label": "Otomobil",
+    "answer": "transnational",
+    "why": "Platformlar ve parçalar büyük ölçek ekonomileri sağlar, ama zevkler, yollar, yakıt maliyetleri ve kurallar farklıdır. Slaytlar ABD ve Avrupa otomobillerini karşılaştırır.",
+    "source": "Session 5 slides, pp. 18, 20"
+   },
+   {
+    "id": "telecom",
+    "label": "Telekomünikasyon",
+    "answer": "transnational",
+    "why": "Teknoloji ve ekipman küresel ölçekten ve ortak standartlardan kazanç sağlar; lisanslar, düzenlemeler ve şebekeler ise ulusal kalır.",
+    "source": "Session 5 slides, p. 20"
+   },
+   {
+    "id": "packfood",
+    "label": "Paketli gıda",
+    "answer": "transnational",
+    "why": "Markalar ve üretim ölçek için paylaşılabilir, ama zevkler ülkeden ülkeye çok farklıdır, bu yüzden ürünler uyarlanır. Not: bu slaytta paketli gıda multidomestic değil, transnational'dır.",
+    "source": "Session 5 slides, p. 20"
+   },
+   {
+    "id": "banking",
+    "label": "Bireysel bankacılık",
+    "answer": "multidomestic",
+    "why": "Müşteriler, düzenlemeler ve şube ağları yereldir; ülkeler arasında tek bir standart ürün az kazanç getirir.",
+    "source": "Session 5 slides, p. 20"
+   },
+   {
+    "id": "foodretail",
+    "label": "Gıda perakendesi",
+    "answer": "multidomestic",
+    "why": "Alışveriş alışkanlıkları, zevkler, tedarikçiler ve tazelik yereldir. Ders kitabı, artan maliyet baskısının gıda perakendesini transnational'a doğru ittiğini ekler.",
+    "source": "Session 5 slides, p. 20; Morschett et al. 2015, p. 45"
+   },
+   {
+    "id": "books",
+    "label": "Kitaplar",
+    "answer": "multidomestic",
+    "why": "Dil, kültür ve yerel yayıncılık ile dağıtım ürünü ulusal kılar; sınır ötesi ölçek kazançları küçüktür.",
+    "source": "Session 5 slides, p. 20"
+   }
+  ],
+  "integration": "Entegrasyon",
+  "responsiveness": "Duyarlılık",
+  "integrationLong": "Küresel entegrasyon (maliyet düşürme) baskısını artırır",
+  "responsivenessLong": "Yerel duyarlılık baskısını artırır",
+  "pressureRight": "Doğru: {p} baskısını artırır.",
+  "pressureWrong": "Pek değil: {p} baskısını artırır.",
+  "pressureScore": "{s}/{n} doğru · {d} cevaplandı",
+  "pIntegrationWord": "entegrasyon (maliyet)",
+  "pResponsivenessWord": "yerel duyarlılık",
+  "sampleQuestion": "Aşağıdakilerden hangisinin, bir firmanın yerel duyarlı olma (locally responsive) baskısını artırma olasılığı daha düşüktür?",
+  "factors": [
+   {
+    "id": "tastes",
+    "text": "Tüketici zevk ve tercihlerindeki ulusal farklar",
+    "answer": "R",
+    "why": "Farklı zevkler, standart bir ürünün kötü uyacağı anlamına gelir; bu yüzden firma uyarlamak zorundadır. Örnek sorunun A şıkkı.",
+    "source": "Session 5 slides, p. 16; Session 1 slides, p. 3"
+   },
+   {
+    "id": "infra",
+    "text": "Altyapı ve geleneksel uygulamalardaki farklar",
+    "answer": "R",
+    "why": "Ürünler ve süreçler yerel altyapıya ve geleneklere uymalıdır. Örnek sorunun B şıkkı.",
+    "source": "Session 5 slides, p. 16; Session 1 slides, p. 3"
+   },
+   {
+    "id": "switching",
+    "text": "Tüketiciler için geçiş maliyetleri (switching costs; kolayca tedarikçi değiştirebilen güçlü alıcılar)",
+    "answer": "I",
+    "why": "Düşük geçiş maliyetli güçlü tüketiciler fiyatları aşağı çeker: bu bir maliyet düşürme baskısıdır. Örnek sorunun cevabı bu yüzden C şıkkıdır.",
+    "source": "Session 5 slides, p. 14; Session 1 slides, p. 3"
+   },
+   {
+    "id": "hostgov",
+    "text": "Ev sahibi ülke hükümetinin talepleri (yerel kurallar, korumacılık)",
+    "answer": "R",
+    "why": "Hükümetler yerel üretim ya da uyarlanmış ürünler şart koşabilir. Örnek sorunun D şıkkı.",
+    "source": "Session 1 slides, p. 3; Morschett et al. 2015, p. 32"
+   },
+   {
+    "id": "commodity",
+    "text": "Evrensel ihtiyaçları karşılayan emtia tipi ürünler",
+    "answer": "I",
+    "why": "Ürün her yerde aynı olduğunda firmalar fiyatla rekabet eder, bu yüzden maliyet baskısı yüksektir.",
+    "source": "Session 5 slides, p. 14"
+   },
+   {
+    "id": "lowcost",
+    "text": "Düşük maliyetli yerlerde bulunan başlıca rakipler",
+    "answer": "I",
+    "why": "Maliyetleri düşük rakipler, firmayı kendi maliyetlerini düşürmeye zorlar; örneğin üretimi yoğunlaştırarak.",
+    "source": "Session 5 slides, p. 14"
+   },
+   {
+    "id": "excess",
+    "text": "Sektörde atıl (fazla) kapasite",
+    "answer": "I",
+    "why": "Boş kapasite fiyat rekabetine ve maliyet düşürme baskısına yol açar.",
+    "source": "Session 5 slides, p. 14"
+   },
+   {
+    "id": "channels",
+    "text": "Ülkeler arasında dağıtım kanallarındaki farklar",
+    "answer": "R",
+    "why": "Ürünler müşterilere farklı yollarla ulaşıyorsa dağıtım stratejisinin uyarlanması gerekir.",
+    "source": "Session 5 slides, p. 16"
+   },
+   {
+    "id": "scale",
+    "text": "Büyük ölçek ekonomileri ve dik bir deneyim eğrisi",
+    "answer": "I",
+    "why": "Ölçek kazançları ne kadar büyükse, firma az sayıda yerde üretilen tek bir standart ürünü o kadar çok ister.",
+    "source": "Morschett et al. 2015, p. 30"
+   },
+   {
+    "id": "homog",
+    "text": "Homojen müşteri ihtiyaçları ve küresel müşteriler",
+    "answer": "I",
+    "why": "Ortak ihtiyaçlar standart ürünleri ve aktarılabilir pazarlamayı mümkün kılar (market drivers, pazar etkenleri).",
+    "source": "Morschett et al. 2015, p. 30"
+   },
+   {
+    "id": "income",
+    "text": "Ülkeler arasında farklı gelir düzeyleri ve iklim",
+    "answer": "R",
+    "why": "Gelir ya da iklimden kaynaklanan talep farkları uyarlanmış ürünler gerektirir.",
+    "source": "Morschett et al. 2015, p. 31"
+   },
+   {
+    "id": "standards",
+    "text": "Tek tip teknik standartlar ve düşük ticaret engelleri",
+    "answer": "I",
+    "why": "Ortak standartlar ve serbest ticaret, birçok pazar için tek bir ürünü mümkün kılar (governmental drivers, hükümet etkenleri).",
+    "source": "Morschett et al. 2015, p. 31"
+   }
+  ],
+  "summary": {
+   "columns": [
+    "Home replication",
+    "Multidomestic",
+    "Global",
+    "Transnational"
+   ],
+   "rows": [
+    {
+     "label": "Karşılıklı bağımlılık",
+     "cells": [
+      "Orta",
+      "Düşük",
+      "Orta",
+      "Yüksek"
+     ]
+    },
+    {
+     "label": "Yurtdışı yan kuruluşların rolü",
+     "cells": [
+      "Genel merkezin yetkinliklerini uyarlar ve kullanır",
+      "Bağımsız; yerel fırsatları kullanır",
+      "Genel merkezin girişimlerini uygular",
+      "Yan kuruluşların farklılaşmış katkısı"
+     ]
+    },
+    {
+     "label": "Bilgi akışları",
+     "cells": [
+      "Genel merkezde geliştirilir ve yan kuruluşlara aktarılır",
+      "Yerel yan kuruluşlarda geliştirilir ve depolanır",
+      "Çoğunlukla genel merkezde ve bazı kilit yerlerde geliştirilir ve depolanır",
+      "Yan kuruluşlarda yaratılır ve aralarında dağıtılır"
+     ]
+    },
+    {
+     "label": "Bilgi akışlarının yönü",
+     "cells": [
+      "Yoğun, genel merkez → yan kuruluş",
+      "Genel merkezden ve genel merkeze sınırlı akış",
+      "Yoğun, genel merkez → yan kuruluş",
+      "Yoğun, çok yönlü"
+     ]
+    },
+    {
+     "label": "Örgüt yapısı",
+     "cells": [
+      "International division",
+      "Worldwide area",
+      "Worldwide product",
+      "Global matrix"
+     ]
+    }
+   ]
+  },
+  "strategies": [
+   {
+    "id": "global",
+    "examples": "Mikroçipler, tüketici elektroniği, sivil uçaklar",
+    "pros": [
+     "Ölçek ve kapsam ekonomileri: tek ürün, tek yapı, tek kültür",
+     "Tutarlı kurumsal imaj ve yeni ürünlerin daha hızlı yayılması",
+     "Öğrenme etkileri ve yatırımın daha hızlı geri dönmesi"
+    ],
+    "cons": [
+     "Faaliyetleri yoğunlaştırmanın riskleri; kur riskleri",
+     "Azalan esneklik ve duyarlılık",
+     "Müşteri istekleri ya da düzenlemeler farklıyken aşırı standardizasyon başarısız olur",
+     "Liability of foreignness (yabancılık dezavantajı; Fransa'da Disney)"
+    ],
+    "source": "Session 5 slides, pp. 13, 20, 26–28"
+   },
+   {
+    "id": "transnational",
+    "examples": "İlaç, otomobil, telekomünikasyon, paketli gıda",
+    "pros": [
+     "Duyarlılık, ölçek ve öğrenmeyi dengeler",
+     "Birbirine bağımlı yan kuruluşlar yetkinlik merkezi olarak çalışır",
+     "Bilgi yan kuruluşlarda yaratılır ve aralarında paylaşılır"
+    ],
+    "cons": [
+     "Son derece karmaşık, maliyetli ve uygulaması zor",
+     "Buna gerçekten ulaşan MNC sayısı az; yalnızca iki güç de eşit derecede yüksekse önerilir"
+    ],
+    "source": "Session 5 slides, pp. 20, 32, 34; Morschett et al. 2015, pp. 34–35"
+   },
+   {
+    "id": "homerep",
+    "examples": "Slaytta yok",
+    "pros": [
+     "Genel merkezin yetkinliklerini ve bilgisini yurtdışı pazarlara aktarır",
+     "Basit: yan kuruluşlar ana pazara yapılmış, genel merkezce koordine edilen 'eklemeler'dir"
+    ],
+    "cons": [
+     "Ev sahibi ülkelere az uyarlama, yan kuruluşlar arasında az entegrasyon",
+     "Rakipler ortaya çıktıkça daha az uygulanabilir hale gelir"
+    ],
+    "source": "Session 5 slides, pp. 22, 33–34; Morschett et al. 2015, p. 33"
+   },
+   {
+    "id": "multidomestic",
+    "examples": "Bireysel bankacılık, gıda perakendesi, kitaplar",
+    "pros": [
+     "Ürünler her ülkeye özenle uyarlanır: daha iyi uyum, daha fazla gelir",
+     "Yan kuruluş inovasyonu ve riskin çeşitlendirilmesi"
+    ],
+    "cons": [
+     "Yan kuruluşların vizyonu, kültürü ve süreçleri genel merkezden uzaklaşır",
+     "Az bilgi paylaşımı: faaliyetlerin tekrarı ve azalan ölçek ekonomileri",
+     "Yalnızca maliyet baskıları çok yoğun değilse mümkündür"
+    ],
+    "source": "Session 5 slides, pp. 18, 20, 24–25"
+   }
+  ]
+ }
+}

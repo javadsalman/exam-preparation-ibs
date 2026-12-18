@@ -1,0 +1,1083 @@
+{
+ "meta": {
+  "lang": "pl",
+  "title": "IBS 5 Integracja a dostosowanie lokalne",
+  "subtitle": "Standaryzować czy dostosowywać? Dwie presje, cztery strategie Bartletta i Ghoshala, role centrali i filii oraz korporacje wielonarodowe z rynków wschodzących.",
+  "search": "Strona do nauki do zajęć 5 (Session 5) kursu International Business Strategy w Akademii Leona Koźmińskiego: global integration (integracja globalna) a local responsiveness (dostosowanie lokalne). Zawiera mapę myśli zajęć, kluczowe cytaty ze slajdów, siatkę I–R, na której przypisujesz branże do czterech strategii Bartletta i Ghoshala, sprawdzian presji wzorowany na przykładowym pytaniu prowadzącego, fiszki i quiz treningowy."
+ },
+ "ui": {
+  "course": "International Business Strategy · Zajęcia 5 · P. Wójcik, M. Krzyżanowska",
+  "langLabel": "Język",
+  "pagesLabel": "Inne strony do nauki",
+  "pages": {
+   "01-globalisation": "Globalizacja i dystans",
+   "02-internationalization": "Proces internacjonalizacji",
+   "03-entry-modes": "Formy wejścia na rynki zagraniczne",
+   "04-outsourcing-ethics": "Offshoring i etyka",
+   "06-final-test": "Trening przed testem końcowym"
+  },
+  "mapTitle": "Mapa myśli zajęć",
+  "mapIntro": "Wybierz węzeł, aby przeczytać, co mówią o nim slajdy. Na małym ekranie przewijaj mapę w bok.",
+  "mapLabel": "Mapa myśli zajęć 5. Każdy węzeł jest przyciskiem.",
+  "panelEmpty": "Wybierz węzeł na mapie.",
+  "sourceLabel": "Źródło",
+  "quotesTitle": "Ze slajdów",
+  "quotesIntro": "Krótkie fragmenty słowami prowadzących, z numerem strony slajdów.",
+  "summaryTitle": "Bartlett i Ghoshal: podsumowanie strategii",
+  "summaryCaption": "Slajdy Session 5, s. 34",
+  "summaryRowHead": "Strategia",
+  "strategiesTitle": "Cztery strategie: zalety i wady",
+  "prosLabel": "Zalety",
+  "consLabel": "Wady",
+  "examplesLabel": "Przykłady ze slajdów",
+  "gridTitle": "Sortowanie na siatce I–R",
+  "gridIntro": "Przypisz każdą branżę do ćwiartki, w której umieszcza ją slajd z zajęć 5 (s. 20). Wybierz kartę, a potem ćwiartkę. Myszą możesz też przeciągnąć kartę.",
+  "pressureTitle": "Sprawdzian presji",
+  "pressureIntro": "Czy dany czynnik zwiększa presję na integrację globalną (redukcję kosztów), czy na dostosowanie lokalne? Ćwiczenie odpowiada przykładowemu pytaniu prowadzącego.",
+  "sampleLabel": "Przykładowe pytanie prowadzącego",
+  "sampleSource": "Session 1 slides, p. 3",
+  "sampleHint": "Pierwsze cztery czynniki poniżej to jego cztery odpowiedzi. Oznacz je, a będziesz mieć odpowiedź.",
+  "exampleTag": "Przykład",
+  "reset": "Resetuj",
+  "cardsTitle": "Fiszki",
+  "cardsIntro": "Dotknij karty lub naciśnij spację, aby ją odwrócić. Oznaczaj każdą kartę; oznaczenia zostają na tym urządzeniu.",
+  "filterLabel": "Temat",
+  "filterAll": "Wszystkie tematy",
+  "shuffle": "Przetasuj",
+  "clearMarks": "Wyczyść oznaczenia",
+  "prev": "Wstecz",
+  "next": "Dalej",
+  "knew": "Umiem",
+  "again": "Jeszcze raz",
+  "front": "Pytanie",
+  "back": "Odpowiedź",
+  "flipHint": "Dotknij lub naciśnij spację, aby odwrócić",
+  "cardProgress": "Karta {i} z {n} · umiem {k} · jeszcze raz {a}",
+  "noCards": "Brak kart w tym temacie.",
+  "tags": {
+   "pressures": "Presje",
+   "standardisation": "Standaryzacja i adaptacja",
+   "strategies": "Strategie Bartletta i Ghoshala",
+   "lof": "Liability of foreignness",
+   "structure": "Struktura organizacyjna",
+   "hq": "Centrala i filie",
+   "theories": "OLI i korporacje z rynków wschodzących",
+   "cases": "Case study i warsztat"
+  },
+  "quizTitle": "Mini quiz",
+  "quizIntro": "Jedno pytanie naraz, w stylu przykładowego pytania prowadzącego.",
+  "quizHonesty": "Te pytania treningowe zostały ułożone na podstawie slajdów. Prawdziwe pytania testowe nie są znane.",
+  "questionOf": "Pytanie {i} z {n}",
+  "correct": "Dobrze.",
+  "incorrect": "Niezupełnie. Prawidłowa odpowiedź to {l}.",
+  "nextQuestion": "Następne pytanie",
+  "seeScore": "Zobacz wynik",
+  "scoreLine": "Twój wynik: {s} z {n}.",
+  "retryWrong": "Powtórz błędne",
+  "restart": "Zacznij od nowa",
+  "allRight": "Wszystko dobrze. Brawo.",
+  "footerSourcesTitle": "Źródła",
+  "footerSources": [
+   "Slajdy z zajęć 5: Global integration vs. local responsiveness (P. Wójcik, M. Krzyżanowska), semestr zimowy 2026/2027.",
+   "Slajdy z zajęć 1: przykładowe pytanie testowe, s. 3 (P. Wójcik).",
+   "Lista lektur i zadań na ćwiczenia 2026–2027 (pytania do case study Volvo Trucks).",
+   "Morschett, D., Schramm-Klein, H. & Zentes, J. (2015). Strategic International Management. Springer. Rozdziały 2, 3 i 5."
+  ],
+  "footerNote": "Nieoficjalna pomoc do nauki przygotowana na podstawie slajdów z kursu. Nie została przygotowana ani sprawdzona przez prowadzących.",
+  "loadError": "Nie udało się wczytać tekstu strony. Odśwież stronę."
+ },
+ "mindmap": [
+  {
+   "id": "root",
+   "parent": "",
+   "label": "Integracja a dostosowanie lokalne",
+   "detail": "Zajęcia 5 pytają, w jakim stopniu korporacja wielonarodowa powinna standaryzować (global integration, integracja globalna), a w jakim dostosowywać się (local responsiveness, dostosowanie lokalne). Obie presje to odrębne wymiary. Razem dają cztery strategie Bartletta i Ghoshala.",
+   "source": "Session 5 slides, pp. 12, 19"
+  },
+  {
+   "id": "mnc",
+   "parent": "root",
+   "label": "Korporacja wielonarodowa (MNC)",
+   "detail": "OECD: przedsiębiorstwo, które angażuje się w FDI (bezpośrednie inwestycje zagraniczne, BIZ) i kontroluje działalność tworzącą wartość w więcej niż jednym kraju. FDI oznacza udział kapitałowy co najmniej 10% w przedsiębiorstwie z siedzibą za granicą (OECD i ONZ). MNC zwykle mają placówki na całym świecie i osiągają dużą część przychodów za granicą.",
+   "source": "Session 5 slides, p. 3"
+  },
+  {
+   "id": "oli",
+   "parent": "mnc",
+   "label": "Eclectic paradigm (OLI)",
+   "detail": "Dunning (1993), dla MNE z rynków rozwiniętych (paradygmat eklektyczny). O: posiadanie unikalnych zasobów, np. marki lub technologii (firm-specific advantage, FSA – przewaga specyficzna dla firmy). L: lokowanie działalności tam, gdzie zasoby lub popyt są dostępne, unikalne lub tańsze (country-specific advantage, CSA – przewaga specyficzna dla kraju). I: działanie w ramach własnej hierarchii firmy zamiast transakcji rynkowych, czyli ekspansja przez FDI.",
+   "source": "Session 5 slides, pp. 4–5"
+  },
+  {
+   "id": "springboard",
+   "parent": "mnc",
+   "label": "Springboard theory",
+   "detail": "Luo i Tung (2007, 2018), dla MNE z rynków wschodzących (teoria trampoliny). Stosują one szybkie, powtarzalne przejęcia transgraniczne, aby zrekompensować słabości i pokonać niekorzyści późnego wejścia (latecomer disadvantages). Pięcioetapowa spirala wznosząca: internacjonalizacja do wewnątrz, radykalne wychodzące FDI, transfer zdolności do kraju macierzystego, wzmacnianie zdolności w kraju, globalne „katapultowanie się” (global catapulting) z silniejszymi zdolnościami.",
+   "source": "Session 5 slides, pp. 9–10"
+  },
+  {
+   "id": "emtypology",
+   "parent": "mnc",
+   "label": "Typologia MNE z rynków wschodzących",
+   "detail": "Luo i Tung (2007). Dwa wymiary: własność (prywatna lub państwowa) i dywersyfikacja międzynarodowa (wąska lub szeroka). Global challengers (globalni rywale): prywatne, szeroka. Niche entrepreneurs (przedsiębiorcy niszowi): prywatne, wąska. Transnational agents (agenci transnarodowi): państwowe, szeroka. Narrow specialists (wąscy specjaliści): państwowe, wąska.",
+   "source": "Session 5 slides, p. 11"
+  },
+  {
+   "id": "cee",
+   "parent": "mnc",
+   "label": "Korporacje wielonarodowe z EŚW",
+   "detail": "Wykład omawia korporacje wielonarodowe z rynków wschodzących, w tym z Europy Środkowo-Wschodniej (EŚW, CEE). Slajd z typologią pokazuje obok siatki firmy polskie i inne z regionu, np. PKO Bank Polski, Orlen i MOL po stronie państwowych firm o wąskiej dywersyfikacji. Slajdy pokazują też rosnące znaczenie gospodarek wschodzących na liście Fortune 500 i w FDI.",
+   "source": "Session 5 slides, pp. 6–8, 11"
+  },
+  {
+   "id": "dilemma",
+   "parent": "root",
+   "label": "Standaryzacja a adaptacja",
+   "detail": "Główny dylemat zajęć. Standaryzować, aby zyskać efektywność i spójność, czy dostosowywać się do każdego rynku lokalnego. Barier dla standaryzacji może być wiele.",
+   "source": "Session 5 slides, pp. 12, 15"
+  },
+  {
+   "id": "stdbenefits",
+   "parent": "dilemma",
+   "label": "Korzyści ze standaryzacji",
+   "detail": "Korzyści skali i zakresu (economies of scale and scope: jeden produkt, jedna struktura organizacyjna, jedna kultura); spójny wizerunek firmy; integracja i koordynacja międzynarodowa; szybsze upowszechnianie nowych koncepcji i produktów; efekty uczenia się; szybszy zwrot z inwestycji.",
+   "source": "Session 5 slides, p. 13"
+  },
+  {
+   "id": "costpressure",
+   "parent": "dilemma",
+   "label": "Presja na redukcję kosztów",
+   "detail": "Największa (1) w branżach wytwarzających produkty typu commodity, zaspokajające uniwersalne potrzeby, (2) gdy główni konkurenci działają w lokalizacjach o niskich kosztach, (3) przy nadwyżce mocy produkcyjnych, (4) gdy konsumenci są silni i mają niskie koszty zmiany dostawcy (switching costs).",
+   "source": "Session 5 slides, p. 14"
+  },
+  {
+   "id": "respressure",
+   "parent": "dilemma",
+   "label": "Presja na dostosowanie lokalne",
+   "detail": "Wynika z (1) istotnych różnic w gustach i preferencjach konsumentów między krajami, (2) różnic w tradycyjnych praktykach i infrastrukturze, (3) różnic w kanałach dystrybucji. Zwiększają ją także żądania rządu kraju goszczącego (jedna z odpowiedzi w przykładowym pytaniu prowadzącego).",
+   "source": "Session 5 slides, p. 16; Session 1 slides, p. 3"
+  },
+  {
+   "id": "adaptbenefits",
+   "parent": "dilemma",
+   "label": "Korzyści z adaptacji lokalnej",
+   "detail": "Lepsze dopasowanie do rynku, a więc wyższe przychody; działalność innowacyjna filii; dywersyfikacja ryzyka; większa konkurencyjność (przykład ze slajdu: samochody amerykańskie a europejskie).",
+   "source": "Session 5 slides, p. 18"
+  },
+  {
+   "id": "bg",
+   "parent": "root",
+   "label": "Model Bartletta i Ghoshala",
+   "detail": "Klasyfikacja strategii MNE (Bartlett i Ghoshal, 1989). Oś pionowa: presja na integrację globalną. Oś pozioma: presja na dostosowanie lokalne. Cztery ćwiartki: home replication, global, multidomestic, transnational.",
+   "source": "Session 5 slides, pp. 19–20"
+  },
+  {
+   "id": "global",
+   "parent": "bg",
+   "label": "Global strategy",
+   "detail": "Global strategy (strategia globalna): silna integracja, słabe dostosowanie. Traktuje świat w dużej mierze jako jeden rynek i jedno źródło zaopatrzenia, z niewielkim zróżnicowaniem lokalnym. Przykłady ze slajdu: mikrochipy, elektronika użytkowa, samoloty cywilne. Struktura: worldwide product division (światowe działy produktowe). Peng (Global, z listy lektur) nazywa ją global standardization.",
+   "source": "Session 5 slides, pp. 20, 26, 39"
+  },
+  {
+   "id": "homerep",
+   "parent": "bg",
+   "label": "Home replication strategy",
+   "detail": "Home replication (replikacja modelu z kraju macierzystego): słaba integracja, słabe dostosowanie. Filie zagraniczne są „dodatkami” do rynku macierzystego, koordynowanymi i zarządzanymi przez centralę. Wiedza powstaje w centrali i jest przekazywana filiom. Struktura: international division (dział międzynarodowy). Podręcznik nazywa ją international strategy (strategia międzynarodowa).",
+   "source": "Session 5 slides, pp. 22, 34, 36"
+  },
+  {
+   "id": "multidomestic",
+   "parent": "bg",
+   "label": "Multidomestic strategy",
+   "detail": "Multidomestic strategy (strategia multikrajowa/wielokrajowa): słaba integracja, silne dostosowanie. Filie są niezależne; centrala daje menedżerom krajowym dużą autonomię; produkty są dostosowywane do każdego kraju. Możliwa, gdy presja kosztowa nie jest zbyt silna. Wada: dublowanie działań i mniejsze korzyści skali. Struktura: worldwide area (struktura regionalna). Peng (Global, z listy lektur) nazywa ją localization.",
+   "source": "Session 5 slides, pp. 23–25, 38"
+  },
+  {
+   "id": "transnational",
+   "parent": "bg",
+   "label": "Transnational strategy",
+   "detail": "Transnational strategy (strategia transnarodowa): silna integracja, silne dostosowanie. Równoważy dostosowanie, skalę i uczenie się. Współzależne filie działają jako centra kompetencji; wiedza przepływa w wielu kierunkach. „Standardize where feasible; adapt where appropriate” (standaryzuj, gdzie to wykonalne; dostosowuj, gdzie to właściwe). Struktura: global matrix (globalna macierz). Podręcznik ostrzega, że jest złożona i kosztowna.",
+   "source": "Session 5 slides, pp. 30–32, 40"
+  },
+  {
+   "id": "lof",
+   "parent": "bg",
+   "label": "Liability of foreignness",
+   "detail": "Liability of foreignness (koszty/obciążenie obcości) to wada strategii globalnej: lokalne instytucje (normy i zachowania) podważają standaryzowane modele biznesowe, co ogranicza oszczędności kosztowe. Przykłady: procesy sądowe Disneya we Francji z powodu przeniesionych zasad polityki kadrowej; nazwa Chevy Nova na rynkach hiszpańskojęzycznych; Mitsubishi Pajero przemianowane na Montero.",
+   "source": "Session 5 slides, pp. 28–29"
+  },
+  {
+   "id": "overtime",
+   "parent": "bg",
+   "label": "Strategie zmieniają się w czasie",
+   "detail": "Gdy pojawiają się konkurenci, strategie home replication i multidomestic tracą rację bytu. Strzałki na slajdzie prowadzą od home replication do global i do transnational oraz od multidomestic do transnational.",
+   "source": "Session 5 slides, p. 33"
+  },
+  {
+   "id": "structure",
+   "parent": "root",
+   "label": "Struktura organizacyjna",
+   "detail": "Relacje podległości, „prostokąty i linie”. Kluczowy wybór to centralizacja a decentralizacja: ile decyzji zostaje w centrali. Model etapów struktury międzynarodowej (international structural stages model) wiąże strukturę ze zróżnicowaniem produktów za granicą i udziałem sprzedaży zagranicznej w sprzedaży ogółem.",
+   "source": "Session 5 slides, pp. 35, 37"
+  },
+  {
+   "id": "intldiv",
+   "parent": "structure",
+   "label": "International division",
+   "detail": "International division (dział międzynarodowy): odpowiedzialność za całą działalność zagraniczną zostaje przeniesiona do osobnego działu międzynarodowego w centrali korporacji. Pasuje do home replication.",
+   "source": "Session 5 slides, p. 36"
+  },
+  {
+   "id": "area",
+   "parent": "structure",
+   "label": "Worldwide area structure",
+   "detail": "Worldwide area structure (struktura regionalna): filie podlegają menedżerom odpowiedzialnym za region geograficzny; każdy region ma odpowiedzialność produktową i funkcjonalną. Koszt: dublowanie personelu, systemów i kapitału na wielu rynkach. Pasuje do strategii multidomestic.",
+   "source": "Session 5 slides, p. 38"
+  },
+  {
+   "id": "product",
+   "parent": "structure",
+   "label": "Worldwide product division",
+   "detail": "Worldwide product division (światowe działy produktowe): działy produktowe w centrali odpowiadają za swoje produkty na całym świecie. Sprzyja globalnej specjalizacji i korzyściom skali; mniej wrażliwa na warunki lokalne. Pasuje do strategii globalnej.",
+   "source": "Session 5 slides, p. 39"
+  },
+  {
+   "id": "matrix",
+   "parent": "structure",
+   "label": "Global matrix",
+   "detail": "Global matrix (globalna macierz): „siatka” łącząca linie produktowe i regionalne. Pasuje do strategii transnational i jest punktem końcowym modelu etapów struktury.",
+   "source": "Session 5 slides, pp. 37, 40"
+  },
+  {
+   "id": "hq",
+   "parent": "root",
+   "label": "Relacje centrala–filia",
+   "detail": "Jak centrala i filie zagraniczne dzielą się rolami i jak przepływa między nimi wiedza.",
+   "source": "Session 5 slides, p. 41"
+  },
+  {
+   "id": "knowflows",
+   "parent": "hq",
+   "label": "Model przepływów wiedzy",
+   "detail": "Gupta i Govindarajan (1991): role według odpływu wiedzy z filii i jej napływu do filii. Global innovator (globalny innowator): duży odpływ, mały napływ. Integrated player (zintegrowany uczestnik): duży, duży. Implementer (wykonawca): mały odpływ, duży napływ. Local innovator (lokalny innowator): mały, mały.",
+   "source": "Session 5 slides, p. 42"
+  },
+  {
+   "id": "roledet",
+   "parent": "hq",
+   "label": "Determinanty roli filii",
+   "detail": "Birkinshaw i Hood (1998), Cantwell i Mudambi (2005): strategia centrali (alokacja zasobów i odpowiedzialności), własne decyzje filii i ich ewolucja oraz otoczenie makroekonomiczne i konkurencyjne. Rola zależy też od branży i działalności filii.",
+   "source": "Session 5 slides, p. 43"
+  },
+  {
+   "id": "subroles",
+   "parent": "hq",
+   "label": "Role filii według strategii",
+   "detail": "Home replication: dostosowuje i wykorzystuje kompetencje centrali. Multidomestic: niezależna, wykorzystuje lokalne szanse. Global: realizuje inicjatywy centrali. Transnational: zróżnicowany wkład filii.",
+   "source": "Session 5 slides, p. 34"
+  },
+  {
+   "id": "inclass",
+   "parent": "root",
+   "label": "Na zajęciach",
+   "detail": "Do tych zajęć należały dwie aktywności: warsztat i dyskusja nad case study z Harvardu.",
+   "source": "Course schedule; tutorial readings list"
+  },
+  {
+   "id": "kiori",
+   "parent": "inclass",
+   "label": "KIORI Strategy Room",
+   "detail": "Druga część zajęć to warsztat „KIORI Strategy Room – Global Integration vs Local Responsiveness” (M. Krzyżanowska), prowadzony w formie modułów online. Jego treści nie ma w pliku ze slajdami, więc ta strona go nie obejmuje.",
+   "source": "Course schedule"
+  },
+  {
+   "id": "volvo",
+   "parent": "inclass",
+   "label": "Case study Volvo Trucks",
+   "detail": "Porter i Sölvell, Volvo Trucks (A): Penetrating the US Market. Pytania z listy lektur: porównaj branżę w USA i w Europie; dlaczego Volvo Trucks rozwijało się w USA przez FDI, a nie eksport (zalety i wady); dlaczego nie odnosiło sukcesu w USA do 2000 r. (wskazówka: użyj modelu Bartletta i Ghoshala); co Volvo powinno zrobić w 2000 r.? Tekstu case study tu nie ma.",
+   "source": "Tutorial readings list, Session 5"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "q1",
+   "text": "Pressure for costs reductions is the greatest: 1. In industries producing commodity-type products that fulfill universal needs 2. When major competitors are based in low-cost locations 3. In case of excess capacity 4. When consumers are powerful and face low switching costs",
+   "source": "Session 5 slides, p. 14",
+   "note": "Cztery źródła presji kosztowej. Niskie koszty zmiany dostawcy (switching costs) należą tutaj, a nie do dostosowania lokalnego."
+  },
+  {
+   "id": "q2",
+   "text": "Pressure for local responsiveness derives from: 1. Significant differences in consumer tastes and preferences between countries 2. Differences in traditional practices and infrastructure 3. Differences in distribution channels",
+   "source": "Session 5 slides, p. 16",
+   "note": "Trzy źródła presji na dostosowanie lokalne wymienione na slajdzie."
+  },
+  {
+   "id": "q3",
+   "text": "Economies of scale and scope – One product – One organisational structure – One organisational culture • Consistent corporate image (trust issue) • International integration and coordination • Faster diffusion of new concepts/products • Learning effects • Quicker returns on investment",
+   "source": "Session 5 slides, p. 13",
+   "note": "Korzyści ze standaryzacji."
+  },
+  {
+   "id": "q4",
+   "text": "Local responsiveness means: – Better fit with the market → increased income – Subsidiary innovation activities – Diversification of risk – Increased competitiveness (US vs. European cars)",
+   "source": "Session 5 slides, p. 18",
+   "note": "Korzyści z adaptacji lokalnej."
+  },
+  {
+   "id": "q5",
+   "text": "firms implementing a global strategy treat the world as largely one market and one source of supply with little local variation. Importantly, competitive advantage is developed largely on a global basis.",
+   "source": "Session 5 slides, p. 26",
+   "note": "Definicja strategii globalnej."
+  },
+  {
+   "id": "q6",
+   "text": "Firms can experience a “liability of Foreignness” – where different local institutions (norms and behaviours) challenge standardized business models, corporate behaviour and systems. This limits the potential for cost efficiencies.",
+   "source": "Session 5 slides, p. 28",
+   "note": "Dlaczego pełna standaryzacja może zawieść. Przykład na slajdzie: Disney we Francji."
+  },
+  {
+   "id": "q7",
+   "text": "Managers have little incentive to share knowledge and experience with those in other countries, leading to duplication of activities and reduced economies of scale.",
+   "source": "Session 5 slides, p. 25",
+   "note": "Główna wada strategii multidomestic."
+  },
+  {
+   "id": "q8",
+   "text": "Structure: interdependent subsidiaries differentiated by role and capabilities (competence centers). … Thus, transnational strategy implies a flexible approach: standardize where feasible; adapt where appropriate.",
+   "source": "Session 5 slides, p. 32",
+   "note": "Rozwiązanie transnarodowe w jednym zdaniu."
+  },
+  {
+   "id": "q9",
+   "text": "As competitors emerge, these strategies become less viable",
+   "source": "Session 5 slides, p. 33",
+   "note": "Mowa o home replication i multidomestic: obie mają słabą integrację."
+  },
+  {
+   "id": "q10",
+   "text": "Internalization: Operating within an organizational hierarchy rather than relying on market transactions (expansion through FDI)",
+   "source": "Session 5 slides, p. 5",
+   "note": "„I” w OLI Dunninga. O to przewaga specyficzna dla firmy (FSA), L to przewaga specyficzna dla kraju (CSA)."
+  },
+  {
+   "id": "q11",
+   "text": "HQ’s strategy: Decisions undertaken by HQ regarding resource and responsibilities allocation between the subsidiaries",
+   "source": "Session 5 slides, p. 43",
+   "note": "Jedna z determinant roli filii, obok własnych decyzji filii i otoczenia."
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "f1",
+   "tag": "pressures",
+   "front": "Kiedy presja na redukcję kosztów jest największa? Podaj cztery warunki.",
+   "back": "Produkty typu commodity zaspokajające uniwersalne potrzeby; główni konkurenci w lokalizacjach o niskich kosztach; nadwyżka mocy produkcyjnych; silni konsumenci z niskimi kosztami zmiany dostawcy (switching costs). (Slajdy Session 5, s. 14)"
+  },
+  {
+   "id": "f2",
+   "tag": "pressures",
+   "front": "Skąd bierze się presja na dostosowanie lokalne (local responsiveness)?",
+   "back": "Z różnic w gustach i preferencjach konsumentów; różnic w tradycyjnych praktykach i infrastrukturze; różnic w kanałach dystrybucji (s. 16). Zwiększają ją też żądania rządu kraju goszczącego (przykładowe pytanie z Session 1)."
+  },
+  {
+   "id": "f3",
+   "tag": "pressures",
+   "front": "Czy niskie koszty zmiany dostawcy (switching costs) pchają firmę w stronę integracji czy dostosowania?",
+   "back": "W stronę integracji (redukcji kosztów). Silni nabywcy, którzy łatwo zmieniają dostawcę, wymuszają niższe ceny. Dlatego „switching costs” to odpowiedź, która najmniej prawdopodobnie zwiększa presję na dostosowanie lokalne."
+  },
+  {
+   "id": "f4",
+   "tag": "pressures",
+   "front": "Wymień cztery grupy sił sprzyjających integracji globalnej według podręcznika.",
+   "back": "Czynniki rynkowe, kosztowe, rządowe i konkurencyjne (market, cost, governmental, competitive drivers; Yip; Morschett i in. 2015, s. 30)."
+  },
+  {
+   "id": "f5",
+   "tag": "standardisation",
+   "front": "Wymień korzyści ze standaryzacji.",
+   "back": "Korzyści skali i zakresu; spójny wizerunek firmy; integracja i koordynacja; szybsze upowszechnianie nowych produktów; efekty uczenia się; szybszy zwrot z inwestycji. (s. 13)"
+  },
+  {
+   "id": "f6",
+   "tag": "standardisation",
+   "front": "Wymień korzyści z adaptacji lokalnej.",
+   "back": "Lepsze dopasowanie do rynku i wyższe przychody; innowacje w filiach; dywersyfikacja ryzyka; większa konkurencyjność. (s. 18)"
+  },
+  {
+   "id": "f7",
+   "tag": "strategies",
+   "front": "Jakie są dwie osie modelu Bartletta i Ghoshala?",
+   "back": "Presja na integrację globalną (oś pionowa) i presja na dostosowanie lokalne (oś pozioma). Traktuje się je jako dwa odrębne wymiary, a nie jedną linię."
+  },
+  {
+   "id": "f8",
+   "tag": "strategies",
+   "front": "Global strategy: która ćwiartka i które branże na slajdzie?",
+   "back": "Silna integracja, słabe dostosowanie. Mikrochipy, elektronika użytkowa, samoloty cywilne. (s. 20)"
+  },
+  {
+   "id": "f9",
+   "tag": "strategies",
+   "front": "Transnational strategy (strategia transnarodowa): które branże na slajdzie?",
+   "back": "Farmaceutyki, samochody, telekomunikacja, żywność paczkowana. Silna presja na obu osiach. (s. 20)"
+  },
+  {
+   "id": "f10",
+   "tag": "strategies",
+   "front": "Multidomestic strategy: które branże na slajdzie?",
+   "back": "Bankowość detaliczna, handel detaliczny żywnością, książki. Słaba integracja, silne dostosowanie. (s. 20)"
+  },
+  {
+   "id": "f11",
+   "tag": "strategies",
+   "front": "Czym jest home replication?",
+   "back": "Słaba presja na obu osiach. Filie zagraniczne są „dodatkami” do rynku macierzystego, zarządzanymi przez centralę; wiedza centrali jest przenoszona za granicę. Struktura: international division (dział międzynarodowy). Nazwa w podręczniku: international strategy. (s. 22, 34)"
+  },
+  {
+   "id": "f12",
+   "tag": "strategies",
+   "front": "Dokończ motto strategii transnational: „standardize where …; adapt where …”",
+   "back": "Standardize where feasible; adapt where appropriate (standaryzuj, gdzie to wykonalne; dostosowuj, gdzie to właściwe). (s. 32)"
+  },
+  {
+   "id": "f13",
+   "tag": "strategies",
+   "front": "Główne wady strategii globalnej?",
+   "back": "Ryzyko koncentracji działalności; mniejsza elastyczność i zdolność dostosowania; ryzyko walutowe; zbyt daleko idąca standaryzacja tam, gdzie potrzeby lub przepisy się różnią; zintegrowane działania mogą szkodzić poszczególnym rynkom; liability of foreignness (koszty obcości). (s. 27–28)"
+  },
+  {
+   "id": "f14",
+   "tag": "strategies",
+   "front": "Główne wady strategii multidomestic?",
+   "back": "Menedżerowie zagraniczni budują wizję, kulturę i procesy odmienne od centrali; mało dzielenia się wiedzą, więc dublowanie działań i mniejsze korzyści skali. (s. 25)"
+  },
+  {
+   "id": "f15",
+   "tag": "strategies",
+   "front": "Jaka jest główna słabość strategii transnational według podręcznika?",
+   "back": "Jest bardzo złożona, kosztowna i trudna do wdrożenia; niewiele MNC faktycznie ją osiąga. Zalecana tylko wtedy, gdy obie siły są równie silne. (Morschett i in. 2015, s. 34–35)"
+  },
+  {
+   "id": "f16",
+   "tag": "strategies",
+   "front": "Które strategie tracą rację bytu, gdy pojawiają się konkurenci?",
+   "back": "Home replication i multidomestic: dwie strategie o słabej integracji. (s. 33)"
+  },
+  {
+   "id": "f17",
+   "tag": "lof",
+   "front": "Jak przykład Disneya ilustruje liability of foreignness (koszty obcości)?",
+   "back": "Disney przeniósł swoją politykę kadrową do Francji; nie pasowała do francuskich pracowników i doprowadziła do procesów sądowych. Lokalne instytucje podważyły standaryzowany model. (s. 28)"
+  },
+  {
+   "id": "f18",
+   "tag": "lof",
+   "front": "Co pokazują Chevy Nova i Mitsubishi Pajero?",
+   "back": "Standaryzowane nazwy produktów mogą zawieść za granicą: „Nova” brzmi po hiszpańsku jak „nie jedzie”; Pajero przemianowano na Montero. (s. 28–29)"
+  },
+  {
+   "id": "f19",
+   "tag": "structure",
+   "front": "Przyporządkuj każdej strategii jej strukturę.",
+   "back": "Home replication: international division. Multidomestic: worldwide area. Global: worldwide product division. Transnational: global matrix. (s. 34–40)"
+  },
+  {
+   "id": "f20",
+   "tag": "hq",
+   "front": "Gupta i Govindarajan: wymień cztery role filii.",
+   "back": "Global innovator (duży odpływ, mały napływ); integrated player (duży, duży); implementer (mały odpływ, duży napływ); local innovator (mały, mały). (s. 42)"
+  },
+  {
+   "id": "f21",
+   "tag": "hq",
+   "front": "Co decyduje o roli filii?",
+   "back": "Strategia centrali (alokacja zasobów i odpowiedzialności), własne decyzje filii w cyklu jej życia oraz otoczenie makroekonomiczne i konkurencyjne. (s. 43)"
+  },
+  {
+   "id": "f22",
+   "tag": "hq",
+   "front": "Jak przepływa wiedza w czterech strategiach Bartletta i Ghoshala?",
+   "back": "Home replication i global: intensywnie centrala → filia. Multidomestic: przechowywana lokalnie, ograniczony przepływ. Transnational: tworzona w filiach i dzielona między nimi, w wielu kierunkach. (s. 34)"
+  },
+  {
+   "id": "f23",
+   "tag": "theories",
+   "front": "Co oznaczają O, L i I w paradygmacie eklektycznym (eclectic paradigm) Dunninga?",
+   "back": "Ownership (unikalne zasoby: FSA), Location (dostępne, unikalne lub tańsze zasoby albo popyt: CSA), Internalization (własna hierarchia zamiast transakcji rynkowych, czyli FDI). (s. 5)"
+  },
+  {
+   "id": "f24",
+   "tag": "theories",
+   "front": "Pięć etapów spirali springboard (trampoliny)?",
+   "back": "Internacjonalizacja do wewnątrz → radykalne wychodzące FDI → transfer zdolności do kraju macierzystego → wzmacnianie zdolności w kraju → globalne „katapultowanie się” z silniejszymi zdolnościami. (s. 9)"
+  },
+  {
+   "id": "f25",
+   "tag": "theories",
+   "front": "Czynniki wymuszające a zachęcające do „wybicia się” (spring): po jednym przykładzie.",
+   "back": "Wymuszające: pozycja późnego uczestnika (late mover), silni gracze globalni na rynku krajowym, słabe kluczowe kompetencje. Zachęcające: wsparcie rządu kraju macierzystego, gracze globalni gotowi sprzedać zasoby, przedsiębiorcze przywództwo. (s. 10)"
+  },
+  {
+   "id": "f26",
+   "tag": "theories",
+   "front": "Cztery typy MNE z rynków wschodzących według Luo i Tunga?",
+   "back": "Global challengers (prywatne, szeroka dywersyfikacja); niche entrepreneurs (prywatne, wąska); transnational agents (państwowe, szeroka); narrow specialists (państwowe, wąska). (s. 11)"
+  },
+  {
+   "id": "f27",
+   "tag": "cases",
+   "front": "O co pyta lista lektur w case study Volvo Trucks?",
+   "back": "Porównaj branżę w USA i w Europie; dlaczego FDI, a nie eksport w USA (zalety, wady); dlaczego brak sukcesu do 2000 r., z użyciem modelu Bartletta i Ghoshala; co Volvo powinno zrobić w 2000 r. (lista lektur na ćwiczenia)"
+  },
+  {
+   "id": "f28",
+   "tag": "mnc",
+   "front": "Jak slajdy definiują korporację wielonarodową (MNC)?",
+   "back": "OECD: przedsiębiorstwo, które angażuje się w FDI i kontroluje działalność tworzącą wartość w więcej niż jednym kraju. FDI oznacza zwykle udział kapitałowy co najmniej 10% w przedsiębiorstwie zagranicznym (OECD, ONZ). (Slajdy Session 5, s. 3)"
+  },
+  {
+   "id": "f29",
+   "tag": "springboard",
+   "front": "Perspektywa springboard (Luo i Tung 2007): po co MNE z rynków wschodzących stosują szybkie przejęcia transgraniczne?",
+   "back": "Aby zrekompensować słabości konkurencyjne, pokonać niekorzyści późnego wejścia (latecomer disadvantages), kontratakować globalnych konkurentów, ominąć bariery wejścia na rynki rozwinięte, zapewnić sobie wsparcie rządu kraju macierzystego i wykorzystać przewagi na innych rynkach wschodzących. (Slajdy Session 5, s. 10)"
+  },
+  {
+   "id": "f30",
+   "tag": "springboard",
+   "front": "Perspektywa springboard: dwie motywacje i dwa szczególne wyzwania MNE z rynków wschodzących",
+   "back": "Motywacje: poszukiwanie aktywów (asset seeking) i poszukiwanie okazji (opportunity seeking). Wyzwania: słaby ład korporacyjny, trudności z integracją po przejęciu, brak globalnego doświadczenia i kompetencji menedżerskich, słaba innowacyjność produktowa/procesowa. (Slajdy Session 5, s. 10)"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "x1",
+   "tag": "pressures",
+   "q": "Który z poniższych czynników najmniej prawdopodobnie zwiększa presję na lokalne dostosowanie (local responsiveness) firmy?",
+   "options": [
+    "Różnice między krajami w gustach i preferencjach konsumentów",
+    "Różnice w infrastrukturze i tradycyjnych praktykach",
+    "Koszty zmiany dostawcy (switching costs) dla konsumentów",
+    "Żądania rządu kraju goszczącego"
+   ],
+   "answer": 2,
+   "explain": "Gusty, infrastruktura i tradycyjne praktyki oraz żądania rządu kraju goszczącego skłaniają firmę do adaptacji. Koszty zmiany dostawcy należą do presji kosztowej: silni nabywcy z niskimi kosztami zmiany dostawcy obniżają ceny (slajdy Session 5, s. 14).",
+   "source": "Session 1 slides, p. 3 (lecturer's sample question)"
+  },
+  {
+   "id": "x2",
+   "tag": "pressures",
+   "q": "Który z poniższych czynników najmniej prawdopodobnie zwiększa presję na redukcję kosztów?",
+   "options": [
+    "Produkty typu commodity zaspokajające uniwersalne potrzeby",
+    "Główni konkurenci działający w lokalizacjach o niskich kosztach",
+    "Nadwyżka mocy produkcyjnych w branży",
+    "Różnice w kanałach dystrybucji między krajami"
+   ],
+   "answer": 3,
+   "explain": "Różne kanały dystrybucji są źródłem presji na dostosowanie lokalne (s. 16). Pozostałe trzy znajdują się na liście warunków presji kosztowej na slajdzie.",
+   "source": "Session 5 slides, pp. 14, 16"
+  },
+  {
+   "id": "x3",
+   "tag": "strategies",
+   "q": "Która branża na slajdzie z zajęć 5 przedstawiającym model Bartletta i Ghoshala jest umieszczona w ćwiartce multidomestic?",
+   "options": [
+    "Mikrochipy",
+    "Bankowość detaliczna",
+    "Samoloty cywilne",
+    "Farmaceutyki"
+   ],
+   "answer": 1,
+   "explain": "Bankowość detaliczna, handel detaliczny żywnością i książki to multidomestic. Mikrochipy i samoloty cywilne to global; farmaceutyki to transnational.",
+   "source": "Session 5 slides, p. 20"
+  },
+  {
+   "id": "x4",
+   "tag": "strategies",
+   "q": "Firma odczuwa silną presję na integrację globalną i silną presję na dostosowanie lokalne. Która strategia pasuje najlepiej?",
+   "options": [
+    "Home replication",
+    "Multidomestic",
+    "Global",
+    "Transnational"
+   ],
+   "answer": 3,
+   "explain": "Strategia transnational (transnarodowa) leży tam, gdzie obie presje są silne: równoważy dostosowanie, skalę i uczenie się.",
+   "source": "Session 5 slides, pp. 19, 32"
+  },
+  {
+   "id": "x5",
+   "tag": "standardisation",
+   "q": "Co z poniższych najmniej prawdopodobnie jest korzyścią ze standaryzacji?",
+   "options": [
+    "Korzyści skali i zakresu",
+    "Spójny wizerunek firmy",
+    "Lepsze dopasowanie do rynku prowadzące do wyższych przychodów",
+    "Szybsze upowszechnianie nowych koncepcji i produktów"
+   ],
+   "answer": 2,
+   "explain": "Lepsze dopasowanie do rynku to korzyść z adaptacji lokalnej (s. 18). Pozostałe są na liście korzyści ze standaryzacji (s. 13).",
+   "source": "Session 5 slides, pp. 13, 18"
+  },
+  {
+   "id": "x6",
+   "tag": "lof",
+   "q": "Disney stanął przed procesami sądowymi we Francji, ponieważ przeniesiona polityka kadrowa nie pasowała do francuskich pracowników. To przykład:",
+   "options": [
+    "Liability of foreignness (koszty obcości)",
+    "Zachowania typu springboard",
+    "Nadwyżki mocy produkcyjnych",
+    "Przewagi internalizacji"
+   ],
+   "answer": 0,
+   "explain": "Lokalne instytucje (normy i zachowania) podważyły standaryzowany model biznesowy: liability of foreignness, wada strategii globalnej.",
+   "source": "Session 5 slides, p. 28"
+  },
+  {
+   "id": "x7",
+   "tag": "strategies",
+   "q": "Co z poniższych jest typową wadą strategii multidomestic?",
+   "options": [
+    "Wszystkie decyzje są scentralizowane w centrali",
+    "Dublowanie działań i mniejsze korzyści skali",
+    "Ryzyko walutowe wynikające ze skoncentrowanej produkcji",
+    "Standaryzowane produkty pomijają rentowne segmenty lokalne"
+   ],
+   "answer": 1,
+   "explain": "Autonomiczne filie mało dzielą się wiedzą, więc działania się dublują. Odpowiedzi C i D to wady strategii globalnej; A to przeciwieństwo multidomestic.",
+   "source": "Session 5 slides, pp. 25, 27"
+  },
+  {
+   "id": "x8",
+   "tag": "hq",
+   "q": "W modelu przepływów wiedzy Gupty i Govindarajana filia o dużym odpływie wiedzy do reszty korporacji i małym napływie z niej to:",
+   "options": [
+    "Global innovator (globalny innowator)",
+    "Integrated player (zintegrowany uczestnik)",
+    "Implementer (wykonawca)",
+    "Local innovator (lokalny innowator)"
+   ],
+   "answer": 0,
+   "explain": "Duży odpływ, mały napływ: global innovator. Duże oba: integrated player. Mały odpływ, duży napływ: implementer. Małe oba: local innovator.",
+   "source": "Session 5 slides, p. 42"
+  },
+  {
+   "id": "x9",
+   "tag": "structure",
+   "q": "Którą strukturę organizacyjną wykład z zajęć 5 łączy ze strategią globalną?",
+   "options": [
+    "International division (dział międzynarodowy)",
+    "Worldwide area structure (struktura regionalna)",
+    "Worldwide product division (światowe działy produktowe)",
+    "Global matrix (globalna macierz)"
+   ],
+   "answer": 2,
+   "explain": "Światowe działy produktowe sprzyjają globalnej specjalizacji i korzyściom skali. International division łączy się z home replication, area z multidomestic, matrix z transnational.",
+   "source": "Session 5 slides, pp. 34, 39"
+  },
+  {
+   "id": "x10",
+   "tag": "theories",
+   "q": "W paradygmacie eklektycznym Dunninga (OLI) przewaga „L” oznacza:",
+   "options": [
+    "Posiadanie unikalnej marki lub technologii",
+    "Lokowanie działalności tam, gdzie zasoby lub popyt są dostępne, unikalne lub tańsze",
+    "Działanie w ramach własnej hierarchii firmy zamiast rynku",
+    "Pozycję późnego uczestnika na rynkach międzynarodowych"
+   ],
+   "answer": 1,
+   "explain": "L to przewaga lokalizacji (specyficzna dla kraju). A to O, C to I, a D to czynnik wymuszający w teorii springboard.",
+   "source": "Session 5 slides, p. 5"
+  },
+  {
+   "id": "x11",
+   "tag": "theories",
+   "q": "Co z poniższych najmniej prawdopodobnie jest czynnikiem wymuszającym, który pcha firmy z rynków wschodzących do „wybicia się” (spring) za granicę (Luo i Tung)?",
+   "options": [
+    "Pozycja późnego uczestnika (late mover) na rynkach międzynarodowych",
+    "Silna pozycja graczy globalnych na rynku krajowym",
+    "Braki w kluczowych kompetencjach i aktywach strategicznych",
+    "Wsparcie rządu kraju macierzystego dla ekspansji globalnej"
+   ],
+   "answer": 3,
+   "explain": "Wsparcie rządu kraju macierzystego to czynnik zachęcający. Pozostałe trzy to czynniki wymuszające ze slajdu.",
+   "source": "Session 5 slides, p. 10"
+  },
+  {
+   "id": "x12",
+   "tag": "theories",
+   "q": "W typologii korporacji wielonarodowych z rynków wschodzących Luo i Tunga firma państwowa o szerokiej dywersyfikacji międzynarodowej to:",
+   "options": [
+    "Global challenger",
+    "Niche entrepreneur",
+    "Transnational agent",
+    "Narrow specialist"
+   ],
+   "answer": 2,
+   "explain": "Państwowa i szeroka: transnational agent. Prywatna i szeroka: global challenger. Prywatna i wąska: niche entrepreneur. Państwowa i wąska: narrow specialist.",
+   "source": "Session 5 slides, p. 11"
+  },
+  {
+   "id": "x13",
+   "tag": "hq",
+   "q": "W której strategii wiedza powstaje i jest przechowywana w lokalnych filiach, a jej przepływ do centrali i z centrali jest ograniczony?",
+   "options": [
+    "Home replication",
+    "Multidomestic",
+    "Global",
+    "Transnational"
+   ],
+   "answer": 1,
+   "explain": "Filie w strategii multidomestic są niezależne, więc wiedza zostaje lokalnie. W home replication i global wiedza płynie z centrali; w transnational – między filiami.",
+   "source": "Session 5 slides, p. 34"
+  },
+  {
+   "id": "x14",
+   "tag": "strategies",
+   "q": "Według slajdów z zajęć 5, które strategie tracą rację bytu, gdy pojawiają się konkurenci?",
+   "options": [
+    "Global i transnational",
+    "Home replication i multidomestic",
+    "Global i multidomestic",
+    "Transnational i home replication"
+   ],
+   "answer": 1,
+   "explain": "Obie mają słabą integrację. Gdy konkurencja rośnie, firmy przesuwają się w górę osi integracji, w stronę global lub transnational.",
+   "source": "Session 5 slides, p. 33"
+  },
+  {
+   "id": "x15",
+   "tag": "springboard",
+   "q": "Według perspektywy springboard (Luo i Tung 2007), co z poniższych NIE jest powodem, dla którego firmy z rynków wschodzących stosują szybkie przejęcia transgraniczne?",
+   "options": [
+    "Pokonanie niekorzyści późnego wejścia (latecomer disadvantages)",
+    "Zrekompensowanie słabości konkurencyjnych",
+    "Wykorzystanie korzyści skali wynikających z już silnej marki globalnej",
+    "Ominięcie barier wejścia na rynki rozwinięte"
+   ],
+   "answer": 2,
+   "explain": "Firmy typu springboard przejmują za granicą, ponieważ brakuje im aktywów strategicznych, takich jak silne marki globalne; slajd wymienia rekompensowanie słabości, pokonywanie niekorzyści późnego wejścia i omijanie barier na rynkach rozwiniętych, a nie wykorzystywanie istniejącej marki globalnej.",
+   "source": "Session 5 slides, p. 10"
+  }
+ ],
+ "tool": {
+  "axisY": "Presja na integrację globalną",
+  "axisX": "Presja na dostosowanie lokalne",
+  "weak": "Słaba",
+  "strong": "Silna",
+  "quadrants": {
+   "global": {
+    "name": "Global strategy",
+    "alt": "global standardization",
+    "where": "Silna integracja · słabe dostosowanie"
+   },
+   "transnational": {
+    "name": "Transnational strategy",
+    "alt": "integrated network (sieć zintegrowana)",
+    "where": "Silna integracja · silne dostosowanie"
+   },
+   "homerep": {
+    "name": "Home replication strategy",
+    "alt": "international (międzynarodowa)",
+    "where": "Słaba integracja · słabe dostosowanie"
+   },
+   "multidomestic": {
+    "name": "Multidomestic strategy",
+    "alt": "localization / multinational (lokalizacja / wielonarodowa)",
+    "where": "Słaba integracja · silne dostosowanie"
+   }
+  },
+  "homerepNote": "Na slajdzie żadna branża nie leży w tej ćwiartce. Home replication jest bardziej prawdopodobna w branżach multidomestic i traci znaczenie, gdy pojawiają się konkurenci (s. 19, 33).",
+  "trayLabel": "Karty do posortowania",
+  "trayEmpty": "Wszystkie karty są rozmieszczone.",
+  "placeHere": "Umieść tutaj",
+  "selectedLabel": "Wybrano: {c}. Teraz wybierz ćwiartkę.",
+  "pickFirst": "Najpierw wybierz kartę, potem ćwiartkę.",
+  "gridRight": "{c}: dobrze, {q}.",
+  "gridWrong": "{c}: nie tutaj. Slajd umieszcza tę branżę w ćwiartce: {q}.",
+  "gridScore": "Poprawnie umieszczono {s} z {n}",
+  "showAnswers": "Pokaż odpowiedzi",
+  "cards": [
+   {
+    "id": "chips",
+    "label": "Mikrochipy",
+    "answer": "global",
+    "why": "Jeden standardowy produkt zaspokaja wszędzie tę samą potrzebę, a badania i fabryki są bardzo drogie, więc najważniejsza jest skala. Nie ma wielu powodów, by dostosowywać produkt do krajów.",
+    "source": "Session 5 slides, p. 20"
+   },
+   {
+    "id": "electronics",
+    "label": "Elektronika użytkowa",
+    "answer": "global",
+    "why": "Popyt jest na świecie dość podobny, produkty są standaryzowane, a globalnych dostawców jest niewielu. Skala i szybkie zmiany technologii sprzyjają integracji.",
+    "source": "Session 5 slides, p. 20; Morschett et al. 2015, pp. 44–45"
+   },
+   {
+    "id": "aircraft",
+    "label": "Samoloty cywilne",
+    "answer": "global",
+    "why": "Ogromne koszty rozwoju trzeba rozłożyć na sprzedaż na całym świecie, a linie lotnicze wszędzie kupują w zasadzie te same samoloty.",
+    "source": "Session 5 slides, p. 20"
+   },
+   {
+    "id": "pharma",
+    "label": "Farmaceutyki",
+    "answer": "transnational",
+    "why": "Koszty badań i produkcji wymagają globalnej skali, ale krajowe zasady dopuszczania leków, ustalania cen i praktyka medyczna się różnią, więc potrzebna jest też adaptacja lokalna.",
+    "source": "Session 5 slides, p. 20"
+   },
+   {
+    "id": "autos",
+    "label": "Samochody",
+    "answer": "transnational",
+    "why": "Platformy i podzespoły dają duże korzyści skali, ale gusty, drogi, ceny paliwa i przepisy się różnią. Slajdy zestawiają samochody amerykańskie i europejskie.",
+    "source": "Session 5 slides, pp. 18, 20"
+   },
+   {
+    "id": "telecom",
+    "label": "Telekomunikacja",
+    "answer": "transnational",
+    "why": "Technologia i sprzęt korzystają z globalnej skali i wspólnych standardów, a licencje, regulacje i sieci pozostają krajowe.",
+    "source": "Session 5 slides, p. 20"
+   },
+   {
+    "id": "packfood",
+    "label": "Żywność paczkowana",
+    "answer": "transnational",
+    "why": "Marki i produkcję można współdzielić dla skali, ale gusty mocno różnią się między krajami, więc produkty są dostosowywane. Uwaga: na tym slajdzie żywność paczkowana to transnational, a nie multidomestic.",
+    "source": "Session 5 slides, p. 20"
+   },
+   {
+    "id": "banking",
+    "label": "Bankowość detaliczna",
+    "answer": "multidomestic",
+    "why": "Klienci, regulacje i sieci oddziałów są lokalne, a jeden standardowy produkt dla wielu krajów daje niewielkie korzyści.",
+    "source": "Session 5 slides, p. 20"
+   },
+   {
+    "id": "foodretail",
+    "label": "Handel detaliczny żywnością",
+    "answer": "multidomestic",
+    "why": "Zwyczaje zakupowe, gusty, dostawcy i świeżość są lokalne. Podręcznik dodaje, że rosnąca presja kosztowa przesuwa handel żywnością w stronę transnational.",
+    "source": "Session 5 slides, p. 20; Morschett et al. 2015, p. 45"
+   },
+   {
+    "id": "books",
+    "label": "Książki",
+    "answer": "multidomestic",
+    "why": "Język, kultura oraz lokalne wydawnictwa i dystrybucja sprawiają, że produkt jest krajowy; korzyści skali ponad granicami są małe.",
+    "source": "Session 5 slides, p. 20"
+   }
+  ],
+  "integration": "Integracja",
+  "responsiveness": "Dostosowanie",
+  "integrationLong": "Zwiększa presję na integrację globalną (redukcję kosztów)",
+  "responsivenessLong": "Zwiększa presję na dostosowanie lokalne",
+  "pressureRight": "Dobrze: zwiększa presję na {p}.",
+  "pressureWrong": "Niezupełnie: zwiększa presję na {p}.",
+  "pressureScore": "{s} z {n} dobrze · odpowiedziano na {d}",
+  "pIntegrationWord": "integrację (koszty)",
+  "pResponsivenessWord": "dostosowanie lokalne",
+  "sampleQuestion": "Który z poniższych czynników najmniej prawdopodobnie zwiększa presję na lokalne dostosowanie (local responsiveness) firmy?",
+  "factors": [
+   {
+    "id": "tastes",
+    "text": "Różnice między krajami w gustach i preferencjach konsumentów",
+    "answer": "R",
+    "why": "Różne gusty oznaczają, że standardowy produkt słabo pasuje, więc firma musi go dostosować. Odpowiedź A w przykładowym pytaniu.",
+    "source": "Session 5 slides, p. 16; Session 1 slides, p. 3"
+   },
+   {
+    "id": "infra",
+    "text": "Różnice w infrastrukturze i tradycyjnych praktykach",
+    "answer": "R",
+    "why": "Produkty i procesy muszą pasować do lokalnej infrastruktury i zwyczajów. Odpowiedź B w przykładowym pytaniu.",
+    "source": "Session 5 slides, p. 16; Session 1 slides, p. 3"
+   },
+   {
+    "id": "switching",
+    "text": "Koszty zmiany dostawcy (switching costs) dla konsumentów (silni nabywcy, którzy łatwo zmieniają dostawcę)",
+    "answer": "I",
+    "why": "Silni konsumenci z niskimi kosztami zmiany dostawcy obniżają ceny: to presja na redukcję kosztów. Dlatego odpowiedź C jest prawidłową odpowiedzią na przykładowe pytanie.",
+    "source": "Session 5 slides, p. 14; Session 1 slides, p. 3"
+   },
+   {
+    "id": "hostgov",
+    "text": "Żądania rządu kraju goszczącego (lokalne przepisy, protekcjonizm)",
+    "answer": "R",
+    "why": "Rządy mogą wymagać lokalnej produkcji lub dostosowanych produktów. Odpowiedź D w przykładowym pytaniu.",
+    "source": "Session 1 slides, p. 3; Morschett et al. 2015, p. 32"
+   },
+   {
+    "id": "commodity",
+    "text": "Produkty typu commodity zaspokajające uniwersalne potrzeby",
+    "answer": "I",
+    "why": "Gdy produkt jest wszędzie taki sam, firmy konkurują ceną, więc presja kosztowa jest wysoka.",
+    "source": "Session 5 slides, p. 14"
+   },
+   {
+    "id": "lowcost",
+    "text": "Główni konkurenci działający w lokalizacjach o niskich kosztach",
+    "answer": "I",
+    "why": "Rywale o niskich kosztach zmuszają firmę do obniżenia własnych kosztów, np. przez koncentrację produkcji.",
+    "source": "Session 5 slides, p. 14"
+   },
+   {
+    "id": "excess",
+    "text": "Nadwyżka mocy produkcyjnych w branży",
+    "answer": "I",
+    "why": "Niewykorzystane moce prowadzą do konkurencji cenowej i presji na cięcie kosztów.",
+    "source": "Session 5 slides, p. 14"
+   },
+   {
+    "id": "channels",
+    "text": "Różnice w kanałach dystrybucji między krajami",
+    "answer": "R",
+    "why": "Jeśli produkty docierają do klientów różnymi drogami, strategię dystrybucji trzeba dostosować.",
+    "source": "Session 5 slides, p. 16"
+   },
+   {
+    "id": "scale",
+    "text": "Duże korzyści skali i stroma krzywa doświadczenia",
+    "answer": "I",
+    "why": "Im większe korzyści skali, tym bardziej firma chce jednego standardowego produktu wytwarzanego w niewielu miejscach.",
+    "source": "Morschett et al. 2015, p. 30"
+   },
+   {
+    "id": "homog",
+    "text": "Jednorodne potrzeby klientów i klienci globalni",
+    "answer": "I",
+    "why": "Wspólne potrzeby umożliwiają standaryzowane produkty i przenoszalny marketing (market drivers – czynniki rynkowe).",
+    "source": "Morschett et al. 2015, p. 30"
+   },
+   {
+    "id": "income",
+    "text": "Różne poziomy dochodów i klimat w poszczególnych krajach",
+    "answer": "R",
+    "why": "Różnice w popycie wynikające z dochodów lub klimatu wymagają dostosowanych produktów.",
+    "source": "Morschett et al. 2015, p. 31"
+   },
+   {
+    "id": "standards",
+    "text": "Jednolite standardy techniczne i niskie bariery handlowe",
+    "answer": "I",
+    "why": "Wspólne standardy i wolny handel umożliwiają jeden produkt dla wielu rynków (governmental drivers – czynniki rządowe).",
+    "source": "Morschett et al. 2015, p. 31"
+   }
+  ],
+  "summary": {
+   "columns": [
+    "Home replication",
+    "Multidomestic",
+    "Global",
+    "Transnational"
+   ],
+   "rows": [
+    {
+     "label": "Współzależność",
+     "cells": [
+      "Umiarkowana",
+      "Niska",
+      "Umiarkowana",
+      "Wysoka"
+     ]
+    },
+    {
+     "label": "Rola filii zagranicznych",
+     "cells": [
+      "Dostosowuje i wykorzystuje kompetencje centrali",
+      "Niezależna; wykorzystuje lokalne szanse",
+      "Realizuje inicjatywy centrali",
+      "Zróżnicowany wkład filii"
+     ]
+    },
+    {
+     "label": "Przepływy wiedzy",
+     "cells": [
+      "Tworzona w centrali i przekazywana filiom",
+      "Tworzona i przechowywana w lokalnych filiach",
+      "Tworzona i przechowywana głównie w centrali i kilku kluczowych lokalizacjach",
+      "Tworzona w filiach i rozpowszechniana między nimi"
+     ]
+    },
+    {
+     "label": "Kierunek przepływów wiedzy",
+     "cells": [
+      "Intensywny, centrala → filia",
+      "Ograniczony przepływ z centrali i do centrali",
+      "Intensywny, centrala → filia",
+      "Intensywny, w wielu kierunkach"
+     ]
+    },
+    {
+     "label": "Struktura organizacyjna",
+     "cells": [
+      "International division",
+      "Worldwide area",
+      "Worldwide product",
+      "Global matrix"
+     ]
+    }
+   ]
+  },
+  "strategies": [
+   {
+    "id": "global",
+    "examples": "Mikrochipy, elektronika użytkowa, samoloty cywilne",
+    "pros": [
+     "Korzyści skali i zakresu: jeden produkt, jedna struktura, jedna kultura",
+     "Spójny wizerunek firmy i szybsze upowszechnianie nowych produktów",
+     "Efekty uczenia się i szybszy zwrot z inwestycji"
+    ],
+    "cons": [
+     "Ryzyko koncentracji działalności; ryzyko walutowe",
+     "Mniejsza elastyczność i zdolność dostosowania",
+     "Zbyt daleko idąca standaryzacja zawodzi tam, gdzie potrzeby klientów lub przepisy się różnią",
+     "Liability of foreignness (Disney we Francji)"
+    ],
+    "source": "Session 5 slides, pp. 13, 20, 26–28"
+   },
+   {
+    "id": "transnational",
+    "examples": "Farmaceutyki, samochody, telekomunikacja, żywność paczkowana",
+    "pros": [
+     "Równoważy dostosowanie, skalę i uczenie się",
+     "Współzależne filie działają jako centra kompetencji",
+     "Wiedza powstaje w filiach i jest między nimi dzielona"
+    ],
+    "cons": [
+     "Bardzo złożona, kosztowna i trudna do wdrożenia",
+     "Niewiele MNC faktycznie ją osiąga; zalecana tylko, gdy obie siły są równie silne"
+    ],
+    "source": "Session 5 slides, pp. 20, 32, 34; Morschett et al. 2015, pp. 34–35"
+   },
+   {
+    "id": "homerep",
+    "examples": "Brak na slajdzie",
+    "pros": [
+     "Przenosi kompetencje i wiedzę centrali na rynki zagraniczne",
+     "Prosta: filie są „dodatkami” do rynku macierzystego, koordynowanymi przez centralę"
+    ],
+    "cons": [
+     "Niewielka adaptacja do krajów goszczących i niewielka integracja między filiami",
+     "Traci rację bytu, gdy pojawiają się konkurenci"
+    ],
+    "source": "Session 5 slides, pp. 22, 33–34; Morschett et al. 2015, p. 33"
+   },
+   {
+    "id": "multidomestic",
+    "examples": "Bankowość detaliczna, handel detaliczny żywnością, książki",
+    "pros": [
+     "Produkty starannie dostosowane do każdego kraju: lepsze dopasowanie, wyższe przychody",
+     "Innowacje w filiach i dywersyfikacja ryzyka"
+    ],
+    "cons": [
+     "Wizja, kultura i procesy filii oddalają się od centrali",
+     "Mało dzielenia się wiedzą: dublowanie działań i mniejsze korzyści skali",
+     "Możliwa tylko wtedy, gdy presja kosztowa nie jest zbyt silna"
+    ],
+    "source": "Session 5 slides, pp. 18, 20, 24–25"
+   }
+  ]
+ }
+}

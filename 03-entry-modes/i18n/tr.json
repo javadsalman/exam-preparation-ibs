@@ -1,0 +1,990 @@
+{
+  "meta": {
+    "lang": "tr",
+    "title": "IBS 3 Yabancı pazara giriş modları",
+    "subtitle": "Firmalar neden, nereye, ne zaman ve nasıl yurtdışına açılır: exporting'den (ihracat) wholly owned subsidiary'ye (tamamen sahip olunan yan kuruluş), M&A ve Forta Furniture vakasıyla birlikte.",
+    "search": "Kozminski Üniversitesi International Business Strategy dersinin 3. oturumu için çalışma sayfası: yabancı pazara hizmet verme modları. Tıklanabilir bir zihin haritası, slaytlardan temel alıntılar, giriş modlarını kontrol, kaynak taahhüdü ve risk açısından karşılaştıran bir giriş modu merdiveni, ağırlıklı bir giriş modu karar aracı, bilgi kartları ve bir mini test içerir."
+  },
+  "ui": {
+    "loading": "Yükleniyor…",
+    "langLabel": "Dil",
+    "navLabel": "Diğer çalışma sayfaları",
+    "nav": {
+      "01-globalisation": "1 Küreselleşme ve mesafe",
+      "02-internationalization": "2 Uluslararasılaşma süreci",
+      "03-entry-modes": "3 Yabancı pazara giriş modları",
+      "04-outsourcing-ethics": "4 Offshoring ve etik",
+      "05-integration-responsiveness": "5 Entegrasyon ve yerel duyarlılık",
+      "06-final-test": "Final testi alıştırması"
+    },
+    "sessionLine": "3. oturum · Yabancı pazara hizmet verme modları · Prof. Desislava Dikova",
+    "mapTitle": "Zihin haritası",
+    "mapIntro": "Oturumun tek bir resimde özeti. Slaytların bir düğüm hakkında ne dediğini okumak için onu seçin.",
+    "mapHint": "Klavyeyle düğümler arasında Tab ile gezinin, birini açmak için Enter'a basın.",
+    "mapPanelEmpty": "Haritada bir düğüm seçin.",
+    "mapSource": "Kaynak",
+    "quotesTitle": "Slaytlardan",
+    "quotesIntro": "Hocanın kendi sözleriyle kısa alıntılar. İfadeleri öğrenin: test soruları çoğu zaman aynı ifadeleri kullanır.",
+    "ladderTitle": "Giriş modu merdiveni",
+    "ladderIntro": "Modlar, kontrol, kaynak taahhüdü ve riskin düşükten yükseğe doğru sıralanmış hali. Esneklik ters yönde ilerler. Avantajlarını, dezavantajlarını, tipik kullanımını ve kaynak satırını görmek için bir basamak seçin. Ders kitabı diye işaretlenmedikçe avantaj ve dezavantajlar slaytlardan alınmıştır (özellikle s. 34, 56 ve 58).",
+    "ladderAxisUp": "Daha fazla kontrol, taahhüt ve risk",
+    "ladderAxisDown": "Daha fazla esneklik",
+    "compareToggle": "İki modu karşılaştır",
+    "compareA": "Mod A",
+    "compareB": "Mod B",
+    "control": "Kontrol",
+    "commitment": "Kaynak taahhüdü",
+    "risk": "Risk",
+    "flexibility": "Esneklik",
+    "levelOf5": "5 üzerinden {n}",
+    "pros": "Avantajlar",
+    "cons": "Dezavantajlar",
+    "typicalUse": "Tipik kullanım",
+    "fromSource": "Kaynaklardan",
+    "ladderNote": "Her basamaktaki noktalar kontrolü gösterir. Gösterge değerleri modları slayttaki sürekliliğe yerleştirir (3. oturum slaytları, s. 24); bunlar veri değil, çalışma yardımıdır. O slaytta licensing (lisanslama) ve franchising orta kontrollü stratejiler, equity JV'ler (sermaye ortaklı ortak girişimler) ise yüksek kontrollü stratejilerdir. Ders kitabı (Table 14.1) daha katıdır: licensing gibi sözleşmeye dayalı işbirliği kontrolde düşük, sermayeye dayalı işbirliği orta düzeydedir.",
+    "decisionTitle": "Ağırlıklı giriş modu karar aracı",
+    "decisionIntro": "Üç kriter ve ağırlıklarını belirleyin, her aday modu 1'den 5'e kadar puanlayın (5 = o kritere en iyi uyum); araç modları ağırlıklı toplama göre sıralar.",
+    "exampleBadge": "Açıklayıcı örnek",
+    "exampleText": "Sayfa, hızlı büyüyen ama daha riskli bir pazara bakan orta ölçekli bir üretici için uydurulmuş puanlarla açılır. Kendi vakanıza dönüştürmek için istediğinizi değiştirin.",
+    "edited": "Kendi puanlarınız",
+    "criteriaTitle": "1. Kriterler ve ağırlıklar",
+    "criterion": "Kriter {n}",
+    "weight": "Ağırlık",
+    "weightShare": "Toplamdaki pay: %{p}",
+    "scoresTitle": "2. Modları puanlayın",
+    "scoresHint": "1 = zayıf uyum, 5 = bu kriter için en iyi uyum. C1–C3 sütunları yukarıdaki kriterlerdir.",
+    "modeCol": "Mod",
+    "candidate": "Aday {n}",
+    "addMode": "Dördüncü bir mod ekle",
+    "removeMode": "Kaldır",
+    "resultTitle": "3. Sıralama",
+    "formula": "Ağırlıklı toplam = (ağırlık × puan) toplamı ÷ ağırlıkların toplamı. En fazla 5.",
+    "rank": "{n}. sıra",
+    "tie": "Eşitlik: seçmeden önce kontrol, taahhüt ve riske bakın.",
+    "zeroWeights": "En az bir kritere 0'dan büyük bir ağırlık verin.",
+    "resetExample": "Örneğe geri dön",
+    "decisionCaveat": "Ağırlıklı puan bir gerekçeyi düzenler, onun yerini tutmaz. Yüksek riskli bir ülkede yüksek taahhüt gerektiren ve en üstte çıkan bir mod yine de bir gerekçeye ihtiyaç duyar.",
+    "cardsTitle": "Bilgi kartları",
+    "cardsIntro": "Kartı çevirmek için karta ya da boşluk tuşuna basın. Her kartı işaretleyin ve tekrar işaretlediklerinize geri dönün.",
+    "flip": "Çevir",
+    "prev": "Önceki",
+    "next": "Sonraki",
+    "knew": "Biliyordum",
+    "again": "Tekrar",
+    "shuffle": "Karıştır",
+    "unshuffle": "Özgün sıra",
+    "filterAll": "Tüm konular",
+    "filterLabel": "Konu",
+    "cardCount": "Kart {i}/{n}",
+    "cardStats": "Biliyordum: {k} · Tekrar: {a} · İşaretlenmemiş: {u}",
+    "resetMarks": "İşaretleri temizle",
+    "cardFront": "Soru",
+    "cardBack": "Cevap",
+    "noCards": "Bu konuda kart yok.",
+    "tags": {
+      "why": "Neden yurtdışı",
+      "where": "Nereye ve ne zaman",
+      "modes": "Giriş modları",
+      "alliances": "İttifaklar ve IJV'ler",
+      "ma": "M&A ve greenfield",
+      "brand": "Marka ve Forta"
+    },
+    "quizTitle": "Mini test",
+    "quizIntro": "Her seferinde bir soru, hocanın örnek sorusu tarzında.",
+    "quizDisclaimer": "Alıştırma soruları slaytlardan ve ders kitabından yazılmıştır; gerçek test soruları bilinmiyor.",
+    "questionOf": "Soru {i}/{n}",
+    "check": "Kontrol et",
+    "nextQuestion": "Sonraki soru",
+    "seeScore": "Puanımı gör",
+    "correct": "Doğru.",
+    "wrong": "Pek değil. Doğru cevap {l}.",
+    "score": "{n} sorudan {s} doğru.",
+    "retryWrong": "Yanlışları tekrar çöz",
+    "restart": "Baştan başla",
+    "allRight": "Hepsi doğru. Tebrikler.",
+    "footerSources": "Kaynaklar",
+    "footerSlides": "3. oturum slaytları: Modes of foreign market servicing, Prof. Desislava Dikova, Kozminski Üniversitesi, güz 2026.",
+    "footerTextbook": "Morschett, D., Schramm-Klein, H., Zentes, J. (2015). Strategic International Management, 3. baskı. Springer Gabler. 14, 15, 17 ve 18. bölümler.",
+    "footerReadings": "Tutorial Readings and Assignments 2026–2027 (dersin okuma listesi), 3. oturum: Forta Furniture.",
+    "footerUnofficial": "Ders slaytlarından hazırlanmış gayriresmî çalışma materyali. Hocalar ya da üniversite tarafından onaylanmamıştır.",
+    "langMissing": "Bu dil henüz mevcut değil.",
+    "critShort": "C{n}"
+  },
+  "mindmap": [
+    {
+      "id": "root",
+      "parent": null,
+      "label": "Yabancı pazara hizmet verme",
+      "detail": "3. oturum dört soru sorar: firmalar neden, nereye, ne zaman ve nasıl uluslararasılaşır? Forta Furniture vakası bu soruları uygular.",
+      "source": "Session 3 slides, p. 4–5"
+    },
+    {
+      "id": "why",
+      "parent": "root",
+      "label": "Neden yurtdışı?",
+      "detail": "Firmalar genişlemenin faydalarını (ölçek ve kapsam ekonomileri, diğer faydalar) üç maliyete karşı tartar: liability of foreignness (yabancılık dezavantajı), liability of newness (yenilik dezavantajı) ve koordinasyon maliyetleri.",
+      "source": "Session 3 slides, p. 12"
+    },
+    {
+      "id": "why-motives",
+      "parent": "why",
+      "label": "Motifler",
+      "detail": "Slayttaki yönetici gerekçeleri arasında şunlar var: doymuş bir iç pazar, daha cazip yabancı pazarlar, müşterileri yurtdışına takip etmek, zaten uluslararası olan rakipler, başka yerlerdeki firmalara öğretilecek bir şeyin olması, primli hisse fiyatı, yönetici yeteneği çekmek, bağımsız kalmak ve yurtdışı operasyonlarını yönetmeyi kolaylaştıran ICT (bilgi ve iletişim teknolojileri).",
+      "source": "Session 3 slides, p. 6"
+    },
+    {
+      "id": "why-perf",
+      "parent": "why",
+      "label": "Performans ve S-eğrisi",
+      "detail": "Degree of internationalization (DOI, uluslararasılaşma derecesi), yurtdışı varlıkların, satışların ya da istihdamın toplam içindeki payıyla ölçülür. Çalışmalar birbirini tutmaz. Doğrusal: Vernon 1971 pozitif, Buckley et al. 1984 ilişki yok, Collins 1990 negatif. U şekli (Qian 1997; Ruigrok ve Wagner 2002): önce yabancılık ve yenilik dezavantajları ile yüksek öğrenme maliyetleri, sonra performans yükselir. Ters U (Daniels ve Bracker 1989; Hitt et al. 1994; Gomes ve Ramaswamy 1999): optimum DOI'nin ötesinde kültürel mesafe, koordinasyon maliyetleri ve çevresel pazarlar getiriyi düşürür. Lu & Beamish (2004, 1.489 Japon firması, 1986–1997) ikisini üç evreli bir S-eğrisinde birleştirir: düşüş, yükseliş, düşüş.",
+      "source": "Session 3 slides, p. 7, 8, 13"
+    },
+    {
+      "id": "why-lof",
+      "parent": "why",
+      "label": "Liability of foreignness",
+      "detail": "Kültürel, siyasi ve ekonomik farklılıklar nedeniyle ortama yabancı olmaktan doğan ek maliyetler (yabancılık dezavantajı). Yerel firmalar müşteri tercihlerini, kilit karar vericileri ve düzenlemeleri bilir. Yabancı firmalar ekonomik milliyetçilikle, alışık olmadıkları piyasa mekanizmalarıyla ve bankalar ile otoriteler karşısında daha düşük meşruiyetle karşılaşır.",
+      "source": "Session 3 slides, p. 9"
+    },
+    {
+      "id": "why-lon",
+      "parent": "why",
+      "label": "Liability of newness",
+      "detail": "Seçilim süreçleri daha eski, daha güvenilir örgütleri kayırır (yenilik dezavantajı). Yeni bir birim tüzel kişilik kurmalı, ofis açmalı, insan işe alıp yetiştirmeli, verimli süreçler kurmalı ve bir geçmiş performans (track record) oluşturmalıdır.",
+      "source": "Session 3 slides, p. 10"
+    },
+    {
+      "id": "why-coord",
+      "parent": "why",
+      "label": "Koordinasyon maliyetleri",
+      "detail": "Yurtdışı birimler ve aralarındaki karşılıklı bağımlılık arttıkça koordinasyon maliyetleri üstel olarak artabilir: genel merkez (HQ) ile yan kuruluşun çıkarları uyumlaştırılıp izlenmeli, bilgi asimetrileri giderilmelidir; esneklik de azalır.",
+      "source": "Session 3 slides, p. 11"
+    },
+    {
+      "id": "where",
+      "parent": "root",
+      "label": "Nereye ve ne zaman?",
+      "detail": "Konum seçimi ülke verilerini (sıralamalar, yatırım potansiyeli) psychic distance (psikolojik mesafe) ve hassle factor (zahmet faktörü) gibi daha yumuşak etkenlerle ve zamanlamayla (ilk giren olmanın avantaj ve dezavantajları) birleştirir.",
+      "source": "Session 3 slides, p. 17, 20, 22"
+    },
+    {
+      "id": "where-rank",
+      "parent": "where",
+      "label": "Ülke sıralamaları",
+      "detail": "Slayt Brezilya, Rusya, Hindistan, Çin ve Güney Afrika'yı IMD rekabet gücü, Heritage ekonomik özgürlük, WIPO inovasyon, UNDP insani gelişme ve TI yolsuzluk algısı endekslerine göre sıralar. Örnek: Çin rekabet gücünde 70 ülke içinde 12., inovasyonda 139 ülke içinde 10., ama ekonomik özgürlükte 176 ülke içinde 154. sırada. Sıralamalar fırsatları ve riskleri gösterir; firma yine de pazar seçmeden önce daha fazla araştırma yapmalıdır.",
+      "source": "Session 3 slides, p. 17"
+    },
+    {
+      "id": "where-cities",
+      "parent": "where",
+      "label": "Küresel şehirler",
+      "detail": "Küresel şehirler liability of foreignness'ı (yabancılık dezavantajı) azaltır: yerel danışmanlar belirsizliği düşürür, kozmopolit ortaklar meşruiyet kazandırır, uluslararası bağlantılar karmaşıklığı hafifletir. Bu faydaları yerel işletme maliyetlerine karşı tartın. Kearney'nin Global Cities endeksi iş faaliyetine %30, beşerî sermayeye %30, bilgi alışverişine %15, kültürel deneyime %15, siyasi etkileşime %10 ağırlık verir. Slayt Prag'ı 48., Budapeşte'yi 57., Varşova'yı 58. sırada gösterir.",
+      "source": "Session 3 slides, p. 14, 16"
+    },
+    {
+      "id": "where-criteria",
+      "parent": "where",
+      "label": "Geleneksel konum kriterleri",
+      "detail": "Slayt geleneksel konum seçim kriterleri olarak yatırım potansiyelini, uluslararası stratejiyi, psychic distance'ları (psikolojik mesafe) ve coğrafi etkenleri sayar. Hassle factor (zahmet faktörü) bunların üstüne eklenir.",
+      "source": "Session 3 slides, p. 20"
+    },
+    {
+      "id": "where-hassle",
+      "parent": "where",
+      "label": "Hassle factor",
+      "detail": "Schotter ve Beamish (2013): yöneticilerin bir yere seyahat etmesinin ne kadar kolay olduğu ve orada yaşamanın ne kadar cazip olduğu, çok uluslu işletmenin (MNE) konum seçimini etkiler (hassle factor, zahmet faktörü). Dış katman: iş ve seyahat koşulları (dil, ulaşım, telekomünikasyon, iş kolaylaştırma, oteller, vizeler). İç katman: kişisel sağlık, güvenlik ve konfor (güvenlik, sağlık, kadın yöneticiler için riskler, gıda ve su hijyeni, iklim). En çok, yatırım potansiyeli benzer olan ülkeler arasında önem taşır.",
+      "source": "Session 3 slides, p. 20–21"
+    },
+    {
+      "id": "where-first",
+      "parent": "where",
+      "label": "First-mover avantajları",
+      "detail": "Erken giriş rakiplerin önünü kesebilir, ölçek ve deneyim kazandırabilir ve geçiş maliyetleri yaratabilir (first-mover advantages, ilk giren avantajları). Ama öncüler yerel öğrenme maliyetlerini üstlenir, pazarı geliştirmek zorunda kalır ve kurallar belirsizken pahalı hatalar yapma riski taşır (Microsoft Güney Afrika'da; Starlink Nijerya'da). Erken girişin değeri yeteneklere, yerel koşullara ve rakiplerin tepkilerine bağlıdır.",
+      "source": "Session 3 slides, p. 22"
+    },
+    {
+      "id": "how",
+      "parent": "root",
+      "label": "Nasıl: giriş modları",
+      "detail": "Slayt modları üç gruba ayırır. Düşük kontrollü stratejiler: exporting (ihracat) ve global sourcing (küresel tedarik). Orta kontrollü stratejiler: licensing (lisanslama) ve franchising, proje bazlı sermayesiz işbirliği. Yüksek kontrollü stratejiler: azınlık hisseli equity JV'ler, çoğunluk hisseli equity JV'ler (sermaye ortaklı ortak girişimler) ve wholly owned subsidiary'ler (tamamen sahip olunan yan kuruluşlar). Soldan sağa kontrol, kaynak taahhüdü ve risk artar; esneklik azalır.",
+      "source": "Session 3 slides, p. 24"
+    },
+    {
+      "id": "how-export",
+      "parent": "how",
+      "label": "Exporting",
+      "detail": "Indirect exporting (dolaylı ihracat) ana ülkedeki bağımsız ihracat kuruluşlarını kullanır: düşük taahhüt ve risk, ama az kontrol ve az pazar geri bildirimi. Direct exporting (doğrudan ihracat) yabancı distribütörlere, acentelere ya da müşterilere veya yurtdışındaki bir satış yan kuruluşu üzerinden satar: daha fazla kontrol ve pazar bilgisi, daha fazla yatırım.",
+      "source": "Textbook, ch. 15, Table 15.1; Session 3 slides, p. 24"
+    },
+    {
+      "id": "how-lic",
+      "parent": "how",
+      "label": "Licensing",
+      "detail": "Lisans veren (licensor), maddi olmayan mülkiyet haklarını (patentler, ticari markalar, know-how) belirli bir süre için lisans alana (licensee) devreder; karşılığında götürü bir bedel ya da peşinat artı royalty (lisans ücreti) alır. Geleneksel odak üretim teknolojisinin transferidir. Kontrol: slayt licensing'i (lisanslama) exporting'in üstünde, equity JV'lerin altında, orta kontrollü stratejiler arasına koyar; ders kitabı ise sözleşmeye dayalı işbirliğinin kontrolünü düşük sayar, çünkü yabancı pazar üzerindeki kontrol büyük ölçüde lisans alana geçer. 2025 lisans verenler listesinin başında Disney var (63,0 milyar $ perakende satış).",
+      "source": "Session 3 slides, p. 24–26; Textbook, ch. 14, Table 14.1"
+    },
+    {
+      "id": "how-fran",
+      "parent": "how",
+      "label": "Franchising",
+      "detail": "Licensing'in ileri bir biçimi: franchisee (franchise alan) bütün bir iş sistemini (mülkiyet hakları artı işi yürütme biçimi) kullanma hakkı alır. Süregiden bir ilişkidir, çoğu zaman şirkete ait satış noktalarıyla birlikte kullanılır. 2025 sistem geneli satışlarda McDonald's önde (139,4 milyar $).",
+      "source": "Session 3 slides, p. 27–28"
+    },
+    {
+      "id": "how-ijv",
+      "parent": "how",
+      "label": "İttifaklar ve IJV'ler",
+      "detail": "Strategic alliance'lar (stratejik ittifaklar) yataydır (rakiplerle) ya da dikeydir (yukarı yönde tedarikçilerle, aşağı yönde distribütörlerle). IJV (international joint venture, uluslararası ortak girişim) sermayeye dayalı bir ittifaktır: iki ya da daha fazla firma, kaynaklarını birleştirerek kurdukları bir şirketin hisselerine sahiptir. Avantajları arasında riski paylaşmak ve öğrenmek; dezavantajları arasında fırsatçılık, kontrol kaybı ve bir rakibi büyütmek var.",
+      "source": "Session 3 slides, p. 29, 30, 34"
+    },
+    {
+      "id": "how-ijvtheory",
+      "parent": "how",
+      "label": "Neden IJV: dört teori",
+      "detail": "Transaction cost theory (işlem maliyeti teorisi: üretim artı işlem maliyetlerini en aza indirmek), resource-based view (kaynak temelli görüş: tam satın alma yapmadan yeteneklere erişim), institutional theory (kurumsal teori: meşruiyet, diğer firmaları taklit etmek), strategic behaviour/market power (stratejik davranış/pazar gücü: rakiplere karşı konumu güçlendirmek, girişi caydırmak).",
+      "source": "Session 3 slides, p. 32"
+    },
+    {
+      "id": "how-ijvend",
+      "parent": "how",
+      "label": "IJV'ler nasıl sona erer",
+      "detail": "140 İskandinav IJV'si (2000–2021), 128'i sona ermiş. Buy-out (ortağın payını satın alma) %51 (daha yüksek varlık özgüllüğü, kültürel benzerlik), sell-off (payını satma) %31 (daha düşük varlık özgüllüğü, kültürel farklılıklar), liquidation (tasfiye) %18 (ortaklar arası çatışma, siyasi risk, kültürel farklılıklar). Sona ermeyi tetikleyen etkenler, IJV'nin hangi biçimde sona erdiğini belirleyen etkenlerden farklıdır.",
+      "source": "Session 3 slides, p. 35"
+    },
+    {
+      "id": "how-green",
+      "parent": "how",
+      "label": "Greenfield",
+      "detail": "Satın almak yerine kurmak (greenfield, sıfırdan yatırım): yeni bir tüzel kişilik, tesisler, işgücü ve ilişkiler. Yüksek kontrol ve taahhüt, daha yavaş giriş, ana şirketin teknolojisini ve kültürünü kolayca kopyalama. Örnek: Tesla Gigafactory Berlin.",
+      "source": "Session 3 slides, p. 55–57"
+    },
+    {
+      "id": "ma",
+      "parent": "root",
+      "label": "Satın almalar (M&A)",
+      "detail": "Acquisition'lar (satın almalar, %97) başka bir şirket üzerinde sermaye kontrolü sağlar; merger'lar (birleşmeler, %3) iki örgütü yeni bir varlıkta birleştirir. Süreç, stratejiden ve hedef aramadan due diligence'a (durum tespiti), düzenleyici onaya ve birleşme sonrası entegrasyona kadar çoğu zaman 6 ila 12 ay ya da daha uzun sürer. 2025'te küresel stratejik işlem değerinin neredeyse yarısını ABD'deki hedefler oluşturdu.",
+      "source": "Session 3 slides, p. 37, 39, 50"
+    },
+    {
+      "id": "ma-why",
+      "parent": "ma",
+      "label": "Ölçek, kapsam, beceri",
+      "detail": "Scale (ölçek) işlemleri olgun sektörlerde maliyeti düşürür (konsolidasyon, kapasite fazlası; ör. InBev–SABMiller). Scope (kapsam) işlemleri büyümenin ve 'white space'in (boş pazar alanı) peşinden gider (P&G–Gillette, Kraft–Cadbury). Skills (beceri) işlemleri teknolojiyi kendi geliştirmekten daha hızlı satın alır (Cisco). Hibritler üçünü birleştirir.",
+      "source": "Session 3 slides, p. 46–49"
+    },
+    {
+      "id": "ma-inst",
+      "parent": "ma",
+      "label": "Kurumlar ve şirket bağlamı",
+      "detail": "M&A faaliyeti kurumsal temellere (sermaye piyasaları, kurumsal yönetim, hukuki ortam, finansman) ve şirket bağlamına (yönetsel ideoloji, sahiplik, ekosistemin olgunluğu) bağlıdır. ABD hisse senedi temelli ve hissedar odaklıdır; kıta Avrupası ve Japonya banka temelli ve paydaş odaklıdır; gelişmekte olan pazarlar ise aile ya da devlet sahipliğiyle az gelişmiştir.",
+      "source": "Session 3 slides, p. 40"
+    },
+    {
+      "id": "ma-returns",
+      "parent": "ma",
+      "label": "Getiriler ve başarısızlık",
+      "detail": "Duyuru döneminde hedef şirketler kazanır (ortalama prim yaklaşık %30); alıcılar için kanıtlar karışıktır. İşlemler fazla ödeme, abartılmış sinerjiler, zayıf due diligence (durum tespiti), kötü entegrasyon, kültürün ve değişimin ihmali, zayıf iletişim ve beklenmedik maliyetler yüzünden başarısız olur.",
+      "source": "Session 3 slides, p. 51–52"
+    },
+    {
+      "id": "ma-ceo",
+      "parent": "ma",
+      "label": "CEO ücreti",
+      "detail": "76 halka açık Hollanda firması üzerine bir çalışma: daha fazla sınır ötesi M&A ve kültürel açıdan daha çeşitli bir satın alma portföyü, daha yüksek CEO ücretiyle birlikte görülür. CEO'lar M&A'ler için ödüllendirilir.",
+      "source": "Session 3 slides, p. 53–54"
+    },
+    {
+      "id": "ma-anti",
+      "parent": "ma",
+      "label": "Antitröst ve DMA",
+      "detail": "Rakipleri satın almak pazar gücünü koruyabilir (Facebook–Instagram, Amazon–Quidsi). Kurumlar büyümeyi mümkün kılabilir ya da rekabeti koruyabilir. AB, antitröstü (hâkim durumun kötüye kullanılması) Digital Markets Act (Dijital Piyasalar Yasası; gatekeeper yükümlülükleri) ile birleştirir: ör. Apple'a anti-steering nedeniyle 500 milyon € (2025).",
+      "source": "Session 3 slides, p. 41–44"
+    },
+    {
+      "id": "brand",
+      "parent": "root",
+      "label": "Forta vakası ve marka",
+      "detail": "Çalışma vakası, Forta Furniture'ın neden, nereye, ne zaman ve nasıl uluslararasılaşması gerektiğini, marka seçimi de dahil olmak üzere sorar.",
+      "source": "Session 3 slides, p. 5"
+    },
+    {
+      "id": "brand-pl",
+      "parent": "brand",
+      "label": "Kendi marka ve private label",
+      "detail": "Kendi marka: konumlandırmayı ve marka inşasını üretici yönetir; olası marka primi, ama marka inşa maliyeti ve talep riski. Private label (perakendeci markası): ürünler perakendecinin markasını taşır; üretici yeteneklerini B2B olarak satar; riskler alıcı yoğunlaşması ve sipariş dalgalanmasıdır. Marka sahipliği, fabrika sahipliğini ya da giriş modunu belirlemez.",
+      "source": "Session 3 slides, p. 59–60"
+    },
+    {
+      "id": "brand-forta",
+      "parent": "brand",
+      "label": "Forta Furniture vakası",
+      "detail": "Bir Harvard vakası; metni burada yok. Okuma listesi şunları sorar: Forta'nın hangi etkenleri değerlendirmesi gerektiği ve yurtdışına açılmanın faydaları; Marita Petrescu'nun ne yapması gerektiği, hangi markanın hangi pazara uyduğu, private label mı yoksa markalı mı, Polonya ile Bulgaristan'ın nicel bir analiziyle; ve giriş modunun Batı Avrupa'da daha fazla genişleme için uzun vadeli riskleri.",
+      "source": "Tutorial readings list, Session 3; Session 3 slides, p. 5"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "q1",
+      "text": "“Our home market is saturated.” … “Foreign markets are more attractive.” … “We need to follow our clients to international markets.”",
+      "source": "Session 3 slides, p. 6",
+      "note": "Slayttaki yurtdışına açılma için dokuz motiften üçü."
+    },
+    {
+      "id": "q2",
+      "text": "Costs arising from the unfamiliarity of the environment due to cultural, political, and economic differences.",
+      "source": "Session 3 slides, p. 9",
+      "note": "Liability of foreignness'ın (yabancılık dezavantajı) tanımı."
+    },
+    {
+      "id": "q3",
+      "text": "Selection processes favor older, more reliable organizations",
+      "source": "Session 3 slides, p. 10",
+      "note": "Liability of newness'ın (yenilik dezavantajı) özü."
+    },
+    {
+      "id": "q4",
+      "text": "The “Hassle Factor” can be particularly important when choosing between countries with similar investment potential.",
+      "source": "Session 3 slides, p. 20",
+      "note": "Sert rakamlar birbirine yakın olduğunda yumuşak etkenler belirleyici olur."
+    },
+    {
+      "id": "q5",
+      "text": "Minimum CONTROL OVER FOREIGN OPERATIONS Maximum · Maximum FLEXIBILITY Minimum · Low RISK High",
+      "source": "Session 3 slides, p. 24",
+      "note": "Giriş modu merdiveninin arkasındaki süreklilik: kontrol ve risk birlikte artar, esneklik azalır."
+    },
+    {
+      "id": "q6",
+      "text": "Arrangement whereby a licensor grants the intangible property rights to another entity (licensee) for a specified period and receives a royalty fee from the licensee",
+      "source": "Session 3 slides, p. 25",
+      "note": "Licensing'in (lisanslama) tanımı."
+    },
+    {
+      "id": "q7",
+      "text": "Franchising is an advanced form of licensing in which the focal firm (the franchisor) grants an entrepreneur (the franchisee) the right to use an entire business system in exchange for compensation",
+      "source": "Session 3 slides, p. 27",
+      "note": "Franchising yalnızca hakları değil, işi yürütme biçiminin tamamını devreder."
+    },
+    {
+      "id": "q8",
+      "text": "An equity strategic alliance is a venture in which two or more firms own different percentages of the company they have formed by combining some of their resources and capabilities.",
+      "source": "Session 3 slides, p. 30",
+      "note": "International joint venture'ın (uluslararası ortak girişim) tanımı."
+    },
+    {
+      "id": "q9",
+      "text": "Target firms in a takeover receive an average premium of 30%. Evidence on buying firms is mixed. It is not clear that acquiring firm shareholders gain.",
+      "source": "Session 3 slides, p. 51",
+      "note": "Duyuru getirileri: satıcılar kazanır, alıcılar için durum belirsizdir."
+    },
+    {
+      "id": "q10",
+      "text": "High control • High resource commitment • Slower market entry • High ability to replicate the parent firm’s technology, routines and organizational culture",
+      "source": "Session 3 slides, p. 55",
+      "note": "Greenfield (sıfırdan yatırım) yatırımının stratejik özellikleri."
+    },
+    {
+      "id": "q11",
+      "text": "EU approach: combine traditional antitrust with platform rules under the Digital Markets Act (DMA).",
+      "source": "Session 3 slides, p. 44",
+      "note": "Antitröst hâkim durumun kötüye kullanılmasını hedefler; DMA gatekeeper'lar (geçit bekçileri) için yükümlülükler koyar."
+    },
+    {
+      "id": "q12",
+      "text": "Brand ownership does not determine factory ownership or foreign entry mode.",
+      "source": "Session 3 slides, p. 59",
+      "note": "Kendi marka ile private label arasındaki seçim, giriş modundan ayrı bir seçimdir."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "f1",
+      "tag": "why",
+      "front": "Slayt uluslararası genişlemenin faydalarına karşı hangi üç maliyeti tartar?",
+      "back": "Liability of foreignness (yabancılık dezavantajı), liability of newness (yenilik dezavantajı) ve koordinasyon maliyetleri. Faydalar ölçek ekonomileri, kapsam ekonomileri ve diğer olası faydalardır. (3. oturum slaytları, s. 12)"
+    },
+    {
+      "id": "f2",
+      "tag": "why",
+      "front": "Degree of internationalization (DOI, uluslararasılaşma derecesi) nasıl ölçülür?",
+      "back": "Yurtdışı varlıkların toplam varlıklara, yurtdışı satışların toplam satışlara, yurtdışı istihdamın toplam istihdama oranı. Performans: ROE, ROA, maliyet-gelir oranı. (3. oturum slaytları, s. 7)"
+    },
+    {
+      "id": "f3",
+      "tag": "why",
+      "front": "Uluslararasılaşma ile performans arasındaki S-eğrisini açıklayın.",
+      "back": "1. evre: performans düşer (öğrenme maliyetleri, yabancılık ve yenilik dezavantajları, yetersiz ölçek). 2. evre: daha fazla genişlemeyle yükselir. 3. evre: optimum DOI'nin ötesinde yeniden düşer (kültürel mesafe, koordinasyon maliyetleri, çevresel pazarlar). Lu & Beamish 2004. Daha önceki çalışmalar doğrusal, U şeklinde ya da ters U şeklinde ilişkiler bulmuştu. (3. oturum slaytları, s. 8, 13)"
+    },
+    {
+      "id": "f4",
+      "tag": "why",
+      "front": "Liability of foreignness nedir? İki kaynağını verin.",
+      "back": "Kültürel, siyasi ve ekonomik farklılıklar nedeniyle ortama yabancı olmaktan doğan maliyetler (yabancılık dezavantajı). Kaynaklar: ekonomik milliyetçilik, alışılmadık piyasa mekanizmaları, bankalar ve otoriteler karşısında daha düşük meşruiyet, müşteriler ve düzenlemeler hakkında daha zayıf bilgi. (3. oturum slaytları, s. 9)"
+    },
+    {
+      "id": "f5",
+      "tag": "why",
+      "front": "Liability of newness nedir? Örnek verin.",
+      "back": "Seçilim daha eski, daha güvenilir örgütleri kayırır (yenilik dezavantajı). Örnekler: tüzel kişilik kurmak, ofis açmak, insan işe alıp yetiştirmek, süreçler kurmak, geçmiş performans (track record) oluşturmak. (3. oturum slaytları, s. 10)"
+    },
+    {
+      "id": "f6",
+      "tag": "why",
+      "front": "Koordinasyon maliyetleri neden üstel olarak artabilir?",
+      "back": "Daha fazla yurtdışı birim ve bunlar arasında daha fazla görev bağımlılığı: çıkarlar uyumlaştırılıp izlenmeli, bilgi asimetrileri giderilmeli, yetenekler geliştirilmelidir; esneklik de azalır. (3. oturum slaytları, s. 11)"
+    },
+    {
+      "id": "f7",
+      "tag": "where",
+      "front": "Küresel şehirler liability of foreignness'ı (yabancılık dezavantajı) nasıl hafifletir?",
+      "back": "Belirsizlik: yerel bilgi ve danışmanlar. Ayrımcılık: kozmopolit paydaşlar güvenilirlik kazandırır. Karmaşıklık: uluslararası bağlantılar koordinasyonu kolaylaştırır. Yerel işletme maliyetlerine karşı tartın. (Goerzen et al. 2013; 3. oturum slaytları, s. 14)"
+    },
+    {
+      "id": "f8",
+      "tag": "where",
+      "front": "Kearney'nin Global Cities sıralamasının beş boyutu ve ağırlıkları nelerdir?",
+      "back": "İş faaliyeti %30, beşerî sermaye %30, bilgi alışverişi %15, kültürel deneyim %15, siyasi etkileşim %10. Slayt Prag'ı 48., Budapeşte'yi 57., Varşova'yı 58. sırada gösterir. (3. oturum slaytları, s. 16)"
+    },
+    {
+      "id": "f9",
+      "tag": "where",
+      "front": "'Where to internationalize?' slaytı hangi beş endeksi kullanır?",
+      "back": "IMD rekabet gücü, Heritage ekonomik özgürlük, WIPO Global Innovation Index, UNDP insani gelişme, Transparency International yolsuzluk algısı. Doing Business 2021'de sonlandırıldı. (3. oturum slaytları, s. 17)"
+    },
+    {
+      "id": "f10",
+      "tag": "where",
+      "front": "Hassle factor'ın (zahmet faktörü) iki katmanı nelerdir?",
+      "back": "Dış: iş ve seyahat koşulları (dil, yerel ulaşım, telekomünikasyon ve internet, iş kolaylaştırma, oteller, vizeler). İç: kişisel sağlık, güvenlik ve konfor (güvenlik, sağlık, kadın yöneticiler için riskler, gıda ve su hijyeni, iklim). Boyutların ağırlığı eşit değildir. (3. oturum slaytları, s. 21)"
+    },
+    {
+      "id": "f11",
+      "tag": "where",
+      "front": "First-mover (ilk giren) avantajları ve dezavantajları?",
+      "back": "Avantajlar: rakiplerin önünü kesmek, ölçek ve deneyim, geçiş maliyetleri. Dezavantajlar: yerel öğrenme maliyetlerini üstlenmek, pazarı takipçiler için geliştirmek, belirsiz kurallar altında pahalı hatalar. (3. oturum slaytları, s. 22)"
+    },
+    {
+      "id": "f12",
+      "tag": "modes",
+      "front": "Giriş modlarını düşükten yükseğe kontrole göre sıralayın.",
+      "back": "Düşük kontrol: exporting (ihracat), global sourcing (küresel tedarik). Orta kontrol: licensing ve franchising, proje bazlı sermayesiz işbirliği. Yüksek kontrol: azınlık hisseli equity JV'ler, çoğunluk hisseli equity JV'ler, wholly owned subsidiary'ler (tamamen sahip olunan yan kuruluşlar). Taahhüt ve risk kontrolle birlikte artar; esneklik azalır. (3. oturum slaytları, s. 24)"
+    },
+    {
+      "id": "f13",
+      "tag": "modes",
+      "front": "Ders kitabı operasyon modlarını karşılaştırmak için hangi dört özelliği kullanır?",
+      "back": "Kontrol, kaynak taahhüdü, esneklik ve bilgi yayılması (knowledge dissemination) riski. Licensing gibi sözleşmeye dayalı işbirliği: düşük kontrol, düşük taahhüt, en yüksek bilgi yayılması riski. Wholly owned subsidiary: yüksek kontrol ve taahhüt, düşük esneklik, en düşük bilgi yayılması riski. (Ders kitabı, bölüm 14, Table 14.1)"
+    },
+    {
+      "id": "f14",
+      "tag": "modes",
+      "front": "Indirect (dolaylı) ve direct (doğrudan) exporting farkı?",
+      "back": "Dolaylı: ana ülkedeki bağımsız ihracat kuruluşları; düşük taahhüt ve risk, az kontrol ve geri bildirim. Doğrudan: yabancı distribütörlere, acentelere ya da müşterilere veya bir satış yan kuruluşu üzerinden satmak; daha fazla kontrol ve pazar bilgisi, daha fazla yatırım. (Ders kitabı, bölüm 15)"
+    },
+    {
+      "id": "f15",
+      "tag": "modes",
+      "front": "Licensing'de lisans veren (licensor) ne sağlar ve karşılığını nasıl alır?",
+      "back": "Fikrî mülkiyet (patent, ticari marka, tasarım, telif hakkı, know-how) ve destekleyici ürün ve hizmetler. Ödeme götürü bedel, peşinat artı royalty (lisans ücreti) ya da know-how ile yapılır. (3. oturum slaytları, s. 25)"
+    },
+    {
+      "id": "f16",
+      "tag": "modes",
+      "front": "Franchising licensing'den nasıl farklıdır?",
+      "back": "Licensing'in ileri bir biçimidir: franchisee (franchise alan) bütün iş sistemini (mülkiyet hakları artı işi yürütme biçimi) süregiden bir ilişki içinde alır. Örnekler: McDonald's, Subway, Hertz, FedEx. (3. oturum slaytları, s. 27)"
+    },
+    {
+      "id": "f17",
+      "tag": "alliances",
+      "front": "Slayttaki strategic alliance (stratejik ittifak) türleri nelerdir?",
+      "back": "Rakiplerle yatay ittifaklar; tedarikçilerle yukarı yönlü (upstream) dikey ittifaklar; distribütörlerle aşağı yönlü (downstream) dikey ittifaklar. (3. oturum slaytları, s. 29)"
+    },
+    {
+      "id": "f18",
+      "tag": "alliances",
+      "front": "Klasik IJV'de (uluslararası ortak girişim) her ortak ne getirir?",
+      "back": "Kıdemli çok uluslu ortak: yönetim uzmanlığı, teknoloji, sermaye, eğitim, ürün; amacı pazara erişim. Küçük yerel ortak: fabrika, dil ve kültür, pazar bilgisi, hükümet bağlantıları, daha düşük maliyetli girdiler; amacı yeni ürünler ve beceriler. (3. oturum slaytları, s. 31)"
+    },
+    {
+      "id": "f19",
+      "tag": "alliances",
+      "front": "IJV'ler için dört teorik açıklamayı sayın.",
+      "back": "Transaction cost theory (işlem maliyeti teorisi), resource-based view (kaynak temelli görüş), institutional theory (kurumsal teori), strategic behaviour/market power theory (stratejik davranış/pazar gücü teorisi). (3. oturum slaytları, s. 32)"
+    },
+    {
+      "id": "f20",
+      "tag": "alliances",
+      "front": "İskandinav IJV'leri nasıl sona erdi ve her biçimi ne belirledi?",
+      "back": "Buy-out (ortağın payını satın alma) %51 (daha yüksek varlık özgüllüğü, kültürel benzerlik); sell-off (payını satma) %31 (daha düşük varlık özgüllüğü, kültürel farklılıklar); liquidation (tasfiye) %18 (ortaklar arası çatışma, siyasi risk, kültürel farklılıklar). (3. oturum slaytları, s. 35)"
+    },
+    {
+      "id": "f21",
+      "tag": "ma",
+      "front": "Merger ve acquisition: tanımlar ve payları?",
+      "back": "Merger (birleşme, %3): iki örgütün varlıklarını, operasyonlarını ve yönetimini yeni bir varlıkta birleştirmek. Acquisition (satın alma, %97): başka bir şirket üzerinde sermaye kontrolü elde etmek. (3. oturum slaytları, s. 37)"
+    },
+    {
+      "id": "f22",
+      "tag": "ma",
+      "front": "Scale, scope ve skills M&A'leri: her birinin mantığı nedir?",
+      "back": "Scale (ölçek): maliyet odağı, konsolidasyon, kapasite fazlasını gidermek, olgun sektörlerde marjı korumak. Scope (kapsam): büyüme ve 'white space' (boş pazar alanı), ciro büyümesi; engel birleşme sonrası entegrasyondur. Skills (beceri): çoğunlukla BT, teknoloji ve ilaç; beceriyi ya da teknolojiyi kendi geliştirmekten daha hızlı veya ucuz elde etmek ya da hedef şirketi iyileştirmek. (3. oturum slaytları, s. 46–49)"
+    },
+    {
+      "id": "f23",
+      "tag": "ma",
+      "front": "M&A'ler neden beklenen sonucu vermez?",
+      "back": "Fazla ödeme, sinerjileri abartma, zayıf due diligence (durum tespiti), entegrasyon eksiklikleri, kültüre ve değişime az ilgi, zayıf iletişim, sinerjileri gerçekleştirememe, beklenmedik maliyetler. (3. oturum slaytları, s. 52)"
+    },
+    {
+      "id": "f24",
+      "tag": "ma",
+      "front": "Hollanda çalışması sınır ötesi M&A ve CEO ücreti hakkında ne buldu?",
+      "back": "Daha fazla sınır ötesi M&A ve kültürel açıdan daha çeşitli bir hedef portföyü, daha yüksek CEO ücretiyle birlikte görülür: CEO'lar M&A'ler için ödüllendirilir. (3. oturum slaytları, s. 54)"
+    },
+    {
+      "id": "f25",
+      "tag": "ma",
+      "front": "Greenfield ve acquisition: temel ödünleşim (trade-off) nedir?",
+      "back": "Greenfield (sıfırdan yatırım): tam kontrol, kendi vizyonu, teknolojisi ve kültürü, prim ya da devralınan yükümlülük yok; ama en yavaş, yüksek yatırım ve liability of foreignness'a en açık. Acquisition (satın alma): mevcut bir markayı, dağıtımı ve müşterileri bünyeye katar; ama kontrol primi ve çatışan şirket kültürleri. (3. oturum slaytları, s. 56, 58)"
+    },
+    {
+      "id": "f26",
+      "tag": "ma",
+      "front": "M&A için kurumsal temeller ABD ile kıta Avrupası arasında nasıl farklılaşır?",
+      "back": "ABD: hisse senedi temelli sermaye piyasaları, devralmalara yüksek tolerans gösteren hissedar odaklı yönetim, geniş finansman. Kıta Avrupası: banka temelli, paydaş odaklı (codetermination, çalışanların yönetime katılımı), düşmanca devralmalar caydırılır, sınırlı finansman. (3. oturum slaytları, s. 40)"
+    },
+    {
+      "id": "f27",
+      "tag": "ma",
+      "front": "AB antitröstü ve Digital Markets Act?",
+      "back": "Antitröst: hâkim durumun kötüye kullanılması ve dışlayıcı davranış (ör. Google'a adtech nedeniyle 2,95 milyar €, 2025). DMA: gatekeeper (geçit bekçisi) yükümlülükleri ve pazarın rekabete açıklığı (ör. Apple'a anti-steering nedeniyle 500 milyon €, 2025). (3. oturum slaytları, s. 44)"
+    },
+    {
+      "id": "f28",
+      "tag": "brand",
+      "front": "Kendi marka ile private-label (perakendeci markası) üretim: markayı kim yönetir ve başlıca risk nedir?",
+      "back": "Kendi marka: konumlandırmayı üretici yönetir; risk marka inşa maliyeti, belirsiz talep, itibardır. Private label: markayı alıcı yönetir; risk alıcı yoğunlaşması, sipariş dalgalanması, ilişkiye özgü yatırımdır. (3. oturum slaytları, s. 59–60)"
+    },
+    {
+      "id": "f29",
+      "tag": "brand",
+      "front": "Okuma listesi Forta Furniture vakası hakkında ne soruyor?",
+      "back": "Yurtdışına genişlemenin kilit etkenleri ve faydaları; hangi markanın hangi pazara uyduğu ve private label mı markalı mı, Polonya ile Bulgaristan'ın nicel analiziyle; giriş modunun Batı Avrupa'da daha fazla genişleme için uzun vadeli riskleri. (Tutorial readings list, 3. oturum)"
+    },
+    {
+      "id": "f30",
+      "tag": "modes",
+      "front": "'Entry modes pros and cons' slaytı hangi beş alternatif giriş modelini karşılaştırır ve opsiyonlu azınlık hissesinin (minority stake with option) özelliği nedir?",
+      "back": "Acquisition (kontrol), minority stake with option (opsiyonlu azınlık hissesi), JV/ittifak, licensing/dağıtım, greenfield. Azınlık hissesi aşamalı, ödedikçe ilerleyen (pay-as-you-go) bir giriştir: sahip işin içinde kalır ve başkalarının satın alması engellenir, ama kontrol şirkette kalır ve birleşmenin faydalarını gerçekleştirmek daha zordur. (3. oturum slaytları, s. 58)"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "x1",
+      "tag": "why",
+      "q": "Aşağıdakilerden hangisi slaytlarda firmaların uluslararasılaşma nedenleri arasında sayılan bir neden DEĞİLDİR?",
+      "options": [
+        "“İç pazarımız doydu.”",
+        "“Müşterilerimizi uluslararası pazarlara takip etmemiz gerekiyor.”",
+        "“Uluslararası deneyim daha iyi yönetici yeteneklerini çeker ve elde tutar.”",
+        "“Yabancı hükümetler üretimimizin sabit bir payını ihraç etmemizi şart koşuyor.”"
+      ],
+      "answer": 3,
+      "explain": "Diğer üçü slaytta alıntılanan motiflerdir. Yasal bir ihracat zorunluluğu bunlardan biri değildir.",
+      "source": "Session 3 slides, p. 6"
+    },
+    {
+      "id": "x2",
+      "tag": "why",
+      "q": "Aşağıdakilerden hangisinin liability of foreignness'ın (yabancılık dezavantajı) bir kaynağı olma olasılığı daha düşüktür?",
+      "options": [
+        "Fiyatlama gibi yerel piyasa mekanizmalarına yabancılık",
+        "Yabancı şirketlere karşı ekonomik milliyetçilik",
+        "Yerel bankalar ve otoriteler karşısında daha düşük meşruiyet",
+        "Daha fazla pazara hizmet vermekten doğan ölçek ekonomileri"
+      ],
+      "answer": 3,
+      "explain": "Ölçek ekonomileri genişlemenin bir faydasıdır. Diğer üçü listede sayılan liability of foreignness kaynaklarıdır.",
+      "source": "Session 3 slides, p. 9, 12"
+    },
+    {
+      "id": "x3",
+      "tag": "why",
+      "q": "Aşağıdakilerden hangisi liability of newness'a (yenilik dezavantajı) bir örnektir?",
+      "options": [
+        "Personel işe alıp yetiştirmek ve işlemlerde bir geçmiş performans (track record) oluşturmak",
+        "Yabancı şirket olmaya bağlanan olumsuz imaj",
+        "Yurtdışı birimler büyüdükçe artan koordinasyon maliyetleri",
+        "Optimum uluslararasılaşma derecesinin ötesindeki kültürel mesafe"
+      ],
+      "answer": 0,
+      "explain": "Liability of newness, yeni bir birimi sıfırdan kurmayı kapsar: tüzel kişilik, ofis, insanlar, süreçler, geçmiş performans. B yabancılık, C koordinasyon maliyetleri, D ise S-eğrisinin üçüncü evresidir.",
+      "source": "Session 3 slides, p. 10"
+    },
+    {
+      "id": "x4",
+      "tag": "where",
+      "q": "Schotter ve Beamish'e (2013) göre hassle factor (zahmet faktörü) ne zaman özellikle önemlidir?",
+      "options": [
+        "Firma yalnızca dolaylı ihracat yaptığında",
+        "Yatırım potansiyeli benzer olan ülkeler arasında seçim yaparken",
+        "Hedef ülke en büyük pazara sahip olduğunda",
+        "Firma franchising yoluyla girdiğinde"
+      ],
+      "answer": 1,
+      "explain": "Slayta göre hassle factor en çok, ülkeler yatırım potansiyeli açısından birbirine benzediğinde önem taşır.",
+      "source": "Session 3 slides, p. 20"
+    },
+    {
+      "id": "x5",
+      "tag": "modes",
+      "q": "Slayttaki süreklilikte hangi giriş modu en yüksek kontrolü en düşük esneklikle birleştirir?",
+      "options": [
+        "Exporting (ihracat)",
+        "Licensing ve franchising",
+        "Azınlık hisseli equity JV",
+        "Wholly owned subsidiary (tamamen sahip olunan yan kuruluş)"
+      ],
+      "answer": 3,
+      "explain": "Kontrol, taahhüt ve risk wholly owned subsidiary'lerde zirveye ulaşır; esneklik ise en düşüktür.",
+      "source": "Session 3 slides, p. 24"
+    },
+    {
+      "id": "x6",
+      "tag": "modes",
+      "q": "Aşağıdakilerden hangisinin lisans veren (licensor) için licensing'in bir avantajı olma olasılığı daha düşüktür?",
+      "options": [
+        "Az sermaye yatırımı gerekir",
+        "Yüksek gümrük vergileri ya da ithalat kotalarıyla kapalı pazarlara giriş",
+        "Lisans alanın ürün kalitesi üzerinde sıkı kontrol",
+        "Zaten geliştirilmiş ürünlerden daha fazla gelir"
+      ],
+      "answer": 2,
+      "explain": "Lisans alan üzerinde kontrol eksikliği ve zor kalite kontrolü, licensing'in sayılan dezavantajlarıdır.",
+      "source": "Textbook, ch. 17, Table 17.1"
+    },
+    {
+      "id": "x7",
+      "tag": "modes",
+      "q": "Franchise veren (franchisor), tipik bir lisans verenin vermediği neyi verir?",
+      "options": [
+        "Patentlerin, sonrasında hiçbir temas olmadan tek seferlik satışı",
+        "Süregiden bir ilişki içinde bütün bir iş sistemini kullanma hakkı",
+        "Yeni bir ortak şirkette çoğunluk hissesi",
+        "Yalnızca bitmiş ürünleri ithal etme hakkı"
+      ],
+      "answer": 1,
+      "explain": "Franchising licensing'in ileri bir biçimidir: mülkiyet hakları artı işi yürütme biçimi, süregiden bir ilişki olarak.",
+      "source": "Session 3 slides, p. 27"
+    },
+    {
+      "id": "x8",
+      "tag": "alliances",
+      "q": "“Firmalar ev sahibi pazarın kurumsal ortamında meşruiyet kazanmak için IJV kurar” ifadesi hangi açıklamaya aittir?",
+      "options": [
+        "Institutional theory (kurumsal teori)",
+        "Transaction cost theory (işlem maliyeti teorisi)",
+        "Resource-based view (kaynak temelli görüş)",
+        "Strategic behaviour/market power theory (stratejik davranış/pazar gücü teorisi)"
+      ],
+      "answer": 0,
+      "explain": "Institutional theory, IJV'leri meşruiyetle ve diğer firmaları taklit etmeye iten eşbiçimli (isomorphic) baskıyla açıklar.",
+      "source": "Session 3 slides, p. 32"
+    },
+    {
+      "id": "x9",
+      "tag": "alliances",
+      "q": "İskandinav IJV'leri çalışmasında hangi etken en çok buy-out (satın alma) yoluyla sona ermeyle ilişkilidir?",
+      "options": [
+        "Daha yüksek varlık özgüllüğü (asset specificity)",
+        "Daha yüksek siyasi risk",
+        "Ortaklar arasında daha yüksek çatışma",
+        "Daha düşük varlık özgüllüğü"
+      ],
+      "answer": 0,
+      "explain": "Buy-out'lar (%51) daha yüksek varlık özgüllüğü ve kültürel benzerlikle birlikte görülür. Çatışma ve siyasi risk liquidation'a (tasfiye), daha düşük varlık özgüllüğü sell-off'a işaret eder.",
+      "source": "Session 3 slides, p. 35"
+    },
+    {
+      "id": "x10",
+      "tag": "ma",
+      "q": "Bir satın alma duyurusu çevresindeki getirilerle ilgili hangi ifade slaytlarla örtüşür?",
+      "options": [
+        "Alıcı firmaların hissedarları ortalama yaklaşık %30 kazanır",
+        "Hedef şirketler ortalama yaklaşık %30 prim alır; alıcılar için kanıtlar karışıktır",
+        "Ortalamada hem alıcılar hem hedefler değer kaybeder",
+        "Getiri her iki taraf için de sıfırdır"
+      ],
+      "answer": 1,
+      "explain": "Satan şirketler kazanır; alıcı firmanın hissedarlarının kazandığı ise açık değildir.",
+      "source": "Session 3 slides, p. 51"
+    },
+    {
+      "id": "x11",
+      "tag": "ma",
+      "q": "Aşağıdakilerden hangisinin greenfield (sıfırdan yatırım) yatırımının bir avantajı olma olasılığı daha düşüktür?",
+      "options": [
+        "Operasyonlar ve strateji üzerinde tam kontrol",
+        "Örgütsel rutinlerin ve kültürün daha kolay aktarılması",
+        "Pazara en hızlı giriş yolu",
+        "Satın alma primi ya da devralınan yükümlülük olmaması"
+      ],
+      "answer": 2,
+      "explain": "Greenfield pazara en yavaş giriş yoludur. Diğer üçü sayılan avantajlardır.",
+      "source": "Session 3 slides, p. 56"
+    },
+    {
+      "id": "x12",
+      "tag": "ma",
+      "q": "Slaytlardaki ABD M&A bağlamına en iyi uyan tanım hangisidir?",
+      "options": [
+        "Banka temelli finansman ve paydaş odaklı yönetim",
+        "Hisse senedi temelli sermaye piyasaları ve devralmalara yüksek tolerans gösteren hissedar odaklı yönetim",
+        "Keiretsu gibi grup temelli sahiplik",
+        "Gelişmekte olan finansman ve aile ya da devlet sahipliği"
+      ],
+      "answer": 1,
+      "explain": "A kıta Avrupası'nı, C Japonya'yı, D ise gelişmekte olan pazarları tanımlar.",
+      "source": "Session 3 slides, p. 40"
+    },
+    {
+      "id": "x13",
+      "tag": "ma",
+      "q": "Slaytlarda Apple'a 2025'te Digital Markets Act kapsamında verilen 500 milyon €'luk ceza neyle ilgiliydi?",
+      "options": [
+        "Çevrimiçi reklam teknolojisinde kötüye kullanım uygulamaları",
+        "Facebook Marketplace'i sosyal ağa bağlamak (tying)",
+        "Uygulama geliştiricilerine karşı anti-steering yükümlülüğünün ihlali",
+        "Aramada kendi hizmetlerini kayırma (self-preferencing)"
+      ],
+      "answer": 2,
+      "explain": "Apple, geliştiricilerin müşterilere teklifler ve diğer satın alma kanalları hakkında bilgi vermesini kısıtladı. Adtech Google'dı (antitröst), Marketplace Meta'ydı (antitröst), self-preferencing ise Google'dı (DMA, 2026).",
+      "source": "Session 3 slides, p. 44"
+    },
+    {
+      "id": "x14",
+      "tag": "brand",
+      "q": "Kendi marka ile private-label (perakendeci markası) üretim hakkında hangi ifade slaytlarla örtüşür?",
+      "options": [
+        "Marka sahipliği, fabrika sahipliğini ya da yabancı pazara giriş modunu belirlemez",
+        "Private-label üretici, tüketici konumlandırmasını ve marka pazarlamasını yönetir",
+        "Kendi markayı seçmek yurtdışında wholly owned subsidiary gerektirir",
+        "Kendi marka, alıcı yoğunlaşması ve itibar riskine maruz kalmayı ortadan kaldırır"
+      ],
+      "answer": 0,
+      "explain": "Private label'da markayı alıcı yönetir. Kendi marka, marka inşa maliyeti ve itibar riski taşır. Marka seçimi giriş modundan ayrıdır.",
+      "source": "Session 3 slides, p. 59–60"
+    }
+  ],
+  "tool": {
+    "_translator_note": "quoteEn adlı alanlar İngilizce kalır (hocanın ifadesi). Diğer tüm metinler çevrildi.",
+    "levels": [
+      "çok düşük",
+      "düşük",
+      "orta",
+      "yüksek",
+      "çok yüksek"
+    ],
+    "modes": [
+      {
+        "id": "export",
+        "name": "Exporting (ihracat)",
+        "short": "Ana ülkede üret, yurtdışında doğrudan ya da aracılar üzerinden sat.",
+        "meters": {
+          "control": 1,
+          "commitment": 1,
+          "risk": 1,
+          "flexibility": 5
+        },
+        "pros": [
+          "Dolaylı: sınırlı taahhüt ve yatırım",
+          "Dolaylı: asgari pazar ve siyasi risk",
+          "Dolaylı: az ihracat deneyimi gerekir; kaynakları sınırlı firmalara uygundur",
+          "Ürünleri pazarda test etmenin iyi bir yolu",
+          "Doğrudan ihracat kontrol ve pazar bilgisini artırır"
+        ],
+        "cons": [
+          "Dolaylı: pazarlama karması üzerinde az kontrol ve son kullanıcılardan az geri bildirim",
+          "Aracıların komisyonları marjı düşürür",
+          "Uluslararası iş bilgisi öğrenme şansı azdır",
+          "Doğrudan: seyahat maliyetleri ve bir satış örgütüne bir miktar yatırım; satış yan kuruluşu sermaye ve risk ekler"
+        ],
+        "use": "Yurtdışına ilk adım; risk yüksek ve kaynaklar sınırlıyken bir pazarı test etmek ya da ona hizmet vermek.",
+        "quoteEn": "Indirect exporting is associated with poor control, inadequate feedback, and shorter time to market than does direct exporting.",
+        "source": "Textbook, ch. 15 (quoting Seyoum 2014), Table 15.1"
+      },
+      {
+        "id": "lic",
+        "name": "Licensing (lisanslama)",
+        "short": "Maddi olmayan mülkiyet haklarını bir ücret ya da royalty karşılığında kirala.",
+        "meters": {
+          "control": 3,
+          "commitment": 1,
+          "risk": 2,
+          "flexibility": 4
+        },
+        "pros": [
+          "Düşük maliyet ve pazara hızlı erişim",
+          "Yönetimde az karışıklık ve çatışma",
+          "Gümrük vergileri ya da kotalarla kapalı pazarlara girer (ders kitabı)",
+          "Zaten geliştirilmiş ürünlerden daha fazla gelir (ders kitabı)"
+        ],
+        "cons": [
+          "Yukarı yönlü potansiyelden daha düşük kazanç: ücretler çoğu zaman cironun yaklaşık %5'i",
+          "Sınırlı koruma; pazar bilgisi yok; sınırlı erişilebilirlik",
+          "Lisans alan ve kalite üzerinde kontrol eksikliği (ders kitabı)",
+          "Diğer sözleşmeye dayalı modlarda olduğu gibi en yüksek bilgi yayılması riski (ders kitabı)"
+        ],
+        "use": "Patentleri, ticari markaları ya da know-how'ı olan ve bir pazarda yatırım yapmadan gelir elde etmek isteyen firma.",
+        "quoteEn": "Arrangement whereby a licensor grants the intangible property rights to another entity (licensee) for a specified period and receives a royalty fee from the licensee",
+        "source": "Session 3 slides, p. 24, 25, 58; Textbook, Tables 14.1, 17.1"
+      },
+      {
+        "id": "fran",
+        "name": "Franchising",
+        "short": "Bütün bir iş sistemini yerel girişimcilere lisansla.",
+        "meters": {
+          "control": 3,
+          "commitment": 2,
+          "risk": 2,
+          "flexibility": 4
+        },
+        "pros": [
+          "Düşük genel giderle geniş bir alana hızlı genişleme",
+          "Franchise alanlar kendi paralarını yatırır ve yerel bilgi getirir",
+          "Süregiden ücretler (götürü bedel, royalty, kâr payları)",
+          "Çoğu zaman şirkete ait satış noktalarıyla birlikte kullanılır"
+        ],
+        "cons": [
+          "Franchise alanları tam kontrol olmadan izlemek gerekir",
+          "Tek bir zayıf franchise alan markaya zarar verebilir",
+          "Pazarda yalnızca pasif katılım",
+          "İş bilgisini olası gelecekteki rakiplere açar"
+        ],
+        "use": "Satış noktası satış noktası kopyalanabilen hizmet ve perakende konseptleri: McDonald's, Subway, Hertz, FedEx.",
+        "quoteEn": "Franchising is an advanced form of licensing in which the focal firm (the franchisor) grants an entrepreneur (the franchisee) the right to use an entire business system",
+        "source": "Session 3 slides, p. 24, 27; Textbook, ch. 17"
+      },
+      {
+        "id": "minority",
+        "name": "Minority stake with option (opsiyonlu azınlık hissesi)",
+        "short": "Stratejik bir yerel şirkette, daha ileri gitme opsiyonuyla birlikte azınlık hissesi satın al.",
+        "meters": {
+          "control": 3,
+          "commitment": 2,
+          "risk": 3,
+          "flexibility": 3
+        },
+        "pros": [
+          "Aşamalı giriş aracı",
+          "Sahip işin içinde kalır",
+          "Ödedikçe ilerle (pay-as-you-go): daha düşük maliyet",
+          "Olası azınlık iskontosu",
+          "Başkalarının satın almasını engeller"
+        ],
+        "cons": [
+          "Kontrol şirkette kalır",
+          "Birleşmenin faydalarını gerçekleştirmekte daha büyük zorluklar",
+          "Taahhüt eksikliği ortak vizyonu ve teşvikleri zayıflatır"
+        ],
+        "use": "Firmanın ileride kontrol etmek isteyebileceği bir şirkete sermaye yoluyla ilk adım.",
+        "quoteEn": "A minority of stake in a strategic company",
+        "source": "Session 3 slides, p. 58"
+      },
+      {
+        "id": "jv",
+        "name": "Joint venture (IJV, ortak girişim)",
+        "short": "Bir ortakla yeni bir şirkette sermaye paylaş; azınlık hissesinden çoğunluk hissesine kadar.",
+        "meters": {
+          "control": 4,
+          "commitment": 3,
+          "risk": 3,
+          "flexibility": 3
+        },
+        "pros": [
+          "Paylaşılan maliyet ve risk",
+          "Her ortak en iyi yaptığı işi yapar; ortaktan öğrenme",
+          "Yerel ortak pazar bilgisi ve hükümet bağlantıları getirir",
+          "Kaynaklara hızlı erişim; kısmen geri alınabilir",
+          "Esnek yapı; sahipler işin içinde kalır; başkalarının satın almasını engeller"
+        ],
+        "cons": [
+          "Farklı hedefler, kültürler ve yönetim tarzları",
+          "Bir ortağın fırsatçı davranışı",
+          "Kalite, maliyetler ve personel üzerinde kontrol kaybı",
+          "Bir rakibi büyütme riski",
+          "Koordinasyon karışıklığı ve JV yönetim maliyetleri; kontrol ve ortaklıktan çıkış konusunda anlaşmak zor olabilir"
+        ],
+        "use": "Yerel bir ortağın bilgisinin, bağlantılarının ya da meşruiyetinin gerektiği veya riskin tek başına taşınamayacak kadar büyük olduğu pazarlar.",
+        "quoteEn": "An equity strategic alliance is a venture in which two or more firms own different percentages of the company they have formed by combining some of their resources and capabilities.",
+        "source": "Session 3 slides, p. 30–31, 34, 58"
+      },
+      {
+        "id": "acq",
+        "name": "Acquisition (satın alma, tamamen sahip olunan)",
+        "short": "Mevcut bir yerel şirkette tam ya da çoğunluk hissesi satın al.",
+        "meters": {
+          "control": 5,
+          "commitment": 5,
+          "risk": 4,
+          "flexibility": 1
+        },
+        "pros": [
+          "Mevcut bir işi bünyeye katar: marka, dağıtım, müşteriler",
+          "Pazara hızlı erişim ve kayda değer bir varlık (ders kitabı)",
+          "Birleşmenin faydaları (sinerjiler)",
+          "Sektöre yeni kapasite eklemez (ders kitabı)"
+        ],
+        "cons": [
+          "Kontrol primi ödemek gerekebilir; çoğu zaman fazla ödenir",
+          "Çatışan şirket kültürleri ve entegrasyon sorunları",
+          "İlk sahiplerin işin içinde kalmaya devam etmesi",
+          "Gizli yükümlülükler ve antitröst ya da ev sahibi hükümet incelemesi (ders kitabı)"
+        ],
+        "use": "Olgun bir pazara hızlı giriş ya da kurulması yıllar sürecek beceri, marka veya pazar konumunu satın almak.",
+        "quoteEn": "Target firms in a takeover receive an average premium of 30%. Evidence on buying firms is mixed.",
+        "source": "Session 3 slides, p. 51–52, 58; Textbook, ch. 18"
+      },
+      {
+        "id": "green",
+        "name": "Greenfield (sıfırdan yatırım, tamamen sahip olunan)",
+        "short": "Sıfırdan yeni bir yan kuruluş kur.",
+        "meters": {
+          "control": 5,
+          "commitment": 5,
+          "risk": 5,
+          "flexibility": 1
+        },
+        "pros": [
+          "Tam kontrol: işi kendi vizyonunuza göre geliştirin",
+          "Tesisler firmanın kendi teknolojisi etrafında kurulur; teknoloji kolayca aktarılır",
+          "Rutinler ve kültür daha kolay aktarılır; know-how korunur",
+          "Satın alma primi ya da devralınan yükümlülük yok; konum serbestçe seçilir"
+        ],
+        "cons": [
+          "Pazara en yavaş giriş yolu: işi kurmak zaman alır",
+          "Yüksek yatırım gerekir; batık maliyet riski",
+          "Yerel bilgi, personel, tedarikçiler ve dağıtım sıfırdan kurulmalı; kritik kütleye ulaşana kadar deneme yanılma",
+          "Liability of foreignness'a (yabancılık dezavantajı) en fazla maruz kalma; onaylar süreci geciktirebilir"
+        ],
+        "use": "Kontrol ve ana şirketin teknolojisinin kopyalanması en çok önem taşıdığında, Tesla'nın Gigafactory Berlin'inde olduğu gibi.",
+        "quoteEn": "High control • High resource commitment • Slower market entry • High ability to replicate the parent firm’s technology, routines and organizational culture",
+        "source": "Session 3 slides, p. 55–58"
+      }
+    ],
+    "criteria": [
+      {
+        "name": "Ülke riski (makro çevre)",
+        "hint": "Siyasi, ekonomik ve hukuki risk. Daha yüksek risk exporting'i ya da sözleşmeye dayalı modları öne çıkarır (ders kitabı, bölüm 14)."
+      },
+      {
+        "name": "Pazar büyüklüğü ve büyümesi (pazar ve sektör)",
+        "hint": "Büyük ve büyüyen bir pazar yerel varlığı ve daha fazla taahhüdü haklı çıkarabilir."
+      },
+      {
+        "name": "Firmanın kaynakları ve kontrol ihtiyacı (firma)",
+        "hint": "Sermaye, yönetim kapasitesi ve deneyim; ayrıca ne kadar know-how'ın korunması gerektiği."
+      }
+    ]
+  }
+}
