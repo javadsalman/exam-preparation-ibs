@@ -15,13 +15,15 @@ body{margin:0;background:#0b1433;color:#eef1ff;font:17px/1.55 "Red Hat Text",sys
 main{max-width:1100px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,16px)}
 h1{font:800 clamp(34px,6vw,52px)/1.05 "Red Hat Display",system-ui,sans-serif;margin:0 0 12px}
 .lead{color:#b9c0e6;max-width:62ch;margin:0 0 28px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+@media(min-width:700px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 a.card{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;align-items:start;padding:20px;border-radius:16px;background:#141f4a;color:inherit;text-decoration:none;min-height:110px}
 a.card:hover,a.card:focus{background:#1b2858;outline:3px solid var(--c);outline-offset:2px}
 .dot{grid-row:span 2;width:44px;height:44px;border-radius:50%;background:var(--c);display:grid;place-items:center;color:#0b1433;font:800 20px "Red Hat Display",system-ui,sans-serif}
 .card b{font:800 21px/1.2 "Red Hat Display",system-ui,sans-serif}
 .card span{color:#b9c0e6;font-size:15px}
-.test{grid-column:1/-1}
+.test{grid-column:1/-1;min-height:130px;background:#1b2858}
+.test b{font-size:26px}
 footer{color:#b9c0e6;font-size:14px;margin-top:32px;max-width:70ch}
 </style>
 </head>
@@ -30,12 +32,12 @@ footer{color:#b9c0e6;font-size:14px;margin-top:32px;max-width:70ch}
 <h1>IBS exam preparation</h1>
 <p class="lead">Interactive study pages for the International Business Strategy final test: mind maps, slide excerpts, tools, flashcards and quizzes for each session, plus a timed practice exam. English, with Turkish, Ukrainian and Polish versions on every page.</p>
 <nav class="grid" aria-label="Study pages">
+<a class="card test" href="06-final-test/" style="--c:#f2f2f2"><span class="dot">✓</span><b>Final test practice</b><span>80-question bank · exam mode with 25 questions in 60 minutes, or practice by session</span></a>
 <a class="card" href="01-globalisation/" style="--c:#3b4fd8"><span class="dot">1</span><b>Globalisation and distance</b><span>Session 1 · liabilities, CAGE distance calculator</span></a>
 <a class="card" href="02-internationalization/" style="--c:#4fc1c6"><span class="dot">2</span><b>Internationalization process</b><span>Session 2 · Uppsala, born globals, IKEA test, prioritization matrix</span></a>
 <a class="card" href="03-entry-modes/" style="--c:#f7e463"><span class="dot">3</span><b>Foreign market entry modes</b><span>Session 3 · entry-mode ladder, weighted decision tool</span></a>
 <a class="card" href="04-outsourcing-ethics/" style="--c:#e8452c"><span class="dot">4</span><b>Offshoring and ethics</b><span>Session 4 · make-or-buy explorer, ethics dilemmas</span></a>
 <a class="card" href="05-integration-responsiveness/" style="--c:#9b7bf0"><span class="dot">5</span><b>Integration vs responsiveness</b><span>Session 5 · I–R grid sorter, pressure checker</span></a>
-<a class="card test" href="06-final-test/" style="--c:#f2f2f2"><span class="dot">✓</span><b>Final test practice</b><span>80-question bank · exam mode with 25 questions in 60 minutes, or practice by session</span></a>
 </nav>
 <footer>An unofficial study aid made from the course slides and textbook. The practice questions are not the real test questions.</footer>
 </main>
