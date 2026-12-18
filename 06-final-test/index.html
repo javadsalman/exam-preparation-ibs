@@ -177,6 +177,7 @@ dialog .row{margin-top:20px;justify-content:flex-end}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 @media (prefers-reduced-motion:no-preference){.track .fill,.progress span,.minibar span{transition:width .4s ease}}
 </style>
+<style>footer{position:relative}.ibs-author{margin:12px max(5vw,16px) 0;text-align:right;font-weight:600;font-size:15px;opacity:.85}@media(min-width:900px){.ibs-author{position:absolute;right:max(5vw,16px);bottom:28px;margin:0}}a[data-home]:not(:has(span))::before,a[data-home]>span::before{content:'⌂ IBS'}</style>
 </head>
 <body>
 <header class="band head">
@@ -190,6 +191,7 @@ dialog .row{margin-top:20px;justify-content:flex-end}
     </div>
     <nav class="pages" id="pages" aria-label="Study pages">
       <span class="lbl" id="pages-label"></span>
+      <a data-home href="../" aria-label="IBS home"><i style="background:#eef1ff"></i><span></span></a>
       <a data-page="01-globalisation" href="../01-globalisation/"><i style="background:#3b4fd8"></i><span></span></a>
       <a data-page="02-internationalization" href="../02-internationalization/"><i style="background:#4fc1c6"></i><span></span></a>
       <a data-page="03-entry-modes" href="../03-entry-modes/"><i style="background:#f7e463"></i><span></span></a>
@@ -208,6 +210,7 @@ dialog .row{margin-top:20px;justify-content:flex-end}
     <p id="foot-sources" class="measure"></p>
     <p id="foot-note"></p>
   </div>
+  <p class="ibs-author">© 2026 Javad Salman</p>
 </footer>
 
 <dialog id="dlg" aria-labelledby="dlg-title">

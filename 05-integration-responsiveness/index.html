@@ -191,6 +191,7 @@ footer h2{font-size:22px}
   *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
 }
 </style>
+<style>footer{position:relative}.ibs-author{margin:12px max(5vw,16px) 0;text-align:right;font-weight:600;font-size:15px;opacity:.85}@media(min-width:900px){.ibs-author{position:absolute;right:max(5vw,16px);bottom:28px;margin:0}}a[data-home]:not(:has(span))::before,a[data-home]>span::before{content:'⌂ IBS'}</style>
 </head>
 <body>
 <p id="loading">Loading the study page…</p>
@@ -210,6 +211,7 @@ footer h2{font-size:22px}
     <p class="sub" id="subtitle"></p>
     <nav id="pagesNav">
       <ul class="pages">
+        <li><a data-home href="../" aria-label="IBS home"></a></li>
         <li><a data-page="01-globalisation" href="../01-globalisation/"></a></li>
         <li><a data-page="02-internationalization" href="../02-internationalization/"></a></li>
         <li><a data-page="03-entry-modes" href="../03-entry-modes/"></a></li>
@@ -349,6 +351,7 @@ footer h2{font-size:22px}
     <ul id="footerSources"></ul>
     <p class="small" id="footerNote"></p>
   </div>
+  <p class="ibs-author">© 2026 Javad Salman</p>
 </footer>
 </div>
 

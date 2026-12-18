@@ -141,6 +141,7 @@ footer{padding:36px 0 48px;background:#080f28;color:var(--muted);font-size:15px}
 footer p{max-width:90ch}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 </style>
+<style>footer{position:relative}.ibs-author{margin:12px max(5vw,16px) 0;text-align:right;font-weight:600;font-size:15px;opacity:.85}@media(min-width:900px){.ibs-author{position:absolute;right:max(5vw,16px);bottom:28px;margin:0}}a[data-home]:not(:has(span))::before,a[data-home]>span::before{content:'⌂ IBS'}</style>
 </head>
 <body>
 <header class="head">
@@ -158,6 +159,7 @@ footer p{max-width:90ch}
       </div>
     </div>
     <nav class="pages" id="pages" aria-label="Other study pages">
+      <a data-home href="../" aria-label="IBS home"></a>
       <a data-page="02-internationalization" href="../02-internationalization/"></a>
       <a data-page="03-entry-modes" href="../03-entry-modes/"></a>
       <a data-page="04-outsourcing-ethics" href="../04-outsourcing-ethics/"></a>
@@ -270,6 +272,7 @@ footer p{max-width:90ch}
     <p id="footsrc"></p>
     <p id="footnote"></p>
   </div>
+  <p class="ibs-author">© 2026 Javad Salman</p>
 </footer>
 
 <script>

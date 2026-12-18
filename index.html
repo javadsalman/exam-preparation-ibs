@@ -7,13 +7,18 @@
 <meta name="robots" content="noindex, nofollow">
 <title>IBS exam preparation</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@800&family=Red+Hat+Text:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@800&family=Red+Hat+Text:wght@400;600;700&display=swap">
 <style>
 :root{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:#0b1433;color:#eef1ff;font:17px/1.55 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
 main{max-width:1100px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,16px)}
-h1{font:800 clamp(34px,6vw,52px)/1.05 "Red Hat Display",system-ui,sans-serif;margin:0 0 12px}
+.top{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;margin-bottom:12px}
+h1{font:800 clamp(34px,6vw,52px)/1.05 "Red Hat Display",system-ui,sans-serif;margin:0}
+.langs{display:flex;gap:8px}
+.langs button{min-height:44px;min-width:52px;border:0;border-radius:10px;background:#1b2858;color:#eef1ff;font:700 15px "Red Hat Text",system-ui,sans-serif;cursor:pointer}
+.langs button[aria-pressed="true"]{background:#4fc1c6;color:#0b1433}
+.langs button:focus-visible{outline:3px solid #4fc1c6;outline-offset:2px}
 .lead{color:#b9c0e6;max-width:62ch;margin:0 0 28px}
 .grid{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
 @media(min-width:700px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -24,22 +29,85 @@ a.card:hover,a.card:focus{background:#1b2858;outline:3px solid var(--c);outline-
 .card span{color:#b9c0e6;font-size:15px}
 .test{grid-column:1/-1;min-height:130px;background:#1b2858}
 .test b{font-size:26px}
-footer{color:#b9c0e6;font-size:14px;margin-top:32px;max-width:70ch}
+footer{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;align-items:flex-end;color:#b9c0e6;font-size:14px;margin-top:32px}
+footer p{margin:0;max-width:70ch}
+.author{font-weight:600;font-size:15px;color:#eef1ff;opacity:.85}
 </style>
 </head>
 <body>
 <main>
-<h1>IBS exam preparation</h1>
-<p class="lead">Interactive study pages for the International Business Strategy final test: mind maps, slide excerpts, tools, flashcards and quizzes for each session, plus a timed practice exam. English, with Turkish, Ukrainian and Polish versions on every page.</p>
+<div class="top">
+<h1 data-t="title">IBS exam preparation</h1>
+<div class="langs" role="group" aria-label="Language">
+<button type="button" data-l="en">EN</button><button type="button" data-l="tr">TR</button><button type="button" data-l="uk">UA</button><button type="button" data-l="pl">PL</button>
+</div>
+</div>
+<p class="lead" data-t="lead">Interactive study pages for the International Business Strategy final test: mind maps, slide excerpts, tools, flashcards and quizzes for each session, plus a timed practice exam.</p>
 <nav class="grid" aria-label="Study pages">
-<a class="card test" href="06-final-test/" style="--c:#f2f2f2"><span class="dot">✓</span><b>Final test practice</b><span>85-question bank · exam mode with 25 questions in 60 minutes, or practice by session</span></a>
-<a class="card" href="01-globalisation/" style="--c:#3b4fd8"><span class="dot">1</span><b>Globalisation and distance</b><span>Session 1 · liabilities, CAGE distance calculator</span></a>
-<a class="card" href="02-internationalization/" style="--c:#4fc1c6"><span class="dot">2</span><b>Internationalization process</b><span>Session 2 · Uppsala, born globals, IKEA test, prioritization matrix</span></a>
-<a class="card" href="03-entry-modes/" style="--c:#f7e463"><span class="dot">3</span><b>Foreign market entry modes</b><span>Session 3 · entry-mode ladder, weighted decision tool</span></a>
-<a class="card" href="04-outsourcing-ethics/" style="--c:#e8452c"><span class="dot">4</span><b>Offshoring and ethics</b><span>Session 4 · make-or-buy explorer, ethics dilemmas</span></a>
-<a class="card" href="05-integration-responsiveness/" style="--c:#9b7bf0"><span class="dot">5</span><b>Integration vs responsiveness</b><span>Session 5 · I–R grid sorter, pressure checker</span></a>
+<a class="card" href="01-globalisation/" style="--c:#3b4fd8"><span class="dot">1</span><b data-t="p1">Globalisation and distance</b><span data-t="d1">Session 1 · liabilities, CAGE distance calculator</span></a>
+<a class="card" href="02-internationalization/" style="--c:#4fc1c6"><span class="dot">2</span><b data-t="p2">Internationalization process</b><span data-t="d2">Session 2 · Uppsala, born globals, IKEA test, prioritization matrix</span></a>
+<a class="card" href="03-entry-modes/" style="--c:#f7e463"><span class="dot">3</span><b data-t="p3">Foreign market entry modes</b><span data-t="d3">Session 3 · entry-mode ladder, weighted decision tool</span></a>
+<a class="card" href="04-outsourcing-ethics/" style="--c:#e8452c"><span class="dot">4</span><b data-t="p4">Offshoring and ethics</b><span data-t="d4">Session 4 · make-or-buy explorer, ethics dilemmas</span></a>
+<a class="card" href="05-integration-responsiveness/" style="--c:#9b7bf0"><span class="dot">5</span><b data-t="p5">Integration vs responsiveness</b><span data-t="d5">Session 5 · I–R grid sorter, pressure checker</span></a>
+<a class="card test" href="06-final-test/" style="--c:#f2f2f2"><span class="dot">✓</span><b data-t="p6">Final test practice</b><span data-t="d6">85-question bank · exam mode with 25 questions in 60 minutes, or practice by session</span></a>
 </nav>
-<footer>An unofficial study aid made from the course slides and textbook. The practice questions are not the real test questions.</footer>
+<footer><p data-t="foot">An unofficial study aid made from the course slides and textbook. The practice questions are not the real test questions.</p><p class="author">© 2026 Javad Salman</p></footer>
 </main>
+<script>
+{
+  const T = {
+    en: {},
+    tr: {
+      title: 'IBS sınav hazırlığı',
+      lead: 'International Business Strategy final testi için etkileşimli çalışma sayfaları: her oturum için zihin haritası, slayt alıntıları, araçlar, kartlar ve testler, ayrıca süreli bir sınav provası.',
+      p6: 'Final testi alıştırması', d6: '85 soruluk havuz · 60 dakikada 25 soruluk sınav modu ya da oturuma göre pratik',
+      p1: 'Küreselleşme ve mesafe', d1: '1. oturum · liabilities, CAGE mesafe hesaplayıcı',
+      p2: 'Uluslararasılaşma süreci', d2: '2. oturum · Uppsala, born globals, IKEA testi, önceliklendirme matrisi',
+      p3: 'Yabancı pazara giriş modları', d3: '3. oturum · giriş modu merdiveni, ağırlıklı karar aracı',
+      p4: 'Offshoring ve etik', d4: '4. oturum · yap ya da al aracı, etik ikilemler',
+      p5: 'Entegrasyon ve yerel duyarlılık', d5: '5. oturum · I–R matrisi, baskı alıştırması',
+      foot: 'Ders slaytlarından ve ders kitabından hazırlanmış gayriresmî bir çalışma aracı. Alıştırma soruları gerçek sınav soruları değildir.'
+    },
+    uk: {
+      title: 'Підготовка до іспиту IBS',
+      lead: 'Інтерактивні сторінки для підготовки до підсумкового тесту з International Business Strategy: ментальні карти, цитати зі слайдів, інструменти, картки й тести для кожного заняття, а також пробний іспит із таймером.',
+      p6: 'Підготовка до підсумкового тесту', d6: 'Банк із 85 питань · режим іспиту: 25 питань за 60 хвилин, або тренування за заняттями',
+      p1: 'Глобалізація і дистанція', d1: 'Заняття 1 · liabilities, калькулятор дистанції CAGE',
+      p2: 'Процес інтернаціоналізації', d2: 'Заняття 2 · Uppsala, born globals, тест IKEA, матриця пріоритизації ринків',
+      p3: 'Способи виходу на зарубіжні ринки', d3: 'Заняття 3 · драбина способів виходу, зважений інструмент вибору',
+      p4: 'Офшоринг та етика', d4: 'Заняття 4 · «робити чи купувати», етичні дилеми',
+      p5: 'Інтеграція чи адаптивність', d5: 'Заняття 5 · сортування на матриці I–R, перевірка тисків',
+      foot: 'Неофіційний навчальний посібник на основі слайдів курсу та підручника. Тренувальні питання не є справжніми питаннями тесту.'
+    },
+    pl: {
+      title: 'Przygotowanie do egzaminu IBS',
+      lead: 'Interaktywne strony do nauki przed testem końcowym z International Business Strategy: mapy myśli, fragmenty slajdów, narzędzia, fiszki i quizy do każdych zajęć oraz egzamin próbny na czas.',
+      p6: 'Trening przed testem końcowym', d6: 'Baza 85 pytań · tryb egzaminu: 25 pytań w 60 minut lub ćwiczenia według zajęć',
+      p1: 'Globalizacja i dystans', d1: 'Zajęcia 1 · liabilities, kalkulator dystansu CAGE',
+      p2: 'Proces internacjonalizacji', d2: 'Zajęcia 2 · Uppsala, born globals, test IKEA, macierz priorytetyzacji rynków',
+      p3: 'Formy wejścia na rynki zagraniczne', d3: 'Zajęcia 3 · drabina form wejścia, ważone narzędzie decyzyjne',
+      p4: 'Offshoring i etyka', d4: 'Zajęcia 4 · narzędzie „make or buy”, dylematy etyczne',
+      p5: 'Integracja a dostosowanie lokalne', d5: 'Zajęcia 5 · sortowanie na macierzy I–R, sprawdzanie presji',
+      foot: 'Nieoficjalna pomoc naukowa przygotowana na podstawie slajdów i podręcznika kursu. Pytania ćwiczeniowe nie są prawdziwymi pytaniami z testu.'
+    }
+  };
+  const els = [...document.querySelectorAll('[data-t]')];
+  els.forEach((e) => { T.en[e.dataset.t] = e.textContent; });
+  const btns = [...document.querySelectorAll('.langs button')];
+  const set = (l) => {
+    if (!T[l]) l = 'en';
+    els.forEach((e) => { e.textContent = T[l][e.dataset.t] || T.en[e.dataset.t]; });
+    document.documentElement.lang = l;
+    document.title = T[l].title || T.en.title;
+    btns.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.l === l)));
+    try { localStorage.setItem('ibs-lang', l); } catch (e) {}
+  };
+  btns.forEach((b) => b.addEventListener('click', () => set(b.dataset.l)));
+  let l = '';
+  try { l = localStorage.getItem('ibs-lang') || ''; } catch (e) {}
+  if (!T[l]) l = (navigator.language || 'en').slice(0, 2);
+  set(T[l] ? l : 'en');
+}
+</script>
 </body>
 </html>
