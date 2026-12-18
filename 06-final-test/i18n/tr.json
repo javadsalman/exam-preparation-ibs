@@ -152,32 +152,32 @@
   {
    "id": "s1-02",
    "session": 1,
-   "tag": "liability of origin",
-   "q": "Yurtdışındaki alıcılar bir firmanın ürünlerine, esas olarak markanın geldiği ülkeye dair olumsuz kalıp yargılar yüzünden güvenmiyor. Bu hangi dezavantajı gösterir?",
+   "tag": "globalization side effects",
+   "q": "Aşağıdakilerden hangisi, slaytlarda bazılarının küreselleşmeyi negatif toplamlı bir oyun (negative-sum game) olarak görmesine yol açan yan etkiler arasında sayılan bir yan etki DEĞİLDİR?",
    "options": [
-    "Liability of outsidership",
-    "Liability of origin",
-    "Liability of newness",
-    "Koordinasyon maliyetleri"
+    "Küresel ölçekte, herkesin herkesle yoğun rekabeti",
+    "Spekülatif balonlar, kur ve ekonomik krizler",
+    "Firmalar için daha düşük ulaşım ve iletişim maliyetleri",
+    "Artan sosyal eşitsizlikler ve çevrenin bozulması"
    ],
-   "answer": 1,
-   "explain": "Liability of origin (menşe dezavantajı), firmanın ya da markanın menşe ülkesine dair olumsuz çağrışımlardan doğar. Outsidership ağ bağlarının eksikliğiyle, newness (yenilik dezavantajı) ise genç, denenmemiş bir birim olmakla ilgilidir.",
-   "source": "Session 1 slides, p. 19"
+   "answer": 2,
+   "explain": "Slayt yeni ekonomik oyuncuları (BRIC'ler, MINT'ler ve daha küçük oyuncular), yoğun küresel rekabeti, spekülatif balonları ve krizleri, sosyal eşitsizlikleri ve çevrenin bozulmasını sayar; bu yüzden küreselleşme 'negatif toplamlı bir oyun olarak görülmeye başlanmıştır'. Ucuzlayan ulaşım ve ICT küreselleşmenin itici gücüdür, bu yan etkilerden biri değildir.",
+   "source": "Session 1 slides, p. 68"
   },
   {
    "id": "s1-03",
    "session": 1,
-   "tag": "liability of outsidership",
-   "q": "Bir firma, yerel tedarikçiler, distribütörler ya da ortak firmalarla hiçbir ilişkisi olmadan yeni bir ülkeye giriyor. Bu durumu en iyi hangi dezavantaj tanımlar?",
+   "tag": "pendulum view",
+   "q": "1. oturumda sunulan 'pendulum view of globalization' (küreselleşmenin sarkaç görüşü) neyi öne sürer?",
    "options": [
-    "Liability of origin",
-    "Ekonomik milliyetçilik",
-    "Psychic distance paradox",
-    "Liability of outsidership"
+    "Daha yakın entegrasyon tek yönde sürüp gidemez: tepki (backlash) şüphecilik, korumacılık ve küreselleşmeden geri dönüş (de-globalization) getirir",
+    "Küreselleşme tek yönde istikrarla ilerler, çünkü kaldırılan ticaret engelleri bir daha asla geri getirilmez",
+    "Ekonomik güç ulusal hükümetlerden WTO, AB ve BM gibi uluslarüstü kuruluşlara kalıcı olarak kayar",
+    "Firmalar her yeni ülkeye girdiklerinde ürünlerini tam standardizasyon ile tam uyarlama arasında gidip getirir"
    ],
-   "answer": 3,
-   "explain": "Liability of outsidership (dışarıda kalma dezavantajı), 'firmalar ağının dışında' olmak demektir. Revize edilmiş Uppsala model (Johanson & Vahlne 2009) odağı liability of foreignness'tan liability of outsidership'e kaydırdı.",
-   "source": "Session 1 slides, p. 19; Session 2 slides, p. 68"
+   "answer": 0,
+   "explain": "Slayta göre düşen maliyet ve ticaret engellerinin getirdiği daha yakın entegrasyon, 'tepki yüzünden tek yönde sürüp gidemez'; tepki inkâr (şüphecilik, korumacılık) ve de-globalization biçimini alır. Gücün uluslarüstü kuruluşlara kayması küreselleşme tartışmalarından biridir, sarkaç görüşü değildir.",
+   "source": "Session 1 slides, p. 69–70"
   },
   {
    "id": "s1-04",
@@ -197,17 +197,17 @@
   {
    "id": "s1-05",
    "session": 1,
-   "tag": "CAGE administrative",
-   "q": "Ghemawat'ın CAGE çerçevesinde hangi özellik İDARİ (administrative) mesafe yaratır?",
+   "tag": "globalization debates",
+   "q": "Slaytlardaki küreselleşme tartışmalarında hangi argüman küreselleşmenin destekçileri tarafından değil, ELEŞTİRMENLERİ tarafından ileri sürülür?",
    "options": [
-    "Farklı diller",
-    "Ortak bir para birliği ya da siyasi birliğin olmaması",
-    "Ortak sınırın olmaması",
-    "Tüketici gelirlerindeki farklar"
+    "Ülkeler serbest ticaretle zenginleştikçe daha sıkı çevre ve çalışma düzenlemeleri getirir",
+    "Firmalar üretimi, çalışma ve çevre kurallarının olmadığı ya da uygulanmadığı ülkelere taşır",
+    "Ülkeler en verimli yaptıkları işte uzmanlaşır, diğer mallar için ticaret yapar ve hepsi kazanır",
+    "WTO gibi uluslarüstü kuruluşlar yalnızca ulus devletlerin onlara vermeyi kabul ettiği güce sahiptir"
    ],
    "answer": 1,
-   "explain": "İdari mesafe; sömürge bağlarının olmamasından, ortak para birliği ya da siyasi birliğin olmamasından, siyasi düşmanlıktan, hükümet politikalarından ve kurumsal zayıflıktan doğar. Diller kültürel, ortak sınır coğrafi, gelirler ise ekonomik mesafeye aittir.",
-   "source": "Session 1 slides, p. 21"
+   "explain": "Eleştirmenler şunları savunur: düşen ticaret engelleri gelişmiş ülkelerde imalat işlerini yok eder; firmalar üretimi taşıyarak çalışma ve çevre kurallarından kaçar; seçilmemiş bürokratlar seçilmiş hükümetlere politika dayatabilir; zengin ve yoksul ülkeler birbirinden uzaklaşır. Diğer üç şık destekçilerin argümanlarıdır.",
+   "source": "Session 1 slides, p. 71–72"
   },
   {
    "id": "s1-06",
@@ -350,10 +350,10 @@
    "tag": "DOI and performance",
    "q": "Lu ve Beamish (2004), uluslararasılaşma derecesi (DOI) ile performans arasındaki ilişkiyi nasıl tanımlar?",
    "options": [
-    "Düz, pozitif bir çizgi: daha fazla DOI her zaman daha yüksek ROA demektir",
-    "Bir S eğrisi: düşük DOI'de zayıf ya da negatif sonuçlar, genişleme sürdükçe yükselen performans, çok yüksek DOI'de ise yeniden düşen getiriler",
-    "Hiçbir ilişki yoktur",
-    "Düz, negatif bir çizgi: daha fazla DOI her zaman ROA'yı düşürür"
+    "Düz, pozitif bir çizgi: yurtdışına genişlemenin her adımı performansı artırır, çünkü ölçek ve öğrenme kazançları hiç tükenmez",
+    "Bir S eğrisi: başta düşük ya da negatif net kazanç, genişleme sürdükçe yükselen performans, çok yüksek DOI'de ise düşen getiriler",
+    "Sistematik bir ilişki yok: DOI ve performans birbirinden bağımsız hareket eder, uluslararasılaşma derecesi hiçbir şeyi açıklamaz",
+    "Düz, negatif bir çizgi: her yeni yabancı pazar performansı düşürür, çünkü koordinasyon maliyetleri her zaman kazançlardan ağır basar"
    ],
    "answer": 1,
    "explain": "S eğrisi hipotezi: ilk genişleme öğrenme maliyetleri ve dezavantajlar getirir (net kazanç düşük ya da negatiftir), sonraki genişleme ölçek ve deneyim getirir (performans yükselir), optimum noktanın ötesinde ise koordinasyon maliyetleri ve mesafe getirileri yeniden düşürür.",
@@ -362,17 +362,17 @@
   {
    "id": "s1-17",
    "session": 1,
-   "tag": "bribery",
-   "q": "1. oturumda gösterilen Verbeke et al. (2018) araştırması rüşvet ödeyen firmalar hakkında ne buldu?",
+   "tag": "MNE responses",
+   "q": "Cuervo-Cazurra et al.'a (2020) göre aşağıdakilerden hangisi çok uluslu işletmelerin sınır ötesi ticarete yönelik şüpheciliğe verdiği tepkilerden biri DEĞİLDİR?",
    "options": [
-    "Kalıcı bir rekabet avantajı elde ederler",
-    "Etkilenmezler, çünkü rüşvet iş yapmanın olağan bir maliyetidir",
-    "Kaybederler, çünkü çevreyi düşmanca algılamaya başlarlar ve faaliyet maliyetleri artar",
-    "Yalnızca devlet kurumlarının güçlü olduğu yerlerde kazanırlar"
+    "Küresel değer zincirlerinde (GVC) esnekliği artırmak",
+    "Küresel faaliyetlerin yerelleştirilmesini yeniden düzenlemek",
+    "Emek şüpheciliğine karşı işgücünü yerlileştirmek (nativizing)",
+    "Siyasi görünürlükten kaçınmak için lobi faaliyetinden vazgeçmek"
    ],
-   "answer": 2,
-   "explain": "Genel beklenti, rüşvetin avantaj sağladığıdır. Araştırma ise firmaların kaybettiğini buldu: rüşvet ödemek, çevreyi düşmanca algılamalarına yol açar ve faaliyet maliyetlerini artırır (kısır döngü). Rüşveti reddetmek ise çevrenin daha olumlu algılanmasını sağlar.",
-   "source": "Session 1 slides, p. 37"
+   "answer": 3,
+   "explain": "Slayt beş tepki sayar: GVC'lerde esnekliği artırmak, küresel faaliyetlerin yerelleştirilmesini yeniden düzenlemek, küresel finansta lobi faaliyetini kullanmak, küresel işgücünü yerlileştirmek ve küresel bilgiyi korumak. Lobiden vazgeçmek slaytta söylenenin tam tersidir.",
+   "source": "Session 1 slides, p. 83"
   },
   {
    "id": "s2-01",
@@ -410,10 +410,10 @@
    "tag": "comparative advantage",
    "q": "Ricardo'nun comparative advantage (karşılaştırmalı üstünlük) teorisi neyi söyler?",
    "options": [
-    "Ticaret yalnızca tüm mallarda daha verimli olan ülkeye fayda sağlar",
-    "Ülkeler en yüksek maliyetle ürettikleri malları ihraç etmelidir",
-    "Biri tüm mallarda daha verimli olsa bile, fırsat maliyetlerinin daha düşük olduğu alanda uzmanlaşarak iki ülke de ticaretten kazanç sağlayabilir",
-    "Ticareti esas olarak ölçek ekonomileri ve ilk hareket eden avantajları yönlendirir"
+    "Ticaret yalnızca tüm mallarda daha verimli olan ülkeye fayda sağlar, bu yüzden daha az verimli ülke kendi kendine yetmelidir",
+    "Ülkeler en yüksek mutlak maliyetle ürettikleri malları ihraç etmelidir, çünkü bu mallar en yüksek fiyatları getirir",
+    "Biri tüm mallarda daha verimli olsa bile iki ülke de ticaretten kazanır; her biri fırsat maliyetinin daha düşük olduğu alanda uzmanlaşır",
+    "Ticareti esas olarak ölçek ekonomileri ve ilk hareket eden avantajları yönlendirir, bu yüzden erken girenler dünya pazarlarına hâkim olur"
    ],
    "answer": 2,
    "explain": "Ricardo (1817): önemli olan göreli maliyettir. Biri her şeyde daha verimli olsa bile iki ülke de ticaretten kazanç sağlar; her biri karşılaştırmalı üstünlüğüne (daha düşük fırsat maliyeti) göre uzmanlaşmalıdır. Son şık new trade theory'dir.",
@@ -440,13 +440,13 @@
    "tag": "Leontief paradox",
    "q": "Leontief paradoksu nedir?",
    "options": [
-    "Yoksul ülkeler zengin ülkelerden daha fazla sermaye yoğun mal ihraç eder",
-    "Emek yoğun hizmetlerin maliyetleri imalattakinden daha hızlı artar",
-    "Ülkeler benzer ülkelerden çok farklı ülkelerle ticaret yapar",
+    "Sermayesi bol olan ABD'nin sermaye yoğun mallar ihraç ettiği ve emek yoğun mallar ithal ettiği bulundu",
+    "Emek yoğun hizmetlerin maliyeti, verimlilik artışı olmadan imalattakinden daha hızlı artar",
+    "Zengin ülkelerin diğer zengin ülkelerden çok, kendilerine benzemeyen yoksul ülkelerle ticaret yaptığı bulundu",
     "Sermayesi bol olan ABD'nin emek yoğun mallar ihraç ettiği ve sermaye yoğun mallar ithal ettiği bulundu"
    ],
    "answer": 3,
-   "explain": "Leontief 1947'de ABD'nin Heckscher-Ohlin'e aykırı olarak emek yoğun mallar ihraç ettiğini ve sermaye yoğun mallar ithal ettiğini buldu. Bu, ABD'deki daha yüksek emek verimliliğiyle (nitelikli emek, beşerî sermaye) açıklandı. İkinci şık Baumol etkisidir.",
+   "explain": "Leontief 1947'de ABD'nin Heckscher-Ohlin'e aykırı olarak emek yoğun mallar ihraç ettiğini ve sermaye yoğun mallar ithal ettiğini buldu. Bu, ABD'deki daha yüksek emek verimliliğiyle (nitelikli emek, beşerî sermaye) açıklandı. İlk şık Heckscher-Ohlin'in öngördüğü şeydir; ikincisi Baumol's effect'tir (Baumol etkisi).",
    "source": "Session 2 slides, p. 11–13"
   },
   {
@@ -527,77 +527,77 @@
   {
    "id": "s2-11",
    "session": 2,
-   "tag": "Uppsala model",
-   "q": "Aşağıdakilerden hangisi Uppsala model'in (Johanson & Vahlne 1977) varsayımlarından biri DEĞİLDİR?",
+   "tag": "Uppsala critique",
+   "q": "Uppsala model'in eleştirmenleri, yabancı pazarlar hakkında firmanın kendi deneyimsel öğrenmesi dışında başka öğrenme yollarına da dikkat çeker. Aşağıdakilerden hangisi bunlardan biridir?",
    "options": [
-    "Firmalar psikolojik olarak yakın pazarlarda başlar ve aşamalı olarak daha uzak pazarlara geçer",
-    "Firmalar kuruluşlarından kısa süre sonra birçok uzak pazara aynı anda girer",
-    "Her pazardaki kaynak taahhüdü küçük, aşamalı adımlarla artar",
-    "Deneyimsel öğrenme (firmanın kendi deneyiminden gelen örtük bilgi) merkezidir"
+    "Tek bir pazardaki taahhüdü aşamalı olarak artırarak öğrenmek",
+    "Firmanın yurtdışındaki kendi ihracat faaliyetlerinden öğrenmek",
+    "Önce psikolojik olarak yakın pazarlara girerek öğrenmek",
+    "Satın almalar ve pazar bilgisi olan kişileri işe almak"
    ],
-   "answer": 1,
-   "explain": "Kuruluştan hemen sonra birçok pazara hızla girmek, aşamalı Uppsala sürecinin tam tersi olan born global firmaları tanımlar.",
-   "source": "Session 2 slides, p. 55"
+   "answer": 3,
+   "explain": "Eleştiri (Forsgren 2002, Andersen 1993) alternatif öğrenme süreçlerini sayar: diğer firmalarla ilişkiler yoluyla örtük bilgi edinmek, taklit yoluyla öğrenmek, satın almalar ve bilgi sahibi kişileri işe almak. Diğer şıklar modelin kendi adım adım deneyimsel öğrenmesini tanımlar.",
+   "source": "Session 2 slides, p. 67"
   },
   {
    "id": "s2-12",
    "session": 2,
-   "tag": "establishment chain",
-   "q": "Hangi sıra, Uppsala model'in tek bir pazarda artan taahhüt zincirine (establishment chain) uyar?",
+   "tag": "Baumol's effect",
+   "q": "Canlı sahne sanatları gibi emek yoğun hizmetlerin maliyeti, bu hizmetlerde verimlilik artmasa bile imalattakinden çok daha hızlı artar. Bu nedir?",
    "options": [
-    "Üretim yan kuruluşu → satış yan kuruluşu → ihracat acentesi → düzensiz ihracat",
-    "Düzensiz ihracat → ihracat acentesi → satış yan kuruluşu → üretim yan kuruluşu",
-    "İhracat acentesi → üretim yan kuruluşu → düzensiz ihracat → satış yan kuruluşu",
-    "Satış yan kuruluşu → düzensiz ihracat → üretim yan kuruluşu → ihracat acentesi"
+    "Leontief paradoksu",
+    "Baumol's effect (Baumol etkisi)",
+    "Ürün yaşam döngüsü (product life cycle)",
+    "Bir first-mover (ilk hareket eden) dezavantajı"
    ],
    "answer": 1,
-   "explain": "Taahhüt ve pazar bilgisi adım adım artar: düzensiz ihracat, sonra bir ihracat acentesi, sonra bir satış yan kuruluşu, sonra bir üretim yan kuruluşu (FDI).",
-   "source": "Session 2 slides, p. 59–60"
+   "explain": "Baumol's effect: verimlilik artışı olmayan işlerdeki ücretler yükselir, çünkü bu işler çalışan bulmak için verimlilik artışı sayesinde daha yüksek ücret ödeyebilen işlerle rekabet etmek zorundadır; bu yüzden hizmetler zamanla pahalanır. Leontief paradoksu ise ABD ihracat ve ithalatının faktör içeriğiyle ilgilidir.",
+   "source": "Session 2 slides, p. 13"
   },
   {
    "id": "s2-13",
    "session": 2,
-   "tag": "psychic distance",
-   "q": "Psychic distance (psikolojik mesafe) en iyi nasıl tanımlanır?",
+   "tag": "competitiveness pillars",
+   "q": "Slaytlara göre bir konumun rekabet gücü iki dayanağa (pillar) dayanır: verimlilik ve…",
    "options": [
-    "İki başkent arasındaki kilometre cinsinden fiziksel mesafe",
-    "Ana ülke ile ev sahibi ülke arasındaki kişi başına GSYH farkı",
-    "Yöneticilerin algıladığı, yabancı koşulları anlamayı zorlaştıran ve belirsizliği artıran pazarlar arası farklar",
-    "Bir firmanın yabancı bir pazarda başa baş noktasına ulaşması için gereken süre"
+    "İşgücü kaynaklarının kullanımı (katılım, çalışılan saat)",
+    "Düşük ücretler (yabancı yatırımcıları çeken ucuz emek)",
+    "Zayıf bir para birimi (dünya pazarlarında daha ucuz ihracat)",
+    "Temel donanımlar (doğal kaynaklar, konum, nüfus)"
    ],
-   "answer": 2,
-   "explain": "Psychic distance: yöneticilerin algıladığı, yabancı pazar koşullarını anlamayı zorlaştıran ve belirsizliği artıran pazarlar arası farklar (CAGE). Hedef pazarları, giriş sırasını, giriş modlarını ve uyarlamayı şekillendirir.",
-   "source": "Session 2 slides, p. 56"
+   "answer": 0,
+   "explain": "1. dayanak, verimlilik: emek, sermaye ve ürün kalitesine ve üretim verimliliğine bağlı olan toplam faktör verimliliği (TFP). 2. dayanak, işgücü kaynaklarının kullanımı: işgücüne katılım ve çalışılan saat. Rekabet gücü düşük ücretler ya da zayıf bir para birimi DEĞİLDİR; temel donanımlar ise yalnızca temeldir: refah, bunların verimli kullanımından gelir.",
+   "source": "Session 2 slides, p. 28–30"
   },
   {
    "id": "s2-14",
    "session": 2,
-   "tag": "psychic distance paradox",
-   "q": "'Psychic distance paradox' (psikolojik mesafe paradoksu; O'Grady & Lane 1996) ne söyler?",
+   "tag": "Porter's stages",
+   "q": "Porter'ın ulusal rekabetçi gelişme aşamalarında 'cluster formation and activation' (kümelenmelerin oluşturulması ve harekete geçirilmesi), yerel rekabetin artırılması ve pazarın açılması hangi ekonominin politika öncelikleridir?",
    "options": [
-    "Uluslararasılaşmaya psikolojik olarak yakın ülkelerde başlamak performansa zarar verebilir",
-    "Psikolojik olarak uzak pazarlar her zaman en kârlı pazarlardır",
-    "Yöneticiler tüm yabancı pazarları eşit derecede uzak algılar",
-    "İki ülke arasındaki psikolojik mesafe her iki yönde de her zaman aynıdır"
+    "Factor-driven (faktör güdümlü) ekonomi",
+    "Export-driven (ihracat güdümlü) ekonomi",
+    "Investment-driven (yatırım güdümlü) ekonomi",
+    "Innovation-driven (inovasyon güdümlü) ekonomi"
    ],
-   "answer": 0,
-   "explain": "Firmalar yakın görünen pazarlardaki farkları küçümseyebilir (ör. ABD'deki Kanadalı firmalar). Slaytlar psikolojik mesafedeki asimetrilere de değinir, bu yüzden son şık yanlıştır.",
-   "source": "Session 2 slides, p. 57"
+   "answer": 2,
+   "explain": "Factor-driven (düşük maliyetli girdiler): istikrar, temel beşerî sermaye ve altyapı, daha düşük düzenleme maliyetleri. Investment-driven (yerleşik ürün ve hizmetlerde verimlilik): yerel rekabet, pazarın açılması, ileri altyapı, kümelenme oluşumu. Innovation-driven (özgün değer): ileri beceriler, bilim kurumları, kümelenmelerin geliştirilmesi.",
+   "source": "Session 2 slides, p. 36"
   },
   {
    "id": "s2-15",
    "session": 2,
-   "tag": "revised Uppsala",
-   "q": "Revize edilmiş Uppsala model (Johanson & Vahlne 2009), uluslararasılaşmanın önündeki temel engeli neden neye kaydırır?",
+   "tag": "local vs international clusters",
+   "q": "Yerel kümelenmelerin aksine ULUSLARARASI kümelenmeler (international clusters) hakkında hangi ifade slaytlardaki ABD verileriyle uyuşur?",
    "options": [
-    "Liability of origin'den liability of newness'a",
-    "Liability of outsidership'ten liability of foreignness'a",
-    "Koordinasyon maliyetlerinden işlem maliyetlerine (transaction costs)",
-    "Liability of foreignness'tan liability of outsidership'e"
+    "Neredeyse yalnızca yerel pazara hizmet ederler, rekabet azdır",
+    "Daha yüksek ücret öderler ve patentlerin yaklaşık %91'ini üretirler",
+    "ABD istihdamının yaklaşık %64'ünü oluştururlar",
+    "Daha düşük ücret öderler ama krizlerden daha hızlı toparlanırlar"
    ],
-   "answer": 3,
-   "explain": "2009 revizyonu iş ağlarını vurgular: temel sorun yalnızca yabancı olmak değil, ilgili ağların dışında kalmaktır (outsidership).",
-   "source": "Session 2 slides, p. 68"
+   "answer": 1,
+   "explain": "Yerel kümelenmeler: ABD istihdamının yaklaşık %64'ü, neredeyse yalnızca yerel pazara hizmet eder, rekabete sınırlı ölçüde açıktır, ücretler daha düşüktür, patentlerin %9'u. Uluslararası kümelenmeler: istihdamın yaklaşık %36'sı, yurtiçi ve küresel pazarlara hizmet eder, diğer bölge ve ülkelerle rekabet eder, ücretler daha yüksektir, patentlerin %91'i.",
+   "source": "Session 2 slides, p. 35"
   },
   {
    "id": "s2-16",
@@ -680,10 +680,10 @@
    "tag": "franchising",
    "q": "Franchising ile licensing arasındaki temel fark nedir?",
    "options": [
-    "Franchising'de franchisor'a hiçbir ödeme yapılmaz",
-    "Franchising her zaman franchisor'ın yurtdışındaki satış noktalarına sahip olmasını gerektirir",
+    "Franchising'de franchisor'a hiçbir ödeme yapılmaz, yalnızca marka itibarı paylaşılır",
+    "Franchising her zaman franchisor'ın yurtdışındaki satış noktalarına kendisinin sahip olmasını ve onları yönetmesini gerektirir",
     "Franchising bütün bir iş sistemini kullanma hakkı verir ve süregelen bir ilişkidir",
-    "Franchising yalnızca üretim teknolojisini aktarır"
+    "Franchising yalnızca üretim teknolojisini aktarır, markayı ya da iş yöntemlerini aktarmaz"
    ],
    "answer": 2,
    "explain": "Franchising, licensing'in gelişmiş bir biçimidir: franchisor süregelen bir ilişki içinde bütün bir iş sistemini (mülkiyet hakları artı işin yürütülme biçimi) kullanma hakkı verir. Geleneksel licensing ise üretim teknolojisinin aktarılmasına odaklanır.",
@@ -740,10 +740,10 @@
    "tag": "M&A",
    "q": "Slaytlara göre birleşme ve satın almalar (M&A) hakkında hangi ifade doğrudur?",
    "options": [
-    "Anlaşmaların büyük çoğunluğu birleşmelerdir (mergers)",
+    "Anlaşmaların büyük çoğunluğu birleşmelerdir (mergers), çünkü iki firmayı birleştirmek birini satın almaktan daha basittir",
     "Satın alma (acquisition), başka bir şirket üzerinde sermaye kontrolü elde etmek demektir ve anlaşmaların yaklaşık %97'si satın almadır",
-    "Birleşme, bir rakipte azınlık payı satın almak demektir",
-    "Satın almalar hiçbir zaman düzenleyici onay gerektirmez"
+    "Birleşme, bir rakipte azınlık payı satın almak demektir; iki firma da tamamen ayrı kalır",
+    "Satın almalar hiçbir zaman düzenleyici onay gerektirmez, çünkü yalnızca birleşmeler yeni bir tüzel kişilik yaratır"
    ],
    "answer": 1,
    "explain": "Birleşmeler (yaklaşık %3) iki örgütü yeni bir varlıkta birleştirir; satın almalar (yaklaşık %97) başka bir şirket üzerinde sermaye kontrolü sağlar. Düzenleyici onay, kapanıştan önceki standart bir adımdır.",
@@ -785,10 +785,10 @@
    "tag": "M&A rationale",
    "q": "Cisco, teknolojilerindeki açıkları kapatmak ve tek bir ürün hattından kilit bir internet ekipmanı oyuncusuna büyümek için satın almaları kullandı. Bu hangi M&A gerekçesidir?",
    "options": [
-    "Skills-driven: becerileri ya da teknolojileri kendin geliştirmekten daha hızlı ya da ucuza edinmek",
-    "Scale-driven",
-    "Scope-driven 'white space'",
-    "Pazar gücünü korumak için bir rakibi ortadan kaldırmak"
+    "Skills-driven (beceri odaklı): becerileri ya da teknolojileri kendin geliştirmekten daha hızlı ya da ucuza edinmek",
+    "Scale-driven (ölçek odaklı): olgun bir sektörü konsolide etmek ve atıl kapasitesini ortadan kaldırmak",
+    "Scope-driven (kapsam odaklı): yeni ürün, pazar ya da segmentlerden oluşan 'white space'e (boş pazar alanı) girmek",
+    "Savunma amaçlı: doğrudan bir rakibi ortadan kaldırmak ve firmanın pazar gücünü korumak için onu satın almak"
    ],
    "answer": 0,
    "explain": "Skills and smarts M&A: becerileri ya da teknolojileri firma içinde geliştirmekten daha hızlı ya da daha düşük maliyetle edinmek veya hedef şirketin performansını iyileştirmek (özel sermaye fonları arasında yaygın).",
@@ -800,13 +800,13 @@
    "tag": "M&A failure",
    "q": "Aşağıdakilerden hangisi M&A'lerin beklenen sonucu vermemesinin nedenleri arasında sayılan bir neden DEĞİLDİR?",
    "options": [
-    "Hedef şirkete fazla ödeme yapmak",
-    "Sinerjileri olduğundan büyük tahmin etmek",
-    "Zayıf due diligence (durum tespiti)",
+    "Anlaşmayla ilgili beklenmedik maliyetler",
+    "Sinerjileri olduğundan büyük tahmin etmek, sonra da gerçekleştirememek",
+    "Genel olarak iletişim ve şeffaflık eksikliği",
     "Kültüre ve değişim yönetimine yakından dikkat etmek"
    ],
    "answer": 3,
-   "explain": "Slayt şunları sayar: fazla ödeme, abartılan sinerjiler, zayıf due diligence, entegrasyon eksiklikleri, kültüre ve değişim yönetimine AZ dikkat, kötü iletişim, sinerjileri gerçekleştirememe ve beklenmedik anlaşma maliyetleri.",
+   "explain": "Slayt şunları sayar: fazla ödeme, abartılan sinerjiler, zayıf due diligence (durum tespiti), entegrasyon eksiklikleri, kültüre ve değişim yönetimine AZ dikkat, kötü iletişim, sinerjileri gerçekleştirememe ve beklenmedik anlaşma maliyetleri.",
    "source": "Session 3 slides, p. 52"
   },
   {
@@ -857,17 +857,17 @@
   {
    "id": "s3-18",
    "session": 3,
-   "tag": "hassle factor",
-   "q": "Schotter ve Beamish'e (2013) göre 'hassle factor' (zahmet faktörü) konum seçiminde ne zaman özellikle önemlidir?",
+   "tag": "IJV partner contributions",
+   "q": "Sanayileşmiş bir ülkeden gelen kıdemli bir çok uluslu işletme ile küçük (junior) yerel bir ortak arasındaki geleneksel IJV (uluslararası joint venture) modelinde, hangi katkı tipik olarak YEREL ortaktan gelirdi?",
    "options": [
-    "Yalnızca born global firmalar için",
-    "Yalnızca firma licensing yoluyla girdiğinde",
-    "Bir ülkenin yatırım potansiyeli açıkça çok daha yüksek olduğunda",
-    "Yatırım potansiyeli benzer olan ülkeler arasında seçim yaparken"
+    "Teknoloji",
+    "Sermaye",
+    "Yönetim uzmanlığı",
+    "Devlet bağlantıları"
    ],
    "answer": 3,
-   "explain": "Hassle factor, bir konumun yöneticiler için ne kadar kolay ve hoş olduğunu kapsar (vizeler, oteller, iklim, yemek, güvenlik, sağlık). En çok, ülkeler benzer yatırım potansiyeli sunduğunda önem taşır.",
-   "source": "Session 3 slides, p. 20–21"
+   "explain": "Yerel ortak fabrikayı, dil ve kültür bilgisini, pazar bilgisini, devlet bağlantılarını ve daha düşük maliyetli üretim faktörlerini katar, yeni ürünler ve beceriler hedeflerdi. Çok uluslu işletme ise yönetim uzmanlığını, teknolojiyi, sermayeyi, eğitimi ve ürünü katar, pazar erişimi ve satış hacmi hedeflerdi.",
+   "source": "Session 3 slides, p. 31"
   },
   {
    "id": "s3-19",
@@ -902,17 +902,17 @@
   {
    "id": "s4-01",
    "session": 4,
-   "tag": "value chain design",
-   "q": "Değer zincirinin bazı parçaları üzerindeki mülkiyet kontrolünün yerine iş birliğini koymaya ne denir?",
+   "tag": "core vs non-core",
+   "q": "4. oturumdaki 'rule of thumb'a (pratik kural) göre temel olmayan (non-core) süreçler (veri işleme, idari işlemler, çağrı merkezleri) outsource edilir, temel (core) süreçler ise firma içinde tutulur. Aşağıdakilerden hangisi OUTSOURCING'in (dış kaynak kullanımı) bir avantajı olarak sayılır?",
    "options": [
-    "Vertical integration (dikey entegrasyon)",
-    "Outsourcing (dış kaynak kullanımı)",
-    "Quasi-integration (yarı entegrasyon)",
-    "Offshoring (yurtdışına taşıma)"
+    "Operasyonel mükemmellik ve finansal verimlilik",
+    "Daha düşük sermaye maliyetleri ve yatırım riskleri",
+    "Markalaşma ve müşteri ilişkileri",
+    "Örgütsel duyarlılık (organization responsiveness)"
    ],
-   "answer": 2,
-   "explain": "Üç tür değer zinciri tasarımı: entegrasyon (mülkiyet kontrolünü üstlenmek), outsourcing (mülkiyet kontrolünden vazgeçmek) ve quasi-integration (mülkiyet kontrolünün yerine iş birliğini koymak).",
-   "source": "Session 4 slides, p. 4"
+   "answer": 1,
+   "explain": "Temel olmayan süreçleri outsource etmek: artan pazar gücü, daha düşük sermaye maliyetleri ve yatırım riskleri, en son teknolojiye erişim, daha iyi hizmet düzeyleri ve güvenlik. Temel süreçleri firma içinde tutmak: operasyonel mükemmellik, finansal verimlilik, markalaşma ve müşteri ilişkileri, örgütsel duyarlılık.",
+   "source": "Session 4 slides, p. 22"
   },
   {
    "id": "s4-02",
@@ -962,17 +962,17 @@
   {
    "id": "s4-06",
    "session": 4,
-   "tag": "corruption",
-   "q": "Bir firmadan kontrol eden hissedarların yararına varlık ya da mülk aktarılmasına ne denir?",
+   "tag": "institutions vs organizations",
+   "q": "4. oturum slaytları kurumları (institutions) örgütlerden (organizations) ayırır. Aşağıdakilerden hangisi bir kurum değil, bir ÖRGÜTTÜR?",
    "options": [
-    "Tunneling (varlık boşaltma)",
-    "Embezzlement (zimmete para geçirme)",
-    "Extortion (haraç/şantaj)",
-    "Nepotism (kayırmacılık)"
+    "Uluslararası Para Fonu (IMF)",
+    "WTO ticaret kuralları ve uyuşmazlık çözüm prosedürleri",
+    "AB hukuku ve USMCA gibi bölgesel kurallar",
+    "Güven ve dürüst iş yapma beklentileri"
    ],
    "answer": 0,
-   "explain": "Tunneling kontrol eden hissedarlara yarar. Embezzlement devletten ya da sahiplerden hırsızlıktır; extortion yıldırma yoluyla para elde etmektir; nepotism aileye ya da arkadaşlara kayırmacılıktır.",
-   "source": "Session 4 slides, p. 13"
+   "explain": "Kurumlar 'oyunun kurallarıdır': resmî (yasalar, antlaşmalar, WTO kuralları, AB hukuku) ve gayriresmî (güven, normlar, gelenekler). Hükümetler, WTO ve IMF gibi örgütler bu kuralları yaratır, yorumlar ya da uygular.",
+   "source": "Session 4 slides, p. 11"
   },
   {
    "id": "s4-07",
@@ -995,10 +995,10 @@
    "tag": "vertical integration and institutions",
    "q": "Acemoglu, Johnson ve Mitton (2009), 93 ülkedeki 750.000 firma üzerine yaptıkları çalışmada ne buldu?",
    "options": [
-    "Dikey entegrasyonun kurumsal çevreyle ilgisi yoktur",
-    "Zayıf kurumlar her zaman daha fazla dikey entegrasyona yol açar",
-    "Piyasada sözleşme yapmanın maliyetli olduğu yerlerde firmaların entegre olma güdüsü daha güçlüdür, ama bunu yapabilmeleri finansmana erişime de bağlıdır",
-    "Yavaş mahkemelerle karşılaşan firmalar girdilerinin daha fazlasını dış tedarikçilerden alır"
+    "Dikey entegrasyonun kurumsal çevreyle ilgisi yoktur, bu yüzden sözleşme maliyetleri ve finansmana erişim bunda hiçbir rol oynamaz",
+    "Firmanın finansmana, krediye ya da sermaye piyasalarına erişimi ne olursa olsun, zayıf kurumlar her zaman daha fazla dikey entegrasyona yol açar",
+    "Piyasada sözleşme yapmanın maliyetli olması firmaların entegre olma güdüsünü güçlendirir, ama bunu yapabilmeleri finansmana erişime bağlıdır",
+    "Yavaş mahkemeler ve zayıf sözleşme uygulamasıyla karşılaşan firmalar, girdilerini kendileri üretmek yerine daha fazlasını dış tedarikçilerden alır"
    ],
    "answer": 2,
    "explain": "Dikey entegrasyonun düzeyi kurumsal çevreye bağlıdır, ama zayıf kurumlar her zaman daha fazla entegrasyon demek değildir: finansman da gerekir. İlgili bulgu: Hindistan'da mahkemelerin daha yavaş olduğu yerlerde tesisler işin daha fazlasını kendi içinde yaptı (Boehm & Oberfield 2020), bu yüzden son şık yanlıştır.",
@@ -1026,9 +1026,9 @@
    "q": "4. oturumdaki güncel bulgulara göre offshoring motivasyonları nasıl değişti?",
    "options": [
     "Yetenek ve beceriye erişim ana itici güç haline geldi, maliyet tasarrufu ise ikincil bir rol oynuyor",
-    "Maliyet düşürme artık tek motivasyon",
-    "Firmalar artık yalnızca rutin, düşük değerli işleri offshore ediyor",
-    "Ölçeklenebilirlik artık firmalar için önemli değil"
+    "Maliyet düşürme artık tek motivasyon, çünkü firmalar yurtdışında giderek daha düşük işçilik maliyetlerinin peşinde",
+    "Firmalar artık yalnızca rutin, düşük değerli işleri offshore ediyor ve tüm nitelikli işleri ana ülkede tutuyor",
+    "Ölçeklenebilirlik artık firmalar için önemli değil ve temel işe odaklanma bir motivasyon olmaktan çıktı"
    ],
    "answer": 0,
    "explain": "Mantık, işçilik maliyeti arbitrajından yeteneğe, ölçeklenebilirliğe ve kabiliyetlere kaydı. Yeteneğe erişim (%51) ve ölçeklenebilirlik (%50) listenin başında, maliyet düşürme %32; firmalar giderek daha yüksek değerli işleri offshore ediyor.",
@@ -1067,32 +1067,32 @@
   {
    "id": "s4-13",
    "session": 4,
-   "tag": "CSR pyramid",
-   "q": "Carroll'un CSR (kurumsal sosyal sorumluluk) piramidinde hangi sorumluluklar toplum tarafından zorunlu tutulan ya da beklenen değil, 'arzu edilen' (desired) sorumluluklardır?",
+   "tag": "responsible business conduct",
+   "q": "CSR piramidinden responsible business conduct'a (sorumlu iş davranışı) geçişte, 4. oturum slaytı yasalara uymak hakkında ne söyler?",
    "options": [
-    "Ekonomik",
-    "Yasal",
-    "Etik",
-    "Hayırseverlik (philanthropic)"
+    "Firmanın bir CSR politikası olduğunda artık gerekli değildir",
+    "Firma ayrıca hayır kurumlarına bağış yapıyorsa yeterlidir",
+    "Gerekli olmaya devam eder ama artık yeterli değildir",
+    "Değer zincirine değil, yalnızca ana şirkete uygulanır"
    ],
-   "answer": 3,
-   "explain": "Ekonomik (kârlı ol) ve yasal (yasaya uy) sorumluluklar zorunludur (required); etik (doğru olanı yap, zarardan kaçın) beklenir (expected); hayırseverlik (iyi bir kurumsal vatandaş ol) arzu edilir (desired).",
-   "source": "Session 4 slides, p. 31"
+   "answer": 2,
+   "explain": "Günümüz beklentileri piramidin ötesine beş adımda geçer: 1 yasalara uy (gerekli ama artık yeterli değil), 2 faaliyetlerdeki, yan kuruluşlardaki ve değer zincirindeki etkileri belirle, 3 önle ve hafiflet, 4 izle, açıkla ve paydaşlarla iletişim kur, 5 firmanın neden olduğu ya da katkıda bulunduğu zararda telafi sağla.",
+   "source": "Session 4 slides, p. 32"
   },
   {
    "id": "s4-14",
    "session": 4,
-   "tag": "EU AI Act",
-   "q": "4. oturumda gösterilen EU AI Act risk kategorilerine göre, işe alım ve CV taraması için kullanılan bir yapay zekâ sistemi hangi kategoridedir?",
+   "tag": "institutional void",
+   "q": "4. oturum slaytlarına göre institutional void (kurumsal boşluk) ne zaman ortaya çıkar?",
    "options": [
-    "High-risk (yüksek risk)",
-    "Prohibited / unacceptable risk (yasak / kabul edilemez risk)",
-    "Transparency risk (şeffaflık riski)",
-    "Minimal risk (asgari risk)"
+    "Yabancı bir firmanın ev sahibi pazarda hiçbir ortağı ya da ağ bağı olmadığında ve yerel iş ağlarının dışında kaldığında",
+    "Bir pazarda henüz rakip olmadığında; bu, ilk hareket edenin rakiplerinin önüne geçmesi için açık alan bırakır",
+    "Ev sahibi ülke hükümeti enerji gibi stratejik sektörlerde firmaların yabancı sahipliğini resmen yasakladığında",
+    "Firmalar iddiaları doğrulamak, güven oluşturmak ya da anlaşmaları uygulatmak için güvenilir kurallardan veya paylaşılan normlardan yoksun olduğunda"
    ],
-   "answer": 0,
-   "explain": "Yüksek risk örnekleri: işe alım ve CV taraması, eğitimde sınav ve değerlendirme, kredi puanlaması, sınır ve kolluk kullanımları. Sosyal puanlama yasaktır, sohbet robotları ve deepfake'ler şeffaflık yükümlülüğü taşır, spam filtreleri asgari risktir.",
-   "source": "Session 4 slides, p. 38"
+   "answer": 3,
+   "explain": "Institutional void işlem maliyetlerini artırır. Slayttaki örnekler: Hindistan'da mahkemelerin daha yavaş olduğu yerlerde tesisler işin daha fazlasını kendi içinde yaptı; Jumia, online alışverişe güven oluşturmak için Gana ve Nijerya'da topluluklara personel gönderdi. Ağ bağlarının eksikliği ise liability of outsidership'tir (dışarıda kalma dezavantajı).",
+   "source": "Session 4 slides, p. 16"
   },
   {
    "id": "s4-15",
@@ -1100,10 +1100,10 @@
    "tag": "AI regulation models",
    "q": "Hangi tanım, 4. oturumda sunulan ABD'nin yapay zekâ düzenleme yaklaşımına uyar?",
    "options": [
-    "Bağlayıcı yükümlülükleri olan kapsamlı, risk temelli bir AI Act",
-    "Sektörel ve parçalı: mevcut düzenleyiciler ve sektör hukuku, gönüllü bir NIST çerçevesi ve bağlayıcı eyalet yasaları",
-    "Katmanlı ve devlet denetimli; hizmet sağlayıcılara kayıt ve içerik etiketleme yükümlülükleri",
-    "WTO tarafından yürütülen tek bir küresel antlaşma"
+    "Kapsamlı ve risk temelli: bağlayıcı yükümlülükleri ve merkezî kuralları olan yatay bir AI Act",
+    "Sektörel ve parçalı: mevcut düzenleyiciler ve sektör hukuku, gönüllü bir NIST çerçevesi, eyalet yasaları",
+    "Katmanlı ve devlet denetimli: hizmet sağlayıcılara kayıt, güvenlik değerlendirmesi ve içerik etiketleme yükümlülükleri",
+    "Küresel ve antlaşma temelli: WTO tarafından yürütülen ve uygulatılan tek bir uluslararası yapay zekâ antlaşması"
    ],
    "answer": 1,
    "explain": "AB: kapsamlı ve risk temelli (riske göre düzenle). ABD: sektörel ve parçalı (sektöre ya da kullanıma göre düzenle). Çin: katmanlı ve devlet denetimli (hizmetleri ve sağlayıcıları düzenle).",
@@ -1160,10 +1160,10 @@
    "tag": "standardisation",
    "q": "Aşağıdakilerden hangisi standardizasyonun bir faydası DEĞİLDİR?",
    "options": [
-    "Ölçek ve kapsam ekonomileri",
-    "Tutarlı bir kurumsal imaj",
-    "Yeni kavram ve ürünlerin daha hızlı yayılması",
-    "Her yerel pazarla daha iyi uyum ve buna bağlı artan yerel gelir"
+    "Ölçek ve kapsam ekonomileri (tek ürün, tek yapı)",
+    "Güveni destekleyen tutarlı bir kurumsal imaj",
+    "Öğrenme etkileri ve yatırımın daha hızlı geri dönmesi",
+    "Her yerel pazarla daha iyi uyum ve buna bağlı artan gelir"
    ],
    "answer": 3,
    "explain": "Pazarla daha iyi uyum, yerel uyarlamanın bir faydasıdır. Standardizasyon ölçek ve kapsam ekonomileri, tutarlı imaj, entegrasyon ve koordinasyon, daha hızlı yayılma, öğrenme etkileri ve daha hızlı getiri sağlar.",
@@ -1205,10 +1205,10 @@
    "tag": "springboard",
    "q": "Luo ve Tung'a (2007) göre gelişmekte olan pazar MNE'leri nasıl 'springboard' (sıçrama tahtası) yapar?",
    "options": [
-    "İhracat yoluyla psikolojik olarak yakın pazarlara yavaşça açılarak",
-    "Teknolojilerini Batılı firmalara lisanslayarak",
-    "Gelişmiş pazarlardan tamamen uzak durarak",
-    "Zayıflıklarını telafi etmek ve geç gelen (latecomer) dezavantajlarını aşmak için sistematik ve tekrarlanan biçimde hızlı sınır ötesi satın almalar kullanarak"
+    "İhracat yoluyla psikolojik olarak yakın pazarlara yavaşça açılıp, öğrendikçe taahhütlerini adım adım artırarak",
+    "Kendi teknolojilerini Batılı çok uluslu işletmelere lisanslayıp royalty gelirini ana ülkedeki büyümeyi finanse etmek için kullanarak",
+    "Gelişmiş pazarlardan tamamen uzak durup yalnızca benzer koşullara sahip diğer gelişmekte olan ve az gelişmiş ekonomilere açılarak",
+    "Zayıflıklarını ve geç gelen (latecomer) dezavantajlarını telafi etmek için sistematik ve tekrarlanan biçimde hızlı sınır ötesi satın almalar kullanarak"
    ],
    "answer": 3,
    "explain": "Springboard perspektifi: gelişmekte olan pazar MNE'leri zayıflıklarını telafi etmek, geç gelen dezavantajlarını aşmak, küresel rakiplere karşı saldırıya geçmek, gelişmiş pazarlara giriş engellerini aşmak ve diğer gelişmekte olan pazarlardaki avantajlardan yararlanmak için hızlı satın almalar kullanır.",
@@ -1265,10 +1265,10 @@
    "tag": "transnational",
    "q": "Transnational stratejiyi en iyi hangi ifade tanımlar?",
    "options": [
-    "Yan kuruluşlar bağımsızdır ve bilgi yerelde kalır",
-    "Bilgi genel merkezde geliştirilir ve yan kuruluşlara tek yönlü akar",
+    "Yan kuruluşlar 'serbest elektronlar' (free electrons) gibi bağımsız hareket eder; bilgi her ülkede yerel olarak geliştirilir ve depolanır",
+    "Bilgi genel merkezde geliştirilir ve genel merkezin yetkinliklerini yurtdışında uyarlayıp kullanan yan kuruluşlara tek yönlü akar",
     "Mümkün olan yerde standartlaştır, uygun olan yerde uyarla; birbirine bağımlı yan kuruluşlar bilgiyi birçok yönde paylaşır",
-    "Dünya, aynı ürünlerle hizmet verilen tek bir pazardır"
+    "Dünya tek bir pazar olarak görülür ve genel merkezden ve birkaç kilit konumdan büyük ölçüde aynı ürünlerle hizmet verilir"
    ],
    "answer": 2,
    "explain": "Transnational: duyarlılık, ölçek ve öğrenmeyi dengele; rollerine göre farklılaşmış, birbirine bağımlı yan kuruluşlar (yetkinlik merkezleri); yan kuruluşlarda yaratılan ve aralarında paylaşılan bilgi; global matrix yapısı.",
@@ -1322,17 +1322,92 @@
   {
    "id": "s5-15",
    "session": 5,
-   "tag": "subsidiary roles",
-   "q": "Bir yan kuruluş, şirketin geri kalanının yaygın olarak kullandığı know-how geliştiriyor, diğer birimlerden ise az bilgi alıyor. Gupta ve Govindarajan'ın (1991) modelinde bu hangisidir?",
+   "tag": "MNC features",
+   "q": "Aşağıdakilerden hangisi (Shenkar & Luo 2004) çok uluslu bir işletmenin (MNC) tipik özellikleri arasında sayılan bir özellik DEĞİLDİR?",
    "options": [
-    "Global innovator",
-    "Implementer",
-    "Local innovator",
-    "Integrated player"
+    "Dünyanın dört bir yanında birden çok tesis",
+    "Gelirlerin önemli bir kısmının yabancı pazarlardan gelmesi",
+    "Yönetim kadrolarının ana ülke vatandaşlarına ayrılması",
+    "Ortak bir stratejik vizyonu ve kaynakları paylaşan yan kuruluşlar"
+   ],
+   "answer": 2,
+   "explain": "MNC'lerin tipik olarak dünyanın dört bir yanında birden çok tesisi vardır, gelirlerinin önemli bir kısmını yabancı pazarlardan elde ederler, yan kuruluşları ortak bir stratejik vizyon ve ortak kaynaklarla yönetirler ve yönetim kadrolarında yabancı uyruklulara ve expatriate'lere (yurtdışına gönderilen çalışanlar) yer verirler. Dicken (1998) MNE'leri, birden fazla ülkedeki faaliyetleri koordine etme ve kontrol etme gücüne sahip firmalar olarak tanımlar.",
+   "source": "Session 5 slides, p. 3"
+  },
+  {
+   "id": "s5-16",
+   "session": 5,
+   "tag": "structural stages model",
+   "q": "International structural stages model'de (uluslararası yapısal aşamalar modeli), international division'a sahip bir firmanın yurtdışı ürün çeşitliliği güçlü biçimde artıyor, yurtdışı satışlar ise toplam satışların mütevazı bir payı olarak kalıyor. Firmanın hangi yapıya geçmesi beklenir?",
+   "options": [
+    "Worldwide product division (dünya çapında ürün bölümü)",
+    "Area division (bölge bölümü)",
+    "Global matrix (ızgara)",
+    "Ayrı bir ihracat departmanı"
    ],
    "answer": 0,
-   "explain": "Yüksek bilgi çıkışı ve düşük bilgi girişi: global innovator (küresel yenilikçi). Çok bilgi de alsaydı integrated player olurdu.",
-   "source": "Session 5 slides, p. 42"
+   "explain": "Slayta göre international division'dan başlayarak, yüksek yurtdışı ürün çeşitliliği worldwide product division'a, yurtdışı satışların toplam satışlardaki yüksek payı area division'a götürür; ikisi de yüksek olduğunda yollar global matrix'te ('ızgara') birleşir.",
+   "source": "Session 5 slides, p. 37"
+  },
+  {
+   "id": "s5-17",
+   "session": 5,
+   "tag": "I-R industries",
+   "q": "Bartlett & Ghoshal çerçevesi slaytında ilaç, otomobil, telekomünikasyon ve paketli gıda hangi çeyreğe yerleştirilmiştir?",
+   "options": [
+    "Global strategy",
+    "Transnational strategy",
+    "Multidomestic strategy",
+    "Home replication strategy"
+   ],
+   "answer": 1,
+   "explain": "Global (güçlü entegrasyon, zayıf duyarlılık baskıları): mikroçipler, tüketici elektroniği, sivil uçaklar. Transnational (ikisi de güçlü): ilaç, otomobil, telekomünikasyon, paketli gıda. Multidomestic (zayıf entegrasyon, güçlü duyarlılık): bireysel bankacılık, gıda perakendesi, kitaplar. Home replication için hiçbir sektör gösterilmez.",
+   "source": "Session 5 slides, p. 20"
+  },
+  {
+   "id": "s5-18",
+   "session": 5,
+   "tag": "strategy change over time",
+   "q": "'Changes of strategies over time' (stratejilerin zaman içindeki değişimi) slaytında, rakipler ortaya çıktıkça multidomestic stratejiye sahip bir firmanın hangi stratejiye doğru hareket ettiği gösterilir?",
+   "options": [
+    "Transnational strategy",
+    "Global strategy",
+    "Home replication strategy",
+    "International division"
+   ],
+   "answer": 0,
+   "explain": "Rakipler ortaya çıktıkça home replication ve multidomestic stratejiler daha az uygulanabilir hale gelir. Oklar multidomestic'ten yukarı transnational'a, home replication'dan ise yukarı global'e ya da çapraz olarak transnational'a gider. Global ve transnational stratejiler küresel sektörlerde daha olasıdır. 'International division' bir strateji değil, bir yapıdır.",
+   "source": "Session 5 slides, p. 33"
+  },
+  {
+   "id": "s5-19",
+   "session": 5,
+   "tag": "EM MNE typology",
+   "q": "Luo & Tung'ın (2007) gelişmekte olan pazar çok uluslu işletmeleri tipolojisinde, Haier ya da Cemex gibi geniş uluslararası çeşitlendirmeye sahip ÖZEL sermayeli bir firma hangisidir?",
+   "options": [
+    "Niche entrepreneur (niş girişimci)",
+    "Transnational agent (ulusötesi ajan)",
+    "Narrow specialist (dar uzman)",
+    "Global challenger (küresel meydan okuyucu)"
+   ],
+   "answer": 3,
+   "explain": "Tipoloji sahipliği (özel ya da devlete ait) uluslararası çeşitlendirmeyle (dar ya da geniş) kesiştirir: özel ve geniş = global challengers (ör. Cemex, Haier, Tata, Embraer); devlete ait ve geniş = transnational agents; özel ve dar = niche entrepreneurs; devlete ait ve dar = narrow specialists.",
+   "source": "Session 5 slides, p. 11"
+  },
+  {
+   "id": "s5-20",
+   "session": 5,
+   "tag": "subsidiary role determinants",
+   "q": "Bir yan kuruluşun rolünün belirleyicileri slaytında (Birkinshaw & Hood 1998), genel merkezin stratejisi ile makro ve rekabet ortamı iki güçtür. Üçüncüsü hangisidir?",
+   "options": [
+    "Ana ülke hükümetinin küreselleşmeye verdiği destek",
+    "Ana şirketin uluslararasılaşma derecesi",
+    "Yan kuruluşun kendi kararları ve bunların gelişimi",
+    "Hissedarların kısa vadeli getiri baskısı"
+   ],
+   "answer": 2,
+   "explain": "Bir yan kuruluşun rolü; genel merkezin stratejisinden (kaynak ve sorumlulukların yan kuruluşlar arasında dağıtımı), yan kuruluşun kendi kararlarından (ülke yöneticilerinin yaşam döngüsünün farklı anlarındaki özerk seçimleri) ve makro ve rekabet ortamından doğar; ayrıca sektöre ve yan kuruluşun faaliyetlerine de bağlıdır.",
+   "source": "Session 5 slides, p. 43"
   }
  ],
  "tool": {
