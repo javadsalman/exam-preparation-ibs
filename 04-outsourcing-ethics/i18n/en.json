@@ -542,6 +542,18 @@
       "tag": "ai",
       "front": "What must firms manage under China's AI rules?",
       "back": "Content and values; data and rights; filing and security assessment for services with public-opinion or social-mobilization attributes; identification and prescribed labels on AI-generated content. (Session 4 slides, p. 40)"
+    },
+    {
+      "id": "f31",
+      "tag": "institutions",
+      "front": "What is an institutional void?",
+      "back": "It arises when firms lack reliable rules or shared norms for verifying claims, building trust or enforcing agreements. The slide links voids to transaction costs, in domestic and international, formal and informal institutions. (Session 4 slides, p. 16)"
+    },
+    {
+      "id": "f32",
+      "tag": "institutions",
+      "front": "Give examples of formal and informal institutions, domestic and international.",
+      "back": "Domestic formal: property rights, contract law, tax and labour rules. Domestic informal: trust, reputation, norms on hierarchy and corruption. International formal: WTO rules, treaties and investment agreements, EU law, USMCA. International informal: reciprocity, good faith, shared expectations of legitimate conduct. (Session 4 slides, p. 11)"
     }
   ],
   "quiz": [

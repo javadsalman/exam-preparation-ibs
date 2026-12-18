@@ -542,6 +542,18 @@
    "tag": "ai",
    "front": "Czym muszą zarządzać firmy zgodnie z chińskimi przepisami o AI?",
    "back": "Treścią i wartościami; danymi i prawami; rejestracją i oceną bezpieczeństwa usług o charakterze opiniotwórczym lub zdolnych do mobilizacji społecznej; identyfikacją i przepisowymi oznaczeniami treści wygenerowanych przez AI. (Slajdy Session 4, s. 40)"
+  },
+  {
+   "id": "f31",
+   "tag": "institutions",
+   "front": "Czym jest institutional void (luka instytucjonalna)?",
+   "back": "Powstaje, gdy firmom brakuje wiarygodnych reguł lub wspólnych norm pozwalających weryfikować deklaracje, budować zaufanie lub egzekwować umowy. Slajd wiąże luki z kosztami transakcyjnymi, w instytucjach krajowych i międzynarodowych, formalnych i nieformalnych. (Slajdy Session 4, s. 16)"
+  },
+  {
+   "id": "f32",
+   "tag": "institutions",
+   "front": "Podaj przykłady instytucji formalnych i nieformalnych, krajowych i międzynarodowych.",
+   "back": "Krajowe formalne: prawa własności, prawo umów, przepisy podatkowe i prawo pracy. Krajowe nieformalne: zaufanie, reputacja, normy dotyczące hierarchii i korupcji. Międzynarodowe formalne: reguły WTO, traktaty i umowy inwestycyjne, prawo UE, USMCA. Międzynarodowe nieformalne: wzajemność, dobra wiara, wspólne oczekiwania co do prawomocnego postępowania. (Slajdy Session 4, s. 11)"
   }
  ],
  "quiz": [

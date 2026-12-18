@@ -62,7 +62,9 @@
    "structure": "Struktura organizacyjna",
    "hq": "Centrala i filie",
    "theories": "OLI i korporacje z rynków wschodzących",
-   "cases": "Case study i warsztat"
+   "cases": "Case study i warsztat",
+   "mnc": "Definicje MNC",
+   "springboard": "Perspektywa springboard"
   },
   "quizTitle": "Mini quiz",
   "quizIntro": "Jedno pytanie naraz, w stylu przykładowego pytania prowadzącego.",
@@ -491,7 +493,7 @@
    "id": "f21",
    "tag": "hq",
    "front": "Co decyduje o roli filii?",
-   "back": "Strategia centrali (alokacja zasobów i odpowiedzialności), własne decyzje filii w cyklu jej życia oraz otoczenie makroekonomiczne i konkurencyjne. (s. 43)"
+   "back": "Strategia centrali (alokacja zasobów i odpowiedzialności), własne decyzje filii w cyklu jej życia oraz otoczenie makroekonomiczne i konkurencyjne. Birkinshaw i Hood (1998); Cantwell i Mudambi (2005). (s. 43)"
   },
   {
    "id": "f22",
@@ -546,6 +548,18 @@
    "tag": "springboard",
    "front": "Perspektywa springboard: dwie motywacje i dwa szczególne wyzwania MNE z rynków wschodzących",
    "back": "Motywacje: poszukiwanie aktywów (asset seeking) i poszukiwanie okazji (opportunity seeking). Wyzwania: słaby ład korporacyjny, trudności z integracją po przejęciu, brak globalnego doświadczenia i kompetencji menedżerskich, słaba innowacyjność produktowa/procesowa. (Slajdy Session 5, s. 10)"
+  },
+  {
+   "id": "f31",
+   "tag": "mnc",
+   "front": "Co zwykle mają MNC (Shenkar i Luo 2004) i jak Dicken definiuje MNE?",
+   "back": "Wiele placówek na całym świecie; znaczną część przychodów z zagranicy; filie dzielące wizję strategiczną i zasoby; cudzoziemców i ekspatów w zarządzie. Dicken (1998): MNE ma możliwość koordynowania i kontrolowania działalności w więcej niż jednym kraju. (Slajdy Session 5, s. 3)"
+  },
+  {
+   "id": "f32",
+   "tag": "structure",
+   "front": "Model etapów struktury międzynarodowej (international structural stages model): osie i ścieżki?",
+   "back": "Osie: sprzedaż zagraniczna jako % sprzedaży ogółem oraz zróżnicowanie produktów za granicą. Firmy zaczynają od international division (działu międzynarodowego). Duże zróżnicowanie produktów: worldwide product division; duża sprzedaż zagraniczna: area division (struktura regionalna); oba: global matrix („siatka”). (Slajdy Session 5, s. 37; podręcznik: Stopford i Wells)"
   }
  ],
  "quiz": [

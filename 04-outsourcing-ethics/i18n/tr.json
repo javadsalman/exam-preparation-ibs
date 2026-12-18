@@ -542,6 +542,18 @@
       "tag": "ai",
       "front": "Çin'in yapay zekâ kuralları altında firmalar neyi yönetmeli?",
       "back": "İçerik ve değerler; veri ve haklar; kamuoyu ya da toplumsal seferberlik niteliği taşıyan hizmetler için kayıt (filing) ve güvenlik değerlendirmesi; yapay zekâ ile üretilmiş içerikte tanımlama ve öngörülen etiketler. (4. oturum slaytları, s. 40)"
+    },
+    {
+      "id": "f31",
+      "tag": "institutions",
+      "front": "Institutional void (kurumsal boşluk) nedir?",
+      "back": "Firmaların iddiaları doğrulamak, güven oluşturmak ya da anlaşmaları uygulatmak için güvenilir kurallardan veya paylaşılan normlardan yoksun olduğu durumda ortaya çıkar. Slayt bu boşlukları yurtiçi ve uluslararası, resmî ve gayriresmî kurumlarda işlem maliyetleriyle (transaction costs) ilişkilendirir. (4. oturum slaytları, s. 16)"
+    },
+    {
+      "id": "f32",
+      "tag": "institutions",
+      "front": "Yurtiçi ve uluslararası, resmî ve gayriresmî kurumlara örnekler verin.",
+      "back": "Yurtiçi resmî: mülkiyet hakları, sözleşme hukuku, vergi ve iş hukuku kuralları. Yurtiçi gayriresmî: güven, itibar, hiyerarşi ve yolsuzlukla ilgili normlar. Uluslararası resmî: WTO kuralları, antlaşmalar ve yatırım anlaşmaları, AB hukuku, USMCA. Uluslararası gayriresmî: karşılıklılık, iyi niyet, meşru davranışa dair paylaşılan beklentiler. (4. oturum slaytları, s. 11)"
     }
   ],
   "quiz": [

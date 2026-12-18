@@ -76,104 +76,707 @@
     "footerPages": "Slayt sayfaları, slayt dosyasının PDF sayfa numaralarıdır. Ders kitabı ve vaka sayfaları, kitapta ve vakada basılı olan sayfa numaralarıdır."
   },
   "mindmap": [
-    {"id": "root", "parent": null, "label": "Uluslararasılaşma süreci", "detail": "2. oturum üç soru sorar: ülkeler neden ticaret yapar, firmalar neden ve nasıl uluslararasılaşır ve firmalar nereye gideceklerini nasıl seçer.", "source": "Session 2 slides, pp. 2–3, 37"},
-
-    {"id": "trade", "parent": "root", "label": "Ülkeler neden ticaret yapar", "detail": "Ülke düzeyindeki açıklamalar. Klasik teoriler: mercantilism (merkantilizm), absolute advantage (mutlak üstünlük), comparative advantage (karşılaştırmalı üstünlük), Heckscher-Ohlin, Leontief paradox. Modern teoriler: Porter's diamond (Porter'ın elması), ulusal sanayi politikası, new trade theory (yeni ticaret teorisi). Merkantilizm ticareti, ticaret fazlası yoluyla değerli maden biriktirmeye yönelik sıfır toplamlı bir oyun olarak görüyordu.", "source": "Session 2 slides, pp. 4–6"},
-    {"id": "absolute", "parent": "trade", "label": "Absolute advantage (mutlak üstünlük, Smith)", "detail": "Bir ülke bir malı diğer tüm ülkelerden daha verimli üretiyorsa absolute advantage'a (mutlak üstünlük) sahiptir. Ülkeler uzmanlaşmalıdır: daha verimli ürettiklerini ihraç etmeli, başkalarının daha verimli ürettiğini ithal etmelidir. Ticaret net pozitif bir oyundur. Slayttaki örnek: kahve Kolombiya'da 2, ABD'de 10 saat alır; buğdayda durum tersidir.", "source": "Session 2 slides, pp. 7–8"},
-    {"id": "comparative", "parent": "trade", "label": "Comparative advantage (karşılaştırmalı üstünlük, Ricardo)", "detail": "David Ricardo (1817): tüm mallarda daha az verimli olan bir ülke bile ticaretten kazanç sağlar. Önemli olan göreli maliyettir, yani fırsat maliyeti. Her ülke fırsat maliyetinin daha düşük olduğu alanda uzmanlaşır ve iki taraf da kazanır.", "source": "Session 2 slides, pp. 9–10"},
-    {"id": "ho", "parent": "trade", "label": "Heckscher-Ohlin", "detail": "Comparative advantage'ın nereden geldiğini açıklar: faktör donanımlarındaki (toprak, emek, sermaye) farklılıklardan. Bir ülke bol olan faktörlerini yoğun kullanan malları ihraç eder, kıt olan faktörlerini kullanan malları ithal eder. Slayttaki örnek: emeği bol olan Hong Kong emek yoğun mallar ihraç eder.", "source": "Session 2 slides, p. 11"},
-    {"id": "leontief", "parent": "trade", "label": "Leontief paradox (Leontief paradoksu)", "detail": "Heckscher-Ohlin, sermayesi bol ABD'nin sermaye yoğun mallar ihraç edeceğini öngörür. Leontief tersini buldu (slayt bunu 1947'ye tarihler): ABD emek yoğun mallar ihraç ediyordu. Açıklama: ABD'de emek verimliliğinin daha yüksek olması ve nitelikli emek (beşerî sermaye). Sonraki çalışmalar: ticaretin büyük kısmı endüstri içi ticarettir; kalite, teknoloji, markalar, zevkler, ölçek ekonomileri ve ilk hareket eden avantajlarıyla şekillenir ve birbirine benzeyen ülkeler arasında daha yoğundur.", "source": "Session 2 slides, pp. 11–15"},
-    {"id": "modern", "parent": "trade", "label": "Modern teoriler", "detail": "Product life-cycle (ürün yaşam döngüsü, Vernon, 1966): ürün olgunlaşıp standartlaştıkça üretim yenilikçi ülkeden diğer gelişmiş ülkelere, sonra da düşük ücretli ülkelere kayar. New trade theory (yeni ticaret teorisi): ölçek ekonomileri ve ilk hareket eden avantajları, dünya pazarının yalnızca birkaç firmayı kaldırabileceği anlamına gelir; bu da stratejik ticaret politikasına alan açar. Porter's diamond (Porter'ın elması): faktör donanımları, talep koşulları, ilgili ve destekleyici endüstriler, firma stratejisi, yapısı ve rekabet. Porter ayrıca rekabet gücünün düşük ücret ya da zayıf para birimi değil verimlilik olduğunu ve kümelerin (cluster) verimliliği ve inovasyonu artırdığını söyler.", "source": "Session 2 slides, pp. 16–36"},
-
-    {"id": "firm", "parent": "root", "label": "Firmalar neden ve nasıl yurtdışına çıkar", "detail": "Firma düzeyindeki açıklamalar üç gruba ayrılır: uluslararasılaşma teorileri (aşamalı: Uppsala, network view (ağ yaklaşımı); hızlandırılmış: born global firmalar, international new ventures (uluslararası yeni girişimler)), FDI (doğrudan yabancı yatırım) temelli teoriler (eclectic paradigm (eklektik paradigma), monopolistic advantages (tekelci üstünlükler)) ve diğer görüşler (ağ ve ilişkisel, kaynak temelli, işbirlikçi).", "source": "Session 2 slides, p. 38"},
-    {"id": "stagewise", "parent": "firm", "label": "Aşamalı modeller", "detail": "Uppsala model ve network view (ağ yaklaşımı): firmalar kademeli olarak uluslararasılaşır ve yol boyunca öğrenir. Ağ yaklaşımında firmanın müşteriler, tedarikçiler ve ortaklarla ilişkileri, yurtdışına nereye ve nasıl gideceğini belirler.", "source": "Session 2 slides, p. 38"},
-    {"id": "fdi", "parent": "firm", "label": "FDI temelli teoriler", "detail": "Monopolistic advantage (tekelci üstünlük, Hymer): liability of foreignness'ı (yabancılık dezavantajı) aşmak için firmanın yerel firmalarda olmayan bir üstünlüğe ihtiyacı vardır; marka, teknoloji, patent ya da ölçek gibi. Eclectic paradigm, OLI (eklektik paradigma, Dunning): yurtdışında tamamen sahip olunan bir yan kuruluş, Ownership, Location ve Internalisation üstünlüklerinin üçü de mevcutsa anlamlıdır.", "source": "Session 2 slides, p. 38; Morschett et al. 2015, pp. 127–131"},
-    {"id": "other", "parent": "firm", "label": "Diğer görüşler", "detail": "Ağ ve ilişkisel görüşler, kaynak temelli teoriler, işbirlikçi görüş. Slaytın Lehçe versiyonu ayrıca springboard theory (sıçrama tahtası teorisi), hidden champions (gizli şampiyonlar) ve Porter's diamond yaklaşımını da sayar.", "source": "Session 2 slides, pp. 38, 63"},
-
-    {"id": "pattern", "parent": "root", "label": "Örüntü olarak strateji", "detail": "Mintzberg: strateji, hem kasıtlı hem de kendiliğinden ortaya çıkan (emergent) eylemlerin sonucudur. Zamanla tutarlı ve istikrarlı bir davranış örüntüsü belirir ve fiilî strateji hâline gelir (Mintzberg & Waters, 1981; Quinn, 1978).", "source": "Session 2 slides, p. 39"},
-    {"id": "bounded", "parent": "pattern", "label": "Bounded rationality (sınırlı rasyonellik) ve sezgisel kurallar", "detail": "Stratejik kararlar bounded rationality (sınırlı rasyonellik, Simon) altında alınır ve heuristics'in (sezgisel kurallar, Kahneman & Tversky) etkisindedir: temsil edicilik, çapalama, iyimserlik, erişilebilirlik. Çerçeveleme deneyi: A/B programları kurtarılan hayatlar, C/D programları ölümler üzerinden çerçevelenir; sonuçlar aynıdır. İnsanlar olumlu çerçevede kesin seçeneği, olumsuz çerçevede kumarı seçme eğilimindedir.", "source": "Session 2 slides, pp. 40–44"},
-    {"id": "paths", "parent": "pattern", "label": "Genişleme yolları", "detail": "Path dependence (patika bağımlılığı): firmalar kendi gelişim yollarını şekillendirir. Thin to thick (inceden kalına): ilk tercihler, mantıkları ve maliyetleri yerleştikçe kısıta dönüşür. Patch to patch (yamadan yamaya): tutarlı bir örüntü ortaya çıkana kadar tercihler eklenir. Örnekler: IKEA, Amerikan otomobil üreticileri, Toyota.", "source": "Session 2 slides, p. 49"},
-    {"id": "ikea", "parent": "pattern", "label": "IKEA'nın evreleri", "detail": "Exploration (keşif, 1963–1980): deneme yanılma. Exploitation (yararlanma, 1985–1990'lar): sabit IKEA Concept'in (1980) katı şekilde kopyalanması; Inter IKEA Systems BV (1982). Flexible replication (esnek kopyalama, 1990'lar–bugün): katı bir çekirdek olan Idea Concept ile esnek nitelikler olan Concept in Practice (ürün yelpazesi, fiyatlar, mağaza formatı).", "source": "Session 2 slides, pp. 50–53"},
-
-    {"id": "uppsala", "parent": "root", "label": "Uppsala model (1977)", "detail": "Johanson & Vahlne (1977). Firmanın davranışsal teorisine dayanan aşamalı bir model: bir pazar hakkında az bilgi, düşük taahhüt demektir; pazardaki deneyim bilgi oluşturur, bu da daha fazla taahhüde yol açar.", "source": "Session 2 slides, pp. 54–55; Morschett et al. 2015, p. 135"},
-    {"id": "postulates", "parent": "uppsala", "label": "İki temel varsayım", "detail": "1) Uluslararasılaşma psikolojik olarak en yakın ülkelerde başlar ve kademeli olarak daha uzak ülkelere ilerler; kaynak taahhüdü küçük, artımlı adımlarla büyür. 2) Örtük bilginin deneyim yoluyla (firmanın kendi deneyimiyle) öğrenilmesi merkezîdir.", "source": "Session 2 slides, p. 55"},
-    {"id": "statechange", "parent": "uppsala", "label": "Durum ve değişim boyutları", "detail": "State aspects (durum boyutları): pazar bilgisi ve pazar taahhüdü. Change aspects (değişim boyutları): taahhüt kararları ve mevcut faaliyetler. Bilgi ve taahhüt kararları ve faaliyetleri şekillendirir, bunlar da karşılığında bilgi ve taahhüdü artırır: bir döngü.", "source": "Session 2 slides, p. 59"},
-    {"id": "chain", "parent": "uppsala", "label": "Establishment chain (kuruluş zinciri)", "detail": "Her pazarda: düzensiz ihracat, sonra ihracat acentesi, sonra satış yan kuruluşu, sonra üretim yan kuruluşu. Taahhüt zincir boyunca artar; coğrafi çeşitlendirme ise A'dan N'ye pazarlar boyunca ilerler.", "source": "Session 2 slides, pp. 59–60; Morschett et al. 2015, p. 135"},
-    {"id": "pd", "parent": "uppsala", "label": "Psychic distance (psikolojik mesafe)", "detail": "Pazarlar arasındaki, yöneticiler tarafından algılanan ve bilgi akışını bozup belirsizliği artıran farklılıklar. Faktörler: ekonomik gelişmişlik, eğitim, kültür, dil, iş sistemleri (bkz. CAGE). Hedef pazarları, giriş sırasını, giriş modlarını ve uyarlama düzeyini belirler.", "source": "Session 2 slides, pp. 56–57"},
-    {"id": "paradox", "parent": "uppsala", "label": "Psychic distance paradox (psikolojik mesafe paradoksu)", "detail": "Psikolojik olarak yakın ülkelerde başlamak performansa zarar verebilir (O'Grady & Lane, 1996): yöneticiler benzerlik varsayar ve gerçek farklılıkları gözden kaçırır. İlgili fikirler: gerçek ve algılanan mesafe ile asimetrik mesafe (slayt, Kanadalıların ABD hakkındaki görüşlerinden alıntı yapar).", "source": "Session 2 slides, p. 57"},
-    {"id": "pds", "parent": "uppsala", "label": "Psychic distance stimuli (psikolojik mesafe uyaranları)", "detail": "Dow & Karunaratna (2006) ve Dow et al. (2020): kültür, dil, ekonomik gelişmişlik, din ve zaman farkındaki farklılıklar uyaranlardır. Karar vericinin bunlara duyarlılığı (eğitim düzeyi, uluslararası deneyim, yaş) onları algılanan psikolojik mesafeye dönüştürür; bu da pazar, giriş modu ve uyarlama düzeyi seçimini yönlendirir.", "source": "Session 2 slides, p. 64"},
-    {"id": "critique", "parent": "uppsala", "label": "Eleştiri", "detail": "Diğer etkenler göz ardı edilir: pazar faktörleri, aktif strateji oluşturma, girişimden önce edinilmiş deneyim, düşen giriş engelleri. Firmalar başka yollarla da öğrenebilir: diğer firmalarla ilişkiler, taklit, satın almalar, işe alım. Radikal stratejik değişim mümkündür. Sıralı olmayan davranışa ve çok sayıda born global firmaya dair geniş kanıt vardır (Forsgren, 2002; Andersen, 1993). Firmalar zincirin aşamalarını da atlayabilir.", "source": "Session 2 slides, p. 67; Morschett et al. 2015, p. 136"},
-    {"id": "revised", "parent": "uppsala", "label": "Revize model (2009)", "detail": "Johanson & Vahlne (2009), liability of foreignness'tan (yabancılık dezavantajı) liability of outsidership'e (dışarıda kalma dezavantajı) geçer: asıl sorun yabancı olmak değil, ilgili iş ağlarının dışında kalmaktır. Uluslararasılaşma, ilişkiler, öğrenme ve güven yoluyla ağlarda konum edinmek hâline gelir.", "source": "Session 2 slides, p. 68"},
-
-    {"id": "bg", "parent": "root", "label": "Born global firmalar", "detail": "Hızlandırılmış uluslararasılaşma: kuruluşundan itibaren kaynak edinip uluslararası pazarlarda satış yaparak önemli bir rekabet üstünlüğü elde etmeye çalışan işletmeler. İlgili adlar: international new ventures (uluslararası yeni girişimler), global start-ups.", "source": "Session 2 slides, pp. 38, 69; Morschett et al. 2015, p. 136"},
-    {"id": "bgfeatures", "parent": "bg", "label": "Özellikler", "detail": "Hızlı ya da anında uluslararasılaşma (kuruluştan 3–6 yıl sonra), gelirlerin en az %25'inin yurtdışı satışlardan gelmesi (FSTS ≥ %25), hızlı büyüme, kaynaklara sahip olmadan onları kontrol etme. Ders kitabı şunları ekler: kurucular uluslararası deneyim getirir, baştan küresel bir vizyon, ağlar, niş odak, benzersiz teknoloji.", "source": "Session 2 slides, p. 69; Morschett et al. 2015, pp. 136–137"},
-    {"id": "madsen", "parent": "bg", "label": "Madsen'in hızlandırıcı faktörleri", "detail": "Küçük iç pazar (dar bir niş, yurtiçinde yetersiz talep); birkaç ülkeden kaynakları birbirine bağlamak zorunda olan endüstriler; dünya genelinde homojen müşteri ihtiyaçları; kaynak transferini daha hızlı ve ucuz hâle getiren teknoloji; kurucuların artan bilgisi ve uluslararası deneyimi.", "source": "Session 2 slides, p. 70"},
-
-    {"id": "location", "parent": "root", "label": "Lokasyon seçimi", "detail": "Önce nereye gidilmeli? Tutorial bu soruyu Audioteka için sorar ve öğrencilerden World Bank EoDB verileriyle bir market prioritization matrix (pazar önceliklendirme matrisi) kullanmalarını ister. Slaytların kendisi bu aracı geliştirmez.", "source": "Tutorial readings list, p. 1"},
-    {"id": "matrix", "parent": "location", "label": "Market prioritization matrix (pazar önceliklendirme matrisi)", "detail": "Tutorial okuma listesi bir pazar önceliklendirme matrisinden ve World Bank Ease of Doing Business (EoDB) verilerinden söz eder, ancak ders materyali matrisi tanımlamaz. Bu sayfa yaygın bir versiyonu kullanır: pazar çekiciliği (büyüklük, büyüme, satın alma gücü, rekabet) ile giriş kolaylığı (EoDB, mesafe, engeller) karşılaştırılır. İkisinde de yüksek olan pazarlar önce gelir. Eksenler ve çeyrek adları bu sayfanın tercihidir, slayt metni değildir.", "source": "Tutorial readings list, p. 1"},
-    {"id": "audioteka", "parent": "location", "label": "Audioteka vakası", "detail": "2008'de kurulan bir Polonya sesli kitap platformu; 2011'de yol ayrımında: yurtiçinde büyümek mi, yalnızca Lehçe kitaplarla yurtdışına açılmak mı. Güçlü ve zayıf yönleri, eksik yetenekleri ve nereye genişlenebileceğini tartışmak için kullanılır.", "source": "Audioteka case, pp. 1–6; Session 2 slides, p. 65"}
+    {
+      "id": "root",
+      "parent": null,
+      "label": "Uluslararasılaşma süreci",
+      "detail": "2. oturum üç soru sorar: ülkeler neden ticaret yapar, firmalar neden ve nasıl uluslararasılaşır ve firmalar nereye gideceklerini nasıl seçer.",
+      "source": "Session 2 slides, pp. 2–3, 37"
+    },
+    {
+      "id": "trade",
+      "parent": "root",
+      "label": "Ülkeler neden ticaret yapar",
+      "detail": "Ülke düzeyindeki açıklamalar. Klasik teoriler: mercantilism (merkantilizm), absolute advantage (mutlak üstünlük), comparative advantage (karşılaştırmalı üstünlük), Heckscher-Ohlin, Leontief paradox. Modern teoriler: Porter's diamond (Porter'ın elması), ulusal sanayi politikası, new trade theory (yeni ticaret teorisi). Merkantilizm ticareti, ticaret fazlası yoluyla değerli maden biriktirmeye yönelik sıfır toplamlı bir oyun olarak görüyordu.",
+      "source": "Session 2 slides, pp. 4–6"
+    },
+    {
+      "id": "absolute",
+      "parent": "trade",
+      "label": "Absolute advantage (mutlak üstünlük, Smith)",
+      "detail": "Bir ülke bir malı diğer tüm ülkelerden daha verimli üretiyorsa absolute advantage'a (mutlak üstünlük) sahiptir. Ülkeler uzmanlaşmalıdır: daha verimli ürettiklerini ihraç etmeli, başkalarının daha verimli ürettiğini ithal etmelidir. Ticaret net pozitif bir oyundur. Slayttaki örnek: kahve Kolombiya'da 2, ABD'de 10 saat alır; buğdayda durum tersidir.",
+      "source": "Session 2 slides, pp. 7–8"
+    },
+    {
+      "id": "comparative",
+      "parent": "trade",
+      "label": "Comparative advantage (karşılaştırmalı üstünlük, Ricardo)",
+      "detail": "David Ricardo (1817): tüm mallarda daha az verimli olan bir ülke bile ticaretten kazanç sağlar. Önemli olan göreli maliyettir, yani fırsat maliyeti. Her ülke fırsat maliyetinin daha düşük olduğu alanda uzmanlaşır ve iki taraf da kazanır.",
+      "source": "Session 2 slides, pp. 9–10"
+    },
+    {
+      "id": "ho",
+      "parent": "trade",
+      "label": "Heckscher-Ohlin",
+      "detail": "Comparative advantage'ın nereden geldiğini açıklar: faktör donanımlarındaki (toprak, emek, sermaye) farklılıklardan. Bir ülke bol olan faktörlerini yoğun kullanan malları ihraç eder, kıt olan faktörlerini kullanan malları ithal eder. Slayttaki örnek: emeği bol olan Hong Kong emek yoğun mallar ihraç eder.",
+      "source": "Session 2 slides, p. 11"
+    },
+    {
+      "id": "leontief",
+      "parent": "trade",
+      "label": "Leontief paradox (Leontief paradoksu)",
+      "detail": "Heckscher-Ohlin, sermayesi bol ABD'nin sermaye yoğun mallar ihraç edeceğini öngörür. Leontief tersini buldu (slayt bunu 1947'ye tarihler): ABD emek yoğun mallar ihraç ediyordu. Açıklama: ABD'de emek verimliliğinin daha yüksek olması ve nitelikli emek (beşerî sermaye). Sonraki çalışmalar: ticaretin büyük kısmı endüstri içi ticarettir; kalite, teknoloji, markalar, zevkler, ölçek ekonomileri ve ilk hareket eden avantajlarıyla şekillenir ve birbirine benzeyen ülkeler arasında daha yoğundur.",
+      "source": "Session 2 slides, pp. 11–15"
+    },
+    {
+      "id": "modern",
+      "parent": "trade",
+      "label": "Modern teoriler",
+      "detail": "Product life-cycle (ürün yaşam döngüsü, Vernon, 1966): ürün olgunlaşıp standartlaştıkça üretim yenilikçi ülkeden diğer gelişmiş ülkelere, sonra da düşük ücretli ülkelere kayar. New trade theory (yeni ticaret teorisi): ölçek ekonomileri ve ilk hareket eden avantajları, dünya pazarının yalnızca birkaç firmayı kaldırabileceği anlamına gelir; bu da stratejik ticaret politikasına alan açar. Porter's diamond (Porter'ın elması): faktör donanımları, talep koşulları, ilgili ve destekleyici endüstriler, firma stratejisi, yapısı ve rekabet. Porter ayrıca rekabet gücünün düşük ücret ya da zayıf para birimi değil verimlilik olduğunu ve kümelerin (cluster) verimliliği ve inovasyonu artırdığını söyler.",
+      "source": "Session 2 slides, pp. 16–36"
+    },
+    {
+      "id": "firm",
+      "parent": "root",
+      "label": "Firmalar neden ve nasıl yurtdışına çıkar",
+      "detail": "Firma düzeyindeki açıklamalar üç gruba ayrılır: uluslararasılaşma teorileri (aşamalı: Uppsala, network view (ağ yaklaşımı); hızlandırılmış: born global firmalar, international new ventures (uluslararası yeni girişimler)), FDI (doğrudan yabancı yatırım) temelli teoriler (eclectic paradigm (eklektik paradigma), monopolistic advantages (tekelci üstünlükler)) ve diğer görüşler (ağ ve ilişkisel, kaynak temelli, işbirlikçi).",
+      "source": "Session 2 slides, p. 38"
+    },
+    {
+      "id": "stagewise",
+      "parent": "firm",
+      "label": "Aşamalı modeller",
+      "detail": "Uppsala model ve network view (ağ yaklaşımı): firmalar kademeli olarak uluslararasılaşır ve yol boyunca öğrenir. Ağ yaklaşımında firmanın müşteriler, tedarikçiler ve ortaklarla ilişkileri, yurtdışına nereye ve nasıl gideceğini belirler.",
+      "source": "Session 2 slides, p. 38"
+    },
+    {
+      "id": "fdi",
+      "parent": "firm",
+      "label": "FDI temelli teoriler",
+      "detail": "Monopolistic advantage (tekelci üstünlük, Hymer): liability of foreignness'ı (yabancılık dezavantajı) aşmak için firmanın yerel firmalarda olmayan bir üstünlüğe ihtiyacı vardır; marka, teknoloji, patent ya da ölçek gibi. Eclectic paradigm, OLI (eklektik paradigma, Dunning): yurtdışında tamamen sahip olunan bir yan kuruluş, Ownership, Location ve Internalisation üstünlüklerinin üçü de mevcutsa anlamlıdır.",
+      "source": "Session 2 slides, p. 38; Morschett et al. 2015, pp. 127–131"
+    },
+    {
+      "id": "other",
+      "parent": "firm",
+      "label": "Diğer görüşler",
+      "detail": "Ağ ve ilişkisel görüşler, kaynak temelli teoriler, işbirlikçi görüş. Slaytın Lehçe versiyonu ayrıca springboard theory (sıçrama tahtası teorisi), hidden champions (gizli şampiyonlar) ve Porter's diamond yaklaşımını da sayar.",
+      "source": "Session 2 slides, pp. 38, 63"
+    },
+    {
+      "id": "pattern",
+      "parent": "root",
+      "label": "Örüntü olarak strateji",
+      "detail": "Mintzberg: strateji, hem kasıtlı hem de kendiliğinden ortaya çıkan (emergent) eylemlerin sonucudur. Zamanla tutarlı ve istikrarlı bir davranış örüntüsü belirir ve fiilî strateji hâline gelir (Mintzberg & Waters, 1981; Quinn, 1978).",
+      "source": "Session 2 slides, p. 39"
+    },
+    {
+      "id": "bounded",
+      "parent": "pattern",
+      "label": "Bounded rationality (sınırlı rasyonellik) ve sezgisel kurallar",
+      "detail": "Stratejik kararlar bounded rationality (sınırlı rasyonellik, Simon) altında alınır ve heuristics'in (sezgisel kurallar, Kahneman & Tversky) etkisindedir: temsil edicilik, çapalama, iyimserlik, erişilebilirlik. Çerçeveleme deneyi: A/B programları kurtarılan hayatlar, C/D programları ölümler üzerinden çerçevelenir; sonuçlar aynıdır. İnsanlar olumlu çerçevede kesin seçeneği, olumsuz çerçevede kumarı seçme eğilimindedir.",
+      "source": "Session 2 slides, pp. 40–44"
+    },
+    {
+      "id": "paths",
+      "parent": "pattern",
+      "label": "Genişleme yolları",
+      "detail": "Path dependence (patika bağımlılığı): firmalar kendi gelişim yollarını şekillendirir. Thin to thick (inceden kalına): ilk tercihler, mantıkları ve maliyetleri yerleştikçe kısıta dönüşür. Patch to patch (yamadan yamaya): tutarlı bir örüntü ortaya çıkana kadar tercihler eklenir. Örnekler: IKEA, Amerikan otomobil üreticileri, Toyota.",
+      "source": "Session 2 slides, p. 49"
+    },
+    {
+      "id": "ikea",
+      "parent": "pattern",
+      "label": "IKEA'nın evreleri",
+      "detail": "Exploration (keşif, 1963–1980): deneme yanılma. Exploitation (yararlanma, 1985–1990'lar): sabit IKEA Concept'in (1980) katı şekilde kopyalanması; Inter IKEA Systems BV (1982). Flexible replication (esnek kopyalama, 1990'lar–bugün): katı bir çekirdek olan Idea Concept ile esnek nitelikler olan Concept in Practice (ürün yelpazesi, fiyatlar, mağaza formatı).",
+      "source": "Session 2 slides, pp. 50–53"
+    },
+    {
+      "id": "uppsala",
+      "parent": "root",
+      "label": "Uppsala model (1977)",
+      "detail": "Johanson & Vahlne (1977). Firmanın davranışsal teorisine dayanan aşamalı bir model: bir pazar hakkında az bilgi, düşük taahhüt demektir; pazardaki deneyim bilgi oluşturur, bu da daha fazla taahhüde yol açar.",
+      "source": "Session 2 slides, pp. 54–55; Morschett et al. 2015, p. 135"
+    },
+    {
+      "id": "postulates",
+      "parent": "uppsala",
+      "label": "İki temel varsayım",
+      "detail": "1) Uluslararasılaşma psikolojik olarak en yakın ülkelerde başlar ve kademeli olarak daha uzak ülkelere ilerler; kaynak taahhüdü küçük, artımlı adımlarla büyür. 2) Örtük bilginin deneyim yoluyla (firmanın kendi deneyimiyle) öğrenilmesi merkezîdir.",
+      "source": "Session 2 slides, p. 55"
+    },
+    {
+      "id": "statechange",
+      "parent": "uppsala",
+      "label": "Durum ve değişim boyutları",
+      "detail": "State aspects (durum boyutları): pazar bilgisi ve pazar taahhüdü. Change aspects (değişim boyutları): taahhüt kararları ve mevcut faaliyetler. Bilgi ve taahhüt kararları ve faaliyetleri şekillendirir, bunlar da karşılığında bilgi ve taahhüdü artırır: bir döngü.",
+      "source": "Session 2 slides, p. 59"
+    },
+    {
+      "id": "chain",
+      "parent": "uppsala",
+      "label": "Establishment chain (kuruluş zinciri)",
+      "detail": "Her pazarda: düzensiz ihracat, sonra ihracat acentesi, sonra satış yan kuruluşu, sonra üretim yan kuruluşu. Taahhüt zincir boyunca artar; coğrafi çeşitlendirme ise A'dan N'ye pazarlar boyunca ilerler.",
+      "source": "Session 2 slides, pp. 59–60; Morschett et al. 2015, p. 135"
+    },
+    {
+      "id": "pd",
+      "parent": "uppsala",
+      "label": "Psychic distance (psikolojik mesafe)",
+      "detail": "Pazarlar arasındaki, yöneticiler tarafından algılanan ve bilgi akışını bozup belirsizliği artıran farklılıklar. Faktörler: ekonomik gelişmişlik, eğitim, kültür, dil, iş sistemleri (bkz. CAGE). Hedef pazarları, giriş sırasını, giriş modlarını ve uyarlama düzeyini belirler.",
+      "source": "Session 2 slides, pp. 56–57"
+    },
+    {
+      "id": "paradox",
+      "parent": "uppsala",
+      "label": "Psychic distance paradox (psikolojik mesafe paradoksu)",
+      "detail": "Psikolojik olarak yakın ülkelerde başlamak performansa zarar verebilir (O'Grady & Lane, 1996): yöneticiler benzerlik varsayar ve gerçek farklılıkları gözden kaçırır. İlgili fikirler: gerçek ve algılanan mesafe ile asimetrik mesafe (slayt, Kanadalıların ABD hakkındaki görüşlerinden alıntı yapar).",
+      "source": "Session 2 slides, p. 57"
+    },
+    {
+      "id": "pds",
+      "parent": "uppsala",
+      "label": "Psychic distance stimuli (psikolojik mesafe uyaranları)",
+      "detail": "Dow & Karunaratna (2006) ve Dow et al. (2020): kültür, dil, ekonomik gelişmişlik, din ve zaman farkındaki farklılıklar uyaranlardır. Karar vericinin bunlara duyarlılığı (eğitim düzeyi, uluslararası deneyim, yaş) onları algılanan psikolojik mesafeye dönüştürür; bu da pazar, giriş modu ve uyarlama düzeyi seçimini yönlendirir.",
+      "source": "Session 2 slides, p. 64"
+    },
+    {
+      "id": "critique",
+      "parent": "uppsala",
+      "label": "Eleştiri",
+      "detail": "Diğer etkenler göz ardı edilir: pazar faktörleri, aktif strateji oluşturma, girişimden önce edinilmiş deneyim, düşen giriş engelleri. Firmalar başka yollarla da öğrenebilir: diğer firmalarla ilişkiler, taklit, satın almalar, işe alım. Radikal stratejik değişim mümkündür. Sıralı olmayan davranışa ve çok sayıda born global firmaya dair geniş kanıt vardır (Forsgren, 2002; Andersen, 1993). Firmalar zincirin aşamalarını da atlayabilir.",
+      "source": "Session 2 slides, p. 67; Morschett et al. 2015, p. 136"
+    },
+    {
+      "id": "revised",
+      "parent": "uppsala",
+      "label": "Revize model (2009)",
+      "detail": "Johanson & Vahlne (2009), liability of foreignness'tan (yabancılık dezavantajı) liability of outsidership'e (dışarıda kalma dezavantajı) geçer: asıl sorun yabancı olmak değil, ilgili iş ağlarının dışında kalmaktır. Uluslararasılaşma, ilişkiler, öğrenme ve güven yoluyla ağlarda konum edinmek hâline gelir.",
+      "source": "Session 2 slides, p. 68"
+    },
+    {
+      "id": "bg",
+      "parent": "root",
+      "label": "Born global firmalar",
+      "detail": "Hızlandırılmış uluslararasılaşma: kuruluşundan itibaren kaynak edinip uluslararası pazarlarda satış yaparak önemli bir rekabet üstünlüğü elde etmeye çalışan işletmeler. İlgili adlar: international new ventures (uluslararası yeni girişimler), global start-ups.",
+      "source": "Session 2 slides, pp. 38, 69; Morschett et al. 2015, p. 136"
+    },
+    {
+      "id": "bgfeatures",
+      "parent": "bg",
+      "label": "Özellikler",
+      "detail": "Hızlı ya da anında uluslararasılaşma (kuruluştan 3–6 yıl sonra), gelirlerin en az %25'inin yurtdışı satışlardan gelmesi (FSTS ≥ %25), hızlı büyüme, kaynaklara sahip olmadan onları kontrol etme. Ders kitabı şunları ekler: kurucular uluslararası deneyim getirir, baştan küresel bir vizyon, ağlar, niş odak, benzersiz teknoloji.",
+      "source": "Session 2 slides, p. 69; Morschett et al. 2015, pp. 136–137"
+    },
+    {
+      "id": "madsen",
+      "parent": "bg",
+      "label": "Madsen'in hızlandırıcı faktörleri",
+      "detail": "Küçük iç pazar (dar bir niş, yurtiçinde yetersiz talep); birkaç ülkeden kaynakları birbirine bağlamak zorunda olan endüstriler; dünya genelinde homojen müşteri ihtiyaçları; kaynak transferini daha hızlı ve ucuz hâle getiren teknoloji; kurucuların artan bilgisi ve uluslararası deneyimi.",
+      "source": "Session 2 slides, p. 70"
+    },
+    {
+      "id": "location",
+      "parent": "root",
+      "label": "Lokasyon seçimi",
+      "detail": "Önce nereye gidilmeli? Tutorial bu soruyu Audioteka için sorar ve öğrencilerden World Bank EoDB verileriyle bir market prioritization matrix (pazar önceliklendirme matrisi) kullanmalarını ister. Slaytların kendisi bu aracı geliştirmez.",
+      "source": "Tutorial readings list, p. 1"
+    },
+    {
+      "id": "matrix",
+      "parent": "location",
+      "label": "Market prioritization matrix (pazar önceliklendirme matrisi)",
+      "detail": "Tutorial okuma listesi bir pazar önceliklendirme matrisinden ve World Bank Ease of Doing Business (EoDB) verilerinden söz eder, ancak ders materyali matrisi tanımlamaz. Bu sayfa yaygın bir versiyonu kullanır: pazar çekiciliği (büyüklük, büyüme, satın alma gücü, rekabet) ile giriş kolaylığı (EoDB, mesafe, engeller) karşılaştırılır. İkisinde de yüksek olan pazarlar önce gelir. Eksenler ve çeyrek adları bu sayfanın tercihidir, slayt metni değildir.",
+      "source": "Tutorial readings list, p. 1"
+    },
+    {
+      "id": "audioteka",
+      "parent": "location",
+      "label": "Audioteka vakası",
+      "detail": "2008'de kurulan bir Polonya sesli kitap platformu; 2011'de yol ayrımında: yurtiçinde büyümek mi, yalnızca Lehçe kitaplarla yurtdışına açılmak mı. Güçlü ve zayıf yönleri, eksik yetenekleri ve nereye genişlenebileceğini tartışmak için kullanılır.",
+      "source": "Audioteka case, pp. 1–6; Session 2 slides, p. 65"
+    },
+    {
+      "id": "baumol",
+      "parent": "trade",
+      "label": "Baumol's effect",
+      "detail": "Emek yoğun hizmetlerin maliyeti, o hizmetlerdeki verimlilik artmasa bile imalattakinden çok daha hızlı artar (Baumol's effect, Baumol etkisi). Verimlilik artışı olmayan işlerdeki ücretler yükselir, çünkü bu işler çalışan bulmak için verimliliği artmış ve daha fazla ödeyebilen işlerle rekabet eder. Bu yüzden hizmetler zamanla pahalanır. Baumol & Bowen (1965); slayt bunu talebin çapraz esnekliğine (cross elasticity of demand) bir örnek olarak anar.",
+      "source": "Session 2 slides, p. 13"
+    }
   ],
   "quotes": [
-    {"id": "q1", "text": "Conclusion: Both countries gain from trade, even if one is more efficient in all goods. Countries should specialize according to their comparative advantages (lower opportunity cost).", "source": "Session 2 slides, p. 9", "note": "Ricardo: önemli olan mutlak verimlilik değil, göreli (fırsat) maliyettir."},
-    {"id": "q2", "text": "In 1947, Leontief proved that this is not the case: the US was importing capital-intensive goods and exporting labour-intensive goods.", "source": "Session 2 slides, p. 11", "note": "Sermayesi bol ABD için Heckscher-Ohlin öngörüsünün tersi; ABD'de emek verimliliğinin daha yüksek olmasıyla açıklanır."},
-    {"id": "q3", "text": "A strategy is the result of actions that arise both intentionally and emergently (spontaneously).", "source": "Session 2 slides, p. 39", "note": "Mintzberg: strateji yalnızca bir plan değil, zamanla görülen bir örüntüdür."},
-    {"id": "q4", "text": "Thin to thick– Initial choices become constraints as their logic and costs become entrenched. Patch to patch – Choices are added until a consistent pattern emerges", "source": "Session 2 slides, p. 49", "note": "İki tipik genişleme yolu; slaytlar örnek olarak IKEA'yı kullanır."},
-    {"id": "q5", "text": "Internationalisation starts with least and gradually expands into more psychically distant countries", "source": "Session 2 slides, p. 55", "note": "Uppsala'nın 1. varsayımı: önce yakın pazarlar; taahhüt küçük adımlarla büyür."},
-    {"id": "q6", "text": "Learning and acquisition of tacit information experientially (through own experience) is central", "source": "Session 2 slides, p. 55", "note": "Uppsala'nın 2. varsayımı: bilgi, pazarda faaliyet göstererek edinilir."},
-    {"id": "q7", "text": "Differences (CAGE) between markets, as perceived by managers, that make it difficult to understand conditions in foreign markets and increase uncertainty in decision-making.", "source": "Session 2 slides, p. 56", "note": "Psychic distance (psikolojik mesafe) algıya dayanır; bu yüzden gerçek mesafeden ve yöneticiden yöneticiye farklı olabilir."},
-    {"id": "q8", "text": "Starting internationalisation in psychically close countries can be detrimental to performance", "source": "Session 2 slides, p. 57", "note": "Psychic distance paradox: firmalar benzer görünen pazarlardaki farklılıkları hafife alır."},
-    {"id": "q9", "text": "Irregular exports → Export agent → Sales subsidiary → Production subsidiary", "source": "Session 2 slides, p. 59", "note": "Establishment chain (kuruluş zinciri): bir pazardaki taahhüt adım adım artar."},
-    {"id": "q10", "text": "FROM „Liability of Foreignness” TO „Liability of Outsidership”", "source": "Session 2 slides, p. 68", "note": "Revize Uppsala modeli (Johanson & Vahlne, 2009): engel, ilgili ağların dışında kalmaktır."},
-    {"id": "q11", "text": "Born globals – Business organizations that, since inception, seek to gain a significant competitive advantage by acquiring resources and selling their products or services in international markets", "source": "Session 2 slides, p. 69", "note": "Hızlandırılmış uluslararasılaşma; kademeli Uppsala yolunun tersi."},
-    {"id": "q12", "text": "Rapid/immediate internationalization of operations (3-6 years after inception) • >25% of revenues from foreign sales (FSTS >=25%)", "source": "Session 2 slides, p. 69", "note": "Bir born global firmanın ölçülebilir iki özelliği: hız ve yurtdışı satış payı."}
+    {
+      "id": "q1",
+      "text": "Conclusion: Both countries gain from trade, even if one is more efficient in all goods. Countries should specialize according to their comparative advantages (lower opportunity cost).",
+      "source": "Session 2 slides, p. 9",
+      "note": "Ricardo: önemli olan mutlak verimlilik değil, göreli (fırsat) maliyettir."
+    },
+    {
+      "id": "q2",
+      "text": "In 1947, Leontief proved that this is not the case: the US was importing capital-intensive goods and exporting labour-intensive goods.",
+      "source": "Session 2 slides, p. 11",
+      "note": "Sermayesi bol ABD için Heckscher-Ohlin öngörüsünün tersi; ABD'de emek verimliliğinin daha yüksek olmasıyla açıklanır."
+    },
+    {
+      "id": "q3",
+      "text": "A strategy is the result of actions that arise both intentionally and emergently (spontaneously).",
+      "source": "Session 2 slides, p. 39",
+      "note": "Mintzberg: strateji yalnızca bir plan değil, zamanla görülen bir örüntüdür."
+    },
+    {
+      "id": "q4",
+      "text": "Thin to thick– Initial choices become constraints as their logic and costs become entrenched. Patch to patch – Choices are added until a consistent pattern emerges",
+      "source": "Session 2 slides, p. 49",
+      "note": "İki tipik genişleme yolu; slaytlar örnek olarak IKEA'yı kullanır."
+    },
+    {
+      "id": "q5",
+      "text": "Internationalisation starts with least and gradually expands into more psychically distant countries",
+      "source": "Session 2 slides, p. 55",
+      "note": "Uppsala'nın 1. varsayımı: önce yakın pazarlar; taahhüt küçük adımlarla büyür."
+    },
+    {
+      "id": "q6",
+      "text": "Learning and acquisition of tacit information experientially (through own experience) is central",
+      "source": "Session 2 slides, p. 55",
+      "note": "Uppsala'nın 2. varsayımı: bilgi, pazarda faaliyet göstererek edinilir."
+    },
+    {
+      "id": "q7",
+      "text": "Differences (CAGE) between markets, as perceived by managers, that make it difficult to understand conditions in foreign markets and increase uncertainty in decision-making.",
+      "source": "Session 2 slides, p. 56",
+      "note": "Psychic distance (psikolojik mesafe) algıya dayanır; bu yüzden gerçek mesafeden ve yöneticiden yöneticiye farklı olabilir."
+    },
+    {
+      "id": "q8",
+      "text": "Starting internationalisation in psychically close countries can be detrimental to performance",
+      "source": "Session 2 slides, p. 57",
+      "note": "Psychic distance paradox: firmalar benzer görünen pazarlardaki farklılıkları hafife alır."
+    },
+    {
+      "id": "q9",
+      "text": "Irregular exports → Export agent → Sales subsidiary → Production subsidiary",
+      "source": "Session 2 slides, p. 59",
+      "note": "Establishment chain (kuruluş zinciri): bir pazardaki taahhüt adım adım artar."
+    },
+    {
+      "id": "q10",
+      "text": "FROM „Liability of Foreignness” TO „Liability of Outsidership”",
+      "source": "Session 2 slides, p. 68",
+      "note": "Revize Uppsala modeli (Johanson & Vahlne, 2009): engel, ilgili ağların dışında kalmaktır."
+    },
+    {
+      "id": "q11",
+      "text": "Born globals – Business organizations that, since inception, seek to gain a significant competitive advantage by acquiring resources and selling their products or services in international markets",
+      "source": "Session 2 slides, p. 69",
+      "note": "Hızlandırılmış uluslararasılaşma; kademeli Uppsala yolunun tersi."
+    },
+    {
+      "id": "q12",
+      "text": "Rapid/immediate internationalization of operations (3-6 years after inception) • >25% of revenues from foreign sales (FSTS >=25%)",
+      "source": "Session 2 slides, p. 69",
+      "note": "Bir born global firmanın ölçülebilir iki özelliği: hız ve yurtdışı satış payı."
+    }
   ],
   "flashcards": [
-    {"id": "f1", "tag": "trade", "front": "Mercantilism (merkantilizm): ticareti nasıl görür?", "back": "Ülkeler değerli maden biriktirmek için ticaret yapar. Hedef ticaret fazlasıdır: ihracatı en yükseğe çıkar (sübvansiyonlar), ithalatı en aza indir (gümrük vergileri, kotalar). Ticaret sıfır toplamlı bir oyundur."},
-    {"id": "f2", "tag": "trade", "front": "Absolute advantage (mutlak üstünlük, Smith, 1776)", "back": "Bir ülke bir malı diğer tüm ülkelerden daha verimli üretir. Uzmanlaş: daha verimli ürettiğini ihraç et, gerisini ithal et. Ticaret net pozitiftir."},
-    {"id": "f3", "tag": "trade", "front": "Comparative advantage (karşılaştırmalı üstünlük, Ricardo, 1817)", "back": "Biri tüm mallarda daha verimli olsa bile iki ülke de ticaretten kazanır. Fırsat maliyetinin daha düşük olduğu alanda uzmanlaş."},
-    {"id": "f4", "tag": "trade", "front": "Heckscher-Ohlin: comparative advantage nereden gelir?", "back": "Faktör donanımlarındaki (toprak, emek, sermaye) farklılıklardan. Bol olan faktörlerini kullanan malları ihraç et, kıt olanları kullanan malları ithal et."},
-    {"id": "f5", "tag": "trade", "front": "Leontief paradox (Leontief paradoksu)", "back": "Sermayesi bol ABD, Heckscher-Ohlin öngörüsünün aksine emek yoğun mallar ihraç etti ve sermaye yoğun mallar ithal etti. ABD'de emek verimliliğinin daha yüksek olmasıyla açıklanır (nitelikli emek, beşerî sermaye)."},
-    {"id": "f6", "tag": "trade", "front": "Product life-cycle (ürün yaşam döngüsü, Vernon, 1966): üç aşama", "back": "Yeni ürün: iç pazara yakın üretilir. Olgunlaşan ürün: ihracat ve diğer gelişmiş ülkelerde üretim, ölçek ekonomileri. Standartlaşmış ürün: fiyat rekabeti, üretim düşük ücretli ülkelere kayar. Eleştiri: bugün inovasyon çok uluslu işletmelerin içinde dağınıktır ve ürünler aynı anda birçok pazarda piyasaya sürülür, bu yüzden teori daha az geçerlidir."},
-    {"id": "f28", "tag": "trade", "front": "New trade theory (yeni ticaret teorisi) ve stratejik ticaret", "back": "Ölçek ekonomileri önemlidir: verimli ölçek dünya talebinin büyük bir payıysa, küresel pazar yalnızca birkaç firmayı kaldırır. İlk hareket edenler, sonradan girenlerin yakalaması zor olan ölçeğe dayalı bir maliyet avantajı kazanır. Stratejik ticaret: devletin belirli endüstrilere müdahalesi onların uluslararası başarı şansını artırabilir."},
-    {"id": "f29", "tag": "trade", "front": "Porter: rekabet gücü nedir, ne değildir", "back": "Nedir: bir lokasyonun uzun vadeli verimliliği, mevcut şirketlerin ve çalışanların verimliliği, yüksek işgücüne katılım oranı. Ne değildir: düşük ücretler, zayıf para birimi, kendi başına istihdam."},
-    {"id": "f30", "tag": "trade", "front": "Porter's diamond (Porter'ın elması), kümeler ve gelişme aşamaları", "back": "Elmas: faktör donanımları, talep koşulları, ilgili ve destekleyici endüstriler, firma stratejisi, yapısı ve rekabet. Küme (cluster): bir alanda şirketlerin, tedarikçilerin ve ilgili kurumların verimliliği ve inovasyonu teşvik eden coğrafi yoğunlaşması. Aşamalar: factor-driven (faktör güdümlü, düşük maliyetli girdiler), investment-driven (yatırım güdümlü, verimlilik), innovation-driven (inovasyon güdümlü, benzersiz değer)."},
-    {"id": "f7", "tag": "firm", "front": "Firma düzeyindeki teorilerin üç grubu (slayt s. 38)", "back": "Uluslararasılaşma teorileri (aşamalı: Uppsala, network view; hızlandırılmış: born global firmalar, INV'ler). FDI temelli teoriler (eclectic paradigm, monopolistic advantages). Diğer görüşler (ağ ve ilişkisel, kaynak temelli, işbirlikçi)."},
-    {"id": "f8", "tag": "firm", "front": "Eclectic paradigm (eklektik paradigma, OLI, Dunning)", "back": "Tamamen sahip olunan bir yan kuruluş üzerinden FDI (doğrudan yabancı yatırım) için üçü de gerekir: Ownership advantages (sahiplik üstünlükleri, firmaya özgü), Location advantages (lokasyon üstünlükleri, yurtdışı ana ülkeden iyidir), Internalisation advantages (içselleştirme üstünlükleri, üstünlüğü satmaktansa kendin kullanmak daha iyidir)."},
-    {"id": "f9", "tag": "firm", "front": "Monopolistic advantage (tekelci üstünlük, Hymer)", "back": "Yerel firmalar kendi pazarlarını daha iyi bilir (liability of foreignness, yabancılık dezavantajı). Yurtdışına giden bir firmanın bunu telafi eden bir üstünlüğe ihtiyacı vardır: marka, teknoloji, patentler, pazarlama becerileri, ölçek."},
-    {"id": "f10", "tag": "pattern", "front": "Örüntü olarak strateji (Mintzberg)", "back": "Strateji kasıtlı ve kendiliğinden ortaya çıkan (emergent) eylemlerden doğar. Zamanla tutarlı bir davranış örüntüsü fiilî strateji hâline gelir."},
-    {"id": "f11", "tag": "pattern", "front": "Bounded rationality (sınırlı rasyonellik) ve heuristics: slaytlar neleri sayar?", "back": "Bounded rationality (Simon). Heuristics (sezgisel kurallar, Kahneman & Tversky): temsil edicilik, çapalama, iyimserlik, erişilebilirlik."},
-    {"id": "f12", "tag": "pattern", "front": "Çerçeveleme deneyi (salgın, 600.000 kişi)", "back": "A/B kurtarılan hayatları, C/D ölümleri anlatır; sonuçlar aynıdır. Olumlu çerçevede insanlar kesin seçeneği, olumsuz çerçevede kumarı seçme eğilimindedir. Seçimi değiştiren olgular değil, çerçevedir."},
-    {"id": "f13", "tag": "pattern", "front": "Thin to thick ve patch to patch", "back": "Thin to thick (inceden kalına): ilk tercihler, mantıkları ve maliyetleri yerleştikçe kısıta dönüşür. Patch to patch (yamadan yamaya): tutarlı bir örüntü ortaya çıkana kadar tercihler eklenir."},
-    {"id": "f14", "tag": "pattern", "front": "IKEA'nın üç uluslararasılaşma evresi", "back": "Exploration (keşif, 1963–1980, deneme yanılma). Exploitation (yararlanma, 1985–1990'lar, sabit IKEA Concept'in katı kopyalanması). Flexible replication (esnek kopyalama, 1990'lar–bugün: katı Idea Concept çekirdeği, esnek Concept in Practice)."},
-    {"id": "f15", "tag": "uppsala", "front": "Uppsala model: iki temel varsayım", "back": "1) Psikolojik olarak yakın ülkelerle başla ve taahhüdü küçük adımlarla artırarak kademeli olarak daha uzak ülkelere geç. 2) Örtük bilginin deneyim yoluyla öğrenilmesi merkezîdir."},
-    {"id": "f16", "tag": "uppsala", "front": "Uppsala: durum ve değişim boyutları", "back": "Durum (state): pazar bilgisi, pazar taahhüdü. Değişim (change): taahhüt kararları, mevcut faaliyetler. Bir döngü içinde birbirini besler."},
-    {"id": "f17", "tag": "uppsala", "front": "Establishment chain (kuruluş zinciri)", "back": "Düzensiz ihracat → ihracat acentesi → satış yan kuruluşu → üretim yan kuruluşu. Her adım o pazarda daha fazla taahhüt demektir."},
-    {"id": "f18", "tag": "uppsala", "front": "Psychic distance (psikolojik mesafe)", "back": "Pazarlar arasındaki, yöneticilerce algılanan ve yabancı koşulları anlamayı zorlaştırıp belirsizliği artıran farklılıklar (CAGE). Hedef pazarları, giriş sırasını, giriş modlarını, uyarlama düzeyini etkiler."},
-    {"id": "f19", "tag": "uppsala", "front": "Psychic distance paradox (psikolojik mesafe paradoksu)", "back": "Psikolojik olarak yakın ülkelerde başlamak performansa zarar verebilir: firmalar benzerlik varsayar ve gerçek farklılıkları hafife alır (O'Grady & Lane, 1996)."},
-    {"id": "f20", "tag": "uppsala", "front": "Psychic distance stimuli (psikolojik mesafe uyaranları, Dow & Karunaratna, 2006)", "back": "Kültür, dil, ekonomik gelişmişlik, din ve zaman farkındaki farklılıklar. Yöneticinin duyarlılığı (eğitim, uluslararası deneyim, yaş) bunları algılanan psikolojik mesafeye dönüştürür; bu da pazar, giriş modu ve uyarlama tercihlerini yönlendirir."},
-    {"id": "f21", "tag": "uppsala", "front": "Uppsala modeline eleştiriler", "back": "Pazar faktörlerini, aktif stratejiyi, kurucuların önceki deneyimini, düşen engelleri göz ardı eder. Öğrenmenin başka yolları: ilişkiler, taklit, satın almalar, işe alım. Radikal değişim mümkündür. Sıralı olmayan davranış yaygındır; çok sayıda born global firma vardır."},
-    {"id": "f22", "tag": "uppsala", "front": "Revize Uppsala modeli (2009)", "back": "Liability of foreignness'tan (yabancılık dezavantajı) liability of outsidership'e (dışarıda kalma dezavantajı): temel engel, ilgili iş ağlarının dışında kalmaktır."},
-    {"id": "f23", "tag": "bg", "front": "Born global: tanım ve özellikler", "back": "Kuruluşundan itibaren uluslararası pazarlarda rekabet üstünlüğü arar. 3–6 yıl içinde uluslararasılaşır, gelirlerin en az %25'i yurtdışı satışlardan gelir, hızlı büyür, kaynaklara sahip olmadan onları kontrol eder."},
-    {"id": "f24", "tag": "bg", "front": "Madsen (1997): born global firmaları hızlandıran faktörler", "back": "Küçük iç pazar ya da niş; ülkeler arasında kaynakları birbirine bağlayan endüstriler; dünya genelinde homojen müşteri ihtiyaçları; transferi daha hızlı ve ucuz hâle getiren teknoloji; kurucuların bilgisi ve uluslararası deneyimi."},
-    {"id": "f25", "tag": "bg", "front": "Born global firmalar Uppsala adımlarını neden atlayabilir? (ders kitabı)", "back": "Kurucular uluslararası deneyim getirir; baştan küresel bir vizyon; resmî ve gayriresmî ağlar pazara erişim sağlar; niş pazarlar yurtiçinde çok küçüktür; benzersiz bir teknoloji ya da ürün liability of foreignness'ı (yabancılık dezavantajı) telafi eder."},
-    {"id": "f26", "tag": "location", "front": "Market prioritization matrix (pazar önceliklendirme matrisi)", "back": "Tutorial okuma listesinde (World Bank EoDB verileriyle) adı geçer ama slaytlarda tanımlanmaz. Yaygın bir versiyon: bir eksende pazar çekiciliği, diğerinde giriş kolaylığı. İkisinde de yüksek: önce gir. Çekici ama zor: hazırlan ya da ortak bul. Kolay ama küçük: test pazarı. İkisinde de düşük: şimdi değil."},
-    {"id": "f27", "tag": "location", "front": "Audioteka'nın ikilemi (2011)", "back": "Polonya sesli kitap pazarında ilk hareket eden, yalnızca Lehçe kitaplar. Kuruculardan biri daha büyük rakipler gelmeden yurtdışına açılmak istiyor; diğeri işin ölçeklenebilir olmadığını, platformun, paranın ve pazar bilgisinin eksik olduğunu söylüyor."}
+    {
+      "id": "f1",
+      "tag": "trade",
+      "front": "Mercantilism (merkantilizm): ticareti nasıl görür?",
+      "back": "Ülkeler değerli maden biriktirmek için ticaret yapar. Hedef ticaret fazlasıdır: ihracatı en yükseğe çıkar (sübvansiyonlar), ithalatı en aza indir (gümrük vergileri, kotalar). Ticaret sıfır toplamlı bir oyundur."
+    },
+    {
+      "id": "f2",
+      "tag": "trade",
+      "front": "Absolute advantage (mutlak üstünlük, Smith, 1776)",
+      "back": "Bir ülke bir malı diğer tüm ülkelerden daha verimli üretir. Uzmanlaş: daha verimli ürettiğini ihraç et, gerisini ithal et. Ticaret net pozitiftir."
+    },
+    {
+      "id": "f3",
+      "tag": "trade",
+      "front": "Comparative advantage (karşılaştırmalı üstünlük, Ricardo, 1817)",
+      "back": "Biri tüm mallarda daha verimli olsa bile iki ülke de ticaretten kazanır. Fırsat maliyetinin daha düşük olduğu alanda uzmanlaş."
+    },
+    {
+      "id": "f4",
+      "tag": "trade",
+      "front": "Heckscher-Ohlin: comparative advantage nereden gelir?",
+      "back": "Faktör donanımlarındaki (toprak, emek, sermaye) farklılıklardan. Bol olan faktörlerini kullanan malları ihraç et, kıt olanları kullanan malları ithal et."
+    },
+    {
+      "id": "f5",
+      "tag": "trade",
+      "front": "Leontief paradox (Leontief paradoksu)",
+      "back": "Sermayesi bol ABD, Heckscher-Ohlin öngörüsünün aksine emek yoğun mallar ihraç etti ve sermaye yoğun mallar ithal etti. ABD'de emek verimliliğinin daha yüksek olmasıyla açıklanır (nitelikli emek, beşerî sermaye)."
+    },
+    {
+      "id": "f6",
+      "tag": "trade",
+      "front": "Product life-cycle (ürün yaşam döngüsü, Vernon, 1966): üç aşama",
+      "back": "Yeni ürün: iç pazara yakın üretilir. Olgunlaşan ürün: ihracat ve diğer gelişmiş ülkelerde üretim, ölçek ekonomileri. Standartlaşmış ürün: fiyat rekabeti, üretim düşük ücretli ülkelere kayar. Eleştiri: bugün inovasyon çok uluslu işletmelerin içinde dağınıktır ve ürünler aynı anda birçok pazarda piyasaya sürülür, bu yüzden teori daha az geçerlidir."
+    },
+    {
+      "id": "f28",
+      "tag": "trade",
+      "front": "New trade theory (yeni ticaret teorisi) ve stratejik ticaret",
+      "back": "Ölçek ekonomileri önemlidir: verimli ölçek dünya talebinin büyük bir payıysa, küresel pazar yalnızca birkaç firmayı kaldırır. İlk hareket edenler, sonradan girenlerin yakalaması zor olan ölçeğe dayalı bir maliyet avantajı kazanır. Stratejik ticaret: devletin belirli endüstrilere müdahalesi onların uluslararası başarı şansını artırabilir."
+    },
+    {
+      "id": "f29",
+      "tag": "trade",
+      "front": "Porter: rekabet gücü nedir, ne değildir",
+      "back": "Nedir: bir lokasyonun uzun vadeli verimliliği, mevcut şirketlerin ve çalışanların verimliliği, yüksek işgücüne katılım oranı. Ne değildir: düşük ücretler, zayıf para birimi, kendi başına istihdam."
+    },
+    {
+      "id": "f30",
+      "tag": "trade",
+      "front": "Porter's diamond (Porter'ın elması), kümeler ve gelişme aşamaları",
+      "back": "Elmas: faktör donanımları, talep koşulları, ilgili ve destekleyici endüstriler, firma stratejisi, yapısı ve rekabet. Küme (cluster): bir alanda şirketlerin, tedarikçilerin ve ilgili kurumların verimliliği ve inovasyonu teşvik eden coğrafi yoğunlaşması. Aşamalar: factor-driven (faktör güdümlü, düşük maliyetli girdiler), investment-driven (yatırım güdümlü, verimlilik), innovation-driven (inovasyon güdümlü, benzersiz değer)."
+    },
+    {
+      "id": "f7",
+      "tag": "firm",
+      "front": "Firma düzeyindeki teorilerin üç grubu (slayt s. 38)",
+      "back": "Uluslararasılaşma teorileri (aşamalı: Uppsala, network view; hızlandırılmış: born global firmalar, INV'ler). FDI temelli teoriler (eclectic paradigm, monopolistic advantages). Diğer görüşler (ağ ve ilişkisel, kaynak temelli, işbirlikçi)."
+    },
+    {
+      "id": "f8",
+      "tag": "firm",
+      "front": "Eclectic paradigm (eklektik paradigma, OLI, Dunning)",
+      "back": "Tamamen sahip olunan bir yan kuruluş üzerinden FDI (doğrudan yabancı yatırım) için üçü de gerekir: Ownership advantages (sahiplik üstünlükleri, firmaya özgü), Location advantages (lokasyon üstünlükleri, yurtdışı ana ülkeden iyidir), Internalisation advantages (içselleştirme üstünlükleri, üstünlüğü satmaktansa kendin kullanmak daha iyidir)."
+    },
+    {
+      "id": "f9",
+      "tag": "firm",
+      "front": "Monopolistic advantage (tekelci üstünlük, Hymer)",
+      "back": "Yerel firmalar kendi pazarlarını daha iyi bilir (liability of foreignness, yabancılık dezavantajı). Yurtdışına giden bir firmanın bunu telafi eden bir üstünlüğe ihtiyacı vardır: ürün farklılaştırma, pazarlama becerileri, patentler, teknolojik uzmanlık, ölçek. (Ders kitabı, 6. bölüm; 2. oturum slaytları, s. 38, monopolistic advantages'ı yalnızca adıyla anar.)"
+    },
+    {
+      "id": "f10",
+      "tag": "pattern",
+      "front": "Örüntü olarak strateji (Mintzberg)",
+      "back": "Strateji kasıtlı ve kendiliğinden ortaya çıkan (emergent) eylemlerden doğar. Zamanla tutarlı bir davranış örüntüsü fiilî strateji hâline gelir."
+    },
+    {
+      "id": "f11",
+      "tag": "pattern",
+      "front": "Bounded rationality (sınırlı rasyonellik) ve heuristics: slaytlar neleri sayar?",
+      "back": "Bounded rationality (Simon). Heuristics (sezgisel kurallar, Kahneman & Tversky): temsil edicilik, çapalama, iyimserlik, erişilebilirlik."
+    },
+    {
+      "id": "f12",
+      "tag": "pattern",
+      "front": "Çerçeveleme deneyi (salgın, 600.000 kişi)",
+      "back": "A/B kurtarılan hayatları, C/D ölümleri anlatır; sonuçlar aynıdır. Olumlu çerçevede insanlar kesin seçeneği, olumsuz çerçevede kumarı seçme eğilimindedir. Seçimi değiştiren olgular değil, çerçevedir."
+    },
+    {
+      "id": "f13",
+      "tag": "pattern",
+      "front": "Thin to thick ve patch to patch",
+      "back": "Thin to thick (inceden kalına): ilk tercihler, mantıkları ve maliyetleri yerleştikçe kısıta dönüşür. Patch to patch (yamadan yamaya): tutarlı bir örüntü ortaya çıkana kadar tercihler eklenir."
+    },
+    {
+      "id": "f14",
+      "tag": "pattern",
+      "front": "IKEA'nın üç uluslararasılaşma evresi",
+      "back": "Exploration (keşif, 1963–1980, deneme yanılma). Exploitation (yararlanma, 1985–1990'lar, sabit IKEA Concept'in katı kopyalanması). Flexible replication (esnek kopyalama, 1990'lar–bugün: katı Idea Concept çekirdeği, esnek Concept in Practice)."
+    },
+    {
+      "id": "f15",
+      "tag": "uppsala",
+      "front": "Uppsala model: iki temel varsayım",
+      "back": "1) Psikolojik olarak yakın ülkelerle başla ve taahhüdü küçük adımlarla artırarak kademeli olarak daha uzak ülkelere geç. 2) Örtük bilginin deneyim yoluyla öğrenilmesi merkezîdir."
+    },
+    {
+      "id": "f16",
+      "tag": "uppsala",
+      "front": "Uppsala: durum ve değişim boyutları",
+      "back": "Durum (state): pazar bilgisi, pazar taahhüdü. Değişim (change): taahhüt kararları, mevcut faaliyetler. Bir döngü içinde birbirini besler."
+    },
+    {
+      "id": "f17",
+      "tag": "uppsala",
+      "front": "Establishment chain (kuruluş zinciri)",
+      "back": "Düzensiz ihracat → ihracat acentesi → satış yan kuruluşu → üretim yan kuruluşu. Her adım o pazarda daha fazla taahhüt demektir."
+    },
+    {
+      "id": "f18",
+      "tag": "uppsala",
+      "front": "Psychic distance (psikolojik mesafe)",
+      "back": "Pazarlar arasındaki, yöneticilerce algılanan ve yabancı koşulları anlamayı zorlaştırıp belirsizliği artıran farklılıklar (CAGE). Hedef pazarları, giriş sırasını, giriş modlarını, uyarlama düzeyini etkiler."
+    },
+    {
+      "id": "f19",
+      "tag": "uppsala",
+      "front": "Psychic distance paradox (psikolojik mesafe paradoksu)",
+      "back": "Psikolojik olarak yakın ülkelerde başlamak performansa zarar verebilir: firmalar benzerlik varsayar ve gerçek farklılıkları hafife alır (O'Grady & Lane, 1996)."
+    },
+    {
+      "id": "f20",
+      "tag": "uppsala",
+      "front": "Psychic distance stimuli (psikolojik mesafe uyaranları, Dow & Karunaratna, 2006)",
+      "back": "Kültür, dil, ekonomik gelişmişlik, din ve zaman farkındaki farklılıklar. Yöneticinin duyarlılığı (eğitim, uluslararası deneyim, yaş) bunları algılanan psikolojik mesafeye dönüştürür; bu da pazar, giriş modu ve uyarlama tercihlerini yönlendirir."
+    },
+    {
+      "id": "f21",
+      "tag": "uppsala",
+      "front": "Uppsala modeline eleştiriler",
+      "back": "Pazar faktörlerini, aktif stratejiyi, kurucuların önceki deneyimini, düşen engelleri göz ardı eder. Öğrenmenin başka yolları: ilişkiler, taklit, satın almalar, işe alım. Radikal değişim mümkündür. Sıralı olmayan davranış yaygındır; çok sayıda born global firma vardır."
+    },
+    {
+      "id": "f22",
+      "tag": "uppsala",
+      "front": "Revize Uppsala modeli (2009)",
+      "back": "Liability of foreignness'tan (yabancılık dezavantajı) liability of outsidership'e (dışarıda kalma dezavantajı): temel engel, ilgili iş ağlarının dışında kalmaktır."
+    },
+    {
+      "id": "f23",
+      "tag": "bg",
+      "front": "Born global: tanım ve özellikler",
+      "back": "Kuruluşundan itibaren uluslararası pazarlarda rekabet üstünlüğü arar. 3–6 yıl içinde uluslararasılaşır, gelirlerin en az %25'i yurtdışı satışlardan gelir, hızlı büyür, kaynaklara sahip olmadan onları kontrol eder."
+    },
+    {
+      "id": "f24",
+      "tag": "bg",
+      "front": "Madsen (1997): born global firmaları hızlandıran faktörler",
+      "back": "Küçük iç pazar ya da niş; ülkeler arasında kaynakları birbirine bağlayan endüstriler; dünya genelinde homojen müşteri ihtiyaçları; transferi daha hızlı ve ucuz hâle getiren teknoloji; kurucuların bilgisi ve uluslararası deneyimi."
+    },
+    {
+      "id": "f25",
+      "tag": "bg",
+      "front": "Born global firmalar Uppsala adımlarını neden atlayabilir? (ders kitabı)",
+      "back": "Kurucular uluslararası deneyim getirir; baştan küresel bir vizyon; resmî ve gayriresmî ağlar pazara erişim sağlar; niş pazarlar yurtiçinde çok küçüktür; benzersiz bir teknoloji ya da ürün liability of foreignness'ı (yabancılık dezavantajı) telafi eder."
+    },
+    {
+      "id": "f26",
+      "tag": "location",
+      "front": "Market prioritization matrix (pazar önceliklendirme matrisi)",
+      "back": "Tutorial okuma listesinde (World Bank EoDB verileriyle) adı geçer ama slaytlarda tanımlanmaz. Yaygın bir versiyon: bir eksende pazar çekiciliği, diğerinde giriş kolaylığı. İkisinde de yüksek: önce gir. Çekici ama zor: hazırlan ya da ortak bul. Kolay ama küçük: test pazarı. İkisinde de düşük: şimdi değil."
+    },
+    {
+      "id": "f27",
+      "tag": "location",
+      "front": "Audioteka'nın ikilemi (2011)",
+      "back": "Polonya sesli kitap pazarında ilk hareket eden, yalnızca Lehçe kitaplar. Kuruculardan biri daha büyük rakipler gelmeden yurtdışına açılmak istiyor; diğeri işin ölçeklenebilir olmadığını, platformun, paranın ve pazar bilgisinin eksik olduğunu söylüyor."
+    },
+    {
+      "id": "f31",
+      "tag": "trade",
+      "front": "Baumol's effect (Baumol etkisi)",
+      "back": "Emek yoğun hizmetlerin maliyeti, hizmet verimliliği artmasa bile imalattakinden çok daha hızlı artar. Hizmet ücretleri, verimliliği artmış sektörlerle çalışan için rekabet edebilmek amacıyla yükselmek zorundadır, bu yüzden hizmetler pahalanır. Baumol & Bowen (1965). (2. oturum slaytları, s. 13)"
+    },
+    {
+      "id": "f32",
+      "tag": "trade",
+      "front": "Bir konumun rekabet gücünün iki dayanağı",
+      "back": "Verimlilik: emek, sermaye ve toplam faktör verimliliği (TFP; ürün kalitesine ve özelliklerine ve üretim verimliliğine bağlıdır). İşgücü kaynaklarının kullanımı: işgücüne katılım oranı (yaş yapısı) ve çalışılan saat sayısı. (2. oturum slaytları, s. 29)"
+    },
+    {
+      "id": "f33",
+      "tag": "trade",
+      "front": "Rekabet gücünü ne belirler: üç düzey",
+      "back": "Temel donanımlar (doğal kaynaklar, konum, nüfus, yüzölçümü) temeli oluşturur. Makroekonomik düzey: para ve maliye politikası, sosyal gelişme ve kurumlar. Mikroekonomik düzey: firma stratejilerinin gelişmişliği, iş ortamının kalitesi, cluster'lar (kümelenmeler). Refah, kaynakların verimli kullanımından gelir. (2. oturum slaytları, s. 30)"
+    },
+    {
+      "id": "f34",
+      "tag": "trade",
+      "front": "Yerel ve uluslararası cluster'lar (kümelenmeler; ABD)",
+      "back": "Yerel: ABD istihdamının %64'ü, neredeyse yalnızca yerel pazara hizmet eder, dışarıdan rekabet azdır, ücretler daha düşüktür, patentlerin %9'u. Uluslararası: istihdamın %36'sı, yurtiçi ve küresel pazarlara hizmet eder, diğer bölge ve ülkelerle rekabet eder, ücretler daha yüksektir, patentlerin %91'i. (2. oturum slaytları, s. 35)"
+    },
+    {
+      "id": "f35",
+      "tag": "trade",
+      "front": "Porter'ın gelişme aşamaları: her aşamada politika öncelikleri",
+      "back": "Factor-driven (faktör güdümlü): istikrar, temel beşerî sermaye ve altyapı, daha düşük düzenleme maliyetleri. Investment-driven (yatırım güdümlü): yerel rekabet, pazarın açılması, ileri altyapı, verimlilik teşvikleri, cluster oluşumu. Innovation-driven (inovasyon güdümlü): ileri beceriler, bilim ve teknoloji kurumları, inovasyon teşvikleri, cluster'ların geliştirilmesi. (2. oturum slaytları, s. 36)"
+    }
   ],
   "quiz": [
-    {"id": "x1", "tag": "trade", "q": "Comparative advantage (karşılaştırmalı üstünlük) teorisine göre aşağıdakilerden hangisi doğrudur?", "options": ["Ticaret ancak her ülkenin en az bir malda absolute advantage'ı (mutlak üstünlük) varsa kârlıdır", "Biri tüm malları üretmede daha verimli olsa bile iki ülke de ticaretten kazanç sağlayabilir", "Ülkeler ihracatı en yükseğe çıkarmalı, ithalatı en aza indirmelidir", "Dış ticaret sıfır toplamlı bir oyundur"], "answer": 1, "explain": "Ricardo, ticaretten elde edilen kazancı göreli maliyetin (fırsat maliyeti) belirlediğini gösterdi. C ve D seçenekleri merkantilizmi anlatır.", "source": "Session 2 slides, p. 9"},
-    {"id": "x2", "tag": "trade", "q": "Leontief paradox (Leontief paradoksu) şu bulguyu ifade eder:", "options": ["ABD, Heckscher-Ohlin öngörüsünün aksine emek yoğun mallar ihraç edip sermaye yoğun mallar ithal etti", "ABD sermaye yoğun mallar ihraç edip emek yoğun mallar ithal etti", "toprağı bol olan ülkeler toprak yoğun mallar ihraç eder", "ticaret birbirinden çok farklı ülkeler arasında daha yoğundur"], "answer": 0, "explain": "H-O, sermayesi bol ABD'nin sermaye yoğun mallar ihraç edeceğini öngördü. Leontief tersini buldu; bu, ABD'de emek verimliliğinin daha yüksek olmasıyla açıklanır.", "source": "Session 2 slides, p. 11"},
-    {"id": "x3", "tag": "uppsala", "q": "Aşağıdakilerden hangisinin Uppsala modelinin (Johanson & Vahlne, 1977) bir varsayımı olma olasılığı daha düşüktür?", "options": ["Firmalar psikolojik olarak yakın pazarlarda başlar", "Kaynak taahhüdü küçük, artımlı adımlarla büyür", "Örtük bilginin deneyim yoluyla öğrenilmesi merkezîdir", "Firmalar kuruluştan kısa süre sonra aynı anda birçok uzak pazara girer"], "answer": 3, "explain": "Kuruluşun hemen ardından birçok uzak pazara girmek born global firmaları anlatır; Uppsala modeli bunu öngörmez.", "source": "Session 2 slides, pp. 55, 69"},
-    {"id": "x4", "tag": "uppsala", "q": "Uppsala establishment chain'inde (kuruluş zinciri) tek bir yabancı pazarda hangi sıra beklenir?", "options": ["Üretim yan kuruluşu → satış yan kuruluşu → ihracat acentesi → düzensiz ihracat", "İhracat acentesi → düzensiz ihracat → üretim yan kuruluşu → satış yan kuruluşu", "Düzensiz ihracat → ihracat acentesi → satış yan kuruluşu → üretim yan kuruluşu", "Licensing → joint venture → greenfield → acquisition"], "answer": 2, "explain": "Taahhüt adım adım artar: düzensiz ihracattan üretim yan kuruluşuna.", "source": "Session 2 slides, p. 59"},
-    {"id": "x5", "tag": "uppsala", "q": "Slaytlarda tanımlandığı şekliyle psychic distance (psikolojik mesafe) en iyi nasıl tanımlanır?", "options": ["iki başkent arasındaki fiziksel mesafe", "iki ülke arasındaki kişi başına GSYH farkı", "bir firmanın %25 yurtdışı satışa ulaşması için gereken süre", "pazarlar arasındaki, yöneticilerce algılanan ve yabancı koşulları anlamayı zorlaştırıp belirsizliği artıran farklılıklar"], "answer": 3, "explain": "Psychic distance algı ve bilgi akışıyla ilgilidir. Coğrafya ve gelir, kaynaklarından yalnızca bazılarıdır (bkz. CAGE).", "source": "Session 2 slides, p. 56"},
-    {"id": "x6", "tag": "uppsala", "q": "Psychic distance paradox (psikolojik mesafe paradoksu) neyi ileri sürer?", "options": ["uluslararasılaşmaya psikolojik olarak yakın ülkelerde başlamak performansa zarar verebilir", "uzak pazarlar her zaman daha kârlıdır", "psikolojik mesafe her iki yönde de aynıdır", "algılanan mesafe her zaman gerçek mesafeye eşittir"], "answer": 0, "explain": "Yöneticiler benzer bir pazarın kolay olacağını düşünür ve gerçek farklılıkları hafife alır. Slaytlar ayrıca gerçek ve algılanan mesafeye ve asimetrilere de değinir.", "source": "Session 2 slides, p. 57"},
-    {"id": "x7", "tag": "uppsala", "q": "Aşağıdakilerden hangisinin Uppsala modeline yönelik bir eleştiri olma olasılığı daha düşüktür?", "options": ["Aktif strateji oluşturmayı ve pazar faktörlerini göz ardı eder", "Firmalar satın almalar, taklit ve ilişkiler yoluyla da öğrenebilir", "Firmalar yabancı pazarları esas olarak kendi deneyimleriyle öğrenir", "Birçok firma sıralı olmayan şekilde uluslararasılaşır ve born global firmalar yaygındır"], "answer": 2, "explain": "Kendi deneyimiyle öğrenme, modelin kendi varsayımıdır; ona yönelik bir eleştiri değildir.", "source": "Session 2 slides, pp. 55, 67"},
-    {"id": "x8", "tag": "uppsala", "q": "Revize Uppsala modeli (Johanson & Vahlne, 2009) odağı nasıl kaydırır?", "options": ["liability of outsidership'ten liability of foreignness'a", "liability of foreignness'tan (yabancılık dezavantajı) liability of outsidership'e (dışarıda kalma dezavantajı)", "psikolojik mesafeden coğrafi mesafeye", "ihracattan lisanslamaya"], "answer": 1, "explain": "Revize modelde temel engel, ilgili iş ağlarının dışında kalmaktır.", "source": "Session 2 slides, p. 68"},
-    {"id": "x9", "tag": "uppsala", "q": "Slaytlardaki psychic distance stimuli (psikolojik mesafe uyaranları) modelinde (Dow & Karunaratna, 2006; Dow et al., 2020), aşağıdakilerden hangisinin bir yöneticinin uyaranları ne kadar güçlü algıladığını değiştirme olasılığı daha düşüktür?", "options": ["Yöneticinin eğitim düzeyi", "Yöneticinin uluslararası deneyimi", "Yöneticinin yaşı", "Hedef pazarın borsa endeksi"], "answer": 3, "explain": "Slayt, karar vericinin uyaranlara duyarlılığını belirleyen etkenler olarak eğitim düzeyini, uluslararası deneyimi ve yaşı sayar.", "source": "Session 2 slides, p. 64"},
-    {"id": "x10", "tag": "bg", "q": "Slaytlarda sayıldığı hâliyle, aşağıdakilerden hangisinin bir born global firmanın özelliği olma olasılığı daha düşüktür?", "options": ["Kuruluşundan 3–6 yıl sonra uluslararasılaşır", "Gelirlerinin en az %25'i yurtdışı satışlardan gelir", "Kaynaklara sahip olmasına gerek kalmadan onları kontrol eder", "Yurtdışına ancak iç pazarını doyurduktan sonra açılır"], "answer": 3, "explain": "İç pazarın doymasını beklemek kademeli yaklaşımın mantığıdır. Born global firmalar en baştan yurtdışına açılır.", "source": "Session 2 slides, p. 69"},
-    {"id": "x11", "tag": "bg", "q": "Aşağıdakilerden hangisinin born global firmaların gelişimini hızlandırma olasılığı daha düşüktür (Madsen, 1997)?", "options": ["Dar bir nişe sahip küçük bir iç pazar", "Küresel pazar genelinde homojen müşteri ihtiyaçları", "Büyük bir iç pazar ve yurtdışında çok farklı müşteri ihtiyaçları", "Kaynak transferini daha hızlı ve ucuz hâle getiren teknolojik gelişme"], "answer": 2, "explain": "Büyük bir iç pazar ve yurtdışındaki heterojen ihtiyaçlar erken uluslararasılaşmayı yavaşlatır. Diğer üçü Madsen'in listesinde yer alır.", "source": "Session 2 slides, p. 70"},
-    {"id": "x12", "tag": "pattern", "q": "Slaytlardaki salgın deneyinde A ve C (ve B ile D) programlarının sonuçları aynıdır. Tipik sonuç neyi gösterir?", "options": ["İnsanlar ifade biçimi ne olursa olsun tutarlı seçim yapar", "İnsanlar sonuçlar kurtarılan hayatlar olarak çerçevelendiğinde kesin seçeneği, ölümler olarak çerçevelendiğinde kumarı tercih eder", "İnsanlar her zaman riskli seçeneği tercih eder", "Çerçeveleme yalnızca uzmanları etkiler"], "answer": 1, "explain": "Bu, stratejik kararları sınırlı rasyonel kılan sezgisel kurallardan ve yanlılıklardan biri olan framing effect'tir (çerçeveleme etkisi).", "source": "Session 2 slides, pp. 40–44"},
-    {"id": "x13", "tag": "pattern", "q": "Thin-to-thick (inceden kalına) genişleme yolu şu anlama gelir:", "options": ["tutarlı bir örüntü ortaya çıkana kadar tercihler eklenir", "ilk tercihler, mantıkları ve maliyetleri yerleştikçe kısıta dönüşür", "firma büyük pazarlardan önce küçük pazarlara girer", "firma ince kâr marjlarından kalın kâr marjlarına geçer"], "answer": 1, "explain": "A seçeneği patch-to-patch (yamadan yamaya) yolunu anlatır.", "source": "Session 2 slides, p. 49"},
-    {"id": "x14", "tag": "uppsala", "q": "IKEA'nın 1975'te Avustralya ve Hong Kong'a girişleri en iyi nasıl yorumlanır?", "options": ["IKEA'nın bir psikolojik mesafe zincirini izlediğinin kanıtı", "İsveç'in establishment chain'inde (kuruluş zinciri) bir satış yan kuruluşu adımı", "Uppsala sırasıyla çelişen, uzak pazarlara sıçramalar", "IKEA'nın kuruluşunun hemen ardından born global davranışı"], "answer": 2, "explain": "1975'te IKEA yalnızca birkaç yakın Avrupa ülkesindeydi. Avustralya ve Hong Kong, daha sonra girdiği birçok Avrupa pazarından çok daha uzaktı.", "source": "Session 2 slides, p. 62"}
+    {
+      "id": "x1",
+      "tag": "trade",
+      "q": "Comparative advantage (karşılaştırmalı üstünlük) teorisine göre aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Ticaret ancak her ülkenin en az bir malda absolute advantage'ı (mutlak üstünlük) varsa kârlıdır",
+        "Biri tüm malları üretmede daha verimli olsa bile iki ülke de ticaretten kazanç sağlayabilir",
+        "Ülkeler ihracatı en yükseğe çıkarmalı, ithalatı en aza indirmelidir",
+        "Dış ticaret sıfır toplamlı bir oyundur"
+      ],
+      "answer": 1,
+      "explain": "Ricardo, ticaretten elde edilen kazancı göreli maliyetin (fırsat maliyeti) belirlediğini gösterdi. C ve D seçenekleri merkantilizmi anlatır.",
+      "source": "Session 2 slides, p. 9"
+    },
+    {
+      "id": "x2",
+      "tag": "trade",
+      "q": "Leontief paradox (Leontief paradoksu) şu bulguyu ifade eder:",
+      "options": [
+        "ABD, Heckscher-Ohlin öngörüsünün aksine emek yoğun mallar ihraç edip sermaye yoğun mallar ithal etti",
+        "ABD sermaye yoğun mallar ihraç edip emek yoğun mallar ithal etti",
+        "toprağı bol olan ülkeler toprak yoğun mallar ihraç eder",
+        "ticaret birbirinden çok farklı ülkeler arasında daha yoğundur"
+      ],
+      "answer": 0,
+      "explain": "H-O, sermayesi bol ABD'nin sermaye yoğun mallar ihraç edeceğini öngördü. Leontief tersini buldu; bu, ABD'de emek verimliliğinin daha yüksek olmasıyla açıklanır.",
+      "source": "Session 2 slides, p. 11"
+    },
+    {
+      "id": "x3",
+      "tag": "uppsala",
+      "q": "Aşağıdakilerden hangisinin Uppsala modelinin (Johanson & Vahlne, 1977) bir varsayımı olma olasılığı daha düşüktür?",
+      "options": [
+        "Firmalar psikolojik olarak yakın pazarlarda başlar",
+        "Kaynak taahhüdü küçük, artımlı adımlarla büyür",
+        "Örtük bilginin deneyim yoluyla öğrenilmesi merkezîdir",
+        "Firmalar kuruluştan kısa süre sonra aynı anda birçok uzak pazara girer"
+      ],
+      "answer": 3,
+      "explain": "Kuruluşun hemen ardından birçok uzak pazara girmek born global firmaları anlatır; Uppsala modeli bunu öngörmez.",
+      "source": "Session 2 slides, pp. 55, 69"
+    },
+    {
+      "id": "x4",
+      "tag": "uppsala",
+      "q": "Uppsala establishment chain'inde (kuruluş zinciri) tek bir yabancı pazarda hangi sıra beklenir?",
+      "options": [
+        "Üretim yan kuruluşu → satış yan kuruluşu → ihracat acentesi → düzensiz ihracat",
+        "İhracat acentesi → düzensiz ihracat → üretim yan kuruluşu → satış yan kuruluşu",
+        "Düzensiz ihracat → ihracat acentesi → satış yan kuruluşu → üretim yan kuruluşu",
+        "Licensing → joint venture → greenfield → acquisition"
+      ],
+      "answer": 2,
+      "explain": "Taahhüt adım adım artar: düzensiz ihracattan üretim yan kuruluşuna.",
+      "source": "Session 2 slides, p. 59"
+    },
+    {
+      "id": "x5",
+      "tag": "uppsala",
+      "q": "Slaytlarda tanımlandığı şekliyle psychic distance (psikolojik mesafe) en iyi nasıl tanımlanır?",
+      "options": [
+        "iki başkent arasındaki fiziksel mesafe",
+        "iki ülke arasındaki kişi başına GSYH farkı",
+        "bir firmanın %25 yurtdışı satışa ulaşması için gereken süre",
+        "pazarlar arasındaki, yöneticilerce algılanan ve yabancı koşulları anlamayı zorlaştırıp belirsizliği artıran farklılıklar"
+      ],
+      "answer": 3,
+      "explain": "Psychic distance algı ve bilgi akışıyla ilgilidir. Coğrafya ve gelir, kaynaklarından yalnızca bazılarıdır (bkz. CAGE).",
+      "source": "Session 2 slides, p. 56"
+    },
+    {
+      "id": "x6",
+      "tag": "uppsala",
+      "q": "Psychic distance paradox (psikolojik mesafe paradoksu) neyi ileri sürer?",
+      "options": [
+        "uluslararasılaşmaya psikolojik olarak yakın ülkelerde başlamak performansa zarar verebilir",
+        "uzak pazarlar her zaman daha kârlıdır",
+        "psikolojik mesafe her iki yönde de aynıdır",
+        "algılanan mesafe her zaman gerçek mesafeye eşittir"
+      ],
+      "answer": 0,
+      "explain": "Yöneticiler benzer bir pazarın kolay olacağını düşünür ve gerçek farklılıkları hafife alır. Slaytlar ayrıca gerçek ve algılanan mesafeye ve asimetrilere de değinir.",
+      "source": "Session 2 slides, p. 57"
+    },
+    {
+      "id": "x7",
+      "tag": "uppsala",
+      "q": "Aşağıdakilerden hangisinin Uppsala modeline yönelik bir eleştiri olma olasılığı daha düşüktür?",
+      "options": [
+        "Aktif strateji oluşturmayı ve pazar faktörlerini göz ardı eder",
+        "Firmalar satın almalar, taklit ve ilişkiler yoluyla da öğrenebilir",
+        "Firmalar yabancı pazarları esas olarak kendi deneyimleriyle öğrenir",
+        "Birçok firma sıralı olmayan şekilde uluslararasılaşır ve born global firmalar yaygındır"
+      ],
+      "answer": 2,
+      "explain": "Kendi deneyimiyle öğrenme, modelin kendi varsayımıdır; ona yönelik bir eleştiri değildir.",
+      "source": "Session 2 slides, pp. 55, 67"
+    },
+    {
+      "id": "x8",
+      "tag": "uppsala",
+      "q": "Revize Uppsala modeli (Johanson & Vahlne, 2009) odağı nasıl kaydırır?",
+      "options": [
+        "liability of outsidership'ten liability of foreignness'a",
+        "liability of foreignness'tan (yabancılık dezavantajı) liability of outsidership'e (dışarıda kalma dezavantajı)",
+        "psikolojik mesafeden coğrafi mesafeye",
+        "ihracattan lisanslamaya"
+      ],
+      "answer": 1,
+      "explain": "Revize modelde temel engel, ilgili iş ağlarının dışında kalmaktır.",
+      "source": "Session 2 slides, p. 68"
+    },
+    {
+      "id": "x9",
+      "tag": "uppsala",
+      "q": "Slaytlardaki psychic distance stimuli (psikolojik mesafe uyaranları) modelinde (Dow & Karunaratna, 2006; Dow et al., 2020), aşağıdakilerden hangisinin bir yöneticinin uyaranları ne kadar güçlü algıladığını değiştirme olasılığı daha düşüktür?",
+      "options": [
+        "Yöneticinin eğitim düzeyi",
+        "Yöneticinin uluslararası deneyimi",
+        "Yöneticinin yaşı",
+        "Hedef pazarın borsa endeksi"
+      ],
+      "answer": 3,
+      "explain": "Slayt, karar vericinin uyaranlara duyarlılığını belirleyen etkenler olarak eğitim düzeyini, uluslararası deneyimi ve yaşı sayar.",
+      "source": "Session 2 slides, p. 64"
+    },
+    {
+      "id": "x10",
+      "tag": "bg",
+      "q": "Slaytlarda sayıldığı hâliyle, aşağıdakilerden hangisinin bir born global firmanın özelliği olma olasılığı daha düşüktür?",
+      "options": [
+        "Kuruluşundan 3–6 yıl sonra uluslararasılaşır",
+        "Gelirlerinin en az %25'i yurtdışı satışlardan gelir",
+        "Kaynaklara sahip olmasına gerek kalmadan onları kontrol eder",
+        "Yurtdışına ancak iç pazarını doyurduktan sonra açılır"
+      ],
+      "answer": 3,
+      "explain": "İç pazarın doymasını beklemek kademeli yaklaşımın mantığıdır. Born global firmalar en baştan yurtdışına açılır.",
+      "source": "Session 2 slides, p. 69"
+    },
+    {
+      "id": "x11",
+      "tag": "bg",
+      "q": "Aşağıdakilerden hangisinin born global firmaların gelişimini hızlandırma olasılığı daha düşüktür (Madsen, 1997)?",
+      "options": [
+        "Dar bir nişe sahip küçük bir iç pazar",
+        "Küresel pazar genelinde homojen müşteri ihtiyaçları",
+        "Büyük bir iç pazar ve yurtdışında çok farklı müşteri ihtiyaçları",
+        "Kaynak transferini daha hızlı ve ucuz hâle getiren teknolojik gelişme"
+      ],
+      "answer": 2,
+      "explain": "Büyük bir iç pazar ve yurtdışındaki heterojen ihtiyaçlar erken uluslararasılaşmayı yavaşlatır. Diğer üçü Madsen'in listesinde yer alır.",
+      "source": "Session 2 slides, p. 70"
+    },
+    {
+      "id": "x12",
+      "tag": "pattern",
+      "q": "Slaytlardaki salgın deneyinde A ve C (ve B ile D) programlarının sonuçları aynıdır. Tipik sonuç neyi gösterir?",
+      "options": [
+        "İnsanlar ifade biçimi ne olursa olsun tutarlı seçim yapar",
+        "İnsanlar sonuçlar kurtarılan hayatlar olarak çerçevelendiğinde kesin seçeneği, ölümler olarak çerçevelendiğinde kumarı tercih eder",
+        "İnsanlar her zaman riskli seçeneği tercih eder",
+        "Çerçeveleme yalnızca uzmanları etkiler"
+      ],
+      "answer": 1,
+      "explain": "Bu, stratejik kararları sınırlı rasyonel kılan sezgisel kurallardan ve yanlılıklardan biri olan framing effect'tir (çerçeveleme etkisi).",
+      "source": "Session 2 slides, pp. 40–44"
+    },
+    {
+      "id": "x13",
+      "tag": "pattern",
+      "q": "Thin-to-thick (inceden kalına) genişleme yolu şu anlama gelir:",
+      "options": [
+        "tutarlı bir örüntü ortaya çıkana kadar tercihler eklenir",
+        "ilk tercihler, mantıkları ve maliyetleri yerleştikçe kısıta dönüşür",
+        "firma büyük pazarlardan önce küçük pazarlara girer",
+        "firma ince kâr marjlarından kalın kâr marjlarına geçer"
+      ],
+      "answer": 1,
+      "explain": "A seçeneği patch-to-patch (yamadan yamaya) yolunu anlatır.",
+      "source": "Session 2 slides, p. 49"
+    },
+    {
+      "id": "x14",
+      "tag": "uppsala",
+      "q": "Slayt IKEA'nın giriş yıllarını listeler ve genişleme yolunu değerlendirmenizi ister. 1975'te Avustralya ve Hong Kong'a yapılan girişlerin olası bir yorumu, bunların ne olduğudur?",
+      "options": [
+        "IKEA'nın bir psikolojik mesafe zincirini izlediğinin kanıtı",
+        "İsveç'in establishment chain'inde (kuruluş zinciri) bir satış yan kuruluşu adımı",
+        "Uppsala sırasıyla çelişen, uzak pazarlara sıçramalar",
+        "IKEA'nın kuruluşunun hemen ardından born global davranışı"
+      ],
+      "answer": 2,
+      "explain": "Slayt yalnızca \"Assess expansion path\" (genişleme yolunu değerlendirin) der; bu girişlerin Uppsala sırasıyla çeliştiği bir yorumdur, slaytta yazan bir ifade değildir. 1975'te IKEA yalnızca birkaç yakın Avrupa ülkesindeydi. Avustralya ve Hong Kong, daha sonra girdiği birçok Avrupa pazarından çok daha uzaktı.",
+      "source": "Session 2 slides, p. 62"
+    }
   ],
   "tool": {
     "ikea": {
@@ -200,52 +803,309 @@
       "milestoneLabel": "Dönüm noktası",
       "listLabel": "IKEA'nın pazar girişleri, 1958–2007",
       "entries": [
-        {"id": "se", "year": 1958, "country": "İsveç", "expected": "home", "why": "IKEA'nın iç pazarı."},
-        {"id": "no", "year": 1963, "country": "Norveç", "expected": "fits", "why": "Dili, kültürü ve iş sistemi yakın bir İskandinav komşusu: psikolojik olarak en yakın pazar. Ders kitabı gibi bir ilk adım."},
-        {"id": "dk", "year": 1969, "country": "Danimarka", "expected": "fits", "why": "Bir başka İskandinav komşusu. Birinci varsayımın dediği gibi önce yakın pazarlar."},
-        {"id": "ch", "year": 1973, "country": "İsviçre", "expected": "fits", "why": "İskandinavya dışına ilk adım, zengin ve yakın bir Batı Avrupa pazarına. Mesafe kademeli olarak artıyor."},
-        {"id": "de", "year": 1974, "country": "Almanya", "expected": "fits", "why": "İsveç'e kültürel ve ekonomik olarak yakın, büyük bir komşu pazar."},
-        {"id": "au", "year": 1975, "country": "Avustralya", "expected": "contradicts", "why": "Yalnızca dört yakın pazardan sonra dünyanın öbür ucuna bir sıçrama. Avustralya Batılı, İngilizce konuşulan bir pazardır; ama bu onu psikolojik olarak yakın kılsaydı, çok daha yakın olan Birleşik Krallık'ın (1987) önce gelmesi beklenirdi."},
-        {"id": "hk", "year": 1975, "country": "Hong Kong", "expected": "contradicts", "why": "Kültür, dil ve coğrafya bakımından çok uzak; erken keşif evresinde girildi. Kademeli bir adım değil."},
-        {"id": "ca", "year": 1976, "country": "Kanada", "expected": "contradicts", "why": "Avusturya, Hollanda, Belçika, Birleşik Krallık ya da Finlandiya gibi daha yakın Avrupa pazarlarından önce girilen bir denizaşırı pazar. Mesafede kademeli bir adım değil."},
-        {"id": "at", "year": 1977, "country": "Avusturya", "expected": "fits", "why": "Almanca konuşulan, IKEA'nın zaten deneyimi olduğu Almanya ve İsviçre'ye yakın bir ülke."},
-        {"id": "nl", "year": 1978, "country": "Hollanda", "expected": "fits", "why": "Almanya'ya ve İskandinavya'ya psikolojik olarak yakın, komşu bir Batı Avrupa pazarı."},
-        {"id": "sg", "year": 1978, "country": "Singapur", "expected": "contradicts", "why": "Batı Avrupa'nın büyük kısmına (Fransa, Belçika, Birleşik Krallık, İtalya) henüz girilmemişken girilen uzak bir Asya pazarı."},
-        {"id": "es", "year": 1980, "country": "İspanya", "expected": "either", "why": "Hâlâ Batı Avrupa, dolayısıyla kademeli bir genişleme savunulabilir. Ama sonradan gelen daha yakın pazarların üzerinden atlıyor: Fransa (1981), Belçika (1984) ve Birleşik Krallık (1987)."},
-        {"id": "is", "year": 1981, "country": "İzlanda", "expected": "fits", "why": "İskandinav ve psikolojik olarak yakın. Geç geldi ama çok küçük bir pazar: Uppsala pazarları mesafeye göre sıralar, eleştirmenler ise büyüklük gibi pazar faktörlerinin de önemli olduğunu belirtir."},
-        {"id": "fr", "year": 1981, "country": "Fransa", "expected": "fits", "why": "IKEA'nın zaten tanıdığı pazarların (Almanya, İsviçre) yanında büyük bir Batı Avrupa pazarı."},
-        {"id": "sa", "year": 1983, "country": "Suudi Arabistan", "expected": "contradicts", "why": "Kültür, din ve kurumlar bakımından çok uzak; Belçika, Birleşik Krallık ya da İtalya'dan önce girildi."},
-        {"id": "be", "year": 1984, "country": "Belçika", "expected": "fits", "why": "Hollanda, Fransa ve Almanya'nın yakın komşusu."},
-        {"id": "kw", "year": 1984, "country": "Kuveyt", "expected": "either", "why": "Kültür, din ve kurumlar bakımından İsveç'ten uzak; bu Uppsala aleyhine bir argüman. Ama Suudi Arabistan'dan bir yıl sonra geliyor, bu yüzden komşu bir pazardaki deneyimi kullanan küçük bir sonraki adım olarak da okunabilir."},
-        {"id": "us", "year": 1985, "country": "Amerika Birleşik Devletleri", "expected": "either", "why": "Aleyhte: Birleşik Krallık ve İtalya'dan önce girilen dev bir denizaşırı pazar ve slaytlar 1985'i ABD'ye başarısız bir giriş olarak işaretler. Lehte: IKEA 1976'dan beri Kanada'daydı, dolayısıyla adım hemen yanındaki deneyime dayanıyor. Psychic distance paradox (psikolojik mesafe paradoksu) da uyar: tanıdık görünen bir pazar gerçek farklılıkları gizleyebilir."},
-        {"id": "uk", "year": 1987, "country": "Birleşik Krallık", "expected": "fits", "why": "IKEA'nın zaten hizmet verdiği pazarlara yakın, büyük bir Batı Avrupa pazarı."},
-        {"id": "it", "year": 1989, "country": "İtalya", "expected": "fits", "why": "İsviçre, Avusturya ve Fransa'dan sonra Güney Avrupa: kademeli bir genişleme."},
-        {"id": "hu", "year": 1990, "country": "Macaristan", "expected": "fits", "why": "Avusturya'nın yanında, Orta Avrupa. Zamanlama ayrıca 1989 sonrası pazarların açılmasını izliyor; bu, modelin kapsamadığı dış bir faktör."},
-        {"id": "pl", "year": 1991, "country": "Polonya", "expected": "fits", "why": "Baltık Denizi'nin karşısındaki bir komşu; Orta Avrupa açılırken, Macaristan, Çek Cumhuriyeti ve Slovakya ile adım adım girildi."},
-        {"id": "cz", "year": 1991, "country": "Çek Cumhuriyeti", "expected": "fits", "why": "Almanya ve Avusturya'nın yanında. Orta Avrupa'ya bölgesel, kademeli bir hareketin parçası."},
-        {"id": "ae", "year": 1991, "country": "Birleşik Arap Emirlikleri", "expected": "either", "why": "İsveç'ten uzak; bu psikolojik mesafe sırası aleyhine bir argüman. Ama IKEA 1983'ten beri Körfez'deydi (Suudi Arabistan, sonra Kuveyt), dolayısıyla adım bölgedeki deneyime dayanıyor."},
-        {"id": "sk", "year": 1992, "country": "Slovakya", "expected": "fits", "why": "Çek Cumhuriyeti ve Macaristan'ın yanında, onların hemen ardından girildi."},
-        {"id": "tw", "year": 1994, "country": "Tayvan", "expected": "either", "why": "İsveç'e psikolojik olarak uzak; bu Uppsala aleyhine bir argüman. Ama IKEA yıllardır Hong Kong ve Singapur'daydı, dolayısıyla bölgedeki deneyime dayanabildi."},
-        {"id": "fi", "year": 1996, "country": "Finlandiya", "expected": "contradicts", "why": "İsveç'e en yakın pazarlardan biri olan bir İskandinav komşusu; yine de Asya, Kuzey Amerika ve Körfez'den sonra girildi. Uppsala onu başlangıca yakın bir yere koyardı."},
-        {"id": "my", "year": 1996, "country": "Malezya", "expected": "either", "why": "İsveç'ten uzak, ama IKEA'nın 1978'den beri bulunduğu Singapur'un yanında: deneyime dayalı bölgesel bir adım."},
-        {"id": "cn", "year": 1998, "country": "Çin", "expected": "either", "why": "İsveç'ten çok uzak. Yine de Hong Kong'da 20 yılı aşkın ve sonra Tayvan'da geçen sürenin ardından geldi; yakın pazarlardan edinilen deneyimsel bilgi kademeli bir yorumu destekler."},
-        {"id": "ru", "year": 2000, "country": "Rusya", "expected": "either", "why": "Mesafeyi nasıl ölçtüğüne bağlı. Coğrafi olarak Rusya İskandinav ülkelerinin yanındadır, dolayısıyla neredeyse 30 pazardan sonra gelen bir giriş çok geçtir. Kurumlar ve iş sistemi bakımından psikolojik olarak uzaktır, dolayısıyla Orta Avrupa'dan sonra gelen geç bir giriş uyar."},
-        {"id": "il", "year": 2001, "country": "İsrail", "expected": "either", "why": "Aleyhte: İsveç'ten uzak ve ona giden bir komşu pazar yok. Lehte: 30 pazardan sonra, geç girildi ve Uppsala uzak pazarların geç gelmesini bekler."},
-        {"id": "gr", "year": 2001, "country": "Yunanistan", "expected": "fits", "why": "İtalya'dan sonra Güney Avrupa'da bir adım daha."},
-        {"id": "pt", "year": 2004, "country": "Portekiz", "expected": "fits", "why": "IKEA'nın 1980'den beri bulunduğu İspanya'nın yanında."},
-        {"id": "tr", "year": 2005, "country": "Türkiye", "expected": "either", "why": "Avrupa'nın kıyısında, Yunanistan'dan sonra, ama kültür ve din bakımından uzak. Kimine göre kademeli, kimine göre bir sıçrama."},
-        {"id": "jp", "year": 2006, "country": "Japonya", "expected": "either", "why": "Bir İsveç firması için psikolojik olarak en uzak pazarlardan biri, dolayısıyla bir sıçrama savunulabilir. Ama Asya'nın başka yerlerinde onlarca yıllık deneyimden sonra çok geç girildi; bu da Uppsala'nın beklediği sıradır."},
-        {"id": "ro", "year": 2007, "country": "Romanya", "expected": "fits", "why": "Macaristan ve diğer komşulardan sonra Orta-Doğu Avrupa: kademeli bir genişleme."},
-        {"id": "cy", "year": 2007, "country": "Kıbrıs", "expected": "fits", "why": "Rumca konuşulan, Yunanistan'dan (2001) sonra girilen bir pazar."}
+        {
+          "id": "se",
+          "year": 1958,
+          "country": "İsveç",
+          "expected": "home",
+          "why": "IKEA'nın iç pazarı."
+        },
+        {
+          "id": "no",
+          "year": 1963,
+          "country": "Norveç",
+          "expected": "fits",
+          "why": "Dili, kültürü ve iş sistemi yakın bir İskandinav komşusu: psikolojik olarak en yakın pazar. Ders kitabı gibi bir ilk adım."
+        },
+        {
+          "id": "dk",
+          "year": 1969,
+          "country": "Danimarka",
+          "expected": "fits",
+          "why": "Bir başka İskandinav komşusu. Birinci varsayımın dediği gibi önce yakın pazarlar."
+        },
+        {
+          "id": "ch",
+          "year": 1973,
+          "country": "İsviçre",
+          "expected": "fits",
+          "why": "İskandinavya dışına ilk adım, zengin ve yakın bir Batı Avrupa pazarına. Mesafe kademeli olarak artıyor."
+        },
+        {
+          "id": "de",
+          "year": 1974,
+          "country": "Almanya",
+          "expected": "fits",
+          "why": "İsveç'e kültürel ve ekonomik olarak yakın, büyük bir komşu pazar."
+        },
+        {
+          "id": "au",
+          "year": 1975,
+          "country": "Avustralya",
+          "expected": "contradicts",
+          "why": "Yalnızca dört yakın pazardan sonra dünyanın öbür ucuna bir sıçrama. Avustralya Batılı, İngilizce konuşulan bir pazardır; ama bu onu psikolojik olarak yakın kılsaydı, çok daha yakın olan Birleşik Krallık'ın (1987) önce gelmesi beklenirdi."
+        },
+        {
+          "id": "hk",
+          "year": 1975,
+          "country": "Hong Kong",
+          "expected": "contradicts",
+          "why": "Kültür, dil ve coğrafya bakımından çok uzak; erken keşif evresinde girildi. Kademeli bir adım değil."
+        },
+        {
+          "id": "ca",
+          "year": 1976,
+          "country": "Kanada",
+          "expected": "contradicts",
+          "why": "Avusturya, Hollanda, Belçika, Birleşik Krallık ya da Finlandiya gibi daha yakın Avrupa pazarlarından önce girilen bir denizaşırı pazar. Mesafede kademeli bir adım değil."
+        },
+        {
+          "id": "at",
+          "year": 1977,
+          "country": "Avusturya",
+          "expected": "fits",
+          "why": "Almanca konuşulan, IKEA'nın zaten deneyimi olduğu Almanya ve İsviçre'ye yakın bir ülke."
+        },
+        {
+          "id": "nl",
+          "year": 1978,
+          "country": "Hollanda",
+          "expected": "fits",
+          "why": "Almanya'ya ve İskandinavya'ya psikolojik olarak yakın, komşu bir Batı Avrupa pazarı."
+        },
+        {
+          "id": "sg",
+          "year": 1978,
+          "country": "Singapur",
+          "expected": "contradicts",
+          "why": "Batı Avrupa'nın büyük kısmına (Fransa, Belçika, Birleşik Krallık, İtalya) henüz girilmemişken girilen uzak bir Asya pazarı."
+        },
+        {
+          "id": "es",
+          "year": 1980,
+          "country": "İspanya",
+          "expected": "either",
+          "why": "Hâlâ Batı Avrupa, dolayısıyla kademeli bir genişleme savunulabilir. Ama sonradan gelen daha yakın pazarların üzerinden atlıyor: Fransa (1981), Belçika (1984) ve Birleşik Krallık (1987)."
+        },
+        {
+          "id": "is",
+          "year": 1981,
+          "country": "İzlanda",
+          "expected": "fits",
+          "why": "İskandinav ve psikolojik olarak yakın. Geç geldi ama çok küçük bir pazar: Uppsala pazarları mesafeye göre sıralar, eleştirmenler ise büyüklük gibi pazar faktörlerinin de önemli olduğunu belirtir."
+        },
+        {
+          "id": "fr",
+          "year": 1981,
+          "country": "Fransa",
+          "expected": "fits",
+          "why": "IKEA'nın zaten tanıdığı pazarların (Almanya, İsviçre) yanında büyük bir Batı Avrupa pazarı."
+        },
+        {
+          "id": "sa",
+          "year": 1983,
+          "country": "Suudi Arabistan",
+          "expected": "contradicts",
+          "why": "Kültür, din ve kurumlar bakımından çok uzak; Belçika, Birleşik Krallık ya da İtalya'dan önce girildi."
+        },
+        {
+          "id": "be",
+          "year": 1984,
+          "country": "Belçika",
+          "expected": "fits",
+          "why": "Hollanda, Fransa ve Almanya'nın yakın komşusu."
+        },
+        {
+          "id": "kw",
+          "year": 1984,
+          "country": "Kuveyt",
+          "expected": "either",
+          "why": "Kültür, din ve kurumlar bakımından İsveç'ten uzak; bu Uppsala aleyhine bir argüman. Ama Suudi Arabistan'dan bir yıl sonra geliyor, bu yüzden komşu bir pazardaki deneyimi kullanan küçük bir sonraki adım olarak da okunabilir."
+        },
+        {
+          "id": "us",
+          "year": 1985,
+          "country": "Amerika Birleşik Devletleri",
+          "expected": "either",
+          "why": "Aleyhte: Birleşik Krallık ve İtalya'dan önce girilen dev bir denizaşırı pazar ve slaytlar 1985'i ABD'ye başarısız bir giriş olarak işaretler. Lehte: IKEA 1976'dan beri Kanada'daydı, dolayısıyla adım hemen yanındaki deneyime dayanıyor. Psychic distance paradox (psikolojik mesafe paradoksu) da uyar: tanıdık görünen bir pazar gerçek farklılıkları gizleyebilir."
+        },
+        {
+          "id": "uk",
+          "year": 1987,
+          "country": "Birleşik Krallık",
+          "expected": "fits",
+          "why": "IKEA'nın zaten hizmet verdiği pazarlara yakın, büyük bir Batı Avrupa pazarı."
+        },
+        {
+          "id": "it",
+          "year": 1989,
+          "country": "İtalya",
+          "expected": "fits",
+          "why": "İsviçre, Avusturya ve Fransa'dan sonra Güney Avrupa: kademeli bir genişleme."
+        },
+        {
+          "id": "hu",
+          "year": 1990,
+          "country": "Macaristan",
+          "expected": "fits",
+          "why": "Avusturya'nın yanında, Orta Avrupa. Zamanlama ayrıca 1989 sonrası pazarların açılmasını izliyor; bu, modelin kapsamadığı dış bir faktör."
+        },
+        {
+          "id": "pl",
+          "year": 1991,
+          "country": "Polonya",
+          "expected": "fits",
+          "why": "Baltık Denizi'nin karşısındaki bir komşu; Orta Avrupa açılırken, Macaristan, Çek Cumhuriyeti ve Slovakya ile adım adım girildi."
+        },
+        {
+          "id": "cz",
+          "year": 1991,
+          "country": "Çek Cumhuriyeti",
+          "expected": "fits",
+          "why": "Almanya ve Avusturya'nın yanında. Orta Avrupa'ya bölgesel, kademeli bir hareketin parçası."
+        },
+        {
+          "id": "ae",
+          "year": 1991,
+          "country": "Birleşik Arap Emirlikleri",
+          "expected": "either",
+          "why": "İsveç'ten uzak; bu psikolojik mesafe sırası aleyhine bir argüman. Ama IKEA 1983'ten beri Körfez'deydi (Suudi Arabistan, sonra Kuveyt), dolayısıyla adım bölgedeki deneyime dayanıyor."
+        },
+        {
+          "id": "sk",
+          "year": 1992,
+          "country": "Slovakya",
+          "expected": "fits",
+          "why": "Çek Cumhuriyeti ve Macaristan'ın yanında, onların hemen ardından girildi."
+        },
+        {
+          "id": "tw",
+          "year": 1994,
+          "country": "Tayvan",
+          "expected": "either",
+          "why": "İsveç'e psikolojik olarak uzak; bu Uppsala aleyhine bir argüman. Ama IKEA yıllardır Hong Kong ve Singapur'daydı, dolayısıyla bölgedeki deneyime dayanabildi."
+        },
+        {
+          "id": "fi",
+          "year": 1996,
+          "country": "Finlandiya",
+          "expected": "contradicts",
+          "why": "İsveç'e en yakın pazarlardan biri olan bir İskandinav komşusu; yine de Asya, Kuzey Amerika ve Körfez'den sonra girildi. Uppsala onu başlangıca yakın bir yere koyardı."
+        },
+        {
+          "id": "my",
+          "year": 1996,
+          "country": "Malezya",
+          "expected": "either",
+          "why": "İsveç'ten uzak, ama IKEA'nın 1978'den beri bulunduğu Singapur'un yanında: deneyime dayalı bölgesel bir adım."
+        },
+        {
+          "id": "cn",
+          "year": 1998,
+          "country": "Çin",
+          "expected": "either",
+          "why": "İsveç'ten çok uzak. Yine de Hong Kong'da 20 yılı aşkın ve sonra Tayvan'da geçen sürenin ardından geldi; yakın pazarlardan edinilen deneyimsel bilgi kademeli bir yorumu destekler."
+        },
+        {
+          "id": "ru",
+          "year": 2000,
+          "country": "Rusya",
+          "expected": "either",
+          "why": "Mesafeyi nasıl ölçtüğüne bağlı. Coğrafi olarak Rusya İskandinav ülkelerinin yanındadır, dolayısıyla neredeyse 30 pazardan sonra gelen bir giriş çok geçtir. Kurumlar ve iş sistemi bakımından psikolojik olarak uzaktır, dolayısıyla Orta Avrupa'dan sonra gelen geç bir giriş uyar."
+        },
+        {
+          "id": "il",
+          "year": 2001,
+          "country": "İsrail",
+          "expected": "either",
+          "why": "Aleyhte: İsveç'ten uzak ve ona giden bir komşu pazar yok. Lehte: 30 pazardan sonra, geç girildi ve Uppsala uzak pazarların geç gelmesini bekler."
+        },
+        {
+          "id": "gr",
+          "year": 2001,
+          "country": "Yunanistan",
+          "expected": "fits",
+          "why": "İtalya'dan sonra Güney Avrupa'da bir adım daha."
+        },
+        {
+          "id": "pt",
+          "year": 2004,
+          "country": "Portekiz",
+          "expected": "fits",
+          "why": "IKEA'nın 1980'den beri bulunduğu İspanya'nın yanında."
+        },
+        {
+          "id": "tr",
+          "year": 2005,
+          "country": "Türkiye",
+          "expected": "either",
+          "why": "Avrupa'nın kıyısında, Yunanistan'dan sonra, ama kültür ve din bakımından uzak. Kimine göre kademeli, kimine göre bir sıçrama."
+        },
+        {
+          "id": "jp",
+          "year": 2006,
+          "country": "Japonya",
+          "expected": "either",
+          "why": "Bir İsveç firması için psikolojik olarak en uzak pazarlardan biri, dolayısıyla bir sıçrama savunulabilir. Ama Asya'nın başka yerlerinde onlarca yıllık deneyimden sonra çok geç girildi; bu da Uppsala'nın beklediği sıradır."
+        },
+        {
+          "id": "ro",
+          "year": 2007,
+          "country": "Romanya",
+          "expected": "fits",
+          "why": "Macaristan ve diğer komşulardan sonra Orta-Doğu Avrupa: kademeli bir genişleme."
+        },
+        {
+          "id": "cy",
+          "year": 2007,
+          "country": "Kıbrıs",
+          "expected": "fits",
+          "why": "Rumca konuşulan, Yunanistan'dan (2001) sonra girilen bir pazar."
+        }
       ],
       "milestones": [
-        {"id": "m1", "year": 1963, "text": "Keşif (exploration) evresi başlar (1963–1980): deneme yanılma.", "source": "Session 2 slides, p. 50"},
-        {"id": "m2", "year": 1976, "text": "Testament of a furniture dealer (Bir mobilya satıcısının vasiyeti): IKEA'nın temel değerleri ve inançları yazıya dökülür.", "source": "Session 2 slides, p. 50"},
-        {"id": "m3", "year": 1980, "text": "Sabit bir format olarak IKEA Concept.", "source": "Session 2 slides, p. 50"},
-        {"id": "m4", "year": 1982, "text": "Inter IKEA Systems BV kurulur.", "source": "Session 2 slides, p. 51"},
-        {"id": "m5", "year": 1985, "text": "Yararlanma (exploitation) evresi (1985–1990'lar): katı kopyalama. ABD'ye başarısız giriş.", "source": "Session 2 slides, p. 51"},
-        {"id": "m6", "year": 1990, "text": "Esnek kopyalama (flexible replication) başlar.", "source": "Session 2 slides, pp. 51–52"},
-        {"id": "m7", "year": 1996, "text": "IKEA değerleri yazılı hâle getirilir: Idea Concept (katı çekirdek) ve Concept in Practice (esnek).", "source": "Session 2 slides, pp. 52–53"}
+        {
+          "id": "m1",
+          "year": 1963,
+          "text": "Keşif (exploration) evresi başlar (1963–1980): deneme yanılma.",
+          "source": "Session 2 slides, p. 50"
+        },
+        {
+          "id": "m2",
+          "year": 1976,
+          "text": "Testament of a furniture dealer (Bir mobilya satıcısının vasiyeti): IKEA'nın temel değerleri ve inançları yazıya dökülür.",
+          "source": "Session 2 slides, p. 50"
+        },
+        {
+          "id": "m3",
+          "year": 1980,
+          "text": "Sabit bir format olarak IKEA Concept.",
+          "source": "Session 2 slides, p. 50"
+        },
+        {
+          "id": "m4",
+          "year": 1982,
+          "text": "Inter IKEA Systems BV kurulur.",
+          "source": "Session 2 slides, p. 51"
+        },
+        {
+          "id": "m5",
+          "year": 1985,
+          "text": "Yararlanma (exploitation) evresi (1985–1990'lar): katı kopyalama. ABD'ye başarısız giriş.",
+          "source": "Session 2 slides, p. 51"
+        },
+        {
+          "id": "m6",
+          "year": 1990,
+          "text": "Esnek kopyalama (flexible replication) başlar.",
+          "source": "Session 2 slides, pp. 51–52"
+        },
+        {
+          "id": "m7",
+          "year": 1996,
+          "text": "IKEA değerleri yazılı hâle getirilir: Idea Concept (katı çekirdek) ve Concept in Practice (esnek).",
+          "source": "Session 2 slides, pp. 52–53"
+        }
       ]
     },
     "matrix": {
@@ -260,10 +1120,22 @@
       "high": "yüksek",
       "exampleText": "C pazarı iki eksende de yüksek puan alır, bu yüzden Önce gir çeyreğine düşer. Onu sola kaydır ve Çekici ama zor çeyreğine düştüğünü izle.",
       "quadrants": {
-        "tr": {"name": "Önce gir", "advice": "Çekici ve girmesi kolay: en yüksek öncelik."},
-        "tl": {"name": "Çekici ama zor", "advice": "Değer, ama hazırlan: bir ortak, daha fazla bilgi ya da daha sonra giriş."},
-        "br": {"name": "Kolay ama küçük", "advice": "Bir test pazarı ya da fırsatçı bir adım."},
-        "bl": {"name": "Şimdi değil", "advice": "İkisinde de düşük: sonraya bırak."}
+        "tr": {
+          "name": "Önce gir",
+          "advice": "Çekici ve girmesi kolay: en yüksek öncelik."
+        },
+        "tl": {
+          "name": "Çekici ama zor",
+          "advice": "Değer, ama hazırlan: bir ortak, daha fazla bilgi ya da daha sonra giriş."
+        },
+        "br": {
+          "name": "Kolay ama küçük",
+          "advice": "Bir test pazarı ya da fırsatçı bir adım."
+        },
+        "bl": {
+          "name": "Şimdi değil",
+          "advice": "İkisinde de düşük: sonraya bırak."
+        }
       },
       "selected": "Seçili pazar",
       "nameLabel": "Ad",
@@ -279,12 +1151,48 @@
       "newNote": "Kendi pazarın",
       "markerLabel": "{name}, kolaylık {x}, çekicilik {y}. Taşımak için ok tuşlarını kullan.",
       "markets": [
-        {"id": "A", "name": "Pazar A", "note": "Yakın komşu, küçük pazar", "x": 8, "y": 3.5},
-        {"id": "B", "name": "Pazar B", "note": "Büyük pazar, güçlü yerel rakipler", "x": 4, "y": 8},
-        {"id": "C", "name": "Pazar C", "note": "Büyük, açık, psikolojik olarak yakın", "x": 7.5, "y": 8},
-        {"id": "D", "name": "Pazar D", "note": "Uzak, zayıf kurumlar", "x": 2, "y": 2.5},
-        {"id": "E", "name": "Pazar E", "note": "Hızlı büyüyen, yüksek giriş engelleri", "x": 2.5, "y": 7},
-        {"id": "F", "name": "Pazar F", "note": "Küçük, kolay, düşük harcama", "x": 6.5, "y": 2}
+        {
+          "id": "A",
+          "name": "Pazar A",
+          "note": "Yakın komşu, küçük pazar",
+          "x": 8,
+          "y": 3.5
+        },
+        {
+          "id": "B",
+          "name": "Pazar B",
+          "note": "Büyük pazar, güçlü yerel rakipler",
+          "x": 4,
+          "y": 8
+        },
+        {
+          "id": "C",
+          "name": "Pazar C",
+          "note": "Büyük, açık, psikolojik olarak yakın",
+          "x": 7.5,
+          "y": 8
+        },
+        {
+          "id": "D",
+          "name": "Pazar D",
+          "note": "Uzak, zayıf kurumlar",
+          "x": 2,
+          "y": 2.5
+        },
+        {
+          "id": "E",
+          "name": "Pazar E",
+          "note": "Hızlı büyüyen, yüksek giriş engelleri",
+          "x": 2.5,
+          "y": 7
+        },
+        {
+          "id": "F",
+          "name": "Pazar F",
+          "note": "Küçük, kolay, düşük harcama",
+          "x": 6.5,
+          "y": 2
+        }
       ]
     },
     "case": {
@@ -299,13 +1207,28 @@
         "Eylül 2009: 120 oyunculu kendi süper prodüksiyonu; daha sonra 300 kendi sesli kitabı.",
         "Yalnızca Lehçe kitaplar. Tehdit: Empik ya da Merlin gibi daha büyük yerel oyuncular."
       ],
-      "quote": {"text": "Audioteka is not a scalable business – we sell audiobooks in Polish. So what is scalable here? Nothing.", "source": "Audioteka case, p. 6"},
+      "quote": {
+        "text": "Audioteka is not a scalable business – we sell audiobooks in Polish. So what is scalable here? Nothing.",
+        "source": "Audioteka case, p. 6"
+      },
       "lensesTitle": "Oturumun teorileriyle oku",
       "lenses": [
-        {"name": "Uppsala merceği", "text": "Hiçbir yabancı sesli kitap pazarı hakkında bilgi yok ve az para var: psikolojik olarak yakın bir pazar ve düşük taahhütlü bir modla başla, sonra öğren."},
-        {"name": "Born global merceği", "text": "Dijital, mobil bir ürün; sıçrama tahtası olarak telekom şirketleri; küresel vizyonu ve önceden start-up deneyimi olan bir kurucu; yurtiçinde küçük bir niş (Madsen)."},
-        {"name": "Revize Uppsala merceği", "text": "Nokia ve mobil operatörler gibi ortaklar, yeni pazarlarda liability of outsidership'i (dışarıda kalma dezavantajı) azaltabilir."},
-        {"name": "Lokasyon seçimi", "text": "Aday pazarları yukarıdaki önceliklendirme matrisine yerleştir. İçerik sorunu (yalnızca Lehçe kitaplar) iki ekseni de etkiler."}
+        {
+          "name": "Uppsala merceği",
+          "text": "Hiçbir yabancı sesli kitap pazarı hakkında bilgi yok ve az para var: psikolojik olarak yakın bir pazar ve düşük taahhütlü bir modla başla, sonra öğren."
+        },
+        {
+          "name": "Born global merceği",
+          "text": "Dijital, mobil bir ürün; sıçrama tahtası olarak telekom şirketleri; küresel vizyonu ve önceden start-up deneyimi olan bir kurucu; yurtiçinde küçük bir niş (Madsen)."
+        },
+        {
+          "name": "Revize Uppsala merceği",
+          "text": "Nokia ve mobil operatörler gibi ortaklar, yeni pazarlarda liability of outsidership'i (dışarıda kalma dezavantajı) azaltabilir."
+        },
+        {
+          "name": "Lokasyon seçimi",
+          "text": "Aday pazarları yukarıdaki önceliklendirme matrisine yerleştir. İçerik sorunu (yalnızca Lehçe kitaplar) iki ekseni de etkiler."
+        }
       ],
       "questionsTitle": "Tutorial soruları",
       "questions": [

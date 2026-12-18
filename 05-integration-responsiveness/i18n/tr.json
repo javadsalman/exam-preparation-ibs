@@ -62,7 +62,9 @@
    "structure": "Örgüt yapısı",
    "hq": "Genel merkez ve yan kuruluşlar",
    "theories": "OLI ve gelişmekte olan pazar MNE'leri",
-   "cases": "Vakalar ve workshop"
+   "cases": "Vakalar ve workshop",
+   "mnc": "MNC tanımları",
+   "springboard": "Springboard perspektifi"
   },
   "quizTitle": "Mini test",
   "quizIntro": "Her seferinde bir soru, hocanın örnek sorusu tarzında.",
@@ -491,7 +493,7 @@
    "id": "f21",
    "tag": "hq",
    "front": "Bir yan kuruluşun rolünü ne belirler?",
-   "back": "Genel merkezin stratejisi (kaynak ve sorumlulukların dağıtımı), yan kuruluşun yaşam döngüsü boyunca kendi kararları ve makro ve rekabet ortamı. (s. 43)"
+   "back": "Genel merkezin stratejisi (kaynak ve sorumlulukların dağıtımı), yan kuruluşun yaşam döngüsü boyunca kendi kararları ve makro ve rekabet ortamı. Birkinshaw & Hood (1998); Cantwell & Mudambi (2005). (s. 43)"
   },
   {
    "id": "f22",
@@ -546,6 +548,18 @@
    "tag": "springboard",
    "front": "Springboard perspektifi: EM MNE'lerinin iki motivasyonu ve iki özgün zorluğu",
    "back": "Motivasyonlar: varlık arayışı (asset seeking) ve fırsat arayışı (opportunity seeking). Zorluklar: zayıf kurumsal yönetişim, sıçrama sonrası entegrasyon güçlükleri, küresel deneyim ve yönetsel yetkinlik eksikliği, zayıf ürün/süreç inovasyonu. (5. oturum slaytları, s. 10)"
+  },
+  {
+   "id": "f31",
+   "tag": "mnc",
+   "front": "MNC'lerin tipik olarak nesi vardır (Shenkar & Luo 2004) ve Dicken bir MNE'yi nasıl tanımlar?",
+   "back": "Dünyanın dört bir yanında birden çok tesis; gelirin önemli bir kısmının yurtdışından gelmesi; stratejik bir vizyonu ve kaynakları paylaşan yan kuruluşlar; yönetimde yabancı uyruklular ve expatriate'ler (yurtdışına gönderilen çalışanlar). Dicken (1998): bir MNE, birden fazla ülkedeki faaliyetleri koordine etme ve kontrol etme gücüne sahiptir. (5. oturum slaytları, s. 3)"
+  },
+  {
+   "id": "f32",
+   "tag": "structure",
+   "front": "International structural stages model (uluslararası yapısal aşamalar modeli): eksenler ve yollar?",
+   "back": "Eksenler: yurtdışı satışların toplam satışlar içindeki yüzdesi ve yurtdışı ürün çeşitliliği. Firmalar international division ile başlar. Ürün çeşitliliği yüksekse: worldwide product division; yurtdışı satışlar yüksekse: area division (bölge bölümü); ikisi de yüksekse: global matrix ('ızgara'). (5. oturum slaytları, s. 37; ders kitabı: Stopford & Wells)"
   }
  ],
  "quiz": [

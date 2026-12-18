@@ -72,98 +72,676 @@
     "reset": "Sıfırla"
   },
   "mindmap": [
-    {"id": "root", "parent": "", "label": "Küreselleşme ve strateji", "detail": "1. oturum şu soruları sorar: yurtdışına açılmak karşılığını verir mi, bedeli nedir (liabilities, dezavantajlar), pazarlar arasındaki mesafe nasıl ölçülür (CAGE), yurtdışında performansı ne belirler (strategy tripod) ve küreselleşmenin kendisi nasıl değişiyor.", "source": "Session 1 slides"},
-    {"id": "benefits", "parent": "root", "label": "Uluslararasılaşma faydalı mı?", "detail": "Firmalar genellikle fayda gördükleri için yurtdışına açılır: daha yüksek gelir elde ederler. Klasik varsayım: benzersiz varlıklara ya da kaynaklara sahip firmalar sabit maliyetlerini daha fazla pazara yayar, bu da kârlılığı (ROA) artırır. Ancak yurtdışında daha fazla faaliyet maliyetleri de artırır; bu yüzden uluslararasılaşma derecesi (degree of internationalization, DOI) ile performans arasındaki ilişki düz bir çizgi değildir.", "source": "Session 1 slides, p. 11, 13"},
-    {"id": "scurve", "parent": "benefits", "label": "DOI ve performans: S eğrisi", "detail": "Lu & Beamish (2004), 1.059 Japon çok uluslu işletmeyi (1986–1997) inceledi. DOI, yurtdışı yan kuruluş sayısı ve bunların bulunduğu ülke sayısıyla ölçüldü. S eğrisi hipotezleri: performans önce düşer (öğrenme ve yabancılık maliyetleri), sonra yükselir (ölçek ve kapsam faydaları), sonra koordinasyon maliyetleri kazançları aşınca yeniden düşer. Grafikteki maliyetler: liability of foreignness (yabancılık dezavantajı), liability of newness (yenilik dezavantajı) ve koordinasyon maliyetleri. Ar-Ge yoğunluğu ve reklam harcaması bu ilişkiyi düzenler (moderatör). Performans ROA ve Tobin's Q (piyasa değeri ÷ varlıkların yenileme maliyeti) ile ölçüldü.", "source": "Session 1 slides, p. 13–16"},
-    {"id": "poland", "parent": "benefits", "label": "Polonya: kim yurtdışına açılıyor", "detail": "Yaklaşık 250–300 bin Polonya firması uluslararası faaliyette: yaklaşık 2 milyon aktif işletmenin %12,5'i (2016). Bu uluslararası firmaların %12,5'i doğrudan yabancı yatırım yaptı. Slayt firmaları yurt içi firmalar (%87), ihracatçılar (%5) ve ithalatçılar (%8) olarak ayırır. Slayttaki kaynak: Cieślik (2019).", "source": "Session 1 slides, p. 12"},
-    {"id": "liabilities", "parent": "root", "label": "Yurtdışına açılmanın dezavantajları", "detail": "Yurtdışı büyümenin zorlukları en az üç tür dezavantajdan (liability) kaynaklanır: liability of foreignness (yabancılık dezavantajı), liability of outsidership (ağ dışında kalma dezavantajı) ve liability of origin (menşe dezavantajı). Strategy tripod'da bu ek maliyetleri çevre yaratır.", "source": "Session 1 slides, p. 17, 19, 32"},
-    {"id": "lof", "parent": "liabilities", "label": "Liability of foreignness", "detail": "Liability of foreignness (yabancılık dezavantajı), kurumlardaki (hukuki, davranışsal) farklılıklardan doğar, örn. psychic distance (psikolojik mesafe) (Zaheer, 1995). Dört maliyet kaynağı: coğrafi mesafe (taşıma, saat dilimleri arasında koordinasyon); yerel çevreye yabancılık ve orada kök salmamış olmak; ev sahibi ülke koşulları (yabancı firmalar için meşruiyet eksikliği, ekonomik milliyetçilik); ana ülke koşulları (yurtdışında iş yapmaya getirilen kısıtlamalar). Ders kitabı bunu, daha az pazar bilgisi nedeniyle yerel firmalar karşısındaki rekabet dezavantajı olarak tanımlar.", "source": "Session 1 slides, p. 17–18; Morschett et al. 2015, ch. 4 and 6"},
-    {"id": "lout", "parent": "liabilities", "label": "Liability of outsidership", "detail": "Liability of outsidership (ağ dışında kalma dezavantajı): firma yabancı pazarda “firmalar ağının dışındadır”; yerel tedarikçiler, müşteriler ve ortaklarla ilişkisi yoktur. Terim, 2. oturumda işlenen revize Uppsala modelinden (Johanson & Vahlne, 2009) gelir.", "source": "Session 1 slides, p. 19"},
-    {"id": "lorig", "parent": "liabilities", "label": "Liability of origin", "detail": "Liability of origin (menşe dezavantajı), bir firmanın ya da markanın menşe ülkesiyle ilgili olumsuz çağrışımlardan doğar; örneğin belirli bir ülkenin ürünleri hakkındaki kalıp yargılar.", "source": "Session 1 slides, p. 19"},
-    {"id": "cage", "parent": "root", "label": "Mesafe: CAGE modeli", "detail": "Ghemawat (2001), “Distance Still Matters”: ana pazar ile yabancı pazar arasındaki mesafenin dört boyutu vardır: Cultural (kültürel), Administrative (idari), Geographic (coğrafi) ve Economic (ekonomik). Mesafe engeller ve dezavantajlar yaratır, temel seçimleri şekillendirir: konum (nerede?), giriş modu (nasıl?) ve uyarlama.", "source": "Session 1 slides, p. 20–21"},
-    {"id": "c", "parent": "cage", "label": "Kültürel mesafe", "detail": "Özellikler: farklı diller, farklı etnik kökenler ve bağlayıcı etnik ağların yokluğu, farklı dinler, farklı sosyal normlar. En çok etkilenenler: dil içeriği yüksek ürünler (TV), kültürel ya da ulusal kimliğe bağlı ürünler (gıdalar), boyutu (otomobiller), standartları (elektrikli aletler) ya da ambalajı değişen ürün özellikleri ve ülkeye özgü kalite çağrışımları taşıyan ürünler (şaraplar).", "source": "Session 1 slides, p. 21"},
-    {"id": "a", "parent": "cage", "label": "İdari mesafe", "detail": "Özellikler: sömürge bağlarının yokluğu, ortak para birliği ya da siyasi birlik yokluğu, siyasi düşmanlık, hükümet politikaları, kurumsal zayıflık. En çok etkilenenler: devletin yoğun müdahil olduğu sektörler; örneğin temel mallar (elektrik), “hak” niteliğindeki ürünler (ilaçlar), büyük işverenler (tarım), devletin büyük tedarikçileri (toplu taşıma), ulusal şampiyonlar (havacılık ve uzay), ulusal güvenlik (telekomünikasyon), doğal kaynaklar (petrol, madencilik) ve batık maliyeti yüksek sektörler (altyapı).", "source": "Session 1 slides, p. 21"},
-    {"id": "g", "parent": "cage", "label": "Coğrafi mesafe", "detail": "Özellikler: fiziksel uzaklık, ortak sınır olmaması, denize ya da nehre erişim olmaması, ülke büyüklüğü, zayıf ulaşım ya da iletişim bağlantıları, iklim farklılıkları. En çok etkilenenler: ağırlığına ya da hacmine göre değeri düşük ürünler (çimento), kırılgan ya da çabuk bozulan ürünler (cam, meyve), iletişim ve bağlantının önemli olduğu sektörler (finansal hizmetler) ve yerinde denetim ve operasyonel destek gerektiren sektörler (birçok hizmet).", "source": "Session 1 slides, p. 21"},
-    {"id": "e", "parent": "cage", "label": "Ekonomik mesafe", "detail": "Özellikler: tüketici gelirlerindeki farklar; doğal, finansal ve insan kaynaklarının, altyapının, ara girdilerin ve bilginin maliyet ve kalitesindeki farklar. En çok etkilenenler: talebi gelire göre değişen ürünler (otomobiller), ölçek ekonomisi ya da standardizasyonun önemli olduğu ürünler (cep telefonları), işgücü ve faktör maliyeti farkları (hazır giyim), farklı dağıtım ya da iş sistemleri (sigorta) ve esneklik ve çeviklik gerektiren firmalar (ev aletleri).", "source": "Session 1 slides, p. 21"},
-    {"id": "template", "parent": "cage", "label": "Ağırlıklı CAGE puanlaması", "detail": "Hocanın şablonu: her boyutun ağırlığı %25, her kalem 1–5 arası puanlanır. Kültürel: dil %10, din %5, diğer kültürel farklılıklar %10. İdari: siyasi sistemler %5, ticaret politikası %5, kurumların kalitesi (CPI) %5, iş yapma kolaylığı %10. Coğrafi: fiziksel mesafe %10, saat dilimleri %5, erişilebilirlik %5, ülke büyüklüğü %5. Ekonomik: kişi başına GSYH %5, enerji kullanımı %5, tarım dışı istihdam %5, internet/mobil yaygınlığı %10. Veri: Dow's index (dil, din, siyasi sistem, CPI), Hofstede'nin boyutları, World Bank Doing Business.", "source": "Session 1 slides, p. 22–26"},
-    {"id": "chipotle", "parent": "cage", "label": "Chipotle alıştırması", "detail": "Sınıf alıştırması: ABD'li restoran zinciri Chipotle için CAGE mesafesini belirleyin. Slayttaki sonuç: Kanada 24/100 (C 8, A 8, G 4, E 4) ve İspanya 54/100 (C 8, A 14, G 16, E 16). Bu puanlamaya göre ikisi kültürel olarak eşit yakınlıkta, ama İspanya diğer üç boyutta çok daha uzak. Slayt yalnızca bu toplamları gösteriyor, arkalarındaki kalem puanlarını göstermiyor.", "source": "Session 1 slides, p. 28–29"},
-    {"id": "tripod", "parent": "root", "label": "Strategy tripod", "detail": "Uluslararası pazarlarda performansın belirleyicileri (Peng et al., 2008): sektör temelli (industry-based), kaynak temelli (resource-based) ve kurum temelli (institution-based) bakış açıları. Çevre, firmanın aşması gereken ek maliyetler (liabilities) yaratır.", "source": "Session 1 slides, p. 30–34"},
-    {"id": "industry", "parent": "tripod", "label": "Industry-based view", "detail": "Industry-based view (sektör temelli bakış): performans sektördeki rekabet koşullarına bağlıdır. Olağan araç Porter'ın beş gücüdür: rekabet, yeni girişlerin tehdidi, ikame ürünler, tedarikçilerin ve alıcıların pazarlık gücü. Slayt bu ayağın adını veriyor; açıklama standart ders kitabı bilgisidir.", "source": "Session 1 slides, p. 31"},
-    {"id": "rbv", "parent": "tripod", "label": "Resource-based view", "detail": "Resource-based view (kaynak temelli bakış): “Firma performansını kaynaklar ve yetenekler belirler.” Değerli, nadir ve taklit edilmesi zor firmaya özgü kaynaklar, yurtdışına taşınabilecek bir rekabet avantajı sağlar.", "source": "Session 1 slides, p. 31"},
-    {"id": "inst", "parent": "tripod", "label": "Institution-based view", "detail": "Institution-based view (kurum temelli bakış): formel ve enformel kurumlar “oyunun kurallarıdır”. Firma performansını kısmen kurumsal çevre (makro çevre) belirler. Formel: yasalar, düzenlemeler. Enformel: normlar, değerler, kültür.", "source": "Session 1 slides, p. 31"},
-    {"id": "glob", "parent": "root", "label": "Küreselleşme", "detail": "İki yüzü var: pazarların küreselleşmesi ve üretimin küreselleşmesi. Düşen engeller ve teknolojik değişim tarafından yönlendirilir. Üç şekilde görülür: uzun bir tarihsel evrim, 20. yüzyılın ikinci yarısından beri yeni bir güç ya da bir sarkaç.", "source": "Session 1 slides, p. 45–48"},
-    {"id": "marketsprod", "parent": "glob", "label": "Pazarlar ve üretim", "detail": "Pazarlar: ticaret engelleri düştükçe, tüketici zevkleri birbirine yaklaştıkça ve firmalar aynı temel ürünleri dünya çapında sattıkça ayrı ulusal pazarlar tek bir küresel pazarda birleşiyor. Üretim: firmalar arazi, işgücü ve sermayenin maliyet ve kalitesindeki ulusal farklardan yararlanmak için mal ve hizmetleri dünyanın her yerinden tedarik eder; bu da maliyetleri düşürür, kaliteyi ya da işlevselliği artırır.", "source": "Session 1 slides, p. 46–47"},
-    {"id": "drivers", "parent": "glob", "label": "Küreselleşmenin itici güçleri", "detail": "1) Mal, hizmet ve sermayenin serbest dolaşımının önündeki engellerin kalkması: 1950'den beri imalat ürünlerindeki ortalama gümrük tarifeleri yaklaşık %4'e düştü ve ülkeler FDI'ye (doğrudan yabancı yatırım) açıldı. 2) Teknolojik değişim: bilgi-iletişim teknolojileri (ICT) ve ulaşım.", "source": "Session 1 slides, p. 49–54"},
-    {"id": "views", "parent": "glob", "label": "Üç görüş: sarkaç", "detail": "Küreselleşme 1) uzun vadeli bir tarihsel evrim olarak (İpek Yolu, MÖ 3. yy–MS 6. yy; Kehribar Yolu), 2) 20. yüzyılın ikinci yarısının yeni bir gücü olarak, 3) bir sarkaç olarak: düşen maliyetler ve ticaret engellerinin sağladığı entegrasyon, tepki (backlash) nedeniyle tek yönde ilerlemeyi sürdüremez; cevap şüphecilik, korumacılık ve küreselleşmenin gerilemesidir (de-globalization).", "source": "Session 1 slides, p. 48, 69–70"},
-    {"id": "worldeco", "parent": "glob", "label": "Değişen dünya ekonomisi", "detail": "Dört eğilim: dünya üretimi ve ticareti, FDI, çok uluslu işletmenin (MNE) niteliği, dünya düzeni. ABD'nin dünya üretimindeki payı %40,3'ten (1963) %26,2'ye (2024) düştü; Çin %20'ye ulaştı (2024). FDI (doğrudan yabancı yatırım; kontrol sağlayan, en az %10 sermaye payı) portföy yatırımından (kontrol yok) farklıdır. En büyük 500 MNE'nin satışları 31 trilyon doları aştı, dünya üretiminin yaklaşık %40'ı (2014).", "source": "Session 1 slides, p. 56–61"},
-    {"id": "backlash", "parent": "glob", "label": "Tepki ve MNE'lerin cevapları", "detail": "Yan etkiler: yeni rakipler, küresel rekabet, balonlar ve krizler, eşitsizlik, çevresel zarar; böylece küreselleşme negatif toplamlı bir oyun gibi görünmeye başlıyor. Korumacı önlemler serbestleştirici önlemlerden fazla (Evenett 2019; Global Trade Alert); ABD–Çin ticaret savaşı. Çok uluslu işletmelerin (MNE) cevapları (Cuervo-Cazurra et al. 2020): daha esnek küresel değer zincirleri, yeniden düzenlenmiş yerelleştirme, lobicilik, yerelleştirilmiş işgücü, korunan bilgi.", "source": "Session 1 slides, p. 68–83"},
-    {"id": "debate", "parent": "glob", "label": "Küreselleşme tartışması", "detail": "Eski görüş: küreselleşmenin net etkisi olumludur ve olumsuz etkileri eğitim, yeni teknolojiler ve sosyal transferlerle nötrleştirilebilir. Dört tartışma. İstihdam ve gelir: destekçiler, ülkelerin en verimli yaptıkları işte uzmanlaştığını ve herkesin kazandığını söyler; eleştirenler, düşen ticaret engellerinin gelişmiş ülkelerde imalat işlerini yok ettiğini söyler. Emek ve çevre: eleştirenler, firmaların üretimi düzenlemelerin olmadığı ya da uygulanmadığı ülkelere taşıdığını söyler; destekçiler, zenginleşen ülkelerin daha sıkı standartlar benimsediğini söyler. Ulusal egemenlik: eleştirenler, seçilmemiş bürokratların (WTO, AB, BM) seçilmiş hükümetlere politika dayattığını söyler; destekçiler, bu kurumların yalnızca ulus-devletlerin verdiği yetkiye sahip olduğunu söyler. Dünyanın yoksulları: eleştirenler zengin ve yoksul ülkeler arasındaki uçuruma dikkat çeker; destekçiler ticaret ve yatırım engellerinin azaltılmasını, serbest piyasa politikalarını ve borç affını savunur.", "source": "Session 1 slides, p. 62, 71–72"},
-    {"id": "ibs", "parent": "root", "label": "IB stratejisi neyle ilgilidir", "detail": "İki ana alan: uluslararasılaşma stratejisi (yurtdışı büyüme) ve çok uluslu işletmelerin (MNC) stratejisi.", "source": "Session 1 slides, p. 35"},
-    {"id": "intl", "parent": "ibs", "label": "Uluslararasılaşma stratejisi", "detail": "Nasıl? (en uygun giriş modu hangisi), Nerede? (faaliyetlerin konumu), Ne zaman? (hız ve zamanlama), Ne? (sunulan ürün/hizmet, uyarlama düzeyi).", "source": "Session 1 slides, p. 35"},
-    {"id": "mnc", "parent": "ibs", "label": "MNC'nin stratejisi", "detail": "Standardizasyon ile yerelleştirme (özelleştirme) arasındaki denge; kararlar üzerindeki koordinasyon ve kontrol derecesi (özerklik ile merkezileşme); örgüt yapısı.", "source": "Session 1 slides, p. 35"},
-    {"id": "shakedown", "parent": "root", "label": "Vaka: The Shakedown", "detail": "Tutorial vakası: Bodrock (2005), The Shakedown (Harvard vakası, burada metin olarak yok). Firma Customer Strategy Solutions; sorular şunları soruyor: küreselleşmeden doğan fırsatları, riskleri ve engelleri; neyin farklı yapılabileceği; Zhuk'un yurtdışı büyümeye nasıl yaklaşması gerektiği ve vergi memurlarına rüşvet verilip verilmeyeceği. İlgili araştırma (Verbeke et al. 2018): rüşvet veren firmalar kaybeder, çünkü çevreyi düşmanca algılamaya başlarlar ve faaliyet maliyetleri artar.", "source": "Session 1 slides, p. 36–39; tutorial readings list"}
+    {
+      "id": "root",
+      "parent": "",
+      "label": "Küreselleşme ve strateji",
+      "detail": "1. oturum şu soruları sorar: yurtdışına açılmak karşılığını verir mi, bedeli nedir (liabilities, dezavantajlar), pazarlar arasındaki mesafe nasıl ölçülür (CAGE), yurtdışında performansı ne belirler (strategy tripod) ve küreselleşmenin kendisi nasıl değişiyor.",
+      "source": "Session 1 slides"
+    },
+    {
+      "id": "benefits",
+      "parent": "root",
+      "label": "Uluslararasılaşma faydalı mı?",
+      "detail": "Firmalar genellikle fayda gördükleri için yurtdışına açılır: daha yüksek gelir elde ederler. Klasik varsayım: benzersiz varlıklara ya da kaynaklara sahip firmalar sabit maliyetlerini daha fazla pazara yayar, bu da kârlılığı (ROA) artırır. Ancak yurtdışında daha fazla faaliyet maliyetleri de artırır; bu yüzden uluslararasılaşma derecesi (degree of internationalization, DOI) ile performans arasındaki ilişki düz bir çizgi değildir.",
+      "source": "Session 1 slides, p. 11, 13"
+    },
+    {
+      "id": "scurve",
+      "parent": "benefits",
+      "label": "DOI ve performans: S eğrisi",
+      "detail": "Lu & Beamish (2004), 1.059 Japon çok uluslu işletmeyi (1986–1997) inceledi. DOI, yurtdışı yan kuruluş sayısı ve bunların bulunduğu ülke sayısıyla ölçüldü. S eğrisi hipotezleri: performans önce düşer (öğrenme ve yabancılık maliyetleri), sonra yükselir (ölçek ve kapsam faydaları), sonra koordinasyon maliyetleri kazançları aşınca yeniden düşer. Grafikteki maliyetler: liability of foreignness (yabancılık dezavantajı), liability of newness (yenilik dezavantajı) ve koordinasyon maliyetleri. Ar-Ge yoğunluğu ve reklam harcaması bu ilişkiyi düzenler (moderatör). Performans ROA ve Tobin's Q (piyasa değeri ÷ varlıkların yenileme maliyeti) ile ölçüldü.",
+      "source": "Session 1 slides, p. 13–16"
+    },
+    {
+      "id": "poland",
+      "parent": "benefits",
+      "label": "Polonya: kim yurtdışına açılıyor",
+      "detail": "Yaklaşık 250–300 bin Polonya firması uluslararası faaliyette: yaklaşık 2 milyon aktif işletmenin %12,5'i (2016). Bu uluslararası firmaların %12,5'i doğrudan yabancı yatırım yaptı. Slayt firmaları yurt içi firmalar (%87), ihracatçılar (%5) ve ithalatçılar (%8) olarak ayırır. Slayttaki kaynak: Cieślik (2019).",
+      "source": "Session 1 slides, p. 12"
+    },
+    {
+      "id": "liabilities",
+      "parent": "root",
+      "label": "Yurtdışına açılmanın dezavantajları",
+      "detail": "Yurtdışı büyümenin zorlukları en az üç tür dezavantajdan (liability) kaynaklanır: liability of foreignness (yabancılık dezavantajı), liability of outsidership (ağ dışında kalma dezavantajı) ve liability of origin (menşe dezavantajı). Strategy tripod'da bu ek maliyetleri çevre yaratır.",
+      "source": "Session 1 slides, p. 17, 19, 32"
+    },
+    {
+      "id": "lof",
+      "parent": "liabilities",
+      "label": "Liability of foreignness",
+      "detail": "Liability of foreignness (yabancılık dezavantajı), kurumlardaki (hukuki, davranışsal) farklılıklardan doğar, örn. psychic distance (psikolojik mesafe) (Zaheer, 1995). Dört maliyet kaynağı: coğrafi mesafe (taşıma, saat dilimleri arasında koordinasyon); yerel çevreye yabancılık ve orada kök salmamış olmak; ev sahibi ülke koşulları (yabancı firmalar için meşruiyet eksikliği, ekonomik milliyetçilik); ana ülke koşulları (yurtdışında iş yapmaya getirilen kısıtlamalar). Ders kitabı bunu, daha az pazar bilgisi nedeniyle yerel firmalar karşısındaki rekabet dezavantajı olarak tanımlar.",
+      "source": "Session 1 slides, p. 17–18; Morschett et al. 2015, ch. 4 and 6"
+    },
+    {
+      "id": "lout",
+      "parent": "liabilities",
+      "label": "Liability of outsidership",
+      "detail": "Liability of outsidership (ağ dışında kalma dezavantajı): firma yabancı pazarda “firmalar ağının dışındadır”; yerel tedarikçiler, müşteriler ve ortaklarla ilişkisi yoktur. Terim, 2. oturumda işlenen revize Uppsala modelinden (Johanson & Vahlne, 2009) gelir.",
+      "source": "Session 1 slides, p. 19"
+    },
+    {
+      "id": "lorig",
+      "parent": "liabilities",
+      "label": "Liability of origin",
+      "detail": "Liability of origin (menşe dezavantajı), bir firmanın ya da markanın menşe ülkesiyle ilgili olumsuz çağrışımlardan doğar; örneğin belirli bir ülkenin ürünleri hakkındaki kalıp yargılar.",
+      "source": "Session 1 slides, p. 19"
+    },
+    {
+      "id": "cage",
+      "parent": "root",
+      "label": "Mesafe: CAGE modeli",
+      "detail": "Ghemawat (2001), “Distance Still Matters”: ana pazar ile yabancı pazar arasındaki mesafenin dört boyutu vardır: Cultural (kültürel), Administrative (idari), Geographic (coğrafi) ve Economic (ekonomik). Mesafe engeller ve dezavantajlar yaratır, temel seçimleri şekillendirir: konum (nerede?), giriş modu (nasıl?) ve uyarlama.",
+      "source": "Session 1 slides, p. 20–21"
+    },
+    {
+      "id": "c",
+      "parent": "cage",
+      "label": "Kültürel mesafe",
+      "detail": "Özellikler: farklı diller, farklı etnik kökenler ve bağlayıcı etnik ağların yokluğu, farklı dinler, farklı sosyal normlar. En çok etkilenenler: dil içeriği yüksek ürünler (TV), kültürel ya da ulusal kimliğe bağlı ürünler (gıdalar), boyutu (otomobiller), standartları (elektrikli aletler) ya da ambalajı değişen ürün özellikleri ve ülkeye özgü kalite çağrışımları taşıyan ürünler (şaraplar).",
+      "source": "Session 1 slides, p. 21"
+    },
+    {
+      "id": "a",
+      "parent": "cage",
+      "label": "İdari mesafe",
+      "detail": "Özellikler: sömürge bağlarının yokluğu, ortak para birliği ya da siyasi birlik yokluğu, siyasi düşmanlık, hükümet politikaları, kurumsal zayıflık. En çok etkilenenler: devletin yoğun müdahil olduğu sektörler; örneğin temel mallar (elektrik), “hak” niteliğindeki ürünler (ilaçlar), büyük işverenler (tarım), devletin büyük tedarikçileri (toplu taşıma), ulusal şampiyonlar (havacılık ve uzay), ulusal güvenlik (telekomünikasyon), doğal kaynaklar (petrol, madencilik) ve batık maliyeti yüksek sektörler (altyapı).",
+      "source": "Session 1 slides, p. 21"
+    },
+    {
+      "id": "g",
+      "parent": "cage",
+      "label": "Coğrafi mesafe",
+      "detail": "Özellikler: fiziksel uzaklık, ortak sınır olmaması, denize ya da nehre erişim olmaması, ülke büyüklüğü, zayıf ulaşım ya da iletişim bağlantıları, iklim farklılıkları. En çok etkilenenler: ağırlığına ya da hacmine göre değeri düşük ürünler (çimento), kırılgan ya da çabuk bozulan ürünler (cam, meyve), iletişim ve bağlantının önemli olduğu sektörler (finansal hizmetler) ve yerinde denetim ve operasyonel destek gerektiren sektörler (birçok hizmet).",
+      "source": "Session 1 slides, p. 21"
+    },
+    {
+      "id": "e",
+      "parent": "cage",
+      "label": "Ekonomik mesafe",
+      "detail": "Özellikler: tüketici gelirlerindeki farklar; doğal, finansal ve insan kaynaklarının, altyapının, ara girdilerin ve bilginin maliyet ve kalitesindeki farklar. En çok etkilenenler: talebi gelire göre değişen ürünler (otomobiller), ölçek ekonomisi ya da standardizasyonun önemli olduğu ürünler (cep telefonları), işgücü ve faktör maliyeti farkları (hazır giyim), farklı dağıtım ya da iş sistemleri (sigorta) ve esneklik ve çeviklik gerektiren firmalar (ev aletleri).",
+      "source": "Session 1 slides, p. 21"
+    },
+    {
+      "id": "template",
+      "parent": "cage",
+      "label": "Ağırlıklı CAGE puanlaması",
+      "detail": "Hocanın şablonu: her boyutun ağırlığı %25, her kalem 1–5 arası puanlanır. Kültürel: dil %10, din %5, diğer kültürel farklılıklar %10. İdari: siyasi sistemler %5, ticaret politikası %5, kurumların kalitesi (CPI) %5, iş yapma kolaylığı %10. Coğrafi: fiziksel mesafe %10, saat dilimleri %5, erişilebilirlik %5, ülke büyüklüğü %5. Ekonomik: kişi başına GSYH %5, enerji kullanımı %5, tarım dışı istihdam %5, internet/mobil yaygınlığı %10. Veri: Dow's index (dil, din, siyasi sistem, CPI), Hofstede'nin boyutları, World Bank Doing Business.",
+      "source": "Session 1 slides, p. 22–26"
+    },
+    {
+      "id": "chipotle",
+      "parent": "cage",
+      "label": "Chipotle alıştırması",
+      "detail": "Sınıf alıştırması: ABD'li restoran zinciri Chipotle için CAGE mesafesini belirleyin. Slayttaki sonuç: Kanada 24/100 (C 8, A 8, G 4, E 4) ve İspanya 54/100 (C 8, A 14, G 16, E 16). Bu puanlamaya göre ikisi kültürel olarak eşit yakınlıkta, ama İspanya diğer üç boyutta çok daha uzak. Slayt yalnızca bu toplamları gösteriyor, arkalarındaki kalem puanlarını göstermiyor.",
+      "source": "Session 1 slides, p. 28–29"
+    },
+    {
+      "id": "tripod",
+      "parent": "root",
+      "label": "Strategy tripod",
+      "detail": "Uluslararası pazarlarda performansın belirleyicileri (Peng et al., 2008): sektör temelli (industry-based), kaynak temelli (resource-based) ve kurum temelli (institution-based) bakış açıları. Çevre, firmanın aşması gereken ek maliyetler (liabilities) yaratır.",
+      "source": "Session 1 slides, p. 30–34"
+    },
+    {
+      "id": "industry",
+      "parent": "tripod",
+      "label": "Industry-based view",
+      "detail": "Industry-based view (sektör temelli bakış): performans sektördeki rekabet koşullarına bağlıdır. Olağan araç Porter'ın beş gücüdür: rekabet, yeni girişlerin tehdidi, ikame ürünler, tedarikçilerin ve alıcıların pazarlık gücü. Slayt bu ayağın adını veriyor; açıklama standart ders kitabı bilgisidir.",
+      "source": "Session 1 slides, p. 31"
+    },
+    {
+      "id": "rbv",
+      "parent": "tripod",
+      "label": "Resource-based view",
+      "detail": "Resource-based view (kaynak temelli bakış): “Firma performansını kaynaklar ve yetenekler belirler.” Değerli, nadir ve taklit edilmesi zor firmaya özgü kaynaklar, yurtdışına taşınabilecek bir rekabet avantajı sağlar.",
+      "source": "Session 1 slides, p. 31"
+    },
+    {
+      "id": "inst",
+      "parent": "tripod",
+      "label": "Institution-based view",
+      "detail": "Institution-based view (kurum temelli bakış): formel ve enformel kurumlar “oyunun kurallarıdır”. Firma performansını kısmen kurumsal çevre (makro çevre) belirler. Formel: yasalar, düzenlemeler. Enformel: normlar, değerler, kültür.",
+      "source": "Session 1 slides, p. 31"
+    },
+    {
+      "id": "glob",
+      "parent": "root",
+      "label": "Küreselleşme",
+      "detail": "İki yüzü var: pazarların küreselleşmesi ve üretimin küreselleşmesi. Düşen engeller ve teknolojik değişim tarafından yönlendirilir. Üç şekilde görülür: uzun bir tarihsel evrim, 20. yüzyılın ikinci yarısından beri yeni bir güç ya da bir sarkaç.",
+      "source": "Session 1 slides, p. 45–48"
+    },
+    {
+      "id": "marketsprod",
+      "parent": "glob",
+      "label": "Pazarlar ve üretim",
+      "detail": "Pazarlar: ticaret engelleri düştükçe, tüketici zevkleri birbirine yaklaştıkça ve firmalar aynı temel ürünleri dünya çapında sattıkça ayrı ulusal pazarlar tek bir küresel pazarda birleşiyor. Üretim: firmalar arazi, işgücü ve sermayenin maliyet ve kalitesindeki ulusal farklardan yararlanmak için mal ve hizmetleri dünyanın her yerinden tedarik eder; bu da maliyetleri düşürür, kaliteyi ya da işlevselliği artırır.",
+      "source": "Session 1 slides, p. 46–47"
+    },
+    {
+      "id": "drivers",
+      "parent": "glob",
+      "label": "Küreselleşmenin itici güçleri",
+      "detail": "1) Mal, hizmet ve sermayenin serbest dolaşımının önündeki engellerin kalkması: 1950'den beri imalat ürünlerindeki ortalama gümrük tarifeleri yaklaşık %4'e düştü ve ülkeler FDI'ye (doğrudan yabancı yatırım) açıldı. 2) Teknolojik değişim: bilgi-iletişim teknolojileri (ICT) ve ulaşım.",
+      "source": "Session 1 slides, p. 49–54"
+    },
+    {
+      "id": "views",
+      "parent": "glob",
+      "label": "Üç görüş: sarkaç",
+      "detail": "Küreselleşme 1) uzun vadeli bir tarihsel evrim olarak (İpek Yolu, MÖ 3. yy–MS 6. yy; Kehribar Yolu), 2) 20. yüzyılın ikinci yarısının yeni bir gücü olarak, 3) bir sarkaç olarak: düşen maliyetler ve ticaret engellerinin sağladığı entegrasyon, tepki (backlash) nedeniyle tek yönde ilerlemeyi sürdüremez; cevap şüphecilik, korumacılık ve küreselleşmenin gerilemesidir (de-globalization).",
+      "source": "Session 1 slides, p. 48, 69–70"
+    },
+    {
+      "id": "worldeco",
+      "parent": "glob",
+      "label": "Değişen dünya ekonomisi",
+      "detail": "Dört eğilim: dünya üretimi ve ticareti, FDI, çok uluslu işletmenin (MNE) niteliği, dünya düzeni. ABD'nin dünya üretimindeki payı %40,3'ten (1963) %26,2'ye (2024) düştü; Çin %20'ye ulaştı (2024). FDI (doğrudan yabancı yatırım; kontrol sağlayan, en az %10 sermaye payı) portföy yatırımından (kontrol yok) farklıdır. En büyük 500 MNE'nin satışları 31 trilyon doları aştı, dünya üretiminin yaklaşık %40'ı (2014).",
+      "source": "Session 1 slides, p. 56–61"
+    },
+    {
+      "id": "backlash",
+      "parent": "glob",
+      "label": "Tepki ve MNE'lerin cevapları",
+      "detail": "Yan etkiler: yeni rakipler, küresel rekabet, balonlar ve krizler, eşitsizlik, çevresel zarar; böylece küreselleşme negatif toplamlı bir oyun gibi görünmeye başlıyor. Korumacı önlemler serbestleştirici önlemlerden fazla (Evenett 2019; Global Trade Alert); ABD–Çin ticaret savaşı. Çok uluslu işletmelerin (MNE) cevapları (Cuervo-Cazurra et al. 2020): daha esnek küresel değer zincirleri, yeniden düzenlenmiş yerelleştirme, lobicilik, yerelleştirilmiş işgücü, korunan bilgi.",
+      "source": "Session 1 slides, p. 68–83"
+    },
+    {
+      "id": "debate",
+      "parent": "glob",
+      "label": "Küreselleşme tartışması",
+      "detail": "Eski görüş: küreselleşmenin net etkisi olumludur ve olumsuz etkileri eğitim, yeni teknolojiler ve sosyal transferlerle nötrleştirilebilir. Dört tartışma. İstihdam ve gelir: destekçiler, ülkelerin en verimli yaptıkları işte uzmanlaştığını ve herkesin kazandığını söyler; eleştirenler, düşen ticaret engellerinin gelişmiş ülkelerde imalat işlerini yok ettiğini söyler. Emek ve çevre: eleştirenler, firmaların üretimi düzenlemelerin olmadığı ya da uygulanmadığı ülkelere taşıdığını söyler; destekçiler, zenginleşen ülkelerin daha sıkı standartlar benimsediğini söyler. Ulusal egemenlik: eleştirenler, seçilmemiş bürokratların (WTO, AB, BM) seçilmiş hükümetlere politika dayattığını söyler; destekçiler, bu kurumların yalnızca ulus-devletlerin verdiği yetkiye sahip olduğunu söyler. Dünyanın yoksulları: eleştirenler zengin ve yoksul ülkeler arasındaki uçuruma dikkat çeker; destekçiler ticaret ve yatırım engellerinin azaltılmasını, serbest piyasa politikalarını ve borç affını savunur.",
+      "source": "Session 1 slides, p. 62, 71–72"
+    },
+    {
+      "id": "ibs",
+      "parent": "root",
+      "label": "IB stratejisi neyle ilgilidir",
+      "detail": "İki ana alan: uluslararasılaşma stratejisi (yurtdışı büyüme) ve çok uluslu işletmelerin (MNC) stratejisi.",
+      "source": "Session 1 slides, p. 35"
+    },
+    {
+      "id": "intl",
+      "parent": "ibs",
+      "label": "Uluslararasılaşma stratejisi",
+      "detail": "Nasıl? (en uygun giriş modu hangisi), Nerede? (faaliyetlerin konumu), Ne zaman? (hız ve zamanlama), Ne? (sunulan ürün/hizmet, uyarlama düzeyi).",
+      "source": "Session 1 slides, p. 35"
+    },
+    {
+      "id": "mnc",
+      "parent": "ibs",
+      "label": "MNC'nin stratejisi",
+      "detail": "Standardizasyon ile yerelleştirme (özelleştirme) arasındaki denge; kararlar üzerindeki koordinasyon ve kontrol derecesi (özerklik ile merkezileşme); örgüt yapısı.",
+      "source": "Session 1 slides, p. 35"
+    },
+    {
+      "id": "shakedown",
+      "parent": "root",
+      "label": "Vaka: The Shakedown",
+      "detail": "Tutorial vakası: Bodrock (2005), The Shakedown (Harvard vakası, burada metin olarak yok). Firma Customer Strategy Solutions; sorular şunları soruyor: küreselleşmeden doğan fırsatları, riskleri ve engelleri; neyin farklı yapılabileceği; Zhuk'un yurtdışı büyümeye nasıl yaklaşması gerektiği ve vergi memurlarına rüşvet verilip verilmeyeceği. İlgili araştırma (Verbeke et al. 2018): rüşvet veren firmalar kaybeder, çünkü çevreyi düşmanca algılamaya başlarlar ve faaliyet maliyetleri artar.",
+      "source": "Session 1 slides, p. 36–39; tutorial readings list"
+    }
   ],
   "quotes": [
-    {"id": "q1", "text": "The classic assumption is that companies with unique assets/resources are able to spread fixed costs to more markets by internationalizing their activities, thus improving profitability (ROA).", "source": "Session 1 slides, p. 11", "note": "Yurtdışına açılmanın neden karşılığını verdiğine dair ana argüman."},
-    {"id": "q2", "text": "But... greater activity increases costs (liabilities) through emerging difficulties and management complexity (alienation, coordination, psychic and geographical distance - some industries, institutions, etc.).", "source": "Session 1 slides, p. 13", "note": "Karşı argüman: maliyetler de uluslararasılaşmayla birlikte artar."},
-    {"id": "q3", "text": "Liability of foreignness: stems from differences in institutions (legal, behavioral) (e.g., psychic distance) (Zaheer, 1995)", "source": "Session 1 slides, p. 17", "note": "Üç dezavantajın ilki. Yazarı ve yılı bilin."},
-    {"id": "q4", "text": "Company-specific costs resulting from a lack of familiarity with the local environment and a lack of roots in it; Costs resulting from conditions in the host country, such as a lack of legitimacy for foreign companies and economic nationalism", "source": "Session 1 slides, p. 18", "note": "Liability of foreignness'ın dört maliyet kaynağından ikisi."},
-    {"id": "q5", "text": "2. Liability of outsidership („outside the network of firms”) 3. Liability of origin: stem from negative connotations related to a firm’s/brand’s country of origin", "source": "Session 1 slides, p. 19", "note": "Diğer iki dezavantaj."},
-    {"id": "q6", "text": "ADMINISTRATIVE DISTANCE: 1. Differences in political systems 5% 2. Differences in trade policy 5% 3. Quality of institutions (CPI) 5% 4. Ease of doing Business (EoDB) 10% Total 25%", "source": "Session 1 slides, p. 22", "note": "Ağırlıklı CAGE şablonunun tablolarından biri. Her boyutun toplamı %25."},
-    {"id": "q7", "text": "TOTAL SCORE: Canada 8/25 8/25 4/25 4/25 24/100; Spain 8/25 14/25 16/25 16/25 54/100", "source": "Session 1 slides, p. 29", "note": "Chipotle alıştırması, sütunlar C, A, G, E: Kanada, İspanya'dan çok daha yakın."},
-    {"id": "q8", "text": "Formal and informal institutions („rules of the game”). Firm performance are determined partially by institutional environment (macro-environment)", "source": "Session 1 slides, p. 31", "note": "Strategy tripod'un kurum temelli ayağı (Peng et al., 2008)."},
-    {"id": "q9", "text": "Historically distinct and separate national markets are merging. It no longer makes sense to talk about the “German market” or the “American market”. Instead, there is the “global market”", "source": "Session 1 slides, p. 46", "note": "Pazarların küreselleşmesi."},
-    {"id": "q10", "text": "Equity stake of at least 10% in a foreign-based enterprise giving full control over foreign operations (OECD and United Nations)", "source": "Session 1 slides, p. 59", "note": "FDI'yi (doğrudan yabancı yatırım) portföy yatırımından ayıran eşik."},
-    {"id": "q11", "text": "Closer integration brought about by cost and trade barriers reduction which is unable to keep going in one direction because of the backlash", "source": "Session 1 slides, p. 70", "note": "Küreselleşmenin sarkaç görüşü."},
-    {"id": "q12", "text": "Research findings: Companies lose by paying bribes because it leads to perceiving the environment as hostile and increases the cost of operation (a vicious circle)", "source": "Session 1 slides, p. 37", "note": "Verbeke et al. (2018), The Shakedown vakasıyla birlikte tartışıldı."}
+    {
+      "id": "q1",
+      "text": "The classic assumption is that companies with unique assets/resources are able to spread fixed costs to more markets by internationalizing their activities, thus improving profitability (ROA).",
+      "source": "Session 1 slides, p. 11",
+      "note": "Yurtdışına açılmanın neden karşılığını verdiğine dair ana argüman."
+    },
+    {
+      "id": "q2",
+      "text": "But... greater activity increases costs (liabilities) through emerging difficulties and management complexity (alienation, coordination, psychic and geographical distance - some industries, institutions, etc.).",
+      "source": "Session 1 slides, p. 13",
+      "note": "Karşı argüman: maliyetler de uluslararasılaşmayla birlikte artar."
+    },
+    {
+      "id": "q3",
+      "text": "Liability of foreignness: stems from differences in institutions (legal, behavioral) (e.g., psychic distance) (Zaheer, 1995)",
+      "source": "Session 1 slides, p. 17",
+      "note": "Üç dezavantajın ilki. Yazarı ve yılı bilin."
+    },
+    {
+      "id": "q4",
+      "text": "Company-specific costs resulting from a lack of familiarity with the local environment and a lack of roots in it; Costs resulting from conditions in the host country, such as a lack of legitimacy for foreign companies and economic nationalism",
+      "source": "Session 1 slides, p. 18",
+      "note": "Liability of foreignness'ın dört maliyet kaynağından ikisi."
+    },
+    {
+      "id": "q5",
+      "text": "2. Liability of outsidership („outside the network of firms”) 3. Liability of origin: stem from negative connotations related to a firm’s/brand’s country of origin",
+      "source": "Session 1 slides, p. 19",
+      "note": "Diğer iki dezavantaj."
+    },
+    {
+      "id": "q6",
+      "text": "ADMINISTRATIVE DISTANCE: 1. Differences in political systems 5% 2. Differences in trade policy 5% 3. Quality of institutions (CPI) 5% 4. Ease of doing Business (EoDB) 10% Total 25%",
+      "source": "Session 1 slides, p. 22",
+      "note": "Ağırlıklı CAGE şablonunun tablolarından biri. Her boyutun toplamı %25."
+    },
+    {
+      "id": "q7",
+      "text": "TOTAL SCORE: Canada 8/25 8/25 4/25 4/25 24/100; Spain 8/25 14/25 16/25 16/25 54/100",
+      "source": "Session 1 slides, p. 29",
+      "note": "Chipotle alıştırması, sütunlar C, A, G, E: Kanada, İspanya'dan çok daha yakın."
+    },
+    {
+      "id": "q8",
+      "text": "Formal and informal institutions („rules of the game”). Firm performance are determined partially by institutional environment (macro-environment)",
+      "source": "Session 1 slides, p. 31",
+      "note": "Strategy tripod'un kurum temelli ayağı (Peng et al., 2008)."
+    },
+    {
+      "id": "q9",
+      "text": "Historically distinct and separate national markets are merging. It no longer makes sense to talk about the “German market” or the “American market”. Instead, there is the “global market”",
+      "source": "Session 1 slides, p. 46",
+      "note": "Pazarların küreselleşmesi."
+    },
+    {
+      "id": "q10",
+      "text": "Equity stake of at least 10% in a foreign-based enterprise giving full control over foreign operations (OECD and United Nations)",
+      "source": "Session 1 slides, p. 59",
+      "note": "FDI'yi (doğrudan yabancı yatırım) portföy yatırımından ayıran eşik."
+    },
+    {
+      "id": "q11",
+      "text": "Closer integration brought about by cost and trade barriers reduction which is unable to keep going in one direction because of the backlash",
+      "source": "Session 1 slides, p. 70",
+      "note": "Küreselleşmenin sarkaç görüşü."
+    },
+    {
+      "id": "q12",
+      "text": "Research findings: Companies lose by paying bribes because it leads to perceiving the environment as hostile and increases the cost of operation (a vicious circle)",
+      "source": "Session 1 slides, p. 37",
+      "note": "Verbeke et al. (2018), The Shakedown vakasıyla birlikte tartışıldı."
+    }
   ],
   "flashcards": [
-    {"id": "f1", "tag": "benefits", "front": "Klasik varsayıma göre firmalar uluslararasılaşmadan neden kazanç sağlar?", "back": "Benzersiz varlıklara ya da kaynaklara sahip firmalar sabit maliyetlerini daha fazla pazara yayar, bu da kârlılığı (ROA) artırır."},
-    {"id": "f2", "tag": "benefits", "front": "Daha fazla uluslararasılaşmanın kazançlarını ne sınırlar?", "back": "Yurtdışında daha fazla faaliyet maliyetleri (liabilities) artırır: yönetim karmaşıklığı, koordinasyon, yabancılaşma, psikolojik ve coğrafi mesafe."},
-    {"id": "f3", "tag": "benefits", "front": "S eğrisi hipotezi (Lu & Beamish, 2004) ne der?", "back": "DOI (uluslararasılaşma derecesi) arttıkça performans önce düşer (öğrenme maliyetleri, dezavantajlar), sonra yükselir (ölçek ve kapsam faydaları), sonra koordinasyon maliyetleri kazançları aşınca yeniden düşer."},
-    {"id": "f4", "tag": "benefits", "front": "Lu & Beamish (2004) uluslararasılaşma derecesini nasıl ölçtü?", "back": "Yurtdışı yan kuruluş sayısı ve bunların bulunduğu ülke sayısıyla (1.059 Japon çok uluslu işletme, 1986–1997)."},
-    {"id": "f5", "tag": "benefits", "front": "Tobin's Q'nun 1'in üzerinde olması ne anlama gelir?", "back": "Piyasa değeri varlıkların yenileme maliyetinden yüksektir: yatırımcılar firmanın maddi olmayan varlıklarına (marka, teknoloji) yüksek değer biçer ya da hisse aşırı değerlenmiştir."},
-    {"id": "f6", "tag": "liabilities", "front": "Liability of foreignness (yabancılık dezavantajı) nereden gelir?", "back": "Kurumlardaki (hukuki, davranışsal) farklılıklardan, örn. psychic distance (psikolojik mesafe) (Zaheer, 1995). Yabancı firmayı yerel firmalar karşısında dezavantajlı duruma düşürür."},
-    {"id": "f7", "tag": "liabilities", "front": "Liability of foreignness'ın dört maliyet kaynağını sayın.", "back": "Coğrafi mesafe (taşıma, saat dilimleri); yabancılık ve yerel kök eksikliği; ev sahibi ülke koşulları (meşruiyet eksikliği, ekonomik milliyetçilik); ana ülke koşulları (yurtdışında iş yapmaya getirilen kısıtlamalar)."},
-    {"id": "f8", "tag": "liabilities", "front": "Liability of outsidership", "back": "“Firmalar ağının dışında” olmak (ağ dışında kalma dezavantajı): yabancı firmanın yerel iş ortaklarıyla ilişkisi yoktur."},
-    {"id": "f9", "tag": "liabilities", "front": "Liability of origin", "back": "Bir firmanın ya da markanın menşe ülkesiyle ilgili olumsuz çağrışımlardan doğan maliyetler (menşe dezavantajı)."},
-    {"id": "f10", "tag": "cage", "front": "CAGE neyin kısaltmasıdır ve kim önermiştir?", "back": "Cultural (kültürel), Administrative (idari), Geographic (coğrafi) ve Economic (ekonomik) mesafe. Ghemawat (2001), “Distance Still Matters”, Harvard Business Review."},
-    {"id": "f11", "tag": "cage", "front": "Sömürge bağlarının yokluğu, siyasi düşmanlık, kurumsal zayıflık: hangi CAGE boyutu?", "back": "İdari mesafe (administrative distance)."},
-    {"id": "f12", "tag": "cage", "front": "Coğrafi mesafeden en çok hangi sektörler etkilenir?", "back": "Ağırlığına göre değeri düşük ürünler (çimento), kırılgan ya da çabuk bozulan ürünler (cam, meyve), bağlantının önemli olduğu sektörler (finansal hizmetler) ve yerinde denetim gerektirenler (birçok hizmet)."},
-    {"id": "f13", "tag": "cage", "front": "Gıdalar ve şaraplar kültürel mesafeye neden duyarlıdır?", "back": "Gıdalar kültürel ya da ulusal kimliği etkiler; şaraplar ülkeye özgü kalite çağrışımları taşır."},
-    {"id": "f14", "tag": "cage", "front": "Ekonomik mesafeyi ne yaratır?", "back": "Tüketici gelirlerindeki farklar ve doğal, finansal ve insan kaynaklarının, altyapının, ara girdilerin ve bilginin maliyet ve kalitesindeki farklar."},
-    {"id": "f15", "tag": "template", "front": "Hocanın CAGE şablonu nasıl ağırlıklandırılmıştır?", "back": "Her boyutun ağırlığı %25'tir (toplam 100). Her kalem 1 (yakın) ile 5 (uzak) arasında puanlanır ve kendi boyutu içinde ağırlıklandırılır."},
-    {"id": "f16", "tag": "template", "front": "Şablonda kültürel mesafenin kalemleri ve ağırlıkları", "back": "Dil %10, din %5, gelenekler ve sosyal bağlar gibi diğer kültürel farklılıklar %10."},
-    {"id": "f17", "tag": "template", "front": "Diğer üç boyutun her birinde hangi kalem %10 ağırlık taşır?", "back": "İdari: iş yapma kolaylığı (ease of doing business). Coğrafi: fiziksel mesafe. Ekonomik: internet/mobil yaygınlığı."},
-    {"id": "f18", "tag": "template", "front": "Dow's language index (L1): 5 ve 1 ne anlama gelir?", "back": "5: farklı dil aileleri. 1: aynı dil. Aradaki puanlar bir ailenin daha yakın kollarını gösterir."},
-    {"id": "f19", "tag": "template", "front": "Şablon hangi veri kaynaklarına işaret eder?", "back": "Dow's index (dil, din, siyasi sistem, CPI), diğer kültürel farklılıklar için Hofstede'nin boyutları, World Bank Doing Business (EoDB)."},
-    {"id": "f20", "tag": "template", "front": "Chipotle alıştırması: CAGE toplamları neydi?", "back": "Kanada 24/100 (8, 8, 4, 4). İspanya 54/100 (8, 14, 16, 16). Kültürel puan aynı; İspanya A, G ve E'de çok daha uzak."},
-    {"id": "f21", "tag": "tripod", "front": "Strategy tripod'un üç ayağı nedir?", "back": "Sektör temelli (industry-based), kaynak temelli (resource-based) ve kurum temelli (institution-based) bakış açıları (Peng et al., 2008)."},
-    {"id": "f22", "tag": "tripod", "front": "Tek cümlede institution-based view", "back": "Formel ve enformel kurumlar, yani “oyunun kuralları”, firma performansını kısmen belirler."},
-    {"id": "f23", "tag": "globalization", "front": "Pazarların küreselleşmesi ve üretimin küreselleşmesi", "back": "Pazarlar: ulusal pazarlar tek bir küresel pazarda birleşir. Üretim: firmalar üretim faktörlerinin maliyet ve kalitesindeki farklardan yararlanmak için dünyanın her yerinden tedarik eder."},
-    {"id": "f24", "tag": "globalization", "front": "Küreselleşmenin iki ana itici gücü", "back": "Ticaret ve yatırım engellerinin düşmesi (imalat ürünlerinde ortalama tarifeler yaklaşık %4, FDI'ye açıklık) ve teknolojik değişim (ICT, ulaşım)."},
-    {"id": "f25", "tag": "globalization", "front": "FDI ve yabancı portföy yatırımı", "back": "FDI (doğrudan yabancı yatırım): yurtdışındaki katma değerli faaliyetleri kontrol etmek ve yönetmek, en az %10 sermaye payı (OECD, BM). Portföy: kontrol payı olmadan yabancı menkul kıymet tutmak."},
-    {"id": "f26", "tag": "globalization", "front": "Küreselleşmenin sarkaç görüşü", "back": "Entegrasyon, tepki (backlash) nedeniyle tek yönde ilerlemeyi sürdüremez; cevap şüphecilik, korumacılık ve küreselleşmenin gerilemesidir (de-globalization)."},
-    {"id": "f27", "tag": "globalization", "front": "Çok uluslu işletmeler (MNE) sınır ötesi ticarete yönelik şüpheciliğe nasıl cevap verir? (Cuervo-Cazurra et al., 2020)", "back": "Daha esnek küresel değer zincirleri, yeniden düzenlenmiş yerelleştirme, lobicilik, yerelleştirilmiş işgücü, bilginin korunması."},
-    {"id": "f28", "tag": "strategy", "front": "Bir uluslararasılaşma stratejisinin dört sorusu", "back": "Nasıl? (giriş modu), Nerede? (konum), Ne zaman? (hız ve zamanlama), Ne? (sunulan ürün/hizmet, uyarlama)."},
-    {"id": "f29", "tag": "shakedown", "front": "Verbeke et al. (2018): firmalar rüşvet vermekten kazançlı çıkar mı?", "back": "Hayır. Rüşvet veren firmalar çevreyi düşmanca algılar ve faaliyet maliyetleri artar; bir kısır döngü. Reddetmek çevrenin daha olumlu algılanmasını sağlar."},
-    {"id": "f30", "tag": "globalization", "front": "Küreselleşme tartışması: eleştirenler ve destekçiler istihdam ile emek ve çevre kuralları hakkında ne söyler?", "back": "Eleştirenler: düşen ticaret engelleri gelişmiş ülkelerde imalat işlerini yok eder ve firmalar üretimi emek ve çevre düzenlemelerinin olmadığı ya da uygulanmadığı ülkelere taşır. Destekçiler: faydalar maliyetlerden ağır basar, ülkeler uzmanlaşır ve herkes kazanır, zenginleşen ülkeler daha sıkı standartlar benimser."}
+    {
+      "id": "f1",
+      "tag": "benefits",
+      "front": "Klasik varsayıma göre firmalar uluslararasılaşmadan neden kazanç sağlar?",
+      "back": "Benzersiz varlıklara ya da kaynaklara sahip firmalar sabit maliyetlerini daha fazla pazara yayar, bu da kârlılığı (ROA) artırır."
+    },
+    {
+      "id": "f2",
+      "tag": "benefits",
+      "front": "Daha fazla uluslararasılaşmanın kazançlarını ne sınırlar?",
+      "back": "Yurtdışında daha fazla faaliyet maliyetleri (liabilities) artırır: yönetim karmaşıklığı, koordinasyon, yabancılaşma, psikolojik ve coğrafi mesafe."
+    },
+    {
+      "id": "f3",
+      "tag": "benefits",
+      "front": "S eğrisi hipotezi (Lu & Beamish, 2004) ne der?",
+      "back": "DOI (uluslararasılaşma derecesi) arttıkça performans önce düşer (öğrenme maliyetleri, dezavantajlar), sonra yükselir (ölçek ve kapsam faydaları), sonra koordinasyon maliyetleri kazançları aşınca yeniden düşer."
+    },
+    {
+      "id": "f4",
+      "tag": "benefits",
+      "front": "Lu & Beamish (2004) uluslararasılaşma derecesini nasıl ölçtü?",
+      "back": "Yurtdışı yan kuruluş sayısı ve bunların bulunduğu ülke sayısıyla (1.059 Japon çok uluslu işletme, 1986–1997)."
+    },
+    {
+      "id": "f5",
+      "tag": "benefits",
+      "front": "Tobin's Q'nun 1'in üzerinde olması ne anlama gelir?",
+      "back": "Piyasa değeri varlıkların yenileme maliyetinden yüksektir: yatırımcılar firmanın maddi olmayan varlıklarına (marka, teknoloji) yüksek değer biçer ya da hisse aşırı değerlenmiştir."
+    },
+    {
+      "id": "f6",
+      "tag": "liabilities",
+      "front": "Liability of foreignness (yabancılık dezavantajı) nereden gelir?",
+      "back": "Kurumlardaki (hukuki, davranışsal) farklılıklardan, örn. psychic distance (psikolojik mesafe) (Zaheer, 1995). Yabancı firmayı yerel firmalar karşısında dezavantajlı duruma düşürür."
+    },
+    {
+      "id": "f7",
+      "tag": "liabilities",
+      "front": "Liability of foreignness'ın dört maliyet kaynağını sayın.",
+      "back": "Coğrafi mesafe (taşıma, saat dilimleri); yabancılık ve yerel kök eksikliği; ev sahibi ülke koşulları (meşruiyet eksikliği, ekonomik milliyetçilik); ana ülke koşulları (yurtdışında iş yapmaya getirilen kısıtlamalar)."
+    },
+    {
+      "id": "f8",
+      "tag": "liabilities",
+      "front": "Liability of outsidership",
+      "back": "“Firmalar ağının dışında” olmak (ağ dışında kalma dezavantajı): yabancı firmanın yerel iş ortaklarıyla ilişkisi yoktur."
+    },
+    {
+      "id": "f9",
+      "tag": "liabilities",
+      "front": "Liability of origin",
+      "back": "Bir firmanın ya da markanın menşe ülkesiyle ilgili olumsuz çağrışımlardan doğan maliyetler (menşe dezavantajı)."
+    },
+    {
+      "id": "f10",
+      "tag": "cage",
+      "front": "CAGE neyin kısaltmasıdır ve kim önermiştir?",
+      "back": "Cultural (kültürel), Administrative (idari), Geographic (coğrafi) ve Economic (ekonomik) mesafe. Ghemawat (2001), “Distance Still Matters”, Harvard Business Review."
+    },
+    {
+      "id": "f11",
+      "tag": "cage",
+      "front": "Sömürge bağlarının yokluğu, siyasi düşmanlık, kurumsal zayıflık: hangi CAGE boyutu?",
+      "back": "İdari mesafe (administrative distance)."
+    },
+    {
+      "id": "f12",
+      "tag": "cage",
+      "front": "Coğrafi mesafeden en çok hangi sektörler etkilenir?",
+      "back": "Ağırlığına göre değeri düşük ürünler (çimento), kırılgan ya da çabuk bozulan ürünler (cam, meyve), bağlantının önemli olduğu sektörler (finansal hizmetler) ve yerinde denetim gerektirenler (birçok hizmet)."
+    },
+    {
+      "id": "f13",
+      "tag": "cage",
+      "front": "Gıdalar ve şaraplar kültürel mesafeye neden duyarlıdır?",
+      "back": "Gıdalar kültürel ya da ulusal kimliği etkiler; şaraplar ülkeye özgü kalite çağrışımları taşır."
+    },
+    {
+      "id": "f14",
+      "tag": "cage",
+      "front": "Ekonomik mesafeyi ne yaratır?",
+      "back": "Tüketici gelirlerindeki farklar ve doğal, finansal ve insan kaynaklarının, altyapının, ara girdilerin ve bilginin maliyet ve kalitesindeki farklar."
+    },
+    {
+      "id": "f15",
+      "tag": "template",
+      "front": "Hocanın CAGE şablonu nasıl ağırlıklandırılmıştır?",
+      "back": "Her boyutun ağırlığı %25'tir (toplam 100). Her kalem 1 (yakın) ile 5 (uzak) arasında puanlanır ve kendi boyutu içinde ağırlıklandırılır."
+    },
+    {
+      "id": "f16",
+      "tag": "template",
+      "front": "Şablonda kültürel mesafenin kalemleri ve ağırlıkları",
+      "back": "Dil %10, din %5, gelenekler ve sosyal bağlar gibi diğer kültürel farklılıklar %10."
+    },
+    {
+      "id": "f17",
+      "tag": "template",
+      "front": "Diğer üç boyutun her birinde hangi kalem %10 ağırlık taşır?",
+      "back": "İdari: iş yapma kolaylığı (ease of doing business). Coğrafi: fiziksel mesafe. Ekonomik: internet/mobil yaygınlığı."
+    },
+    {
+      "id": "f18",
+      "tag": "template",
+      "front": "Dow's language index (L1): 5 ve 1 ne anlama gelir?",
+      "back": "5: farklı dil aileleri. 1: aynı dil. Aradaki puanlar bir ailenin daha yakın kollarını gösterir."
+    },
+    {
+      "id": "f19",
+      "tag": "template",
+      "front": "Şablon hangi veri kaynaklarına işaret eder?",
+      "back": "Dow's index (dil, din, siyasi sistem, CPI), diğer kültürel farklılıklar için Hofstede'nin boyutları, World Bank Doing Business (EoDB)."
+    },
+    {
+      "id": "f20",
+      "tag": "template",
+      "front": "Chipotle alıştırması: CAGE toplamları neydi?",
+      "back": "Kanada 24/100 (8, 8, 4, 4). İspanya 54/100 (8, 14, 16, 16). Kültürel puan aynı; İspanya A, G ve E'de çok daha uzak."
+    },
+    {
+      "id": "f21",
+      "tag": "tripod",
+      "front": "Strategy tripod'un üç ayağı nedir?",
+      "back": "Sektör temelli (industry-based), kaynak temelli (resource-based) ve kurum temelli (institution-based) bakış açıları (Peng et al., 2008)."
+    },
+    {
+      "id": "f22",
+      "tag": "tripod",
+      "front": "Tek cümlede institution-based view",
+      "back": "Formel ve enformel kurumlar, yani “oyunun kuralları”, firma performansını kısmen belirler."
+    },
+    {
+      "id": "f23",
+      "tag": "globalization",
+      "front": "Pazarların küreselleşmesi ve üretimin küreselleşmesi",
+      "back": "Pazarlar: ulusal pazarlar tek bir küresel pazarda birleşir. Üretim: firmalar üretim faktörlerinin maliyet ve kalitesindeki farklardan yararlanmak için dünyanın her yerinden tedarik eder."
+    },
+    {
+      "id": "f24",
+      "tag": "globalization",
+      "front": "Küreselleşmenin iki ana itici gücü",
+      "back": "Ticaret ve yatırım engellerinin düşmesi (imalat ürünlerinde ortalama tarifeler yaklaşık %4, FDI'ye açıklık) ve teknolojik değişim (ICT, ulaşım)."
+    },
+    {
+      "id": "f25",
+      "tag": "globalization",
+      "front": "FDI ve yabancı portföy yatırımı",
+      "back": "FDI (doğrudan yabancı yatırım): yurtdışındaki katma değerli faaliyetleri kontrol etmek ve yönetmek, en az %10 sermaye payı (OECD, BM). Portföy: kontrol payı olmadan yabancı menkul kıymet tutmak."
+    },
+    {
+      "id": "f26",
+      "tag": "globalization",
+      "front": "Küreselleşmenin sarkaç görüşü",
+      "back": "Entegrasyon, tepki (backlash) nedeniyle tek yönde ilerlemeyi sürdüremez; cevap şüphecilik, korumacılık ve küreselleşmenin gerilemesidir (de-globalization)."
+    },
+    {
+      "id": "f27",
+      "tag": "globalization",
+      "front": "Çok uluslu işletmeler (MNE) sınır ötesi ticarete yönelik şüpheciliğe nasıl cevap verir? (Cuervo-Cazurra et al., 2020)",
+      "back": "Daha esnek küresel değer zincirleri, yeniden düzenlenmiş yerelleştirme, lobicilik, yerelleştirilmiş işgücü, bilginin korunması."
+    },
+    {
+      "id": "f28",
+      "tag": "strategy",
+      "front": "Bir uluslararasılaşma stratejisinin dört sorusu",
+      "back": "Nasıl? (giriş modu), Nerede? (konum), Ne zaman? (hız ve zamanlama), Ne? (sunulan ürün/hizmet, uyarlama)."
+    },
+    {
+      "id": "f29",
+      "tag": "shakedown",
+      "front": "Verbeke et al. (2018): firmalar rüşvet vermekten kazançlı çıkar mı?",
+      "back": "Hayır. Rüşvet veren firmalar çevreyi düşmanca algılar ve faaliyet maliyetleri artar; bir kısır döngü. Reddetmek çevrenin daha olumlu algılanmasını sağlar."
+    },
+    {
+      "id": "f30",
+      "tag": "globalization",
+      "front": "Küreselleşme tartışması: eleştirenler ve destekçiler istihdam ile emek ve çevre kuralları hakkında ne söyler?",
+      "back": "Eleştirenler: düşen ticaret engelleri gelişmiş ülkelerde imalat işlerini yok eder ve firmalar üretimi emek ve çevre düzenlemelerinin olmadığı ya da uygulanmadığı ülkelere taşır. Destekçiler: faydalar maliyetlerden ağır basar, ülkeler uzmanlaşır ve herkes kazanır, zenginleşen ülkeler daha sıkı standartlar benimser."
+    },
+    {
+      "id": "f31",
+      "tag": "globalization",
+      "front": "Hangi yan etkiler küreselleşmenin negatif toplamlı bir oyun (negative-sum game) gibi görünmeye başlamasına yol açtı?",
+      "back": "Yeni ekonomik oyuncular (BRIC'ler, MINT'ler, Asya ve Orta Avrupa'daki daha küçük oyuncular); küresel ölçekte yoğun rekabet; spekülatif balonlar, kur ve ekonomik krizler; sosyal eşitsizlikler; çevrenin bozulması. Olumsuz etkileri tahmin etmek zordur. (1. oturum slaytları, s. 68)"
+    }
   ],
   "quiz": [
-    {"id": "x1", "tag": "benefits", "q": "1. oturumdaki klasik varsayıma göre uluslararasılaşma kârlılığı neden artırır?", "options": ["Yabancı pazarlarda vergiler genellikle daha düşüktür", "Benzersiz varlıklara sahip firmalar sabit maliyetleri daha fazla pazara yayar", "Liability of foreignness (yabancılık dezavantajı) girişten sonra ortadan kalkar", "Yabancı müşteriler daha yüksek fiyat öder"], "answer": 1, "explain": "Benzersiz varlıklar ya da kaynaklar, firmanın sabit maliyetlerini daha fazla pazara yaymasını sağlar; bu da ROA'yı yükseltir.", "source": "Session 1 slides, p. 11"},
-    {"id": "x2", "tag": "liabilities", "q": "Aşağıdakilerden hangisinin liability of foreignness (yabancılık dezavantajı) kaynağı olma olasılığı daha düşüktür?", "options": ["Farklı saat dilimleri arasında koordinasyon", "Ev sahibi ülkede yabancı firmalar için meşruiyet eksikliği", "Ana ülkenin yurtdışında iş yapmaya getirdiği kısıtlamalar", "Sabit maliyetleri daha fazla pazara yaymak"], "answer": 3, "explain": "Sabit maliyetleri yaymak uluslararasılaşmanın bir faydasıdır. Diğer üçü liability of foreignness için sayılan maliyet kaynaklarıdır.", "source": "Session 1 slides, p. 11, 18"},
-    {"id": "x3", "tag": "liabilities", "q": "Yurtdışındaki tüketiciler, bir markaya menşe ülkesinin ürünleri hakkındaki olumsuz kalıp yargılar nedeniyle güvenmiyor. Bu esas olarak bir…", "options": ["liability of origin (menşe dezavantajı)", "liability of outsidership (ağ dışında kalma dezavantajı)", "ekonomik mesafe", "coğrafi mesafe"], "answer": 0, "explain": "Liability of origin, bir firmanın ya da markanın menşe ülkesiyle ilgili olumsuz çağrışımlardan doğar.", "source": "Session 1 slides, p. 19"},
-    {"id": "x4", "tag": "liabilities", "q": "Bir firma yabancı bir pazara girmiş ama yerel tedarikçiler, distribütörler ya da iş ortaklarıyla hiçbir bağı yok. Hangi dezavantajla karşı karşıyadır?", "options": ["Liability of origin", "Ana ülke kurallarından doğan liability of foreignness", "Liability of outsidership", "Ekonomik mesafe"], "answer": 2, "explain": "Liability of outsidership, “firmalar ağının dışında” olmak demektir.", "source": "Session 1 slides, p. 19"},
-    {"id": "x5", "tag": "cage", "q": "Ghemawat'ın CAGE çerçevesinde hangi özellik idari mesafe yaratır?", "options": ["Farklı dinler", "Ortak sınır olmaması", "Tüketici gelirlerindeki farklar", "Ortak para birliği ya da siyasi birlik olmaması"], "answer": 3, "explain": "Ortak para birimi ya da siyasi birlik (ya da yokluğu) idari bir özelliktir. Din kültürel, sınırlar coğrafi, gelirler ekonomik.", "source": "Session 1 slides, p. 21"},
-    {"id": "x6", "tag": "cage", "q": "Coğrafi mesafeden en çok hangi ürün etkilenir?", "options": ["Çimento", "TV programları", "İlaçlar", "Cep telefonları"], "answer": 0, "explain": "Çimentonun ağırlığına göre değeri düşüktür, bu yüzden uzak mesafeye taşınması pahalıdır. TV kültürel, ilaçlar idari, cep telefonları ekonomik mesafeye örnektir.", "source": "Session 1 slides, p. 21"},
-    {"id": "x7", "tag": "cage", "q": "Aşağıdaki sektörlerden hangisinin idari mesafeye özellikle duyarlı olma olasılığı daha düşüktür?", "options": ["Elektrik", "Telekomünikasyon", "Hazır giyim", "Petrol ve madencilik"], "answer": 2, "explain": "Hazır giyim ekonomik mesafe altında sayılır (işgücü maliyeti farkları). Diğerleri devletin yoğun müdahil olduğu sektörlerdir.", "source": "Session 1 slides, p. 21"},
-    {"id": "x8", "tag": "template", "q": "Hocanın ağırlıklı CAGE şablonunda hangi kalemin ağırlığı %10'dur?", "options": ["Dini farklılıklar", "İş yapma kolaylığı (ease of doing business)", "Saat farkları", "Kişi başına GSYH farkları"], "answer": 1, "explain": "İş yapma kolaylığı idari boyutun %10'udur. Diğer üçünün her biri %5'tir.", "source": "Session 1 slides, p. 22"},
-    {"id": "x9", "tag": "template", "q": "Dow's language index'te (L1) 5 mesafe puanı, iki ana dilin şu olduğu anlamına gelir:", "options": ["aynı dildir", "aynı alt kolu paylaşır", "aynı kola aittir", "farklı dil ailelerine aittir"], "answer": 3, "explain": "5 = farklı dil aileleri; 1 = aynı dil.", "source": "Session 1 slides, p. 23"},
-    {"id": "x10", "tag": "template", "q": "Chipotle alıştırmasında Kanada 24/100, İspanya 54/100 puan aldı. Hangi sonuç slayta uyar?", "options": ["Kanada daha uzak pazardır", "İspanya coğrafi olarak daha yakındır", "İkisi kültürel olarak eşit yakınlıkta, ama İspanya diğer boyutlarda çok daha uzak", "İspanya daha cazip pazardır"], "answer": 2, "explain": "İkisi de kültürel mesafede 8/25 alıyor; İspanya 14, 16 ve 16, Kanada ise 8, 4 ve 4 alıyor. Mesafe tek başına cazibe hakkında bir şey söylemez.", "source": "Session 1 slides, p. 29"},
-    {"id": "x11", "tag": "tripod", "q": "Strategy tripod'un hangi bakış açısı “oyunun kuralları”na odaklanır?", "options": ["Industry-based view", "Resource-based view", "Institution-based view", "Product life cycle view"], "answer": 2, "explain": "Institution-based view (kurum temelli bakış), formel ve enformel kurumlara, yani oyunun kurallarına bakar.", "source": "Session 1 slides, p. 31"},
-    {"id": "x12", "tag": "globalization", "q": "Aşağıdakilerden hangisinin küreselleşmenin itici gücü olma olasılığı daha düşüktür?", "options": ["Düşen ortalama gümrük tarifeleri", "FDI'ye açılan ülke sayısının artması", "ICT ve ulaşımdaki gelişmeler", "Korumacı önlemlerin sayısının artması"], "answer": 3, "explain": "Korumacılık bir itici güç değil, tepkinin (sarkacın geri salınmasının) parçasıdır.", "source": "Session 1 slides, p. 49–54, 74"},
-    {"id": "x13", "tag": "globalization", "q": "Doğrudan yabancı yatırımı (FDI) yabancı portföy yatırımından ne ayırır?", "options": ["FDI, yurtdışındaki faaliyetleri kontrol etmek ve yönetmek demektir, genellikle en az %10 sermaye payıyla", "FDI her zaman portföy yatırımından küçüktür", "FDI yalnızca hisse senetleri ve tahvilleri kapsar", "FDI'yi yalnızca gelişmekte olan pazarların firmaları yapar"], "answer": 0, "explain": "FDI yurtdışındaki katma değerli faaliyetler üzerinde kontrol sağlar (en az %10 sermaye payı, OECD ve BM). Portföy yatırımı, kontrol olmadan menkul kıymet tutmaktır.", "source": "Session 1 slides, p. 59"},
-    {"id": "x14", "tag": "shakedown", "q": "Verbeke et al. (2018) rüşvet veren firmalar hakkında ne buldu?", "options": ["Kalıcı bir rekabet avantajı kazanırlar", "Kaybederler: çevreyi düşmanca algılarlar ve maliyetleri artar", "Rüşvetin performansa etkisi yoktur", "Rüşvetten yalnızca küçük firmalar kaybeder"], "answer": 1, "explain": "Genel beklentinin aksine, rüşvet vermek çevrenin düşmanca algılanması ve faaliyet maliyetlerinin artmasından oluşan bir kısır döngü başlatır.", "source": "Session 1 slides, p. 37"}
+    {
+      "id": "x1",
+      "tag": "benefits",
+      "q": "1. oturumdaki klasik varsayıma göre uluslararasılaşma kârlılığı neden artırır?",
+      "options": [
+        "Yabancı pazarlarda vergiler genellikle daha düşüktür",
+        "Benzersiz varlıklara sahip firmalar sabit maliyetleri daha fazla pazara yayar",
+        "Liability of foreignness (yabancılık dezavantajı) girişten sonra ortadan kalkar",
+        "Yabancı müşteriler daha yüksek fiyat öder"
+      ],
+      "answer": 1,
+      "explain": "Benzersiz varlıklar ya da kaynaklar, firmanın sabit maliyetlerini daha fazla pazara yaymasını sağlar; bu da ROA'yı yükseltir.",
+      "source": "Session 1 slides, p. 11"
+    },
+    {
+      "id": "x2",
+      "tag": "liabilities",
+      "q": "Aşağıdakilerden hangisinin liability of foreignness (yabancılık dezavantajı) kaynağı olma olasılığı daha düşüktür?",
+      "options": [
+        "Farklı saat dilimleri arasında koordinasyon",
+        "Ev sahibi ülkede yabancı firmalar için meşruiyet eksikliği",
+        "Ana ülkenin yurtdışında iş yapmaya getirdiği kısıtlamalar",
+        "Sabit maliyetleri daha fazla pazara yaymak"
+      ],
+      "answer": 3,
+      "explain": "Sabit maliyetleri yaymak uluslararasılaşmanın bir faydasıdır. Diğer üçü liability of foreignness için sayılan maliyet kaynaklarıdır.",
+      "source": "Session 1 slides, p. 11, 18"
+    },
+    {
+      "id": "x3",
+      "tag": "liabilities",
+      "q": "Yurtdışındaki tüketiciler, bir markaya menşe ülkesinin ürünleri hakkındaki olumsuz kalıp yargılar nedeniyle güvenmiyor. Bu esas olarak bir…",
+      "options": [
+        "liability of origin (menşe dezavantajı)",
+        "liability of outsidership (ağ dışında kalma dezavantajı)",
+        "ekonomik mesafe",
+        "coğrafi mesafe"
+      ],
+      "answer": 0,
+      "explain": "Liability of origin, bir firmanın ya da markanın menşe ülkesiyle ilgili olumsuz çağrışımlardan doğar.",
+      "source": "Session 1 slides, p. 19"
+    },
+    {
+      "id": "x4",
+      "tag": "liabilities",
+      "q": "Bir firma yabancı bir pazara girmiş ama yerel tedarikçiler, distribütörler ya da iş ortaklarıyla hiçbir bağı yok. Hangi dezavantajla karşı karşıyadır?",
+      "options": [
+        "Liability of origin",
+        "Ana ülke kurallarından doğan liability of foreignness",
+        "Liability of outsidership",
+        "Ekonomik mesafe"
+      ],
+      "answer": 2,
+      "explain": "Liability of outsidership, “firmalar ağının dışında” olmak demektir.",
+      "source": "Session 1 slides, p. 19"
+    },
+    {
+      "id": "x5",
+      "tag": "cage",
+      "q": "Ghemawat'ın CAGE çerçevesinde hangi özellik idari mesafe yaratır?",
+      "options": [
+        "Farklı dinler",
+        "Ortak sınır olmaması",
+        "Tüketici gelirlerindeki farklar",
+        "Ortak para birliği ya da siyasi birlik olmaması"
+      ],
+      "answer": 3,
+      "explain": "Ortak para birimi ya da siyasi birlik (ya da yokluğu) idari bir özelliktir. Din kültürel, sınırlar coğrafi, gelirler ekonomik.",
+      "source": "Session 1 slides, p. 21"
+    },
+    {
+      "id": "x6",
+      "tag": "cage",
+      "q": "Coğrafi mesafeden en çok hangi ürün etkilenir?",
+      "options": [
+        "Çimento",
+        "TV programları",
+        "İlaçlar",
+        "Cep telefonları"
+      ],
+      "answer": 0,
+      "explain": "Çimentonun ağırlığına göre değeri düşüktür, bu yüzden uzak mesafeye taşınması pahalıdır. TV kültürel, ilaçlar idari, cep telefonları ekonomik mesafeye örnektir.",
+      "source": "Session 1 slides, p. 21"
+    },
+    {
+      "id": "x7",
+      "tag": "cage",
+      "q": "Aşağıdaki sektörlerden hangisinin idari mesafeye özellikle duyarlı olma olasılığı daha düşüktür?",
+      "options": [
+        "Elektrik",
+        "Telekomünikasyon",
+        "Hazır giyim",
+        "Petrol ve madencilik"
+      ],
+      "answer": 2,
+      "explain": "Hazır giyim ekonomik mesafe altında sayılır (işgücü maliyeti farkları). Diğerleri devletin yoğun müdahil olduğu sektörlerdir.",
+      "source": "Session 1 slides, p. 21"
+    },
+    {
+      "id": "x8",
+      "tag": "template",
+      "q": "Hocanın ağırlıklı CAGE şablonunda hangi kalemin ağırlığı %10'dur?",
+      "options": [
+        "Dini farklılıklar",
+        "İş yapma kolaylığı (ease of doing business)",
+        "Saat farkları",
+        "Kişi başına GSYH farkları"
+      ],
+      "answer": 1,
+      "explain": "İş yapma kolaylığı idari boyutun %10'udur. Diğer üçünün her biri %5'tir.",
+      "source": "Session 1 slides, p. 22"
+    },
+    {
+      "id": "x9",
+      "tag": "template",
+      "q": "Dow's language index'te (L1) 5 mesafe puanı, iki ana dilin şu olduğu anlamına gelir:",
+      "options": [
+        "aynı dildir",
+        "aynı alt kolu paylaşır",
+        "aynı kola aittir",
+        "farklı dil ailelerine aittir"
+      ],
+      "answer": 3,
+      "explain": "5 = farklı dil aileleri; 1 = aynı dil.",
+      "source": "Session 1 slides, p. 23"
+    },
+    {
+      "id": "x10",
+      "tag": "template",
+      "q": "Chipotle alıştırmasında Kanada 24/100, İspanya 54/100 puan aldı. Hangi sonuç slayta uyar?",
+      "options": [
+        "Kanada daha uzak pazardır",
+        "İspanya coğrafi olarak daha yakındır",
+        "İkisi kültürel olarak eşit yakınlıkta, ama İspanya diğer boyutlarda çok daha uzak",
+        "İspanya daha cazip pazardır"
+      ],
+      "answer": 2,
+      "explain": "İkisi de kültürel mesafede 8/25 alıyor; İspanya 14, 16 ve 16, Kanada ise 8, 4 ve 4 alıyor. Mesafe tek başına cazibe hakkında bir şey söylemez.",
+      "source": "Session 1 slides, p. 29"
+    },
+    {
+      "id": "x11",
+      "tag": "tripod",
+      "q": "Strategy tripod'un hangi bakış açısı “oyunun kuralları”na odaklanır?",
+      "options": [
+        "Industry-based view",
+        "Resource-based view",
+        "Institution-based view",
+        "Product life cycle view"
+      ],
+      "answer": 2,
+      "explain": "Institution-based view (kurum temelli bakış), formel ve enformel kurumlara, yani oyunun kurallarına bakar.",
+      "source": "Session 1 slides, p. 31"
+    },
+    {
+      "id": "x12",
+      "tag": "globalization",
+      "q": "Aşağıdakilerden hangisinin küreselleşmenin itici gücü olma olasılığı daha düşüktür?",
+      "options": [
+        "Düşen ortalama gümrük tarifeleri",
+        "FDI'ye açılan ülke sayısının artması",
+        "ICT ve ulaşımdaki gelişmeler",
+        "Korumacı önlemlerin sayısının artması"
+      ],
+      "answer": 3,
+      "explain": "Korumacılık bir itici güç değil, tepkinin (sarkacın geri salınmasının) parçasıdır.",
+      "source": "Session 1 slides, p. 49–54, 74"
+    },
+    {
+      "id": "x13",
+      "tag": "globalization",
+      "q": "Doğrudan yabancı yatırımı (FDI) yabancı portföy yatırımından ne ayırır?",
+      "options": [
+        "FDI, yurtdışındaki faaliyetleri kontrol etmek ve yönetmek demektir, genellikle en az %10 sermaye payıyla",
+        "FDI her zaman portföy yatırımından küçüktür",
+        "FDI yalnızca hisse senetleri ve tahvilleri kapsar",
+        "FDI'yi yalnızca gelişmekte olan pazarların firmaları yapar"
+      ],
+      "answer": 0,
+      "explain": "FDI yurtdışındaki katma değerli faaliyetler üzerinde kontrol sağlar (en az %10 sermaye payı, OECD ve BM). Portföy yatırımı, kontrol olmadan menkul kıymet tutmaktır.",
+      "source": "Session 1 slides, p. 59"
+    },
+    {
+      "id": "x14",
+      "tag": "shakedown",
+      "q": "Verbeke et al. (2018) rüşvet veren firmalar hakkında ne buldu?",
+      "options": [
+        "Kalıcı bir rekabet avantajı kazanırlar",
+        "Kaybederler: çevreyi düşmanca algılarlar ve maliyetleri artar",
+        "Rüşvetin performansa etkisi yoktur",
+        "Rüşvetten yalnızca küçük firmalar kaybeder"
+      ],
+      "answer": 1,
+      "explain": "Genel beklentinin aksine, rüşvet vermek çevrenin düşmanca algılanması ve faaliyet maliyetlerinin artmasından oluşan bir kısır döngü başlatır.",
+      "source": "Session 1 slides, p. 37"
+    }
   ],
   "tool": {
     "homeLabel": "Ana pazar",
@@ -197,33 +775,234 @@
     "defaultHome": "Amerika Birleşik Devletleri",
     "defaultTarget": "Kanada",
     "dims": [
-      {"id": "C", "name": "Kültürel", "short": "C"},
-      {"id": "A", "name": "İdari", "short": "A"},
-      {"id": "G", "name": "Coğrafi", "short": "G"},
-      {"id": "E", "name": "Ekonomik", "short": "E"}
+      {
+        "id": "C",
+        "name": "Kültürel",
+        "short": "C"
+      },
+      {
+        "id": "A",
+        "name": "İdari",
+        "short": "A"
+      },
+      {
+        "id": "G",
+        "name": "Coğrafi",
+        "short": "G"
+      },
+      {
+        "id": "E",
+        "name": "Ekonomik",
+        "short": "E"
+      }
     ],
     "items": [
-      {"id": "lang", "dim": "C", "weight": 10, "label": "Dil farklılıkları", "hint": "Dow's index L1: 5 = farklı dil aileleri, 1 = aynı dil."},
-      {"id": "relig", "dim": "C", "weight": 5, "label": "Dini farklılıklar", "hint": "Dow's index R1: 5 = farklı dini gelenekler, 1 = aynı mezhep."},
-      {"id": "othercult", "dim": "C", "weight": 10, "label": "Diğer kültürel farklılıklar (gelenekler, sosyal bağlar)", "hint": "Örneğin Hofstede'nin boyutları. Slayt, ortalamanın önemli farkları gizlediği konusunda uyarır."},
-      {"id": "polsys", "dim": "A", "weight": 5, "label": "Siyasi sistemlerdeki farklılıklar", "hint": "Dow's index."},
-      {"id": "trade", "dim": "A", "weight": 5, "label": "Ticaret politikasındaki farklılıklar", "hint": "Gümrük tarifeleri ve pazara erişim, örn. AB'nin Access2Markets veritabanı."},
-      {"id": "cpi", "dim": "A", "weight": 5, "label": "Kurumların kalitesi (CPI)", "hint": "Corruption Perceptions Index (Yolsuzluk Algı Endeksi), Dow's index."},
-      {"id": "eodb", "dim": "A", "weight": 10, "label": "İş yapma kolaylığı (EoDB)", "hint": "World Bank Doing Business sıralamaları."},
-      {"id": "phys", "dim": "G", "weight": 10, "label": "Fiziksel mesafe", "hint": "Pazarlar arasındaki kilometre."},
-      {"id": "time", "dim": "G", "weight": 5, "label": "Saat farkları (saat dilimleri)", "hint": "Koordinasyon için saat farkı."},
-      {"id": "access", "dim": "G", "weight": 5, "label": "Coğrafi erişilebilirlik", "hint": "Ortak sınır, denize ya da nehre erişim, ulaşım bağlantıları."},
-      {"id": "size", "dim": "G", "weight": 5, "label": "Ülke büyüklüğü", "hint": "Büyük ülkeleri kapsamak daha zordur."},
-      {"id": "gdp", "dim": "E", "weight": 5, "label": "Kişi başına GSYH farkları", "hint": "Tüketicilerin satın alma gücü."},
-      {"id": "energy", "dim": "E", "weight": 5, "label": "Enerji tüketimi", "hint": "Ekonomik gelişmişlik düzeyinin göstergesi."},
-      {"id": "nonagri", "dim": "E", "weight": 5, "label": "Tarım dışı sektörlerde istihdam", "hint": "Ekonominin yapısının göstergesi."},
-      {"id": "internet", "dim": "E", "weight": 10, "label": "İnternet/mobil yaygınlığı", "hint": "İnternete bağlı ya da cep telefonu olan insanların oranı."}
+      {
+        "id": "lang",
+        "dim": "C",
+        "weight": 10,
+        "label": "Dil farklılıkları",
+        "hint": "Dow's index L1: 5 = farklı dil aileleri, 1 = aynı dil."
+      },
+      {
+        "id": "relig",
+        "dim": "C",
+        "weight": 5,
+        "label": "Dini farklılıklar",
+        "hint": "Dow's index R1: 5 = farklı dini gelenekler, 1 = aynı mezhep."
+      },
+      {
+        "id": "othercult",
+        "dim": "C",
+        "weight": 10,
+        "label": "Diğer kültürel farklılıklar (gelenekler, sosyal bağlar)",
+        "hint": "Örneğin Hofstede'nin boyutları. Slayt, ortalamanın önemli farkları gizlediği konusunda uyarır."
+      },
+      {
+        "id": "polsys",
+        "dim": "A",
+        "weight": 5,
+        "label": "Siyasi sistemlerdeki farklılıklar",
+        "hint": "Dow's index."
+      },
+      {
+        "id": "trade",
+        "dim": "A",
+        "weight": 5,
+        "label": "Ticaret politikasındaki farklılıklar",
+        "hint": "Gümrük tarifeleri ve pazara erişim, örn. AB'nin Access2Markets veritabanı."
+      },
+      {
+        "id": "cpi",
+        "dim": "A",
+        "weight": 5,
+        "label": "Kurumların kalitesi (CPI)",
+        "hint": "Corruption Perceptions Index (Yolsuzluk Algı Endeksi), Dow's index."
+      },
+      {
+        "id": "eodb",
+        "dim": "A",
+        "weight": 10,
+        "label": "İş yapma kolaylığı (EoDB)",
+        "hint": "World Bank Doing Business sıralamaları."
+      },
+      {
+        "id": "phys",
+        "dim": "G",
+        "weight": 10,
+        "label": "Fiziksel mesafe",
+        "hint": "Pazarlar arasındaki kilometre."
+      },
+      {
+        "id": "time",
+        "dim": "G",
+        "weight": 5,
+        "label": "Saat farkları (saat dilimleri)",
+        "hint": "Koordinasyon için saat farkı."
+      },
+      {
+        "id": "access",
+        "dim": "G",
+        "weight": 5,
+        "label": "Coğrafi erişilebilirlik",
+        "hint": "Ortak sınır, denize ya da nehre erişim, ulaşım bağlantıları."
+      },
+      {
+        "id": "size",
+        "dim": "G",
+        "weight": 5,
+        "label": "Ülke büyüklüğü",
+        "hint": "Büyük ülkeleri kapsamak daha zordur."
+      },
+      {
+        "id": "gdp",
+        "dim": "E",
+        "weight": 5,
+        "label": "Kişi başına GSYH farkları",
+        "hint": "Tüketicilerin satın alma gücü."
+      },
+      {
+        "id": "energy",
+        "dim": "E",
+        "weight": 5,
+        "label": "Enerji tüketimi",
+        "hint": "Ekonomik gelişmişlik düzeyinin göstergesi."
+      },
+      {
+        "id": "nonagri",
+        "dim": "E",
+        "weight": 5,
+        "label": "Tarım dışı sektörlerde istihdam",
+        "hint": "Ekonominin yapısının göstergesi."
+      },
+      {
+        "id": "internet",
+        "dim": "E",
+        "weight": 10,
+        "label": "İnternet/mobil yaygınlığı",
+        "hint": "İnternete bağlı ya da cep telefonu olan insanların oranı."
+      }
     ],
     "presets": [
-      {"id": "can", "label": "Chipotle: ABD → Kanada", "home": "Amerika Birleşik Devletleri", "target": "Kanada", "dims": {"C": 8, "A": 8, "G": 4, "E": 4}, "scores": {"lang": 1, "relig": 2, "othercult": 2, "polsys": 2, "trade": 1, "cpi": 1, "eodb": 2, "phys": 1, "time": 1, "access": 1, "size": 1, "gdp": 1, "energy": 1, "nonagri": 1, "internet": 1}},
-      {"id": "esp", "label": "Chipotle: ABD → İspanya", "home": "Amerika Birleşik Devletleri", "target": "İspanya", "dims": {"C": 8, "A": 14, "G": 16, "E": 16}, "scores": {"lang": 2, "relig": 2, "othercult": 1, "polsys": 2, "trade": 2, "cpi": 2, "eodb": 4, "phys": 4, "time": 4, "access": 2, "size": 2, "gdp": 4, "energy": 3, "nonagri": 3, "internet": 3}}
+      {
+        "id": "can",
+        "label": "Chipotle: ABD → Kanada",
+        "home": "Amerika Birleşik Devletleri",
+        "target": "Kanada",
+        "dims": {
+          "C": 8,
+          "A": 8,
+          "G": 4,
+          "E": 4
+        },
+        "scores": {
+          "lang": 1,
+          "relig": 2,
+          "othercult": 2,
+          "polsys": 2,
+          "trade": 1,
+          "cpi": 1,
+          "eodb": 2,
+          "phys": 1,
+          "time": 1,
+          "access": 1,
+          "size": 1,
+          "gdp": 1,
+          "energy": 1,
+          "nonagri": 1,
+          "internet": 1
+        }
+      },
+      {
+        "id": "esp",
+        "label": "Chipotle: ABD → İspanya",
+        "home": "Amerika Birleşik Devletleri",
+        "target": "İspanya",
+        "dims": {
+          "C": 8,
+          "A": 14,
+          "G": 16,
+          "E": 16
+        },
+        "scores": {
+          "lang": 2,
+          "relig": 2,
+          "othercult": 1,
+          "polsys": 2,
+          "trade": 2,
+          "cpi": 2,
+          "eodb": 4,
+          "phys": 4,
+          "time": 4,
+          "access": 2,
+          "size": 2,
+          "gdp": 4,
+          "energy": 3,
+          "nonagri": 3,
+          "internet": 3
+        }
+      }
     ],
-    "countries": ["Avustralya", "Avusturya", "Belçika", "Brezilya", "Bulgaristan", "Kanada", "Çin", "Çekya", "Danimarka", "Finlandiya", "Fransa", "Almanya", "Macaristan", "Hindistan", "Endonezya", "İrlanda", "İtalya", "Japonya", "Litvanya", "Meksika", "Hollanda", "Norveç", "Polonya", "Portekiz", "Romanya", "Suudi Arabistan", "Slovakya", "Güney Afrika", "Güney Kore", "İspanya", "İsveç", "İsviçre", "Türkiye", "Ukrayna", "Birleşik Arap Emirlikleri", "Birleşik Krallık", "Amerika Birleşik Devletleri", "Vietnam"],
+    "countries": [
+      "Avustralya",
+      "Avusturya",
+      "Belçika",
+      "Brezilya",
+      "Bulgaristan",
+      "Kanada",
+      "Çin",
+      "Çekya",
+      "Danimarka",
+      "Finlandiya",
+      "Fransa",
+      "Almanya",
+      "Macaristan",
+      "Hindistan",
+      "Endonezya",
+      "İrlanda",
+      "İtalya",
+      "Japonya",
+      "Litvanya",
+      "Meksika",
+      "Hollanda",
+      "Norveç",
+      "Polonya",
+      "Portekiz",
+      "Romanya",
+      "Suudi Arabistan",
+      "Slovakya",
+      "Güney Afrika",
+      "Güney Kore",
+      "İspanya",
+      "İsveç",
+      "İsviçre",
+      "Türkiye",
+      "Ukrayna",
+      "Birleşik Arap Emirlikleri",
+      "Birleşik Krallık",
+      "Amerika Birleşik Devletleri",
+      "Vietnam"
+    ],
     "match": {
       "pickFirst": "Önce bir sektör seçin.",
       "selected": "Seçilen: {item}. Şimdi bir boyut seçin.",
@@ -236,18 +1015,78 @@
       "reset": "Alıştırmayı sıfırla",
       "source": "Session 1 slides, p. 21 (based on Ghemawat, 2001)",
       "items": [
-        {"id": "m1", "label": "TV programları", "dim": "C", "why": "Dil içeriği yüksektir."},
-        {"id": "m2", "label": "Gıdalar", "dim": "C", "why": "Kültürel ya da ulusal kimliği etkiler."},
-        {"id": "m3", "label": "Şaraplar", "dim": "C", "why": "Ülkeye özgü kalite çağrışımları taşır."},
-        {"id": "m4", "label": "Elektrik", "dim": "A", "why": "Devletin yoğun müdahil olduğu temel bir maldır."},
-        {"id": "m5", "label": "Havacılık ve uzay", "dim": "A", "why": "Ulusal şampiyonlar devletler tarafından korunur."},
-        {"id": "m6", "label": "Petrol ve madencilik", "dim": "A", "why": "Doğal kaynakları işletenler, devletin yoğun müdahalesiyle karşılaşır."},
-        {"id": "m7", "label": "Çimento", "dim": "G", "why": "Ağırlığına ya da hacmine göre değeri düşüktür."},
-        {"id": "m8", "label": "Taze meyve", "dim": "G", "why": "Çabuk bozulan ürünler uzun taşımadan zarar görür."},
-        {"id": "m9", "label": "Finansal hizmetler", "dim": "G", "why": "İletişim ve bağlantı önemlidir."},
-        {"id": "m10", "label": "Hazır giyim", "dim": "E", "why": "İşgücü ve diğer faktör maliyeti farkları belirgindir."},
-        {"id": "m11", "label": "Cep telefonları", "dim": "E", "why": "Ölçek ekonomisi ya da standardizasyon önemlidir."},
-        {"id": "m12", "label": "Sigorta", "dim": "E", "why": "Dağıtım ve iş sistemleri farklıdır."}
+        {
+          "id": "m1",
+          "label": "TV programları",
+          "dim": "C",
+          "why": "Dil içeriği yüksektir."
+        },
+        {
+          "id": "m2",
+          "label": "Gıdalar",
+          "dim": "C",
+          "why": "Kültürel ya da ulusal kimliği etkiler."
+        },
+        {
+          "id": "m3",
+          "label": "Şaraplar",
+          "dim": "C",
+          "why": "Ülkeye özgü kalite çağrışımları taşır."
+        },
+        {
+          "id": "m4",
+          "label": "Elektrik",
+          "dim": "A",
+          "why": "Devletin yoğun müdahil olduğu temel bir maldır."
+        },
+        {
+          "id": "m5",
+          "label": "Havacılık ve uzay",
+          "dim": "A",
+          "why": "Ulusal şampiyonlar devletler tarafından korunur."
+        },
+        {
+          "id": "m6",
+          "label": "Petrol ve madencilik",
+          "dim": "A",
+          "why": "Doğal kaynakları işletenler, devletin yoğun müdahalesiyle karşılaşır."
+        },
+        {
+          "id": "m7",
+          "label": "Çimento",
+          "dim": "G",
+          "why": "Ağırlığına ya da hacmine göre değeri düşüktür."
+        },
+        {
+          "id": "m8",
+          "label": "Taze meyve",
+          "dim": "G",
+          "why": "Çabuk bozulan ürünler uzun taşımadan zarar görür."
+        },
+        {
+          "id": "m9",
+          "label": "Finansal hizmetler",
+          "dim": "G",
+          "why": "İletişim ve bağlantı önemlidir."
+        },
+        {
+          "id": "m10",
+          "label": "Hazır giyim",
+          "dim": "E",
+          "why": "İşgücü ve diğer faktör maliyeti farkları belirgindir."
+        },
+        {
+          "id": "m11",
+          "label": "Cep telefonları",
+          "dim": "E",
+          "why": "Ölçek ekonomisi ya da standardizasyon önemlidir."
+        },
+        {
+          "id": "m12",
+          "label": "Sigorta",
+          "dim": "E",
+          "why": "Dağıtım ve iş sistemleri farklıdır."
+        }
       ]
     }
   }

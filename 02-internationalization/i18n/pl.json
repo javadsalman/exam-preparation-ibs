@@ -285,6 +285,13 @@
    "label": "Case study Audioteka",
    "detail": "Polska platforma z audiobookami, uruchomiona w 2008 r., w 2011 r. na rozdrożu: rosnąć w kraju czy wyjść za granicę, mając tylko tytuły w języku polskim. Służy do dyskusji o mocnych i słabych stronach, brakujących zdolnościach i kierunkach ekspansji.",
    "source": "Audioteka case, pp. 1–6; Session 2 slides, p. 65"
+  },
+  {
+   "id": "baumol",
+   "parent": "trade",
+   "label": "Efekt Baumola",
+   "detail": "Efekt Baumola (Baumol's effect): koszt usług pracochłonnych rośnie znacznie szybciej niż w przemyśle, nawet gdy wydajność w tych usługach się nie poprawia. Płace w zawodach bez wzrostu wydajności rosną, bo konkurują o pracowników z zawodami, w których wydajność wzrosła i które mogą płacić więcej. Dlatego usługi z czasem drożeją. Baumol i Bowen (1965); slajd nazywa to przykładem mieszanej elastyczności popytu (cross elasticity of demand).",
+   "source": "Session 2 slides, p. 13"
   }
  ],
  "quotes": [
@@ -432,7 +439,7 @@
    "id": "f9",
    "tag": "firm",
    "front": "Przewaga monopolistyczna (monopolistic advantage, Hymer)",
-   "back": "Firmy lokalne lepiej znają swój rynek (liability of foreignness, koszty obcości). Firma wychodząca za granicę potrzebuje przewagi, która to zrównoważy: marki, technologii, patentów, umiejętności marketingowych, skali."
+   "back": "Firmy lokalne lepiej znają swój rynek (liability of foreignness, koszty obcości). Firma wychodząca za granicę potrzebuje przewagi, która to zrównoważy: zróżnicowania produktu, umiejętności marketingowych, patentów, wiedzy technologicznej, skali. (Podręcznik, rozdz. 6; slajdy Session 2, s. 38, tylko wymieniają przewagi monopolistyczne.)"
   },
   {
    "id": "f10",
@@ -541,6 +548,36 @@
    "tag": "location",
    "front": "Dylemat Audioteki (2011)",
    "back": "Pionier na polskim rynku audiobooków, tylko polskie tytuły. Jeden założyciel chce wyjść za granicę, zanim pojawią się więksi rywale; drugi twierdzi, że biznes nie jest skalowalny, a brakuje platformy, pieniędzy i wiedzy o rynkach."
+  },
+  {
+   "id": "f31",
+   "tag": "trade",
+   "front": "Efekt Baumola (Baumol's effect)",
+   "back": "Koszty usług pracochłonnych rosną znacznie szybciej niż w przemyśle, nawet gdy wydajność usług się nie poprawia. Płace w usługach muszą rosnąć, by konkurować o pracowników z sektorami, w których wydajność wzrosła, więc usługi drożeją. Baumol i Bowen (1965). (Slajdy Session 2, s. 13)"
+  },
+  {
+   "id": "f32",
+   "tag": "trade",
+   "front": "Dwa filary konkurencyjności lokalizacji",
+   "back": "Wydajność: wydajność pracy, kapitału i łączna produktywność czynników (TFP, zależy od jakości i cech produktów oraz efektywności produkcji). Wykorzystanie zasobów pracy: współczynnik aktywności zawodowej (struktura wieku) i liczba przepracowanych godzin. (Slajdy Session 2, s. 29)"
+  },
+  {
+   "id": "f33",
+   "tag": "trade",
+   "front": "Co decyduje o konkurencyjności: trzy poziomy",
+   "back": "Fundamentem są zasoby wyjściowe (endowments: zasoby naturalne, położenie, ludność, powierzchnia). Poziom makroekonomiczny: polityka pieniężna i fiskalna, rozwój społeczny i instytucje. Poziom mikroekonomiczny: zaawansowanie strategii firm, jakość otoczenia biznesowego, klastry. Dobrobyt wynika z produktywnego wykorzystania zasobów. (Slajdy Session 2, s. 30)"
+  },
+  {
+   "id": "f34",
+   "tag": "trade",
+   "front": "Klastry lokalne a międzynarodowe (USA)",
+   "back": "Lokalne: 64% zatrudnienia w USA, obsługują niemal wyłącznie rynek lokalny, mała konkurencja z zewnątrz, niższe płace, 9% patentów. Międzynarodowe: 36% zatrudnienia, obsługują rynki krajowe i globalne, konkurują z innymi regionami i krajami, wyższe płace, 91% patentów. (Slajdy Session 2, s. 35)"
+  },
+  {
+   "id": "f35",
+   "tag": "trade",
+   "front": "Etapy rozwoju Portera: priorytety polityki na każdym etapie",
+   "back": "Factor-driven (napędzany czynnikami produkcji): stabilność, podstawowy kapitał ludzki i infrastruktura, niższe koszty regulacyjne. Investment-driven (napędzany inwestycjami): konkurencja lokalna, otwarcie rynku, zaawansowana infrastruktura, bodźce do wzrostu wydajności, tworzenie klastrów. Innovation-driven (napędzany innowacjami): zaawansowane umiejętności, instytucje naukowe i technologiczne, bodźce do innowacji, rozwój klastrów. (Slajdy Session 2, s. 36)"
   }
  ],
  "quiz": [
@@ -729,7 +766,7 @@
   {
    "id": "x14",
    "tag": "uppsala",
-   "q": "Wejścia IKEA do Australii i Hongkongu w 1975 r. najlepiej traktować jako:",
+   "q": "Slajd podaje lata wejść IKEA na kolejne rynki i prosi o ocenę tej ścieżki. Jedna z interpretacji wejść do Australii i Hongkongu w 1975 r. mówi, że były to:",
    "options": [
     "dowód, że IKEA podążała łańcuchem dystansu psychicznego",
     "etap filii sprzedażowej w szwedzkim łańcuchu etapów umiędzynarodowienia (establishment chain)",
@@ -737,7 +774,7 @@
     "zachowanie born global tuż po założeniu IKEA"
    ],
    "answer": 2,
-   "explain": "W 1975 r. IKEA działała tylko w kilku pobliskich krajach europejskich. Australia i Hongkong były znacznie bardziej odległe niż wiele rynków europejskich, na które weszła później.",
+   "explain": "Slajd mówi tylko „Assess expansion path” (oceń ścieżkę ekspansji); to, że te wejścia są sprzeczne z sekwencją modelu Uppsala, jest interpretacją, a nie stwierdzeniem ze slajdu. W 1975 r. IKEA działała tylko w kilku pobliskich krajach europejskich. Australia i Hongkong były znacznie bardziej odległe niż wiele rynków europejskich, na które weszła później.",
    "source": "Session 2 slides, p. 62"
   }
  ],

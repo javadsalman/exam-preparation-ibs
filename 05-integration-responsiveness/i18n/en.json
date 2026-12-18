@@ -62,7 +62,9 @@
    "structure": "Organisational structure",
    "hq": "HQ and subsidiaries",
    "theories": "OLI and emerging-market MNEs",
-   "cases": "Cases and workshop"
+   "cases": "Cases and workshop",
+   "mnc": "MNC definitions",
+   "springboard": "Springboard perspective"
   },
   "quizTitle": "Mini quiz",
   "quizIntro": "One question at a time, in the style of the lecturer's sample question.",
@@ -491,7 +493,7 @@
    "id": "f21",
    "tag": "hq",
    "front": "What determines a subsidiary's role?",
-   "back": "HQ's strategy (allocation of resources and responsibilities), the subsidiary's own decisions over its life cycle, and the macro and competitive environment. (p. 43)"
+   "back": "HQ's strategy (allocation of resources and responsibilities), the subsidiary's own decisions over its life cycle, and the macro and competitive environment. Birkinshaw & Hood (1998); Cantwell & Mudambi (2005). (p. 43)"
   },
   {
    "id": "f22",
@@ -546,6 +548,18 @@
    "tag": "springboard",
    "front": "Springboard perspective: two motivations, and two unique challenges of EM MNEs",
    "back": "Motivations: asset seeking and opportunity seeking. Challenges: poor corporate governance, post-spring integration difficulties, lack of global experience and managerial competence, weak product/process innovation. (Session 5 slides, p. 10)"
+  },
+  {
+   "id": "f31",
+   "tag": "mnc",
+   "front": "What do MNCs typically have (Shenkar & Luo 2004), and how does Dicken define an MNE?",
+   "back": "Multiple facilities around the globe; a substantial share of revenue from abroad; subsidiaries sharing a strategic vision and resources; foreign nationals and expatriates in management. Dicken (1998): an MNE has the power to coordinate and control operations in more than one country. (Session 5 slides, p. 3)"
+  },
+  {
+   "id": "f32",
+   "tag": "structure",
+   "front": "International structural stages model: axes and paths?",
+   "back": "Axes: foreign sales as a % of total sales, and foreign product diversity. Firms start with an international division. High product diversity: worldwide product division; high foreign sales: area division; both: global matrix (“grid”). (Session 5 slides, p. 37; textbook: Stopford & Wells)"
   }
  ],
  "quiz": [
